@@ -629,6 +629,7 @@
         "tableProductGroupList": "Implementar lista de grupos de productos",
         "tableSeqColumn": "Columna de secuencia",
         "tableExpandMode": "Modo de expansión",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "Modo de mantener todo expandido",
         "tableModalSelectToChildTable": "Implementar selección modal a tabla secundaria",
         "tableLinkedCheckbox": "Implementar checkbox vinculado",

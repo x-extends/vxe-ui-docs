@@ -629,6 +629,7 @@
         "tableProductGroupList": "Product Group List",
         "tableSeqColumn": "Sequence Column",
         "tableExpandMode": "Expand Mode",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "Keep All Expanded Mode",
         "tableModalSelectToChildTable": "Modal Select to Child Table",
         "tableLinkedCheckbox": "Linked Checkbox",

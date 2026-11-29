@@ -629,6 +629,7 @@
         "tableProductGroupList": "製品グループリストを実装",
         "tableSeqColumn": "連番列",
         "tableExpandMode": "展開モード",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "すべて展開状態を保持するモード",
         "tableModalSelectToChildTable": "モーダルから子テーブルへ選択を実装",
         "tableLinkedCheckbox": "連動チェックボックスを実装",

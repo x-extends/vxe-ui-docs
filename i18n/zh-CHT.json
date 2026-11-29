@@ -629,6 +629,7 @@
         "tableProductGroupList": "實現產品分組列表",
         "tableSeqColumn": "序號列",
         "tableExpandMode": "展開模式",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "展保持全部展開狀態開模式",
         "tableModalSelectToChildTable": "實現彈窗選擇到子表格",
         "tableLinkedCheckbox": "實現聯動複選框",

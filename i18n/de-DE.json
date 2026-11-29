@@ -629,6 +629,7 @@
         "tableProductGroupList": "Produktgruppenliste implementieren",
         "tableSeqColumn": "Nummerierungsspalte",
         "tableExpandMode": "Erweiterungsmodus",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "Modus zum Beibehalten aller erweiterten Zustände",
         "tableModalSelectToChildTable": "Modal-Auswahl in Untertabelle implementieren",
         "tableLinkedCheckbox": "Verknüpfte Checkbox implementieren",

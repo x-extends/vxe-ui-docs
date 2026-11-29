@@ -629,6 +629,7 @@
         "tableProductGroupList": "تنفيذ قائمة مجموعات المنتجات",
         "tableSeqColumn": "عمود الترقيم",
         "tableExpandMode": "وضع التوسيع",
+        "tableExpandLazy": "懒加载",
         "tableKeepAllExpandedMode": "وضع الحفاظ على كل التوسيعات",
         "tableModalSelectToChildTable": "تنفيذ اختيار منبثق إلى الجدول الفرعي",
         "tableLinkedCheckbox": "تنفيذ مربع اختيار مرتبط",
