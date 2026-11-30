@@ -6,6 +6,9 @@
           配合懒加载实现任意层级拖拽排序
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
+          <div>拖拽功能仅支持 <ApiLink name="tree" prop="transform" /> 模式</div>
+        </vxe-tip>
+        <vxe-tip status="success" title="说明">
           <div>当启用 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isToChildDrag" /> 允许拖拽到子节点时，懒加载的行默认需要先展开过后才允许拖拽</div>
           <div>如果需要启用允许拖拽到未被懒加载的的节点，可以通过来 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isAutoLazyLoadToChild" /> 或 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isAutoExpandToChild" /> 启用</div>
         </vxe-tip>

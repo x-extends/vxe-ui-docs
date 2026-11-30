@@ -22,6 +22,9 @@ export default Vue.extend({
       dragConfig: {
         isCrossDrag: true
       },
+      nodeConfig: {
+        isHover: true
+      },
       data: [
         { title: '节点2', id: '2', parentId: null },
         { title: '节点3', id: '3', parentId: null },
