@@ -138,9 +138,12 @@
                 showClearButton: null,
                 showConfirmButton: null
               },
+              divider: {},
               drawer: {
                 // size: null,
                 // useHtml: false,
+                minWidth: 40,
+                minHeight: 40,
                 position: 'right',
                 showHeader: true,
                 // showTitleBackground: false,
@@ -182,7 +185,6 @@
               formView: {},
               icon: {},
               iconPicker: {
-                icons: ['home', 'company', 'comment', 'setting', 'send', 'envelope', 'envelope-open', 'bell', 'search', 'print', 'pc', 'goods', 'chart-line', 'edit', 'delete', 'save', 'folder', 'microphone', 'flag', 'link', 'location', 'sunny', 'rmb', 'usd', 'user', 'add-user', 'add-users', 'star', 'unlock', 'time', 'text', 'feedback', 'calendar', 'association-form', 'cloud-download', 'cloud-upload', 'file', 'subtable', 'chart-bar-x', 'chart-bar-y', 'chart-line', 'chart-pie', 'chart-radar'],
                 popupConfig: {
                   // chunkSize: 4
                 }
@@ -398,13 +400,20 @@
               splitterPanel: {},
               slider: {
                 max: 100,
-                min: 0
+                min: 0,
+                tooltipConfig: {
+                  enterDelay: 0
+                }
               },
               space: {},
               steps: {},
               switch: {},
               tabPane: {},
               tableSelect: {
+                remoteConfig: {
+                  enabled: true,
+                  autoLoad: true
+                },
                 gridConfig: {
                   showOverflow: true,
                   showHeaderOverflow: true,
@@ -454,9 +463,12 @@
               transfer: {},
               tree: {
                 // autoResize: false,
-                indent: 20,
+                // indent: 20,
                 minHeight: 60,
                 showOverflow: true,
+                lineConfig: {
+                  showRootLine: true
+                },
                 radioConfig: {
                   strict: true
                 },
@@ -483,6 +495,10 @@
                   enabled: true,
                   gt: 0,
                   oSize: 2
+                },
+                remoteConfig: {
+                  enabled: true,
+                  autoLoad: true
                 },
                 treeConfig: {
                   maxHeight: 300,
@@ -621,6 +637,7 @@
                 },
                 customConfig: {
                   // enabled: false,
+                  storeDriver: 'localStorage',
                   allowVisible: true,
                   allowResizable: true,
                   allowFixed: true,
@@ -674,7 +691,7 @@
                   destroyOnClose: true,
                   multiple: true,
                   showIcon: true,
-                  maxHeight: 280
+                  maxHeight: 320
                 },
                 floatingFilterConfig: {
                   // enabled: false
@@ -686,7 +703,6 @@
                   parentField: '_X_ROW_PARENT_KEY',
                   childrenField: '_X_ROW_CHILDREN',
                   mapChildrenField: '_X_ROW_CHILD_LIST',
-                  indent: 20,
                   showIcon: true,
                   maxGroupSize: 4,
                   showAggFuncTitle: true
@@ -698,8 +714,9 @@
                   childrenField: 'children',
                   hasChildField: 'hasChild',
                   mapChildrenField: '_X_ROW_CHILD',
-                  indent: 20,
+                  // indent: 20,
                   showIcon: true,
+                  // lineType: 'dashed',
                   showRootLine: true
                 },
                 expandConfig: {
@@ -731,8 +748,7 @@
                     txt: 1
                   }
                 },
-                printConfig: {
-                },
+                printConfig: {},
                 mouseConfig: {
                   extension: true
                 },
@@ -742,6 +758,7 @@
                 },
                 areaConfig: {
                   autoClear: true,
+                  overlapMode: 'stack',
                   selectCellByHeader: true,
                   selectCellByBody: true,
                   extendDirection: {
@@ -774,16 +791,14 @@
                   oSize: 0
                 },
                 scrollbarConfig: {
-                  // width: 14,
-                  // height: 14,
-                  x: {
-                    // position: 'bottom',
-                    visible: true
-                  },
-                  y: {
-                    // position: 'right',
-                    visible: true
-                  }
+                  // xConfig: {
+                  //   // position: 'bottom',
+                  //   // visible: true
+                  // },
+                  // yConfig: {
+                  //   // position: 'right',
+                  //   // visible: true
+                  // }
                 },
                 undoRedoHistoryConfig: {
                   stackSize: 50
@@ -930,6 +945,21 @@
                 },
                 taskBarSubviewConfig: {
                   // showOverview: false
+                },
+                taskBarMoveConfig: {
+                  isLimitByLink: true
+                },
+                taskBarResizeConfig: {
+                  minWidthSize: 0.5,
+                  isLimitByLink: true
+                },
+                taskBarMoveTooltipConfig: {
+                  enterable: true,
+                  enterDelay: 0
+                },
+                taskBarResizeTooltipConfig: {
+                  enterable: true,
+                  enterDelay: 0
                 }
               }
             })

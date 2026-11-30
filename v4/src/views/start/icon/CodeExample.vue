@@ -18,7 +18,8 @@
               LOADING: 'vxe-icon-spinner roll vxe-loading--default-icon',
 
               // button
-              BUTTON_DROPDOWN: 'vxe-icon-arrow-down',
+              BUTTON_DROPDOWN_OPEN: 'vxe-icon-arrow-down rotate-180',
+              BUTTON_DROPDOWN_CLOSE: 'vxe-icon-arrow-down',
               BUTTON_LOADING: 'vxe-icon-spinner roll',
               BUTTON_TOOLTIP_ICON: 'vxe-icon-question-circle-fill',
 
@@ -253,6 +254,13 @@
               LIST_DRAG: 'vxe-icon-drag-handle',
               LIST_DRAG_STATUS_NODE: 'vxe-icon-sort',
               LIST_DRAG_DISABLED: 'vxe-icon-no-drop',
+
+              // steps
+              STEPS_SEPARATOR: 'vxe-icon-arrow-right',
+              STEPS_STATUS_FINISH: 'vxe-icon-success-circle',
+              STEPS_STATUS_FINISH_CURRENT: 'vxe-icon-success-circle-fill',
+              STEPS_STATUS_ERROR: 'vxe-icon-error-circle',
+              STEPS_STATUS_ERROR_CURRENT: 'vxe-icon-error-circle-fill',
 
               // table
               TABLE_SORT_ASC: 'vxe-icon-caret-up',
