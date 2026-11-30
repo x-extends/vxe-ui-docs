@@ -1517,6 +1517,7 @@
         "treeDragSelfToChild": "Arrastrar a sí mismo a hijo",
         "treeDragToChild": "Arrastrar a nodo hijo",
         "treeDragIntercept": "Intercepción de arrastre",
+        "treeDragLazy": "懒加载",
         "treeCrossTreeDrag": "Arrastre entre árboles",
         "treeLazyLoad": "Carga diferida",
         "treeLazyLoadChildNode": "Carga diferida de nodo hijo",

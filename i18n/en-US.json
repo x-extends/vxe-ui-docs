@@ -1517,6 +1517,7 @@
         "treeDragSelfToChild": "Drag Self to Child",
         "treeDragToChild": "Drag to Child Node",
         "treeDragIntercept": "Drag Interception",
+        "treeDragLazy": "懒加载",
         "treeCrossTreeDrag": "Cross-tree Drag",
         "treeLazyLoad": "Lazy Load",
         "treeLazyLoadChildNode": "Lazy Load Child Node",

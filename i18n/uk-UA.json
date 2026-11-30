@@ -1517,6 +1517,7 @@
         "treeDragSelfToChild": "自己拖拽给自己子级",
         "treeDragToChild": "拖拽转成子节点",
         "treeDragIntercept": "拖拽拦截",
+        "treeDragLazy": "懒加载",
         "treeCrossTreeDrag": "跨树拖拽",
         "treeLazyLoad": "懒加载",
         "treeLazyLoadChildNode": "懒加载子节点",

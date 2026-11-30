@@ -1517,6 +1517,7 @@
         "treeDragSelfToChild": "سحب الذات إلى المستوى الفرعي",
         "treeDragToChild": "سحب إلى عقدة فرعية",
         "treeDragIntercept": "اعتراض السحب",
+        "treeDragLazy": "懒加载",
         "treeCrossTreeDrag": "سحب عبر الأشجار",
         "treeLazyLoad": "تحميل كسول",
         "treeLazyLoadChildNode": "تحميل كسول للعقدة الفرعية",

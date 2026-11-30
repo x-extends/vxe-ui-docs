@@ -1517,6 +1517,7 @@
         "treeDragSelfToChild": "Sich selbst zu untergeordneter Ebene ziehen",
         "treeDragToChild": "Zu untergeordnetem Knoten ziehen",
         "treeDragIntercept": "Drag-Abfangung",
+        "treeDragLazy": "懒加载",
         "treeCrossTreeDrag": "Baumübergreifender Drag",
         "treeLazyLoad": "Lazy Loading",
         "treeLazyLoadChildNode": "Unterknoten per Lazy Loading laden",

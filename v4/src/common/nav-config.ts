@@ -1565,7 +1565,7 @@ export const navConfigList: NavVO[] = [
       },
       {
         // 提示
-        i18nKey: 'app.aside.menu.feedbackTipTitle',
+        i18nKey: 'app.aside.menu.tipTitle',
         children: [
           { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tip' } } },
           // 基础用法

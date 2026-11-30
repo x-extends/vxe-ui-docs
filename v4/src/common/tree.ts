@@ -208,6 +208,8 @@ export const treeNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.treeDragToChild', routerLink: { name: 'ComponentTreeDragToChildDrag' } },
         // 拖拽拦截
         { i18nKey: 'app.aside.menu.treeDragIntercept', routerLink: { name: 'ComponentTreeDragDragMethod' } },
+        // 懒加载
+        { i18nKey: 'app.aside.menu.treeDragLazy', routerLink: { name: 'ComponentTreeDragLazy' } },
         // 跨树拖拽
         { i18nKey: 'app.aside.menu.treeCrossTreeDrag', routerLink: { name: 'ComponentTreeDragCossTree' } }
       ]
