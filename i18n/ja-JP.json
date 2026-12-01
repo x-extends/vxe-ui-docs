@@ -1061,6 +1061,8 @@
         "dataRadioButton": "ラジオボタン",
         "dataRadioButtonStatus": "ボタンステータス色",
         "dataRadioButtonDisabled": "ボタン無効",
+        "radioVertical": "垂直布局",
+        "checkboxVertical": "垂直布局",
         "dataRadioButtonIcon": "ボタンアイコン",
         "dataRadioOptions": "設定駆動型オプション",
         "dataRadioDefaultValue": "デフォルト値",

@@ -1061,6 +1061,8 @@
         "dataRadioButton": "زر راديو",
         "dataRadioButtonStatus": "لون حالة الزر",
         "dataRadioButtonDisabled": "زر معطل",
+        "radioVertical": "垂直布局",
+        "checkboxVertical": "垂直布局",
         "dataRadioButtonIcon": "أيقونة الزر",
         "dataRadioOptions": "خيارات تكوينية",
         "dataRadioDefaultValue": "القيمة الافتراضية",

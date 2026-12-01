@@ -1061,6 +1061,8 @@
         "dataRadioButton": "單選按鈕",
         "dataRadioButtonStatus": "按鈕狀態顏色",
         "dataRadioButtonDisabled": "按鈕禁用",
+        "radioVertical": "垂直布局",
+        "checkboxVertical": "垂直布局",
         "dataRadioButtonIcon": "按鈕圖標",
         "dataRadioOptions": "配置式選項",
         "dataRadioDefaultValue": "默認值",

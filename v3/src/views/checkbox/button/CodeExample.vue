@@ -15,5 +15,11 @@
         </pre>
       </template>
     </CodeLight>
+
+    <CodeLight path="checkbox/button/Demo2">
+      <template #tip>
+        <vxe-tip status="primary">使用垂直布局</vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

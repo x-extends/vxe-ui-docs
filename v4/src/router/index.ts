@@ -1251,6 +1251,7 @@ const routes: Array<RouteRecordRaw> = [
             name: 'ComponentRadioButton',
             component: () => import('@/views/radio/button/CodeExample.vue')
           },
+          { path: 'vertical', name: 'ComponentRadioVertical', component: () => import('@/views/radio/vertical/CodeExample.vue') },
           { path: 'buttonStatus', name: 'ComponentRadioButtonStatus', component: () => import('@/views/radio/buttonStatus/CodeExample.vue') },
           { path: 'buttonDisabled', name: 'ComponentRadioButtonDisabled', component: () => import('@/views/radio/buttonDisabled/CodeExample.vue') },
           { path: 'buttonIcon', name: 'ComponentRadioButtonIcon', component: () => import('@/views/radio/buttonIcon/CodeExample.vue') },
@@ -1292,6 +1293,7 @@ const routes: Array<RouteRecordRaw> = [
             name: 'ComponentCheckboxButton',
             component: () => import('@/views/checkbox/button/CodeExample.vue')
           },
+          { path: 'vertical', name: 'ComponentCheckboxVertical', component: () => import('@/views/checkbox/vertical/CodeExample.vue') },
           { path: 'buttonStatus', name: 'ComponentCheckboxButtonStatus', component: () => import('@/views/checkbox/buttonStatus/CodeExample.vue') },
           { path: 'buttonDisabled', name: 'ComponentCheckboxButtonDisabled', component: () => import('@/views/checkbox/buttonDisabled/CodeExample.vue') },
           { path: 'buttonIcon', name: 'ComponentCheckboxButtonIcon', component: () => import('@/views/checkbox/buttonIcon/CodeExample.vue') },

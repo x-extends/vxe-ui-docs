@@ -4,7 +4,7 @@
       <template #tip>
         <vxe-tip status="primary">单选按钮</vxe-tip>
         <vxe-tip status="error" title="重要提示">
-          参数 <ApiLink name="radio-button" prop="label"/> 已不建议使用，最新版本统一 <ApiLink name="radio-button" prop="checked-value"/>
+          参数 <ApiLink name="radio-button" prop="label" /> 已不建议使用，最新版本统一 <ApiLink name="radio-button" prop="checked-value" />
         </vxe-tip>
       </template>
 
@@ -20,6 +20,12 @@
             | Spacebar | 按下勾选 |
           </pre-code>
         </pre>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="radio/button/Demo2">
+      <template #tip>
+        <vxe-tip status="primary">使用垂直布局</vxe-tip>
       </template>
     </CodeLight>
   </div>

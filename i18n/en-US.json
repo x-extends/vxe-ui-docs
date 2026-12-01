@@ -1061,6 +1061,8 @@
         "dataRadioButton": "Radio Button",
         "dataRadioButtonStatus": "Button Status Color",
         "dataRadioButtonDisabled": "Button Disabled",
+        "radioVertical": "垂直布局",
+        "checkboxVertical": "垂直布局",
         "dataRadioButtonIcon": "Button Icon",
         "dataRadioOptions": "Config-driven Options",
         "dataRadioDefaultValue": "Default Value",
