@@ -299,7 +299,9 @@ export const treeNavConfig: NavVO = {
         // 自定义尾部模板
         { i18nKey: 'app.aside.menu.treeCustomFooterTemplate', routerLink: { name: 'ComponentTreeTemplateFooter' } },
         // 自定义空数据模板
-        { i18nKey: 'app.aside.menu.treeCustomEmptyTemplate', routerLink: { name: 'ComponentTreeTemplateEmpty' } }
+        { i18nKey: 'app.aside.menu.treeCustomEmptyTemplate', routerLink: { name: 'ComponentTreeTemplateEmpty' } },
+        // 自定义拖拽提示模板
+        { i18nKey: 'app.aside.menu.treeCustomDragTipTemplate', routerLink: { name: 'ComponentTreeTemplateDragTip' } }
       ]
     },
     {

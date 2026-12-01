@@ -1546,6 +1546,7 @@
         "treeCustomHeaderTemplate": "Custom Header Template",
         "treeCustomFooterTemplate": "Custom Footer Template",
         "treeCustomEmptyTemplate": "Custom Empty Data Template",
+        "treeCustomDragTipTemplate": "自定义拖拽提示模板",
         "treeFeatureExamples": "Feature Examples",
         "treeRightDropdownButton": "Right Dropdown Button",
         "treeScrollToNode": "Scroll to Node",

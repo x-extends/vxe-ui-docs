@@ -1546,6 +1546,7 @@
         "treeCustomHeaderTemplate": "カスタムヘッダーテンプレート",
         "treeCustomFooterTemplate": "カスタムフッターテンプレート",
         "treeCustomEmptyTemplate": "カスタム空データテンプレート",
+        "treeCustomDragTipTemplate": "自定义拖拽提示模板",
         "treeFeatureExamples": "機能例",
         "treeRightDropdownButton": "右側ドロップダウンボタンを実装",
         "treeScrollToNode": "ノードへスクロール",

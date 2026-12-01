@@ -353,7 +353,8 @@ export const treeRouteConfig: RouteRecordConfig = {
           name: 'ComponentTreeTemplateFooter',
           component: () => import('@/views/tree/template/footer/CodeExample.vue')
         },
-        { path: 'empty', name: 'ComponentTreeTemplateEmpty', component: () => import('@/views/tree/template/empty/CodeExample.vue') }
+        { path: 'empty', name: 'ComponentTreeTemplateEmpty', component: () => import('@/views/tree/template/empty/CodeExample.vue') },
+        { path: 'dragTip', name: 'ComponentTreeTemplateDragTip', component: () => import('@/views/tree/template/dragTip/CodeExample.vue') }
       ]
     },
     {

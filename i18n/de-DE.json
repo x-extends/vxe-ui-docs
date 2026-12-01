@@ -1546,6 +1546,7 @@
         "treeCustomHeaderTemplate": "Benutzerdefinierte Kopfvorlage",
         "treeCustomFooterTemplate": "Benutzerdefinierte Fußvorlage",
         "treeCustomEmptyTemplate": "Benutzerdefinierte Vorlage für leere Daten",
+        "treeCustomDragTipTemplate": "自定义拖拽提示模板",
         "treeFeatureExamples": "Funktionsbeispiele",
         "treeRightDropdownButton": "Rechten Dropdown-Button implementieren",
         "treeScrollToNode": "Zum Knoten scrollen",

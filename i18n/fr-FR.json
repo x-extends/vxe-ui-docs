@@ -1546,6 +1546,7 @@
         "treeCustomHeaderTemplate": "自定义头部模板",
         "treeCustomFooterTemplate": "自定义尾部模板",
         "treeCustomEmptyTemplate": "自定义空数据模板",
+        "treeCustomDragTipTemplate": "自定义拖拽提示模板",
         "treeFeatureExamples": "功能示例",
         "treeRightDropdownButton": "实现右侧下拉按钮",
         "treeScrollToNode": "滚动到节点",
