@@ -247,6 +247,7 @@
         "tableFixedColumn": "عمود ثابت",
         "tableFixedHeaderAndColumn": "تثبيت الرأس والعمود",
         "tableGroupHeader": "رأس مجموعة",
+        "tableFloatingClassName": "自定义样式",
         "tableSort": "ترتيب",
         "tableFilter": "تصفية",
         "tableLoading": "جاري التحميل",

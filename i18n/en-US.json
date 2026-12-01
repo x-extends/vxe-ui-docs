@@ -247,6 +247,7 @@
         "tableFixedColumn": "Fixed Column",
         "tableFixedHeaderAndColumn": "Fixed Header and Column",
         "tableGroupHeader": "Group Header",
+        "tableFloatingClassName": "自定义样式",
         "tableSort": "Sort",
         "tableFilter": "Filter",
         "tableLoading": "Loading",

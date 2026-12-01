@@ -247,6 +247,7 @@
         "tableFixedColumn": "固定列",
         "tableFixedHeaderAndColumn": "ヘッダーと列を固定",
         "tableGroupHeader": "グループヘッダー",
+        "tableFloatingClassName": "自定义样式",
         "tableSort": "ソート",
         "tableFilter": "フィルター",
         "tableLoading": "読み込み中",

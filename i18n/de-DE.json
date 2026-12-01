@@ -247,6 +247,7 @@
         "tableFixedColumn": "Fixierte Spalte",
         "tableFixedHeaderAndColumn": "Kopfzeile und Spalte fixieren",
         "tableGroupHeader": "Gruppenkopfzeile",
+        "tableFloatingClassName": "自定义样式",
         "tableSort": "Sortieren",
         "tableFilter": "Filtern",
         "tableLoading": "Wird geladen",

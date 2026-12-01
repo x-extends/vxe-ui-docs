@@ -247,6 +247,7 @@
         "tableFixedColumn": "凍結列",
         "tableFixedHeaderAndColumn": "凍結表頭和列",
         "tableGroupHeader": "分組表頭",
+        "tableFloatingClassName": "自定义样式",
         "tableSort": "排序",
         "tableFilter": "篩選",
         "tableLoading": "加載中",
