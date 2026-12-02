@@ -1067,6 +1067,8 @@
         "dataRadioButtonIcon": "按钮图标",
         "dataRadioOptions": "配置式选项",
         "dataRadioDefaultValue": "默认值",
+        "radioTemplate": "自定义插槽模板",
+        "checkboxTemplate": "自定义插槽模板",
         "dataCheckboxTitle": "Checkbox 复选框",
         "dataCheckboxSize": "尺寸大小",
         "dataCheckboxIndeterminate": "半选状态",
