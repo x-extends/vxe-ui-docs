@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "自定义数据方法",
         "tableFormatFooterContent": "格式化表尾内容",
         "tableCustomSlotTemplate": "自定义插槽模板",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "高亮选择行",
         "tableDisabled": "禁用",
         "tableShowHide": "显示隐藏",

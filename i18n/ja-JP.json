@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "カスタムデータメソッド",
         "tableFormatFooterContent": "フッター内容をフォーマット",
         "tableCustomSlotTemplate": "カスタムスロットテンプレート",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "選択行をハイライト",
         "tableDisabled": "無効",
         "tableShowHide": "表示/非表示",

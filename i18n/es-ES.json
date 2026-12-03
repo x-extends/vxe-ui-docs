@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "Método de datos personalizado",
         "tableFormatFooterContent": "Formatear contenido del pie",
         "tableCustomSlotTemplate": "Plantilla de slot personalizada",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "Resaltar fila seleccionada",
         "tableDisabled": "Deshabilitado",
         "tableShowHide": "Mostrar/Ocultar",

@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "Benutzerdefinierte Datenmethode",
         "tableFormatFooterContent": "Fußzeileninhalt formatieren",
         "tableCustomSlotTemplate": "Benutzerdefinierte Slot-Vorlage",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "Ausgewählte Zeile hervorheben",
         "tableDisabled": "Deaktiviert",
         "tableShowHide": "Anzeigen/Ausblenden",

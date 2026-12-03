@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "طريقة بيانات مخصصة",
         "tableFormatFooterContent": "تنسيق محتوى التذييل",
         "tableCustomSlotTemplate": "قالب فتحة مخصص",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "تمييز الصف المحدد",
         "tableDisabled": "معطل",
         "tableShowHide": "إظهار/إخفاء",

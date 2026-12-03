@@ -271,6 +271,8 @@
         "tableCustomDataMethod": "Custom Data Method",
         "tableFormatFooterContent": "Format Footer Content",
         "tableCustomSlotTemplate": "Custom Slot Template",
+        "tableFilterMaxHeight": "最大高度",
+        "tableFilterTransfer": "挂载到 body 中",
         "tableHighlightSelectedRow": "Highlight Selected Row",
         "tableDisabled": "Disabled",
         "tableShowHide": "Show/Hide",
