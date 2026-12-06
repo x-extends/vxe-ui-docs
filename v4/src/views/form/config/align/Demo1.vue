@@ -21,7 +21,7 @@ const formOptions = reactive<VxeFormProps<FormDataVO>>({
   data: {
     name: 'test1',
     nickname: 'Testing',
-    sex: 'Woman',
+    sex: 'Women',
     age: '20'
   },
   items: [

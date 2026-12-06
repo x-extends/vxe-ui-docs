@@ -23,7 +23,7 @@ export default Vue.extend({
       data: {
         name: 'test1',
         nickname: 'Testing',
-        sex: 'Woman',
+        sex: 'Women',
         age: '20'
       },
       items: [
