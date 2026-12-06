@@ -99,6 +99,12 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   columnConfig: {
     resizable: true
   },
+  cellConfig: {
+    padding: {
+      top: false,
+      bottom: false
+    }
+  },
   columns: [
     { type: 'seq', width: 70 },
     { field: 'name', title: 'Name' },

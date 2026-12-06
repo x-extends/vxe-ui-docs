@@ -4,7 +4,8 @@
       border
       show-overflow
       height="500"
-      :column-config="{resizable: true}"
+      :column-config="columnConfig"
+      :cell-config="cellConfig"
       :data="tableData">
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column field="name" title="Name"></vxe-column>
@@ -19,7 +20,7 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import { VxeColumnPropTypes } from 'vxe-table'
+import { VxeTablePropTypes, VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
@@ -45,6 +46,17 @@ export default Vue.extend({
       { id: 109, name: 'test9', num20: [48, 52], num21: [8, 92], num30: [97, 60, 41], num31: [[55, 33, 53], [747, 52], [73, 100, 78, 81, 100, 77, 174]], num23: [14, 20, 36] },
       { id: 1010, name: 'test10', num20: [72, 28], num21: [22, 78], num30: [17, 10, 31], num31: [[77, 100, 58], [75, 85], [14, 250, 59, 44, 16, 50, 100]], num23: [200, 400, 500] }
     ]
+
+    const columnConfig: VxeTablePropTypes.ColumnConfig = {
+      resizable: true
+    }
+
+    const cellConfig: VxeTablePropTypes.CellConfig = {
+      padding: {
+        top: false,
+        bottom: false
+      }
+    }
 
     const num20CellRender: VxeColumnPropTypes.CellRender = {
       name: 'pie',
@@ -122,6 +134,8 @@ export default Vue.extend({
 
     return {
       tableData,
+      columnConfig,
+      cellConfig,
       num20CellRender,
       num21CellRender,
       num23CellRender,

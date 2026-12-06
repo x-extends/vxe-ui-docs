@@ -4,8 +4,10 @@
       border
       show-overflow
       height="500"
-      :column-config="{resizable: true}"
-      :data="tableData">
+      :column-config="columnConfig"
+      :cell-config="cellConfig"
+      :data="tableData"
+    >
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column field="name" title="Name"></vxe-column>
       <vxe-column field="num20" title="饼图 - 环形" width="100" :cell-render="num20CellRender"></vxe-column>
@@ -19,7 +21,7 @@
 
 <script lang="tsx" setup>
 import { ref, reactive } from 'vue'
-import type { VxeColumnPropTypes } from 'vxe-table'
+import type { VxeTablePropTypes, VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
@@ -30,6 +32,17 @@ interface RowVO {
   num31: number[][]
   num23: number[]
 }
+
+const columnConfig = reactive<VxeTablePropTypes.ColumnConfig>({
+  resizable: true
+})
+
+const cellConfig = reactive<VxeTablePropTypes.CellConfig>({
+  padding: {
+    top: false,
+    bottom: false
+  }
+})
 
 const tableData = ref<RowVO[]>([
   { id: 101, name: 'test1', num20: [30, 70], num21: [30, 70], num30: [47, 67, 67], num31: [[60, 28, 26], [77, 100], [77, 100, 8, 55, 100, 77, 142]], num23: [20, 30, 50] },
