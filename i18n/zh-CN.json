@@ -407,6 +407,8 @@
         "tableUseExpandRow": "同时使用展开行",
         "tableUseExpandRowLazyLoad": "同时使用展开行 - 懒加载",
         "tableCellSelection": "单元格选取",
+        "tablePermissionCode": "权限码",
+        "tableMenuPermissionCode": "右键菜单",
         "tableCellRenderConfig": "单元格 - 渲染 - 配置式",
         "tableVxeSwitch": "VxeSwitch 开关",
         "tableVxeRadioGroup": "VxeRadioGroup 单选组",
