@@ -797,6 +797,7 @@
         "tableValidationPlugin": "Data Validation Plugin",
         "tableExportXlsxPlugin": "Export XLSX Plugin",
         "tableExportPdfPlugin": "Export PDF Plugin",
+        "tableExportGantt": "甘特图扩展",
         "tableMoreThirdPartyPlugins": "More Third-party Extension Plugins",
         "tableFontSize": "Font Size",
         "tableFontColor": "Font Color",

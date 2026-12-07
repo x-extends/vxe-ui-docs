@@ -797,6 +797,7 @@
         "tableValidationPlugin": "データバリデーションプラグイン",
         "tableExportXlsxPlugin": "XLSX エクスポートプラグイン",
         "tableExportPdfPlugin": "PDF エクスポートプラグイン",
+        "tableExportGantt": "甘特图扩展",
         "tableMoreThirdPartyPlugins": "その他のサードパーティ拡張プラグイン",
         "tableFontSize": "フォントサイズ",
         "tableFontColor": "フォント色",

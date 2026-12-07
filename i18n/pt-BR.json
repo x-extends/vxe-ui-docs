@@ -797,6 +797,7 @@
         "tableValidationPlugin": "数据校验插件",
         "tableExportXlsxPlugin": "导出 XLSX 插件",
         "tableExportPdfPlugin": "导出 PDF 插件",
+        "tableExportGantt": "甘特图扩展",
         "tableMoreThirdPartyPlugins": "更多第三方扩展插件",
         "tableFontSize": "字体大小",
         "tableFontColor": "字体颜色",
