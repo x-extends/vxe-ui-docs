@@ -73,6 +73,7 @@
     "@parcel/watcher": true,
     "core-js": true,
     "es5-ext": true,
-    "yorkie": true
+    "yorkie": true,
+    "ant-design-vue": true
   }
 }
