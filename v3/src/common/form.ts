@@ -52,6 +52,8 @@ export const formNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.formGroup', routerLink: { name: 'ComponentFormBasicsGroup' } },
         // 显示与隐藏项
         { i18nKey: 'app.aside.menu.formShowHideItem', routerLink: { name: 'ComponentFormBasicsVisible' } },
+        // 权限码
+        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentFormBasicsPermissionCode' } },
         // 自定义布局
         { i18nKey: 'app.aside.menu.formCustomLayout', routerLink: { name: 'ComponentFormBasicsCustomLayout' } },
         {
@@ -251,6 +253,8 @@ export const formNavConfig: NavVO = {
         { i18nKey: 'app.aside.menu.formGroup', routerLink: { name: 'ComponentFormConfigGroup' } },
         // 显示与隐藏项
         { i18nKey: 'app.aside.menu.formShowHideItem', routerLink: { name: 'ComponentFormConfigVisible' } },
+        // 权限码
+        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentFormConfigPermissionCode' } },
         // 重置表单值
         { i18nKey: 'app.aside.menu.formResetFormValue', routerLink: { name: 'ComponentFormConfigReset' } },
         {

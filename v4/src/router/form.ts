@@ -111,6 +111,7 @@ export const formRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/form/basics/format/CodeExample.vue')
         },
         { path: 'visible', name: 'ComponentFormBasicsVisible', component: () => import('@/views/form/basics/visible/CodeExample.vue') },
+        { path: 'permissionCode', name: 'ComponentFormBasicsPermissionCode', component: () => import('@/views/form/basics/permissionCode/CodeExample.vue') },
         {
           path: 'collapse',
           component: RouteLayout,
@@ -517,6 +518,7 @@ export const formRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/form/config/format/CodeExample.vue')
         },
         { path: 'visible', name: 'ComponentFormConfigVisible', component: () => import('@/views/form/config/visible/CodeExample.vue') },
+        { path: 'permissionCode', name: 'ComponentFormConfigPermissionCode', component: () => import('@/views/form/config/permissionCode/CodeExample.vue') },
         { path: 'reset', name: 'ComponentFormConfigReset', component: () => import('@/views/form/config/reset/CodeExample.vue') },
         {
           path: 'collapse',

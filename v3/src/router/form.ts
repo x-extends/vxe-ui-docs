@@ -111,6 +111,7 @@ export const formRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/form/basics/format/CodeExample.vue')
         },
         { path: 'visible', name: 'ComponentFormBasicsVisible', component: () => import('@/views/form/basics/visible/CodeExample.vue') },
+        { path: 'permissionCode', name: 'ComponentFormBasicsPermissionCode', component: () => import('@/views/form/basics/permissionCode/CodeExample.vue') },
         {
           path: 'collapse',
           component: RouteLayout,
@@ -345,6 +346,7 @@ export const formRouteConfig: RouteRecordConfig = {
               name: 'ComponentFormBasicsItemTemplateVxeDateRangePicker',
               component: () => import('@/views/form/basics/itemTemplate/vxe-date-range-picker/CodeExample.vue')
             },
+            { path: 'vxe-cascader', name: 'ComponentFormBasicsItemTemplateVxeCascader', component: () => import('@/views/form/basics/itemTemplate/vxe-cascader/CodeExample.vue') },
             {
               path: 'vxe-tree-select',
               name: 'ComponentFormBasicsItemTemplateVxeTreeSelect',
@@ -516,6 +518,8 @@ export const formRouteConfig: RouteRecordConfig = {
           component: () => import('@/views/form/config/format/CodeExample.vue')
         },
         { path: 'visible', name: 'ComponentFormConfigVisible', component: () => import('@/views/form/config/visible/CodeExample.vue') },
+        { path: 'permissionCode', name: 'ComponentFormConfigPermissionCode', component: () => import('@/views/form/config/permissionCode/CodeExample.vue') },
+        { path: 'reset', name: 'ComponentFormConfigReset', component: () => import('@/views/form/config/reset/CodeExample.vue') },
         {
           path: 'collapse',
           component: RouteLayout,
@@ -653,6 +657,7 @@ export const formRouteConfig: RouteRecordConfig = {
               name: 'ComponentFormConfigItemRenderVxeDateRangePicker',
               component: () => import('@/views/form/config/itemRender/vxe-date-range-picker/CodeExample.vue')
             },
+            { path: 'vxe-cascader', name: 'ComponentFormConfigItemRenderVxeCascader', component: () => import('@/views/form/config/itemRender/vxe-cascader/CodeExample.vue') },
             {
               path: 'vxe-tree-select',
               name: 'ComponentFormConfigItemRenderVxeTreeSelect',
@@ -759,6 +764,7 @@ export const formRouteConfig: RouteRecordConfig = {
               name: 'ComponentFormConfigItemTemplateVxeDateRangePicker',
               component: () => import('@/views/form/config/itemTemplate/vxe-date-range-picker/CodeExample.vue')
             },
+            { path: 'vxe-cascader', name: 'ComponentFormConfigItemTemplateVxeCascader', component: () => import('@/views/form/config/itemTemplate/vxe-cascader/CodeExample.vue') },
             {
               path: 'vxe-tree-select',
               name: 'ComponentFormConfigItemTemplateVxeTreeSelect',
