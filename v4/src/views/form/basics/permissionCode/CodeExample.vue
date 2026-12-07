@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="form/basics/permissionCode/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="列权限">
+        <vxe-tip status="primary" title="表单权限">
           通过给右键菜单选项配置 <ApiLink name="form-item" prop="permissionCode" /> 权限码后，会根据权限来自动隐藏
         </vxe-tip>
         <vxe-tip status="success">
