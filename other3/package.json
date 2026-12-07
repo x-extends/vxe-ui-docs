@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "private": true,
   "scripts": {
-    "update": "npm install --legacy-peer-deps",
+    "update": "pnpm install --no-frozen-lockfile",
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build --no-module --no-clean",
     "build:offline": "vue-cli-service build --no-module --no-clean --mode offline",

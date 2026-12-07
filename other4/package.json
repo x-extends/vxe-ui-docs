@@ -3,7 +3,7 @@
   "version": "4.0.0",
   "private": true,
   "scripts": {
-    "update": "npm install",
+    "update": "pnpm install --no-frozen-lockfile",
     "serve": "vite",
     "build": "vue-tsc && vite build",
     "build:offline": "vue-tsc && vite build --mode offline",
