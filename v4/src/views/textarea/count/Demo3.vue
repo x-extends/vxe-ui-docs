@@ -17,5 +17,5 @@ import type { VxeTextareaPropTypes } from 'vxe-pc-ui'
 
 const val1 = ref('这是一段多行文本\n这是一段多行文本\n这是一段多行文本\n这是一段多行文本\n这是一段多行文本')
 
-const countPosition = ref< VxeTextareaPropTypes.CountPosition>('outside-bottom')
+const countPosition = ref<VxeTextareaPropTypes.CountPosition>('outside-bottom')
 </script>
