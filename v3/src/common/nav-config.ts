@@ -649,6 +649,7 @@ export const navConfigList: NavVO[] = [
           { i18nKey: 'app.aside.menu.navigationIsDisabled', routerLink: { name: 'ComponentContextMenuDisabled' } },
           { i18nKey: 'app.aside.menu.navigationIsVisible', routerLink: { name: 'ComponentContextMenuVisible' } },
           { i18nKey: 'app.aside.menu.navigationIsLoading', routerLink: { name: 'ComponentContextMenuLoading' } },
+          { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentContextMenuPermissionCode' } },
           { i18nKey: 'app.aside.menu.navigationCustomStyle', routerLink: { name: 'ComponentContextMenuStyle' } }
         ]
       },

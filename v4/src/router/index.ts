@@ -3170,6 +3170,7 @@ const routes: Array<RouteRecordRaw> = [
           { path: 'disabled', name: 'ComponentContextMenuDisabled', component: () => import('@/views/context-menu/disabled/CodeExample.vue') },
           { path: 'visible', name: 'ComponentContextMenuVisible', component: () => import('@/views/context-menu/visible/CodeExample.vue') },
           { path: 'loading', name: 'ComponentContextMenuLoading', component: () => import('@/views/context-menu/loading/CodeExample.vue') },
+          { path: 'permissionCode', name: 'ComponentContextMenuPermissionCode', component: () => import('@/views/context-menu/permissionCode/CodeExample.vue') },
           { path: 'style', name: 'ComponentContextMenuStyle', component: () => import('@/views/context-menu/style/CodeExample.vue') }
         ]
       },
