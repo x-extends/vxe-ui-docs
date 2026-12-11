@@ -357,7 +357,9 @@ export const ganttNavConfig: NavVO = {
         // 完整右键菜单
         { i18nKey: 'app.aside.menu.ganttFullContextMenu', routerLink: { name: 'ComponentGanttMenuFull' } },
         // 菜单权限控制
-        { i18nKey: 'app.aside.menu.ganttMenuPermissionControl', routerLink: { name: 'ComponentGanttMenuPrivilege' } }
+        { i18nKey: 'app.aside.menu.ganttMenuPermissionControl', routerLink: { name: 'ComponentGanttMenuPrivilege' } },
+        // 权限码
+        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentGanttMenuPermissionCode' } }
       ]
     },
     {

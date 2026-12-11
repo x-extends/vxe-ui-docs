@@ -247,7 +247,8 @@ export const ganttRouteConfig: RouteRecordConfig = {
         { path: 'prefixConfig', name: 'ComponentGanttMenuPrefixConfig', component: () => import('@/views/gantt/menu/prefixConfig/CodeExample.vue') },
         { path: 'suffixConfig', name: 'ComponentGanttMenuSuffixConfig', component: () => import('@/views/gantt/menu/suffixConfig/CodeExample.vue') },
         { path: 'full', name: 'ComponentGanttMenuFull', component: () => import('@/views/gantt/menu/full/CodeExample.vue') },
-        { path: 'privilege', name: 'ComponentGanttMenuPrivilege', component: () => import('@/views/gantt/menu/privilege/CodeExample.vue') }
+        { path: 'privilege', name: 'ComponentGanttMenuPrivilege', component: () => import('@/views/gantt/menu/privilege/CodeExample.vue') },
+        { path: 'permissionCode', name: 'ComponentGanttMenuPermissionCode', component: () => import('@/views/gantt/menu/permissionCode/CodeExample.vue') }
       ]
     },
     {
