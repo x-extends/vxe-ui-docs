@@ -7,7 +7,6 @@
 <script lang="ts" setup>
 import { reactive } from 'vue'
 import { VxeGanttProps, VxeGanttTaskType, VxeWithRequired } from 'vxe-gantt'
-import XEUtils from 'xe-utils'
 
 interface RowVO {
   id: number
