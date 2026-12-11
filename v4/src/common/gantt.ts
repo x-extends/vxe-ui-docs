@@ -642,7 +642,7 @@ export const ganttNavConfig: NavVO = {
         // 实现拆分多个任务条
         { i18nKey: 'app.aside.menu.ganttSplitMultipleTaskBars', routerLink: { name: 'ComponentGanttOtherMultiBar' } },
         // 实现子任务拆分多个任务条
-        { i18nKey: 'app.aside.menu.ganttSplitMultipleSubTaskBars', routerLink: { name: 'ComponentGanttOtherMultiSubBar' } },
+        { i18nKey: 'app.aside.menu.ganttMultipleSubTaskBars', routerLink: { name: 'ComponentGanttOtherMultiSubBar' } },
         // 定位行、定位列、定位任务
         { i18nKey: 'app.aside.menu.ganttScrollToRowColumnTask', routerLink: { name: 'ComponentGanttOtherScrollTo' } }
       ]
