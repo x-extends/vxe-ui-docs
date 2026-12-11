@@ -126,7 +126,7 @@ export default Vue.extend({
       },
       taskViewConfig: {
         tableStyle: {
-          width: 200
+          width: 400
         },
         viewStyle: {
           border: 'inner'

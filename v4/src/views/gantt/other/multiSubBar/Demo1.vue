@@ -86,7 +86,7 @@ const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<MultiRowVO>, 'treeCo
   },
   taskViewConfig: {
     tableStyle: {
-      width: 200
+      width: 400
     },
     viewStyle: {
       border: 'inner'
