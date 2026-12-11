@@ -1,13 +1,14 @@
 <template>
   <div>
+    <vxe-switch v-model="ganttOptions.treeConfig.showIcon"></vxe-switch>
+
     <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
   </div>
 </template>
 
 <script lang="ts" setup>
 import { reactive } from 'vue'
-import { VxeGanttProps, VxeGanttTaskType } from 'vxe-gantt'
-import XEUtils from 'xe-utils'
+import { VxeGanttProps, VxeGanttTaskType, VxeWithRequired } from 'vxe-gantt'
 
 interface RowVO {
   id: number
@@ -15,114 +16,146 @@ interface RowVO {
   title: string
   planStartDate: string
   planEndDate: string
+  planProgress: number
   actualStartDate: string
   actualEndDate: string
-  start?: string
-  end?: string
-  type?: string
-  flag?: number
+  actualProgress: number
+  hasChild?: boolean
 }
 
-const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+interface MultiRowVO extends RowVO {
+  flag?: 1 | 2
+  newId: string
+  newParentId: string | null
+  newTitle: string | null
+  start: string
+  end: string
+  progress: number
+  type?: string
+}
+
+const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<MultiRowVO>, 'treeConfig'>>({
   border: true,
   height: 500,
-  loading: false,
-  cellConfig: {
-    height: 60
-  },
   treeConfig: {
     transform: true,
-    rowField: 'id',
-    parentField: 'parentId'
+    rowField: 'newId',
+    parentField: 'newParentId',
+    showIcon: false
+  },
+  columnConfig: {
+    resizable: true
   },
   taskConfig: {
+    titleField: 'title',
     startField: 'start',
     endField: 'end',
+    progressField: 'progress',
     typeField: 'type'
   },
   taskBarSubviewConfig: {
-    barStyle ({ row }) {
-      if (row.flag === 1) {
-        return {
-          style: {
-            top: '-12px' // 偏移位置，计划于实际不重叠
-          }
-        }
-      }
-      if (row.flag === 2) {
-        return {
-          style: {
-            top: '12px' // 偏移位置，计划于实际不重叠
-          }
-        }
-      }
-    }
+    showOverview: true
   },
   taskBarConfig: {
     showContent: true,
     barStyle ({ row }) {
       return {
-        round: true, // 圆角
-        bgColor: row.flag === 1 ? '#40d9ef' : '#31d231', // 任务条的背景颜色
-        completedBgColor: row.flag === 1 ? '#409eff' : '#14ae14' // 已完成部分任务条的背景颜色
+        round: true,
+        bgColor: row.flag === 1 ? '#40d9ef' : '#31d231'
       }
     }
   },
   taskViewConfig: {
     tableStyle: {
-      width: 480
+      width: 200
+    },
+    viewStyle: {
+      border: 'inner'
     }
   },
   columns: [
-    { field: 'title', title: '任务名称', minWidth: 100 },
-    { field: 'planStartDate', title: '计划开始时间', width: 100 },
-    { field: 'planEndDate', title: '计划结束时间', width: 100 },
-    { field: 'actualStartDate', title: '实际开始时间', width: 100 },
-    { field: 'actualEndDate', title: '实际结束时间', width: 100 }
+    { field: 'newTitle', title: '任务名称', minWidth: 160, treeNode: true },
+    { field: 'planStartDate', title: '计划开始日期', width: 140 },
+    { field: 'planEndDate', title: '实际 结束日期', width: 140 },
+    { field: 'actualStartDate', title: '计划开始日期', width: 140 },
+    { field: 'actualEndDate', title: '实际结束日期', width: 140 }
   ],
   data: []
 })
 
-// 模拟后端接口
+// 将实际和计划一分二
+const handleMultiTask = (list: RowVO[]) => {
+  const multiRest: MultiRowVO[] = []
+  list.forEach((item) => {
+    // 计划
+    const planRow: MultiRowVO = {
+      ...item,
+      newTitle: `计划：${item.title}`,
+      flag: 1,
+      newId: `p${item.id}`,
+      newParentId: item.parentId ? `p${item.parentId}` : null,
+      start: item.planStartDate,
+      end: item.planEndDate,
+      progress: item.planProgress
+    }
+    // 实际
+    const actualRow: MultiRowVO = {
+      ...item,
+      newTitle: `实际：${item.title}`,
+      flag: 2,
+      newId: `a${item.id}`,
+      newParentId: item.parentId ? `a${item.parentId}` : null,
+      start: item.actualStartDate,
+      end: item.actualEndDate,
+      progress: item.actualProgress
+    }
+    if (item.hasChild) {
+      planRow.type = VxeGanttTaskType.Subview
+      actualRow.type = VxeGanttTaskType.Subview
+    }
+    multiRest.push(planRow, actualRow)
+  })
+  return multiRest
+}
+
 const loadList = () => {
-  ganttOptions.loading = true
-  setTimeout(() => {
-    const list: RowVO[] = [
-      { id: 10001, parentId: null, title: '任务R790', planStartDate: '2024-03-03', planEndDate: '2024-03-15', actualStartDate: '2024-03-03', actualEndDate: '2024-03-12' },
-      { id: 10002, parentId: null, title: 'B项目', planStartDate: '2024-03-10', planEndDate: '2024-03-25', actualStartDate: '2024-03-08', actualEndDate: '2024-03-16' },
-      { id: 10003, parentId: null, title: 'C项目', planStartDate: '2024-03-20', planEndDate: '2024-04-10', actualStartDate: '2024-03-22', actualEndDate: '2024-04-01' },
-      { id: 10004, parentId: null, title: '任务D554', planStartDate: '2024-03-28', planEndDate: '2024-04-19', actualStartDate: '2024-03-28', actualEndDate: '2024-04-12' },
-      { id: 10005, parentId: null, title: 'E项目', planStartDate: '2024-04-05', planEndDate: '2024-04-28', actualStartDate: '2024-04-01', actualEndDate: '2024-04-24' }
-    ]
-
-    // 转成子任务视图
-    const ganttData: RowVO[] = []
-    list.forEach(item => {
-      const currRow = XEUtils.assign({}, item, { type: VxeGanttTaskType.Subview })
-      const planRow = XEUtils.assign({}, item, {
-        id: 10000000 + item.id,
-        title: '计划',
-        parentId: item.id,
-        start: item.planStartDate,
-        end: item.planEndDate,
-        flag: 1
-      })
-      const actualRow = XEUtils.assign({}, item, {
-        id: 20000000 + item.id,
-        parentId: item.id,
-        title: '实际',
-        start: item.actualStartDate,
-        end: item.actualEndDate,
-        flag: 2
-      })
-      ganttData.push(currRow)
-      ganttData.push(planRow)
-      ganttData.push(actualRow)
-    })
-
-    ganttOptions.data = ganttData
-    ganttOptions.loading = false
-  }, 200)
+  const list: RowVO[] = [
+    { id: 10001, parentId: null, title: '任务1', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10002, parentId: 10001, title: '任务2', planStartDate: '2024-02-27', planEndDate: '2024-03-03', actualStartDate: '2024-03-01', actualEndDate: '2024-03-02', planProgress: 90, actualProgress: 80 },
+    { id: 10003, parentId: null, title: '任务3', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10004, parentId: 10003, title: '任务4', planStartDate: '2024-03-01', planEndDate: '2024-03-02', actualStartDate: '2024-03-03', actualEndDate: '2024-03-04', planProgress: 90, actualProgress: 80 },
+    { id: 10005, parentId: 10003, title: '任务5', planStartDate: '2024-03-03', planEndDate: '2024-03-05', actualStartDate: '2024-03-04', actualEndDate: '2024-03-07', planProgress: 90, actualProgress: 80 },
+    { id: 10006, parentId: 10003, title: '任务6', planStartDate: '2024-03-19', planEndDate: '2024-03-22', actualStartDate: '2024-03-17', actualEndDate: '2024-03-20', planProgress: 90, actualProgress: 80 },
+    { id: 10008, parentId: null, title: '任务8', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10009, parentId: 10008, title: '任务9', planStartDate: '2024-03-02', planEndDate: '2024-03-03', actualStartDate: '2024-03-02', actualEndDate: '2024-03-03', planProgress: 90, actualProgress: 80 },
+    { id: 10010, parentId: 10008, title: '任务10', planStartDate: '2024-03-05', planEndDate: '2024-03-07', actualStartDate: '2024-03-05', actualEndDate: '2024-03-09', planProgress: 90, actualProgress: 80 },
+    { id: 10011, parentId: 10008, title: '任务11', planStartDate: '2024-03-08', planEndDate: '2024-03-11', actualStartDate: '2024-03-11', actualEndDate: '2024-03-15', planProgress: 90, actualProgress: 80 },
+    { id: 10012, parentId: null, title: '任务12', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10013, parentId: 10012, title: '任务13', planStartDate: '2024-03-04', planEndDate: '2024-03-05', actualStartDate: '2024-03-06', actualEndDate: '2024-03-08', planProgress: 90, actualProgress: 80 },
+    { id: 10014, parentId: 10012, title: '任务14', planStartDate: '2024-03-06', planEndDate: '2024-03-07', actualStartDate: '2024-03-05', actualEndDate: '2024-03-05', planProgress: 90, actualProgress: 80 },
+    { id: 10015, parentId: 10012, title: '任务15', planStartDate: '2024-03-09', planEndDate: '2024-03-12', actualStartDate: '2024-03-10', actualEndDate: '2024-03-11', planProgress: 90, actualProgress: 80 },
+    { id: 10016, parentId: 10012, title: '任务16', planStartDate: '2024-03-13', planEndDate: '2024-03-15', actualStartDate: '2024-03-14', actualEndDate: '2024-03-16', planProgress: 90, actualProgress: 80 },
+    { id: 10017, parentId: 10012, title: '任务17', planStartDate: '2024-03-17', planEndDate: '2024-03-21', actualStartDate: '2024-03-17', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
+    { id: 10018, parentId: null, title: '任务18', planStartDate: '2024-03-11', planEndDate: '2024-03-12', actualStartDate: '2024-03-12', actualEndDate: '2024-03-15', planProgress: 90, actualProgress: 80 },
+    { id: 10019, parentId: null, title: '任务19', planStartDate: '2024-03-15', planEndDate: '2024-03-17', actualStartDate: '2024-03-17', actualEndDate: '2024-03-20', planProgress: 90, actualProgress: 80 },
+    { id: 10020, parentId: null, title: '任务20', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10021, parentId: 10020, title: '任务21', planStartDate: '2024-03-18', planEndDate: '2024-03-21', actualStartDate: '2024-03-19', actualEndDate: '2024-03-21', planProgress: 90, actualProgress: 80 },
+    { id: 10022, parentId: 10020, title: '任务22', planStartDate: '2024-03-23', planEndDate: '2024-03-25', actualStartDate: '2024-03-23', actualEndDate: '2024-03-25', planProgress: 90, actualProgress: 80 },
+    { id: 10023, parentId: 10020, title: '任务23', planStartDate: '2024-03-27', planEndDate: '2024-04-02', actualStartDate: '2024-03-27', actualEndDate: '2024-03-28', planProgress: 90, actualProgress: 80 },
+    { id: 10024, parentId: 10020, title: '任务24', planStartDate: '2024-04-04', planEndDate: '2024-04-06', actualStartDate: '2024-04-02', actualEndDate: '2024-04-05', planProgress: 90, actualProgress: 80 },
+    { id: 10025, parentId: 10020, title: '任务25', planStartDate: '2024-04-07', planEndDate: '2024-04-11', actualStartDate: '2024-04-08', actualEndDate: '2024-04-13', planProgress: 90, actualProgress: 80 },
+    { id: 10026, parentId: null, title: '任务26', planStartDate: '2024-04-05', planEndDate: '2024-04-08', actualStartDate: '2024-04-07', actualEndDate: '2024-04-10', planProgress: 90, actualProgress: 80 },
+    { id: 10027, parentId: null, title: '任务27', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10028, parentId: 10027, title: '任务28', planStartDate: '2024-03-10', planEndDate: '2024-03-13', actualStartDate: '2024-03-13', actualEndDate: '2024-03-14', planProgress: 90, actualProgress: 80 },
+    { id: 10029, parentId: 10027, title: '任务29', planStartDate: '2024-03-14', planEndDate: '2024-03-18', actualStartDate: '2024-03-16', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
+    { id: 10030, parentId: 10027, title: '任务30', planStartDate: '2024-03-19', planEndDate: '2024-03-25', actualStartDate: '2024-03-20', actualEndDate: '2024-03-26', planProgress: 90, actualProgress: 80 },
+    { id: 10031, parentId: null, title: '任务31', planStartDate: '2024-03-22', planEndDate: '2024-03-24', actualStartDate: '2024-03-19', actualEndDate: '2024-03-20', planProgress: 90, actualProgress: 80 },
+    { id: 10032, parentId: null, title: '任务32', planStartDate: '', planEndDate: '', actualStartDate: '', actualEndDate: '', planProgress: 90, actualProgress: 80, hasChild: true },
+    { id: 10033, parentId: 10032, title: '任务33', planStartDate: '2024-03-09', planEndDate: '2024-03-14', actualStartDate: '2024-03-11', actualEndDate: '2024-03-15', planProgress: 90, actualProgress: 80 },
+    { id: 10034, parentId: 10032, title: '任务34', planStartDate: '2024-03-15', planEndDate: '2024-03-21', actualStartDate: '2024-03-16', actualEndDate: '2024-03-19', planProgress: 90, actualProgress: 80 }
+  ]
+  const multiRest = handleMultiTask(list)
+  ganttOptions.data = multiRest
 }
 
 loadList()
