@@ -42,7 +42,7 @@
     "vxe-design": "~4.1.15",
     "vxe-pc-ui": "~4.21.27",
     "vxe-table": "~4.24.15",
-    "vxe-gantt": "~4.10.1",
+    "vxe-gantt": "~4.10.2",
     "xe-utils": "^4.4.1"
   },
   "devDependencies": {
