@@ -1884,6 +1884,7 @@
         "ganttProductPlanProgress": "تقدم خطة المنتج",
         "ganttSplitMultipleTaskBars": "تنفيذ تقسيم أشرطة المهام المتعددة",
         "ganttSplitMultipleSubTaskBars": "实现子任务拆分双进度条",
+        "ganttDoubleBar": "实现任务拆分双进度条",
         "ganttScrollToRowColumnTask": "التمرير إلى الصف والعمود والمهمة",
         "formBasicFeatures": "الميزات الأساسية",
         "formSize": "الحجم",

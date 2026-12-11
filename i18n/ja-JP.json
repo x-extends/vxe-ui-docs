@@ -1884,6 +1884,7 @@
         "ganttProductPlanProgress": "商品計画進捗",
         "ganttSplitMultipleTaskBars": "複数タスクバーへの分割を実装",
         "ganttSplitMultipleSubTaskBars": "实现子任务拆分双进度条",
+        "ganttDoubleBar": "实现任务拆分双进度条",
         "ganttScrollToRowColumnTask": "行・列・タスクへスクロール",
         "formBasicFeatures": "基本機能",
         "formSize": "サイズ",
