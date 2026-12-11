@@ -422,6 +422,7 @@ export const ganttRouteConfig: RouteRecordConfig = {
         { path: 'productPlan', name: 'ComponentGanttOtherProductPlan', component: () => import('@/views/gantt/other/productPlan/CodeExample.vue') },
         { path: 'multiBar', name: 'ComponentGanttOtherMultiBar', component: () => import('@/views/gantt/other/multiBar/CodeExample.vue') },
         { path: 'multiSubBar', name: 'ComponentGanttOtherMultiSubBar', component: () => import('@/views/gantt/other/multiSubBar/CodeExample.vue') },
+        { path: 'doubleBar', name: 'ComponentGanttOtherDoubleBar', component: () => import('@/views/gantt/other/doubleBar/CodeExample.vue') },
         { path: 'scrollTo', name: 'ComponentGanttOtherScrollTo', component: () => import('@/views/gantt/other/scrollTo/CodeExample.vue') }
       ]
     }

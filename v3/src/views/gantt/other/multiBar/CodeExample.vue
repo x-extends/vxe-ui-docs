@@ -2,8 +2,8 @@
   <div>
     <CodeLight path="gantt/other/multiBar/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="实现双进度任务条">
-          实现计划进度和实际进度双进度任务条；以此为例，不管是三层进度、四层进度都能轻松实现们，该方式只能对一级任务进行拆分，无法再拆分子级。
+        <vxe-tip status="primary" title="实现多个任务条">
+          实现计划进度和实际进度多个任务条；以此为例，不管是三层进度、四层进度都能轻松实现们，该方式只能对一级任务进行拆分，无法再拆分子级。
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           该方式只能可以实现一级拆分
@@ -14,7 +14,7 @@
     <CodeLight path="gantt/other/multiBar/Demo2">
       <template #tip>
         <vxe-tip status="primary">
-          实现支持子级双进度条，对于需要实现多层级子任务也要同时展示计划日期和实际日期，同时父级行汇总子任务的进度同样显示也要双进度场景就非常有用了
+          实现支持子级多个任务条，对于需要实现多层级子任务也要同时展示计划日期和实际日期，同时父级行汇总子任务的进度同样显示也要双进度场景就非常有用了
         </vxe-tip>
       </template>
     </CodeLight>
