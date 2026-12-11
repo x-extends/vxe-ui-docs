@@ -637,8 +637,10 @@ export const ganttNavConfig: NavVO = {
       children: [
         // 商品计划进度
         { i18nKey: 'app.aside.menu.ganttProductPlanProgress', routerLink: { name: 'ComponentGanttOtherProductPlan' } },
-        // 实现拆分多个任务条
+        // 实现拆分双进度条
         { i18nKey: 'app.aside.menu.ganttSplitMultipleTaskBars', routerLink: { name: 'ComponentGanttOtherMultiBar' } },
+        // 实现子任务拆分双进度条
+        { i18nKey: 'app.aside.menu.ganttSplitMultipleSubTaskBars', routerLink: { name: 'ComponentGanttOtherMultiSubBar' } },
         // 定位行、定位列、定位任务
         { i18nKey: 'app.aside.menu.ganttScrollToRowColumnTask', routerLink: { name: 'ComponentGanttOtherScrollTo' } }
       ]

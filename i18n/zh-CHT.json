@@ -1883,6 +1883,7 @@
         "ganttFeatureExamples": "功能示例",
         "ganttProductPlanProgress": "商品計劃進度",
         "ganttSplitMultipleTaskBars": "實現拆分多個任務條",
+        "ganttSplitMultipleSubTaskBars": "实现子任务拆分双进度条",
         "ganttScrollToRowColumnTask": "定位行、定位列、定位任務",
         "formBasicFeatures": "基礎功能",
         "formSize": "尺寸大小",

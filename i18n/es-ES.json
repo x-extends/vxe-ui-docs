@@ -1883,6 +1883,7 @@
         "ganttFeatureExamples": "Ejemplos de funciones",
         "ganttProductPlanProgress": "Progreso del plan de producto",
         "ganttSplitMultipleTaskBars": "Implementar división en múltiples barras de tarea",
+        "ganttSplitMultipleSubTaskBars": "实现子任务拆分双进度条",
         "ganttScrollToRowColumnTask": "Desplazar a fila, columna y tarea",
         "formBasicFeatures": "Funciones básicas",
         "formSize": "Tamaño",
