@@ -432,7 +432,7 @@ export const globalRouteConfig: RouteRecordConfig = {
             //       component: () => import('@/views/global/renderer/form-design/widget/myUploadImageWidget/CodeExample.vue')
             //     }
             //   ]
-            }
+            // }
           ]
         }
       ]
