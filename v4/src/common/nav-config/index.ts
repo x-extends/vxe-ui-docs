@@ -16,6 +16,11 @@ import { buttonNavConfig } from './components/button'
 import { drawerNavConfig } from './components/drawer'
 import { formDesignNavConfig } from './components/form-design'
 import { listDesignNavConfig } from './components/list-design'
+import { tableSelectNavConfig } from './components/table-select'
+import { tooltipNavConfig } from './components/tooltip'
+import { printNavConfig } from './components/print'
+import { watermarkNavConfig } from './components/watermark'
+import { countdownNavConfig } from './components/countdown'
 
 export const navConfigList: NavVO[] = [
   {
@@ -1095,87 +1100,7 @@ export const navConfigList: NavVO[] = [
         ]
       },
       treeSelectNavConfig,
-      {
-        i18nKey: 'app.aside.menu.dataTableSelectTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'table-select' } } },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectBase',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectSize', routerLink: { name: 'ComponentTableSelectBaseSize' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectColumns', routerLink: { name: 'ComponentTableSelectBaseColumns' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectLoading', routerLink: { name: 'ComponentTableSelectBaseLoading' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectBorder', routerLink: { name: 'ComponentTableSelectBaseBorder' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectBaseClearable' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectCustomField', routerLink: { name: 'ComponentTableSelectBaseOptionProps' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectBaseRadioTrigger' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectPopupWH', routerLink: { name: 'ComponentTableSelectBasePopupWH' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectFooter', routerLink: { name: 'ComponentTableSelectBaseFooter' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectRadio',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectShowCheckbox', routerLink: { name: 'ComponentTableSelectRadioBase' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectRadioClearable' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectRadioTrigger' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectCheckbox',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectShowCheckbox', routerLink: { name: 'ComponentTableSelectCheckboxBase' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectCheckboxClearable' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectCheckboxTrigger' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectLocalSearch',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectFilterable', routerLink: { name: 'ComponentTableSelectSearchFilterable' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectCustomFilterMethod', routerLink: { name: 'ComponentTableSelectSearchFilterMethod' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectShowResultCount', routerLink: { name: 'ComponentTableSelectSearchShowResultCount' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectRemoteSearch',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectAutoLoad', routerLink: { name: 'ComponentTableSelectRemoteAutoLoad' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectQueryForm',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectQueryForm', routerLink: { name: 'ComponentTableSelectFormSearch' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectCollapseForm', routerLink: { name: 'ComponentTableSelectFormCollapse' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectPager',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectPagerSingle', routerLink: { name: 'ComponentTableSelectPagerPage' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectPagerMultiple', routerLink: { name: 'ComponentTableSelectPagerCheckbox' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectDataProxy',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectQueryApi', routerLink: { name: 'ComponentTableSelectProxyQuery' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectPagerQueryApi', routerLink: { name: 'ComponentTableSelectProxyPager' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectIntegratedFormQuery', routerLink: { name: 'ComponentTableSelectProxyForm' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataTableSelectVirtualScroll',
-            children: [
-              { i18nKey: 'app.aside.menu.dataTableSelectScrollVertical', routerLink: { name: 'ComponentTableSelectScrollVertical' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectScrollHorizontal', routerLink: { name: 'ComponentTableSelectScrollHorizontal' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectScrollHV', routerLink: { name: 'ComponentTableSelectScrollHV' } },
-              { i18nKey: 'app.aside.menu.dataTableSelectScrollGroup', routerLink: { name: 'ComponentTableSelectScrollGroup' } }
-            ]
-          }
-        ]
-      },
+      tableSelectNavConfig,
       uploadNavConfig
       // { title: 'Transfer 穿梭框' }
     ]
@@ -1301,35 +1226,7 @@ export const navConfigList: NavVO[] = [
       },
       drawerNavConfig,
       // { title: 'Popover 气泡提示框' },
-      {
-        // 文字提示
-        i18nKey: 'app.aside.menu.feedbackTooltipTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tooltip' } } },
-          {
-          // 全局调用
-            i18nKey: 'app.aside.menu.feedbackTooltipGlobalInvoke',
-            children: [
-            // 单例模式
-              { i18nKey: 'app.aside.menu.feedbackTooltipSingletonMode', routerLink: { name: 'ComponentTooltipGlobalTooltip' } }
-            ]
-          },
-          // 触发方式
-          { i18nKey: 'app.aside.menu.feedbackTooltipTriggerMode', routerLink: { name: 'ComponentTooltipTrigger' } },
-          // 可悬停
-          { i18nKey: 'app.aside.menu.feedbackTooltipEnterable', routerLink: { name: 'ComponentTooltipEnterable' } },
-          // 样式
-          { i18nKey: 'app.aside.menu.feedbackTooltipStyle', routerLink: { name: 'ComponentTooltipStyle' } },
-          // HTML 内容
-          { i18nKey: 'app.aside.menu.feedbackTooltipHtml', routerLink: { name: 'ComponentTooltipHtml' } },
-          // 手动模式
-          { i18nKey: 'app.aside.menu.feedbackTooltipManualMode', routerLink: { name: 'ComponentTooltipManual' } },
-          // 单例模式
-          { i18nKey: 'app.aside.menu.feedbackTooltipSingletonMode', routerLink: { name: 'ComponentTooltipSingle' } },
-          // 在表格中使用
-          { i18nKey: 'app.aside.menu.feedbackTooltipInTable', routerLink: { name: 'ComponentTooltipTable' } }
-        ]
-      }
+      tooltipNavConfig
     ]
   },
   modalNavConfig,
@@ -1352,63 +1249,9 @@ export const navConfigList: NavVO[] = [
     icon: 'vxe-icon-more',
     showCount: true,
     children: [
-      {
-        i18nKey: 'app.aside.menu.otherWatermarkTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'watermark' } } },
-          { i18nKey: 'app.aside.menu.otherWatermarkGlobal', routerLink: { name: 'ComponentWatermarkGlobal' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkBase', routerLink: { name: 'ComponentWatermarkBase' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkColor', routerLink: { name: 'ComponentWatermarkColor' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkFontSize', routerLink: { name: 'ComponentWatermarkFontSize' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkGap', routerLink: { name: 'ComponentWatermarkGap' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkTable', routerLink: { name: 'ComponentWatermarkTable' } },
-          { i18nKey: 'app.aside.menu.otherWatermarkForm', routerLink: { name: 'ComponentWatermarkForm' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.otherCountdownTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'countdown' } } },
-          { i18nKey: 'app.aside.menu.otherCountdownSize', routerLink: { name: 'ComponentCountdownSize' } },
-          { i18nKey: 'app.aside.menu.otherCountdownBase', routerLink: { name: 'ComponentCountdownBase' } },
-          { i18nKey: 'app.aside.menu.otherCountdownFormat', routerLink: { name: 'ComponentCountdownFormat' } },
-          { i18nKey: 'app.aside.menu.otherCountdownCustomSlotTemplate', routerLink: { name: 'ComponentCountdownTemplate' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.printTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'print' } } },
-          {
-            i18nKey: 'app.aside.menu.otherPrintGlobalInvoke',
-            children: [
-              { i18nKey: 'app.aside.menu.otherPrint', routerLink: { name: 'ComponentPrintGlobalPrint' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.otherPrintNormal',
-            children: [
-              { i18nKey: 'app.aside.menu.otherPrintHtml', routerLink: { name: 'ComponentPrintBaseHtml' } },
-              { i18nKey: 'app.aside.menu.otherPrintImage', routerLink: { name: 'ComponentPrintBaseImg' } },
-              { i18nKey: 'app.aside.menu.otherPrintTable', routerLink: { name: 'ComponentPrintBaseTable' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.otherPrintPagination',
-            children: [
-              { i18nKey: 'app.aside.menu.otherPrintPaginationBase', routerLink: { name: 'ComponentPrintPageBasics' } },
-              { i18nKey: 'app.aside.menu.otherPrintSetStyle', routerLink: { name: 'ComponentPrintPageStyle' } },
-              { i18nKey: 'app.aside.menu.otherPrintStyleUrls', routerLink: { name: 'ComponentPrintPageStyleUrls' } },
-              { i18nKey: 'app.aside.menu.otherPrintHeader', routerLink: { name: 'ComponentPrintPageHeader' } },
-              { i18nKey: 'app.aside.menu.otherPrintFooter', routerLink: { name: 'ComponentPrintPageFooter' } },
-              { i18nKey: 'app.aside.menu.otherPrintMargin', routerLink: { name: 'ComponentPrintPageMargin' } },
-              { i18nKey: 'app.aside.menu.otherPrintBatchImage', routerLink: { name: 'ComponentPrintPageImage' } },
-              { i18nKey: 'app.aside.menu.otherPrintPaginationTable', routerLink: { name: 'ComponentPrintPageTable' } },
-              { i18nKey: 'app.aside.menu.otherPrintCustomTemplate', routerLink: { name: 'ComponentPrintPageTemplate' } }
-            ]
-          }
-        ]
-      }
+      watermarkNavConfig,
+      countdownNavConfig,
+      printNavConfig
     ]
   },
   {
