@@ -2,651 +2,651 @@ import { NavVO } from '@/common/nav'
 
 export const ganttNavConfig: NavVO = {
   // Gantt 甘特图
-  i18nKey: 'app.aside.menu.ganttTitle',
+  i18nKey: 'app.compNames.gantt',
   icon: 'vxe-icon-chart-gantt',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'gantt' } }, keywords: 'vxe-gantt' },
     {
       // 基础
-      i18nKey: 'app.aside.menu.ganttBase',
+      i18nKey: 'app.compMenu.ganttBase',
       children: [
         // 尺寸大小
-        { i18nKey: 'app.aside.menu.ganttSize', routerLink: { name: 'ComponentGanttBaseSize' } },
+        { i18nKey: 'app.compMenu.ganttBaseSize', routerLink: { name: 'ComponentGanttBaseSize' } },
         // 自定义字段
-        { i18nKey: 'app.aside.menu.ganttCustomField', routerLink: { name: 'ComponentGanttBaseField' } },
+        { i18nKey: 'app.compMenu.ganttBaseField', routerLink: { name: 'ComponentGanttBaseField' } },
         // 数据格式
-        { i18nKey: 'app.aside.menu.ganttDataFormat', routerLink: { name: 'ComponentGanttBaseData' } },
+        { i18nKey: 'app.compMenu.ganttBaseData', routerLink: { name: 'ComponentGanttBaseData' } },
         // 日期解析格式
-        { i18nKey: 'app.aside.menu.ganttDateFormat', routerLink: { name: 'ComponentGanttBaseDate' } },
+        { i18nKey: 'app.compMenu.ganttBaseDate', routerLink: { name: 'ComponentGanttBaseDate' } },
         // 表格宽度
-        { i18nKey: 'app.aside.menu.ganttTableWidth', routerLink: { name: 'ComponentGanttBaseTableWidth' } },
+        { i18nKey: 'app.compMenu.ganttBaseTableWidth', routerLink: { name: 'ComponentGanttBaseTableWidth' } },
         // 边框
-        { i18nKey: 'app.aside.menu.ganttBorder', routerLink: { name: 'ComponentGanttBaseBorder' } },
+        { i18nKey: 'app.compMenu.ganttBaseBorder', routerLink: { name: 'ComponentGanttBaseBorder' } },
         // 斑马线样式
-        { i18nKey: 'app.aside.menu.ganttStripe', routerLink: { name: 'ComponentGanttBaseStripe' } },
+        { i18nKey: 'app.compMenu.ganttBaseStripe', routerLink: { name: 'ComponentGanttBaseStripe' } },
         // 拖拽调整列宽
-        { i18nKey: 'app.aside.menu.ganttResizeColumnWidth', routerLink: { name: 'ComponentGanttBaseResizable' } },
+        { i18nKey: 'app.compMenu.ganttBaseResizable', routerLink: { name: 'ComponentGanttBaseResizable' } },
         // 拖拽调整行高
-        { i18nKey: 'app.aside.menu.ganttResizeRowHeight', routerLink: { name: 'ComponentGanttBaseResizableHeight' } },
+        { i18nKey: 'app.compMenu.ganttBaseResizableHeight', routerLink: { name: 'ComponentGanttBaseResizableHeight' } },
         // 表格响应式高度
-        { i18nKey: 'app.aside.menu.ganttResponsiveHeight', routerLink: { name: 'ComponentGanttBaseAutoHeight' } },
+        { i18nKey: 'app.compMenu.ganttBaseAutoHeight', routerLink: { name: 'ComponentGanttBaseAutoHeight' } },
         // 冻结列
-        { i18nKey: 'app.aside.menu.ganttFixedColumn', routerLink: { name: 'ComponentGanttBaseFixed' } },
+        { i18nKey: 'app.compMenu.ganttBaseFixed', routerLink: { name: 'ComponentGanttBaseFixed' } },
         // 分组表头
-        { i18nKey: 'app.aside.menu.ganttGroupHeader', routerLink: { name: 'ComponentGanttBaseGroup' } },
+        { i18nKey: 'app.compMenu.ganttBaseGroup', routerLink: { name: 'ComponentGanttBaseGroup' } },
         // 排序
-        { i18nKey: 'app.aside.menu.ganttSort', routerLink: { name: 'ComponentGanttBaseSort' } },
+        { i18nKey: 'app.compMenu.ganttBaseSort', routerLink: { name: 'ComponentGanttBaseSort' } },
         // 筛选
-        { i18nKey: 'app.aside.menu.ganttFilter', routerLink: { name: 'ComponentGanttBaseFilter' } },
+        { i18nKey: 'app.compMenu.ganttBaseFilter', routerLink: { name: 'ComponentGanttBaseFilter' } },
         // 加载中
-        { i18nKey: 'app.aside.menu.ganttLoading', routerLink: { name: 'ComponentGanttBaseLoading' } },
+        { i18nKey: 'app.compMenu.ganttBaseLoading', routerLink: { name: 'ComponentGanttBaseLoading' } },
         // 拖拽调整视图宽度
-        { i18nKey: 'app.aside.menu.ganttResizeViewWidth', routerLink: { name: 'ComponentGanttBaseResize' } }
+        { i18nKey: 'app.compMenu.ganttBaseResize', routerLink: { name: 'ComponentGanttBaseResize' } }
       ]
     },
     {
       // 此刻线
-      i18nKey: 'app.aside.menu.ganttNowLine',
+      i18nKey: 'app.compMenu.ganttNowLine',
       children: [
         // 高亮此刻线
-        { i18nKey: 'app.aside.menu.ganttHighlightNowLine', routerLink: { name: 'ComponentGanttNowLineShowNowLine' } },
+        { i18nKey: 'app.compMenu.ganttNowLineShowNowLine', routerLink: { name: 'ComponentGanttNowLineShowNowLine' } },
         // 线颜色
-        { i18nKey: 'app.aside.menu.ganttLineColor', routerLink: { name: 'ComponentGanttNowLineColor' } },
+        { i18nKey: 'app.compMenu.ganttNowLineColor', routerLink: { name: 'ComponentGanttNowLineColor' } },
         // 线宽度
-        { i18nKey: 'app.aside.menu.ganttLineWidth', routerLink: { name: 'ComponentGanttNowLineWidth' } },
+        { i18nKey: 'app.compMenu.ganttNowLineWidth', routerLink: { name: 'ComponentGanttNowLineWidth' } },
         // 显示方式
-        { i18nKey: 'app.aside.menu.ganttDisplayMode', routerLink: { name: 'ComponentGanttNowLineMode' } }
+        { i18nKey: 'app.compMenu.ganttNowLineMode', routerLink: { name: 'ComponentGanttNowLineMode' } }
       ]
     },
     {
       // 任务条
-      i18nKey: 'app.aside.menu.ganttTaskBar',
+      i18nKey: 'app.compMenu.ganttTaskBar',
       children: [
         // 显示进度
-        { i18nKey: 'app.aside.menu.ganttShowProgress', routerLink: { name: 'ComponentGanttTaskBarShowProgress' } },
+        { i18nKey: 'app.compMenu.ganttTaskBarShowProgress', routerLink: { name: 'ComponentGanttTaskBarShowProgress' } },
         // 显示标题
-        { i18nKey: 'app.aside.menu.ganttShowTitle', routerLink: { name: 'ComponentGanttTaskBarShowContent' } },
+        { i18nKey: 'app.compMenu.ganttTaskBarShowContent', routerLink: { name: 'ComponentGanttTaskBarShowContent' } },
         // 圆角
-        { i18nKey: 'app.aside.menu.ganttRound', routerLink: { name: 'ComponentGanttTaskBarRound' } },
+        { i18nKey: 'app.compMenu.ganttTaskBarRound', routerLink: { name: 'ComponentGanttTaskBarRound' } },
         // 颜色
-        { i18nKey: 'app.aside.menu.ganttColor', routerLink: { name: 'ComponentGanttTaskBarBarColor' } },
+        { i18nKey: 'app.compMenu.ganttTaskBarBarColor', routerLink: { name: 'ComponentGanttTaskBarBarColor' } },
         // 提示信息
-        { i18nKey: 'app.aside.menu.ganttTooltipInfo', routerLink: { name: 'ComponentGanttTaskBarShowTooltip' } },
+        { i18nKey: 'app.compMenu.ganttTaskBarShowTooltip', routerLink: { name: 'ComponentGanttTaskBarShowTooltip' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.ganttCustomSlotTemplate',
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
           children: [
             // 自定义任务条内容
-            { i18nKey: 'app.aside.menu.ganttCustomTaskBarContent', routerLink: { name: 'ComponentGanttTaskBarTemplateTaskBar' } },
+            { i18nKey: 'app.compMenu.ganttTaskBarTemplateTaskBar', routerLink: { name: 'ComponentGanttTaskBarTemplateTaskBar' } },
             // 自定义任务条提示
-            { i18nKey: 'app.aside.menu.ganttCustomTaskBarTip', routerLink: { name: 'ComponentGanttTaskBarTemplateTaskBarTip' } }
+            { i18nKey: 'app.compMenu.ganttTaskBarTemplateTaskBarTip', routerLink: { name: 'ComponentGanttTaskBarTemplateTaskBarTip' } }
           ]
         }
       ]
     },
     {
       // 任务视图
-      i18nKey: 'app.aside.menu.ganttTaskView',
+      i18nKey: 'app.compMenu.ganttTaskView',
       children: [
         // 网格样式
-        { i18nKey: 'app.aside.menu.ganttGridStyle', routerLink: { name: 'ComponentGanttTaskViewGridding' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewGridding', routerLink: { name: 'ComponentGanttTaskViewGridding' } },
         // 边框
-        { i18nKey: 'app.aside.menu.ganttBorder', routerLink: { name: 'ComponentGanttTaskViewBorder' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewBorder', routerLink: { name: 'ComponentGanttTaskViewBorder' } },
         // 单元格宽度
-        { i18nKey: 'app.aside.menu.ganttCellWidth', routerLink: { name: 'ComponentGanttTaskViewCellWidth' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewCellWidth', routerLink: { name: 'ComponentGanttTaskViewCellWidth' } },
         // 行样式
-        { i18nKey: 'app.aside.menu.ganttRowStyle', routerLink: { name: 'ComponentGanttTaskViewRowStyle' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewRowStyle', routerLink: { name: 'ComponentGanttTaskViewRowStyle' } },
         // 行附加 className
-        { i18nKey: 'app.aside.menu.ganttRowClass', routerLink: { name: 'ComponentGanttTaskViewRowClass' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewRowClass', routerLink: { name: 'ComponentGanttTaskViewRowClass' } },
         // 单元格样式
-        { i18nKey: 'app.aside.menu.ganttCellStyle', routerLink: { name: 'ComponentGanttTaskViewCellStyle' } },
+        { i18nKey: 'app.compMenu.ganttTaskViewCellStyle', routerLink: { name: 'ComponentGanttTaskViewCellStyle' } },
         // 单元格附加 className
-        { i18nKey: 'app.aside.menu.ganttCellClass', routerLink: { name: 'ComponentGanttTaskViewCellClass' } }
+        { i18nKey: 'app.compMenu.ganttTaskViewCellClass', routerLink: { name: 'ComponentGanttTaskViewCellClass' } }
       ]
     },
     {
       // 折叠面板
-      i18nKey: 'app.aside.menu.ganttCollapsePanel',
+      i18nKey: 'app.compMenu.ganttCollapsePanel',
       children: [
         // 允许折叠面板
-        { i18nKey: 'app.aside.menu.ganttAllowCollapse', routerLink: { name: 'ComponentGanttTaskSplitShowCollapse' } },
+        { i18nKey: 'app.compMenu.ganttTaskSplitShowCollapse', routerLink: { name: 'ComponentGanttTaskSplitShowCollapse' } },
         // 拖拽调整宽度
-        { i18nKey: 'app.aside.menu.ganttResizeWidth', routerLink: { name: 'ComponentGanttTaskSplitResize' } },
+        { i18nKey: 'app.compMenu.ganttTaskSplitResize', routerLink: { name: 'ComponentGanttTaskSplitResize' } },
         // 显示折叠按钮
-        { i18nKey: 'app.aside.menu.ganttShowCollapseButton', routerLink: { name: 'ComponentGanttTaskSplitCollapseBtn' } },
+        { i18nKey: 'app.compMenu.ganttTaskSplitCollapseBtn', routerLink: { name: 'ComponentGanttTaskSplitCollapseBtn' } },
         // 显示动画效果
-        { i18nKey: 'app.aside.menu.ganttShowAnimation', routerLink: { name: 'ComponentGanttTaskSplitAnimation' } }
+        { i18nKey: 'app.compMenu.ganttTaskSplitAnimation', routerLink: { name: 'ComponentGanttTaskSplitAnimation' } }
       ]
     },
     {
       // 单元格配置
-      i18nKey: 'app.aside.menu.ganttCellConfig',
+      i18nKey: 'app.compMenu.ganttCellConfig',
       children: [
         // 设置单元格边距
-        { i18nKey: 'app.aside.menu.ganttSetCellPadding', routerLink: { name: 'ComponentGanttCellPadding' } },
+        { i18nKey: 'app.compMenu.ganttCellPadding', routerLink: { name: 'ComponentGanttCellPadding' } },
         // 设置行高
-        { i18nKey: 'app.aside.menu.ganttSetRowHeight', routerLink: { name: 'ComponentGanttCellHeight' } }
+        { i18nKey: 'app.compMenu.ganttCellHeight', routerLink: { name: 'ComponentGanttCellHeight' } }
       ]
     },
     {
       // 单元格合并
-      i18nKey: 'app.aside.menu.ganttCellMerge',
+      i18nKey: 'app.compMenu.ganttCellMerge',
       children: [
         // 将多行进行合并
-        { i18nKey: 'app.aside.menu.ganttMergeRows', routerLink: { name: 'ComponentGanttMergeRow' } },
+        { i18nKey: 'app.compMenu.ganttMergeRow', routerLink: { name: 'ComponentGanttMergeRow' } },
         // 将多列进行合并
-        { i18nKey: 'app.aside.menu.ganttMergeColumns', routerLink: { name: 'ComponentGanttMergeColumn' } },
+        { i18nKey: 'app.compMenu.ganttMergeColumn', routerLink: { name: 'ComponentGanttMergeColumn' } },
         // 表头合并
-        { i18nKey: 'app.aside.menu.ganttMergeHeader', routerLink: { name: 'ComponentGanttMergeHeader' } }
+        { i18nKey: 'app.compMenu.ganttMergeHeader', routerLink: { name: 'ComponentGanttMergeHeader' } }
       ]
     },
     {
       // 表尾数据
-      i18nKey: 'app.aside.menu.ganttFooterData',
+      i18nKey: 'app.compMenu.ganttFooterData',
       children: [
         // 是否启用表尾
-        { i18nKey: 'app.aside.menu.ganttEnableFooter', routerLink: { name: 'ComponentGanttFooterShowFooter' } },
+        { i18nKey: 'app.compMenu.ganttFooterShowFooter', routerLink: { name: 'ComponentGanttFooterShowFooter' } },
         // 标准结构
-        { i18nKey: 'app.aside.menu.ganttStandardStructure', routerLink: { name: 'ComponentGanttFooterFooterData' } }
+        { i18nKey: 'app.compMenu.ganttFooterFooterData', routerLink: { name: 'ComponentGanttFooterFooterData' } }
       ]
     },
     {
       // 单选框
-      i18nKey: 'app.aside.menu.ganttRadio',
+      i18nKey: 'app.compMenu.ganttRadio',
       children: [
         // 高亮选择行
-        { i18nKey: 'app.aside.menu.ganttHighlightSelectedRow', routerLink: { name: 'ComponentGanttRadioHighlight' } },
+        { i18nKey: 'app.compMenu.ganttRadioHighlight', routerLink: { name: 'ComponentGanttRadioHighlight' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.ganttDisabled', routerLink: { name: 'ComponentGanttRadioCheckMethod' } },
+        { i18nKey: 'app.compMenu.ganttRadioCheckMethod', routerLink: { name: 'ComponentGanttRadioCheckMethod' } },
         // 显示隐藏
-        { i18nKey: 'app.aside.menu.ganttShowHide', routerLink: { name: 'ComponentGanttRadioTrigger' } },
+        { i18nKey: 'app.compMenu.ganttRadioTrigger', routerLink: { name: 'ComponentGanttRadioTrigger' } },
         // 触发方式
-        { i18nKey: 'app.aside.menu.ganttTriggerMode', routerLink: { name: 'ComponentGanttRadioVisibleMethod' } }
+        { i18nKey: 'app.compMenu.ganttRadioVisibleMethod', routerLink: { name: 'ComponentGanttRadioVisibleMethod' } }
       ]
     },
     {
       // 复选框
-      i18nKey: 'app.aside.menu.ganttCheckbox',
+      i18nKey: 'app.compMenu.ganttCheckbox',
       children: [
         // 高亮选择行
-        { i18nKey: 'app.aside.menu.ganttHighlightSelectedRow', routerLink: { name: 'ComponentGanttCheckboxHighlight' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxHighlight', routerLink: { name: 'ComponentGanttCheckboxHighlight' } },
         // 绑定字段
-        { i18nKey: 'app.aside.menu.ganttBindField', routerLink: { name: 'ComponentGanttCheckboxField' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxField', routerLink: { name: 'ComponentGanttCheckboxField' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.ganttDisabled', routerLink: { name: 'ComponentGanttCheckboxCheckMethod' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxCheckMethod', routerLink: { name: 'ComponentGanttCheckboxCheckMethod' } },
         // 显示隐藏
-        { i18nKey: 'app.aside.menu.ganttShowHide', routerLink: { name: 'ComponentGanttCheckboxVisibleMethod' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxVisibleMethod', routerLink: { name: 'ComponentGanttCheckboxVisibleMethod' } },
         // 触发方式
-        { i18nKey: 'app.aside.menu.ganttTriggerMode', routerLink: { name: 'ComponentGanttCheckboxTrigger' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxTrigger', routerLink: { name: 'ComponentGanttCheckboxTrigger' } },
         // 分页保留选中状态
-        { i18nKey: 'app.aside.menu.ganttPaginationKeepSelected', routerLink: { name: 'ComponentGanttCheckboxReserve' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxReserve', routerLink: { name: 'ComponentGanttCheckboxReserve' } },
         // 分页显示保留选中状态
-        { i18nKey: 'app.aside.menu.ganttPaginationShowKeepSelected', routerLink: { name: 'ComponentGanttCheckboxShowReserveStatus' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxShowReserveStatus', routerLink: { name: 'ComponentGanttCheckboxShowReserveStatus' } },
         // 鼠标滑动范围选择
-        { i18nKey: 'app.aside.menu.ganttMouseDragRangeSelect', routerLink: { name: 'ComponentGanttCheckboxRange' } },
+        { i18nKey: 'app.compMenu.ganttCheckboxRange', routerLink: { name: 'ComponentGanttCheckboxRange' } },
         // 按键批量范围选择
-        { i18nKey: 'app.aside.menu.ganttKeyboardBatchRangeSelect', routerLink: { name: 'ComponentGanttCheckboxBatch' } }
+        { i18nKey: 'app.compMenu.ganttCheckboxBatch', routerLink: { name: 'ComponentGanttCheckboxBatch' } }
       ]
     },
     {
       // 高亮行
-      i18nKey: 'app.aside.menu.ganttHighlightRow',
+      i18nKey: 'app.compMenu.ganttHighlightRow',
       children: [
         // 当前行
-        { i18nKey: 'app.aside.menu.ganttCurrentRow', routerLink: { name: 'ComponentGanttCurrentRowBase' } },
+        { i18nKey: 'app.compMenu.ganttCurrentRowBase', routerLink: { name: 'ComponentGanttCurrentRowBase' } },
         // 手动触发
-        { i18nKey: 'app.aside.menu.ganttManualTrigger', routerLink: { name: 'ComponentGanttCurrentTrigger' } }
+        { i18nKey: 'app.compMenu.ganttCurrentTrigger', routerLink: { name: 'ComponentGanttCurrentTrigger' } }
       ]
     },
     {
       // 子任务
-      i18nKey: 'app.aside.menu.ganttSubTask',
+      i18nKey: 'app.compMenu.ganttSubTask',
       children: [
         // 平级结构
-        { i18nKey: 'app.aside.menu.ganttLeveling', routerLink: { name: 'ComponentGanttTreeLeveling' } },
+        { i18nKey: 'app.compMenu.ganttTreeLeveling', routerLink: { name: 'ComponentGanttTreeLeveling' } },
         // 层级结构
-        { i18nKey: 'app.aside.menu.ganttHierarchy', routerLink: { name: 'ComponentGanttTreeHierarchy' } },
+        { i18nKey: 'app.compMenu.ganttTreeHierarchy', routerLink: { name: 'ComponentGanttTreeHierarchy' } },
         // 斑马线样式
-        { i18nKey: 'app.aside.menu.ganttStripe', routerLink: { name: 'ComponentGanttTreeStripe' } },
+        { i18nKey: 'app.compMenu.ganttTreeStripe', routerLink: { name: 'ComponentGanttTreeStripe' } },
         // 序号
-        { i18nKey: 'app.aside.menu.ganttSeq', routerLink: { name: 'ComponentGanttTreeSeqMode' } },
+        { i18nKey: 'app.compMenu.ganttTreeSeqMode', routerLink: { name: 'ComponentGanttTreeSeqMode' } },
         // 树展开按钮
-        { i18nKey: 'app.aside.menu.ganttTreeExpandButton', routerLink: { name: 'ComponentGanttTreeIcon' } },
-        // 显示连接线
+        { i18nKey: 'app.compMenu.ganttTreeIcon', routerLink: { name: 'ComponentGanttTreeIcon' } },
         {
-          i18nKey: 'app.aside.menu.tableShowConnectionLine',
+          // 显示连接线
+          i18nKey: 'app.compMenu.ganttShowConnectionLine',
           children: [
             // 连接线
-            { i18nKey: 'app.aside.menu.tableShowConnectionShowLine', routerLink: { name: 'ComponentGanttTreeLineShowLine' } },
+            { i18nKey: 'app.compMenu.ganttTreeLineShowLine', routerLink: { name: 'ComponentGanttTreeLineShowLine' } },
             // 节点缩进
-            { i18nKey: 'app.aside.menu.tableShowConnectionIndent', routerLink: { name: 'ComponentGanttTreeLineIndent' } },
+            { i18nKey: 'app.compMenu.ganttTreeLineIndent', routerLink: { name: 'ComponentGanttTreeLineIndent' } },
             // 线宽度
-            { i18nKey: 'app.aside.menu.tableTreeLineWidth', routerLink: { name: 'ComponentGanttTreeLineWidth' } },
+            { i18nKey: 'app.compMenu.ganttTreeLineWidth', routerLink: { name: 'ComponentGanttTreeLineWidth' } },
             // 线类型
-            { i18nKey: 'app.aside.menu.tableShowConnectionLineType', routerLink: { name: 'ComponentGanttTreeLineType' } },
+            { i18nKey: 'app.compMenu.ganttTreeLineType', routerLink: { name: 'ComponentGanttTreeLineType' } },
             // 线颜色
-            { i18nKey: 'app.aside.menu.tableShowConnectionLineColor', routerLink: { name: 'ComponentGanttTreeLineColor' } }
+            { i18nKey: 'app.compMenu.ganttTreeLineColor', routerLink: { name: 'ComponentGanttTreeLineColor' } }
           ]
         }
       ]
     },
     {
       // 行内展示子任务
-      i18nKey: 'app.aside.menu.ganttInlineSubTask',
+      i18nKey: 'app.compMenu.ganttInlineSubTask',
       children: [
         // 父级行内展示子任务
-        { i18nKey: 'app.aside.menu.ganttParentInlineSubTask', routerLink: { name: 'ComponentGanttTreeSubviewInline' } },
+        { i18nKey: 'app.compMenu.ganttTreeSubviewInline', routerLink: { name: 'ComponentGanttTreeSubviewInline' } },
         // 是否显示总览任务
-        { i18nKey: 'app.aside.menu.ganttShowOverview', routerLink: { name: 'ComponentGanttTreeSubviewShowOverview' } },
+        { i18nKey: 'app.compMenu.ganttTreeSubviewShowOverview', routerLink: { name: 'ComponentGanttTreeSubviewShowOverview' } },
         // 总览任务条样式
-        { i18nKey: 'app.aside.menu.ganttOverviewBarStyle', routerLink: { name: 'ComponentGanttTreeSubviewBarColor' } },
+        { i18nKey: 'app.compMenu.ganttTreeSubviewBarColor', routerLink: { name: 'ComponentGanttTreeSubviewBarColor' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.ganttCustomSlotTemplate',
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
           children: [
             // 任务条模板
-            { i18nKey: 'app.aside.menu.ganttTaskBarTemplate', routerLink: { name: 'ComponentGanttTreeSubviewTemplateTaskBar' } },
+            { i18nKey: 'app.compMenu.ganttTreeSubviewTemplateTaskBar', routerLink: { name: 'ComponentGanttTreeSubviewTemplateTaskBar' } },
             // 任务条总览模板
-            { i18nKey: 'app.aside.menu.ganttTaskBarOverviewTemplate', routerLink: { name: 'ComponentGanttTreeSubviewTemplateTaskBarOverview' } }
+            { i18nKey: 'app.compMenu.ganttTreeSubviewTemplateTaskBarOverview', routerLink: { name: 'ComponentGanttTreeSubviewTemplateTaskBarOverview' } }
           ]
         },
         // 任务条可拖拽
-        { i18nKey: 'app.aside.menu.ganttTaskBarDraggable', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_subview_drag' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fsubview%2Fdrag' } } },
+        { i18nKey: 'app.compMenu.ganttTaskBarDraggable', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_subview_drag' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fsubview%2Fdrag' } } },
         // 连接线
-        { i18nKey: 'app.aside.menu.ganttConnectionLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_subview_links' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fsubview%2Flinks' } } }
+        { i18nKey: 'app.compMenu.ganttConnectionLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_subview_links' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fsubview%2Flinks' } } }
       ]
     },
     {
       // 可编辑
-      i18nKey: 'app.aside.menu.ganttEditable',
+      i18nKey: 'app.compMenu.ganttEditable',
       children: [
         // 编辑表格单元格
-        { i18nKey: 'app.aside.menu.ganttEditTableCell', routerLink: { name: 'ComponentGanttEditTableCell' } },
+        { i18nKey: 'app.compMenu.ganttEditTableCell', routerLink: { name: 'ComponentGanttEditTableCell' } },
         // 编辑表格行
-        { i18nKey: 'app.aside.menu.ganttEditTableRow', routerLink: { name: 'ComponentGanttEditTableRow' } },
+        { i18nKey: 'app.compMenu.ganttEditTableRow', routerLink: { name: 'ComponentGanttEditTableRow' } },
         // 编辑任务条
-        { i18nKey: 'app.aside.menu.ganttEditTaskBar', routerLink: { name: 'ComponentGanttEditTaskBar' } }
+        { i18nKey: 'app.compMenu.ganttEditTaskBar', routerLink: { name: 'ComponentGanttEditTaskBar' } }
       ]
     },
     {
       // 数据校验
-      i18nKey: 'app.aside.menu.ganttDataValidation',
+      i18nKey: 'app.compMenu.ganttDataValidation',
       children: [
         // 校验模式
-        { i18nKey: 'app.aside.menu.ganttValidationMode', routerLink: { name: 'ComponentGanttValidateMode' } },
+        { i18nKey: 'app.compMenu.ganttValidateMode', routerLink: { name: 'ComponentGanttValidateMode' } },
         // 校验指定单元格
-        { i18nKey: 'app.aside.menu.ganttValidateSpecifiedCell', routerLink: { name: 'ComponentGanttValidateValidateField' } },
+        { i18nKey: 'app.compMenu.ganttValidateValidateField', routerLink: { name: 'ComponentGanttValidateValidateField' } },
         // 错误提示样式
-        { i18nKey: 'app.aside.menu.ganttErrorTipStyle', routerLink: { name: 'ComponentGanttValidateTheme' } }
+        { i18nKey: 'app.compMenu.ganttValidateTheme', routerLink: { name: 'ComponentGanttValidateTheme' } }
       ]
     },
     {
       // 行高调整
-      i18nKey: 'app.aside.menu.ganttRowHeightResize',
+      i18nKey: 'app.compMenu.ganttRowHeightResize',
       children: [
         // 行高拖拽
-        { i18nKey: 'app.aside.menu.ganttRowHeightDrag', routerLink: { name: 'ComponentGanttRowResizableBase' } },
+        { i18nKey: 'app.compMenu.ganttRowResizableBase', routerLink: { name: 'ComponentGanttRowResizableBase' } },
         // 冻结列
-        { i18nKey: 'app.aside.menu.ganttFixedColumn', routerLink: { name: 'ComponentGanttRowResizableFixed' } },
+        { i18nKey: 'app.compMenu.ganttRowResizableFixed', routerLink: { name: 'ComponentGanttRowResizableFixed' } },
         // 双击自适应行高
-        { i18nKey: 'app.aside.menu.ganttDblclickAutoRowHeight', routerLink: { name: 'ComponentGanttRowResizableDblclickAutoHeight' } },
+        { i18nKey: 'app.compMenu.ganttRowResizableDblclickAutoHeight', routerLink: { name: 'ComponentGanttRowResizableDblclickAutoHeight' } },
         // 所有单元格可拖拽
-        { i18nKey: 'app.aside.menu.ganttAllCellsDraggable', routerLink: { name: 'ComponentGanttRowResizableAllRowDrag' } },
+        { i18nKey: 'app.compMenu.ganttRowResizableAllRowDrag', routerLink: { name: 'ComponentGanttRowResizableAllRowDrag' } },
         // 手动操作行高
-        { i18nKey: 'app.aside.menu.ganttManualRowHeight', routerLink: { name: 'ComponentGanttRowResizableManual' } }
+        { i18nKey: 'app.compMenu.ganttRowResizableManual', routerLink: { name: 'ComponentGanttRowResizableManual' } }
       ]
     },
     {
       // 行拖拽
-      i18nKey: 'app.aside.menu.ganttRowDrag',
+      i18nKey: 'app.compMenu.ganttRowDrag',
       children: [
         // 拖拽调整行顺序
-        { i18nKey: 'app.aside.menu.ganttDragReorderRow', routerLink: { name: 'ComponentGanttRowDragSort' } },
+        { i18nKey: 'app.compMenu.ganttRowDragSort', routerLink: { name: 'ComponentGanttRowDragSort' } },
         // 冻结列
-        { i18nKey: 'app.aside.menu.ganttFixedColumn', routerLink: { name: 'ComponentGanttRowDragFixed' } },
+        { i18nKey: 'app.compMenu.ganttRowDragFixed', routerLink: { name: 'ComponentGanttRowDragFixed' } },
         // 自定义图标
-        { i18nKey: 'app.aside.menu.ganttCustomIcon', routerLink: { name: 'ComponentGanttRowDragIcon' } },
+        { i18nKey: 'app.compMenu.ganttRowDragIcon', routerLink: { name: 'ComponentGanttRowDragIcon' } },
         {
           // 子任务
-          i18nKey: 'app.aside.menu.ganttSubTask',
+          i18nKey: 'app.compMenu.ganttSubTask',
           children: [
             // 树拖拽
-            { i18nKey: 'app.aside.menu.ganttTreeDrag', routerLink: { name: 'ComponentGanttRowDragTreeBase' } },
+            { i18nKey: 'app.compMenu.ganttRowDragTreeBase', routerLink: { name: 'ComponentGanttRowDragTreeBase' } },
             // 同层级拖拽
-            { i18nKey: 'app.aside.menu.ganttPeerLevelDrag', routerLink: { name: 'ComponentGanttRowDragTreePeerDrag' } },
+            { i18nKey: 'app.compMenu.ganttRowDragTreePeerDrag', routerLink: { name: 'ComponentGanttRowDragTreePeerDrag' } },
             // 跨层级拖拽
-            { i18nKey: 'app.aside.menu.ganttCrossLevelDrag', routerLink: { name: 'ComponentGanttRowDragTreeCossDrag' } },
+            { i18nKey: 'app.compMenu.ganttRowDragTreeCossDrag', routerLink: { name: 'ComponentGanttRowDragTreeCossDrag' } },
             // 自己拖拽给自己子级
-            { i18nKey: 'app.aside.menu.ganttDragSelfToChild', routerLink: { name: 'ComponentGanttRowDragTreeSelfToChildDrag' } },
+            { i18nKey: 'app.compMenu.ganttRowDragTreeSelfToChildDrag', routerLink: { name: 'ComponentGanttRowDragTreeSelfToChildDrag' } },
             // 拖拽成子级
-            { i18nKey: 'app.aside.menu.ganttDragToChild', routerLink: { name: 'ComponentGanttRowDragTreeToChildDrag' } },
+            { i18nKey: 'app.compMenu.ganttRowDragTreeToChildDrag', routerLink: { name: 'ComponentGanttRowDragTreeToChildDrag' } },
             // 跨表拖拽
-            { i18nKey: 'app.aside.menu.ganttCrossTableDrag', routerLink: { name: 'ComponentGanttRowDragTreeCossTable' } }
+            { i18nKey: 'app.compMenu.ganttRowDragTreeCossTable', routerLink: { name: 'ComponentGanttRowDragTreeCossTable' } }
           ]
         },
         // 拖拽事件
-        { i18nKey: 'app.aside.menu.ganttDragEvents', routerLink: { name: 'ComponentGanttRowDragEvents' } },
+        { i18nKey: 'app.compMenu.ganttRowDragEvents', routerLink: { name: 'ComponentGanttRowDragEvents' } },
         // 拖拽拦截
-        { i18nKey: 'app.aside.menu.ganttDragIntercept', routerLink: { name: 'ComponentGanttRowDragDragMethod' } },
+        { i18nKey: 'app.compMenu.ganttRowDragDragMethod', routerLink: { name: 'ComponentGanttRowDragDragMethod' } },
         // 手动移动
-        { i18nKey: 'app.aside.menu.ganttManualMove', routerLink: { name: 'ComponentGanttRowDragManual' } },
+        { i18nKey: 'app.compMenu.ganttRowDragManual', routerLink: { name: 'ComponentGanttRowDragManual' } },
         // 跨表拖拽
-        { i18nKey: 'app.aside.menu.ganttCrossTableDrag', routerLink: { name: 'ComponentGanttRowDragCossTable' } }
+        { i18nKey: 'app.compMenu.ganttRowDragCossTable', routerLink: { name: 'ComponentGanttRowDragCossTable' } }
       ]
     },
     {
       // 行分组
-      i18nKey: 'app.aside.menu.ganttRowGroup',
+      i18nKey: 'app.compMenu.ganttRowGroup',
       children: [
         // 行分组
-        { i18nKey: 'app.aside.menu.ganttRowGroup', routerLink: { name: 'ComponentGanttRowGroupBasic' } },
+        { i18nKey: 'app.compMenu.ganttRowGroupBasic', routerLink: { name: 'ComponentGanttRowGroupBasic' } },
         // 按多字段分组
-        { i18nKey: 'app.aside.menu.ganttGroupByMultipleFields', routerLink: { name: 'ComponentGanttRowGroupGroupFields' } },
+        { i18nKey: 'app.compMenu.ganttRowGroupGroupFields', routerLink: { name: 'ComponentGanttRowGroupGroupFields' } },
         // 手动操作
-        { i18nKey: 'app.aside.menu.ganttManualOperation', routerLink: { name: 'ComponentGanttRowGroupHandleSet' } }
+        { i18nKey: 'app.compMenu.ganttRowGroupHandleSet', routerLink: { name: 'ComponentGanttRowGroupHandleSet' } }
       ]
     },
     {
       // 右键菜单
-      i18nKey: 'app.aside.menu.ganttContextMenu',
+      i18nKey: 'app.compMenu.ganttContextMenu',
       children: [
         // 自定义前缀
-        { i18nKey: 'app.aside.menu.ganttCustomPrefix', routerLink: { name: 'ComponentGanttMenuPrefixConfig' } },
+        { i18nKey: 'app.compMenu.ganttMenuPrefixConfig', routerLink: { name: 'ComponentGanttMenuPrefixConfig' } },
         // 自定义后缀
-        { i18nKey: 'app.aside.menu.ganttCustomSuffix', routerLink: { name: 'ComponentGanttMenuSuffixConfig' } },
+        { i18nKey: 'app.compMenu.ganttMenuSuffixConfig', routerLink: { name: 'ComponentGanttMenuSuffixConfig' } },
         // 完整右键菜单
-        { i18nKey: 'app.aside.menu.ganttFullContextMenu', routerLink: { name: 'ComponentGanttMenuFull' } },
+        { i18nKey: 'app.compMenu.ganttMenuFull', routerLink: { name: 'ComponentGanttMenuFull' } },
         // 菜单权限控制
-        { i18nKey: 'app.aside.menu.ganttMenuPermissionControl', routerLink: { name: 'ComponentGanttMenuPrivilege' } },
+        { i18nKey: 'app.compMenu.ganttMenuPrivilege', routerLink: { name: 'ComponentGanttMenuPrivilege' } },
         // 权限码
-        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentGanttMenuPermissionCode' } }
+        { i18nKey: 'app.compMenu.ganttMenuPermissionCode', routerLink: { name: 'ComponentGanttMenuPermissionCode' } }
       ]
     },
     {
       // 查询表单
-      i18nKey: 'app.aside.menu.ganttQueryForm',
+      i18nKey: 'app.compMenu.ganttQueryForm',
       children: [
         // 查询表单
-        { i18nKey: 'app.aside.menu.ganttQueryForm', routerLink: { name: 'ComponentGanttFormSearch' } },
+        { i18nKey: 'app.compMenu.ganttFormSearch', routerLink: { name: 'ComponentGanttFormSearch' } },
         // 带折叠的查询表单
-        { i18nKey: 'app.aside.menu.ganttCollapsibleQueryForm', routerLink: { name: 'ComponentGanttFormCollapse' } }
+        { i18nKey: 'app.compMenu.ganttFormCollapse', routerLink: { name: 'ComponentGanttFormCollapse' } }
       ]
     },
     {
       // 工具栏
-      i18nKey: 'app.aside.menu.ganttToolbar',
+      i18nKey: 'app.compMenu.ganttToolbar',
       children: [
         // 左侧按钮
-        { i18nKey: 'app.aside.menu.ganttLeftButtons', routerLink: { name: 'ComponentGanttToolbarButtons' } },
+        { i18nKey: 'app.compMenu.ganttToolbarButtons', routerLink: { name: 'ComponentGanttToolbarButtons' } },
         // 右侧按钮
-        { i18nKey: 'app.aside.menu.ganttRightButtons', routerLink: { name: 'ComponentGanttToolbarTools' } },
+        { i18nKey: 'app.compMenu.ganttToolbarTools', routerLink: { name: 'ComponentGanttToolbarTools' } },
         // 最大化显示
-        { i18nKey: 'app.aside.menu.ganttMaximizeDisplay', routerLink: { name: 'ComponentGanttToolbarZoom' } },
+        { i18nKey: 'app.compMenu.ganttToolbarZoom', routerLink: { name: 'ComponentGanttToolbarZoom' } },
         // 刷新列表
-        { i18nKey: 'app.aside.menu.ganttRefreshList', routerLink: { name: 'ComponentGanttToolbarRefresh' } }
+        { i18nKey: 'app.compMenu.ganttToolbarRefresh', routerLink: { name: 'ComponentGanttToolbarRefresh' } }
       ]
     },
     {
       // 个性化设置
-      i18nKey: 'app.aside.menu.ganttPersonalization',
+      i18nKey: 'app.compMenu.ganttPersonalization',
       children: [
         // 使用工具栏
-        { i18nKey: 'app.aside.menu.ganttUseToolbar', routerLink: { name: 'ComponentGanttCustomsToolbar' } },
+        { i18nKey: 'app.compMenu.ganttCustomsToolbar', routerLink: { name: 'ComponentGanttCustomsToolbar' } },
         // 窗口模式
-        { i18nKey: 'app.aside.menu.ganttWindowMode', routerLink: { name: 'ComponentGanttCustomsModal' } },
+        { i18nKey: 'app.compMenu.ganttCustomsModal', routerLink: { name: 'ComponentGanttCustomsModal' } },
         // 抽屉模式
-        { i18nKey: 'app.aside.menu.ganttDrawerMode', routerLink: { name: 'ComponentGanttCustomsDrawer' } }
+        { i18nKey: 'app.compMenu.ganttCustomsDrawer', routerLink: { name: 'ComponentGanttCustomsDrawer' } }
       ]
     },
     {
       // 数据分页
-      i18nKey: 'app.aside.menu.ganttDataPagination',
+      i18nKey: 'app.compMenu.ganttDataPagination',
       children: [
         // 实现前端分页
-        { i18nKey: 'app.aside.menu.ganttFrontendPagination', routerLink: { name: 'ComponentGanttPagerMockPage' } },
+        { i18nKey: 'app.compMenu.ganttPagerMockPage', routerLink: { name: 'ComponentGanttPagerMockPage' } },
         // 自定义布局
-        { i18nKey: 'app.aside.menu.ganttCustomLayout', routerLink: { name: 'ComponentGanttPagerLayouts' } },
+        { i18nKey: 'app.compMenu.ganttPagerLayouts', routerLink: { name: 'ComponentGanttPagerLayouts' } },
         // 自定义序号
-        { i18nKey: 'app.aside.menu.ganttCustomSeq', routerLink: { name: 'ComponentGanttPagerStart' } }
+        { i18nKey: 'app.compMenu.ganttPagerStart', routerLink: { name: 'ComponentGanttPagerStart' } }
       ]
     },
     {
       // 日期轴
-      i18nKey: 'app.aside.menu.ganttDateAxis',
+      i18nKey: 'app.compMenu.ganttDateAxis',
       children: [
         {
           // 基础配置
-          i18nKey: 'app.aside.menu.ganttBasicConfig',
+          i18nKey: 'app.compMenu.ganttBasicConfig',
           children: [
             // 年视图
-            { i18nKey: 'app.aside.menu.ganttYearView', routerLink: { name: 'ComponentGanttScalesYear' } },
+            { i18nKey: 'app.compMenu.ganttScalesYear', routerLink: { name: 'ComponentGanttScalesYear' } },
             // 季视图
-            { i18nKey: 'app.aside.menu.ganttQuarterView', routerLink: { name: 'ComponentGanttScalesYearQuartery' } },
+            { i18nKey: 'app.compMenu.ganttScalesYearQuartery', routerLink: { name: 'ComponentGanttScalesYearQuartery' } },
             // 月视图
-            { i18nKey: 'app.aside.menu.ganttMonthView', routerLink: { name: 'ComponentGanttScalesYearMonth' } },
+            { i18nKey: 'app.compMenu.ganttScalesYearMonth', routerLink: { name: 'ComponentGanttScalesYearMonth' } },
             // 周视图
-            { i18nKey: 'app.aside.menu.ganttWeekView', routerLink: { name: 'ComponentGanttScalesMonthWeek' } },
+            { i18nKey: 'app.compMenu.ganttScalesMonthWeek', routerLink: { name: 'ComponentGanttScalesMonthWeek' } },
             // 天视图
-            { i18nKey: 'app.aside.menu.ganttDayView', routerLink: { name: 'ComponentGanttScalesMonthDate' } },
+            { i18nKey: 'app.compMenu.ganttScalesMonthDate', routerLink: { name: 'ComponentGanttScalesMonthDate' } },
             // 星期视图
-            { i18nKey: 'app.aside.menu.ganttWeekdayView', routerLink: { name: 'ComponentGanttScalesMonthDayDate' } },
+            { i18nKey: 'app.compMenu.ganttScalesMonthDayDate', routerLink: { name: 'ComponentGanttScalesMonthDayDate' } },
             // 小时视图
-            { i18nKey: 'app.aside.menu.ganttHourView', routerLink: { name: 'ComponentGanttScalesDateHour' } },
+            { i18nKey: 'app.compMenu.ganttScalesDateHour', routerLink: { name: 'ComponentGanttScalesDateHour' } },
             // 分钟视图
-            { i18nKey: 'app.aside.menu.ganttMinuteView', routerLink: { name: 'ComponentGanttScalesHourMinute' } },
+            { i18nKey: 'app.compMenu.ganttScalesHourMinute', routerLink: { name: 'ComponentGanttScalesHourMinute' } },
             // 秒视图
-            { i18nKey: 'app.aside.menu.ganttSecondView', routerLink: { name: 'ComponentGanttScalesMinuteSecond' } }
+            { i18nKey: 'app.compMenu.ganttScalesMinuteSecond', routerLink: { name: 'ComponentGanttScalesMinuteSecond' } }
           ]
         },
         {
           // 设置跨度
-          i18nKey: 'app.aside.menu.ganttSetStep',
+          i18nKey: 'app.compMenu.ganttSetStep',
           children: [
             // 年视图
-            { i18nKey: 'app.aside.menu.ganttYearView', routerLink: { name: 'ComponentGanttScalesStepYear' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepYear', routerLink: { name: 'ComponentGanttScalesStepYear' } },
             // 季视图
-            { i18nKey: 'app.aside.menu.ganttQuarterView', routerLink: { name: 'ComponentGanttScalesStepYearQuartery' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepYearQuartery', routerLink: { name: 'ComponentGanttScalesStepYearQuartery' } },
             // 月视图
-            { i18nKey: 'app.aside.menu.ganttMonthView', routerLink: { name: 'ComponentGanttScalesStepYearMonth' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepYearMonth', routerLink: { name: 'ComponentGanttScalesStepYearMonth' } },
             // 周视图
-            { i18nKey: 'app.aside.menu.ganttWeekView', routerLink: { name: 'ComponentGanttScalesStepMonthWeek' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepMonthWeek', routerLink: { name: 'ComponentGanttScalesStepMonthWeek' } },
             // 天视图
-            { i18nKey: 'app.aside.menu.ganttDayView', routerLink: { name: 'ComponentGanttScalesStepMonthDate' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepMonthDate', routerLink: { name: 'ComponentGanttScalesStepMonthDate' } },
             // 星期视图
-            { i18nKey: 'app.aside.menu.ganttWeekdayView', routerLink: { name: 'ComponentGanttScalesStepMonthDayDate' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepMonthDayDate', routerLink: { name: 'ComponentGanttScalesStepMonthDayDate' } },
             // 小时视图
-            { i18nKey: 'app.aside.menu.ganttHourView', routerLink: { name: 'ComponentGanttScalesStepDateHour' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepDateHour', routerLink: { name: 'ComponentGanttScalesStepDateHour' } },
             // 分钟视图
-            { i18nKey: 'app.aside.menu.ganttMinuteView', routerLink: { name: 'ComponentGanttScalesStepHourMinute' } },
+            { i18nKey: 'app.compMenu.ganttScalesStepHourMinute', routerLink: { name: 'ComponentGanttScalesStepHourMinute' } },
             // 秒视图
-            { i18nKey: 'app.aside.menu.ganttSecondView', routerLink: { name: 'ComponentGanttScalesStepMinuteSecond' } }
+            { i18nKey: 'app.compMenu.ganttScalesStepMinuteSecond', routerLink: { name: 'ComponentGanttScalesStepMinuteSecond' } }
           ]
         },
         // 自定义日期轴
-        { i18nKey: 'app.aside.menu.ganttCustomDateAxis', routerLink: { name: 'ComponentGanttScalesDefault' } },
+        { i18nKey: 'app.compMenu.ganttScalesDefault', routerLink: { name: 'ComponentGanttScalesDefault' } },
         // { title: '日', routerLink: { name: 'ComponentGanttScalesDate' } },
         // { title: '年-月-日', routerLink: { name: 'ComponentGanttScalesYearMonthDate' } },
         // { title: '年-周-日', routerLink: { name: 'ComponentGanttScalesYearWeekDate' } },
         // { title: '季-月-日', routerLink: { name: 'ComponentGanttScalesQuarterMonthDate' } },
         // 自定义周的开始日
-        { i18nKey: 'app.aside.menu.ganttCustomWeekStartDay', routerLink: { name: 'ComponentGanttScalesWeekDayDate' } },
+        { i18nKey: 'app.compMenu.ganttScalesWeekDayDate', routerLink: { name: 'ComponentGanttScalesWeekDayDate' } },
         // { title: '按天来显示小时', routerLink: { name: 'ComponentGanttScalesHourToDate' } },
         // 格式化列头标题
-        { i18nKey: 'app.aside.menu.ganttFormatHeaderTitle', routerLink: { name: 'ComponentGanttScalesTitleFormat' } },
+        { i18nKey: 'app.compMenu.ganttScalesTitleFormat', routerLink: { name: 'ComponentGanttScalesTitleFormat' } },
         // 自定义列头标题
-        { i18nKey: 'app.aside.menu.ganttCustomHeaderTitle', routerLink: { name: 'ComponentGanttScalesTitleMethod' } },
+        { i18nKey: 'app.compMenu.ganttScalesTitleMethod', routerLink: { name: 'ComponentGanttScalesTitleMethod' } },
         // 自定义列头样式
-        { i18nKey: 'app.aside.menu.ganttCustomHeaderStyle', routerLink: { name: 'ComponentGanttScalesHeaderCellStyle' } },
+        { i18nKey: 'app.compMenu.ganttScalesHeaderCellStyle', routerLink: { name: 'ComponentGanttScalesHeaderCellStyle' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.ganttCustomSlotTemplate',
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
           children: [
             // 自定义标题模板
-            { i18nKey: 'app.aside.menu.ganttCustomTitleTemplate', routerLink: { name: 'ComponentGanttScalesTemplateTitle' } }
+            { i18nKey: 'app.compMenu.ganttScalesTemplateTitle', routerLink: { name: 'ComponentGanttScalesTemplateTitle' } }
           ]
         }
       ]
     },
     {
       // 多维度显示
-      i18nKey: 'app.aside.menu.ganttMultiDimension',
+      i18nKey: 'app.compMenu.ganttMultiDimension',
       children: [
         // 日期多维度切换
-        { i18nKey: 'app.aside.menu.ganttDateDimensionSwitch', routerLink: { name: 'ComponentGanttDimensionDate' } },
+        { i18nKey: 'app.compMenu.ganttDimensionDate', routerLink: { name: 'ComponentGanttDimensionDate' } },
         // 时间多维度切换
-        { i18nKey: 'app.aside.menu.ganttTimeDimensionSwitch', routerLink: { name: 'ComponentGanttDimensionTime' } }
+        { i18nKey: 'app.compMenu.ganttDimensionTime', routerLink: { name: 'ComponentGanttDimensionTime' } }
       ]
     },
     {
       // 里程碑
-      i18nKey: 'app.aside.menu.ganttMilestone',
+      i18nKey: 'app.compMenu.ganttMilestone',
       children: [
         // 里程碑配置
-        { i18nKey: 'app.aside.menu.ganttMilestoneConfig', routerLink: { name: 'ComponentGanttMilestoneType' } },
+        { i18nKey: 'app.compMenu.ganttMilestoneType', routerLink: { name: 'ComponentGanttMilestoneType' } },
         // 自定义图标
-        { i18nKey: 'app.aside.menu.ganttCustomIcon', routerLink: { name: 'ComponentGanttMilestoneIcon' } },
+        { i18nKey: 'app.compMenu.ganttMilestoneIcon', routerLink: { name: 'ComponentGanttMilestoneIcon' } },
         // 图标状态颜色
-        { i18nKey: 'app.aside.menu.ganttIconStatusColor', routerLink: { name: 'ComponentGanttMilestoneIconStatus' } },
+        { i18nKey: 'app.compMenu.ganttMilestoneIconStatus', routerLink: { name: 'ComponentGanttMilestoneIconStatus' } },
         // 图标状态样式
-        { i18nKey: 'app.aside.menu.ganttIconStatusStyle', routerLink: { name: 'ComponentGanttMilestoneIconStyle' } }
+        { i18nKey: 'app.compMenu.ganttMilestoneIconStyle', routerLink: { name: 'ComponentGanttMilestoneIconStyle' } }
       ]
     },
     {
       // 任务可拖拽
-      i18nKey: 'app.aside.menu.ganttTaskDraggable',
+      i18nKey: 'app.compMenu.ganttTaskDraggable',
       children: [
         // 任务拖拽自动移动日期
-        { i18nKey: 'app.aside.menu.ganttTaskDragAutoMoveDate', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_task_drag_drag' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FtaskDrag%2Fdrag' } } },
+        { i18nKey: 'app.compMenu.ganttTaskDragAutoMoveDate', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_task_drag_drag' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FtaskDrag%2Fdrag' } } },
         // 任务拖拽自动调整日期
-        { i18nKey: 'app.aside.menu.ganttTaskDragAutoResizeDate', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_task_drag_resize' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FtaskDrag%2Fresize' } } },
+        { i18nKey: 'app.compMenu.ganttTaskDragAutoResizeDate', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_task_drag_resize' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FtaskDrag%2Fresize' } } },
         // 拖拽后识别依赖自动排期
-        { i18nKey: 'app.aside.menu.ganttAutoScheduleAfterDrag', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_move_update' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2FmoveUpdate' } } }
+        { i18nKey: 'app.compMenu.ganttAutoScheduleAfterDrag', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_move_update' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2FmoveUpdate' } } }
       ]
     },
     {
       // 依赖线
-      i18nKey: 'app.aside.menu.ganttDependencyLine',
+      i18nKey: 'app.compMenu.ganttDependencyLine',
       children: [
         // 配置连接线
-        { i18nKey: 'app.aside.menu.ganttConfigConnectionLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_links' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2Flinks' } } },
+        { i18nKey: 'app.compMenu.ganttConfigConnectionLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_links' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2Flinks' } } },
         // 可视化创建线
-        { i18nKey: 'app.aside.menu.ganttVisualCreateLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_create_link' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2FcreateLink' } } }
+        { i18nKey: 'app.compMenu.ganttVisualCreateLine', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_dependency_create_link' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2Fdependency%2FcreateLink' } } }
       ]
     },
     {
       // 关键路径
-      i18nKey: 'app.aside.menu.ganttCriticalPath',
+      i18nKey: 'app.compMenu.ganttCriticalPath',
       children: [
         // 自动计算关键路径
-        { i18nKey: 'app.aside.menu.ganttAutoCalculateCriticalPath', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_critical_path_show_critical_path' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FcriticalPath%2Flinks' } } }
+        { i18nKey: 'app.compMenu.ganttAutoCalculateCriticalPath', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_critical_path_show_critical_path' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FcriticalPath%2Flinks' } } }
       ]
     },
     {
       // 数据代理
-      i18nKey: 'app.aside.menu.ganttDataProxy',
+      i18nKey: 'app.compMenu.ganttDataProxy',
       children: [
         // 查询接口
-        { i18nKey: 'app.aside.menu.ganttQueryApi', routerLink: { name: 'ComponentGanttProxyQuery' } },
+        { i18nKey: 'app.compMenu.ganttProxyQuery', routerLink: { name: 'ComponentGanttProxyQuery' } },
         // 分页查询接口
-        { i18nKey: 'app.aside.menu.ganttPaginationQueryApi', routerLink: { name: 'ComponentGanttProxyPager' } }
+        { i18nKey: 'app.compMenu.ganttProxyPager', routerLink: { name: 'ComponentGanttProxyPager' } }
       ]
     },
     {
       // 虚拟滚动（超大数据量表格）
-      i18nKey: 'app.aside.menu.ganttVirtualScrollLargeData',
+      i18nKey: 'app.compMenu.ganttVirtualScrollLargeData',
       children: [
         // 纵向虚拟滚动
-        { i18nKey: 'app.aside.menu.ganttVerticalVirtualScroll', routerLink: { name: 'ComponentGanttScrollVertical' } },
+        { i18nKey: 'app.compMenu.ganttScrollVertical', routerLink: { name: 'ComponentGanttScrollVertical' } },
         // 子任务纵向虚拟滚动
-        { i18nKey: 'app.aside.menu.ganttSubTaskVerticalVirtualScroll', routerLink: { name: 'ComponentGanttScrollTree' } }
+        { i18nKey: 'app.compMenu.ganttScrollTree', routerLink: { name: 'ComponentGanttScrollTree' } }
       ]
     },
     {
       // 滚动条
-      i18nKey: 'app.aside.menu.ganttScrollbar',
+      i18nKey: 'app.compMenu.ganttScrollbar',
       children: [
         {
           // 原生滚动条
-          i18nKey: 'app.aside.menu.ganttNativeScrollbar',
+          i18nKey: 'app.compMenu.ganttNativeScrollbar',
           children: [
             // 滚动条样式
-            { i18nKey: 'app.aside.menu.ganttScrollbarStyle', routerLink: { name: 'ComponentGantScrollbarNativeBarStyle' } },
+            { i18nKey: 'app.compMenu.gantScrollbarNativeBarStyle', routerLink: { name: 'ComponentGantScrollbarNativeBarStyle' } },
             // 滚动条位置
-            { i18nKey: 'app.aside.menu.ganttScrollbarPosition', routerLink: { name: 'ComponentGantScrollbarNativeBarPos' } }
+            { i18nKey: 'app.compMenu.gantScrollbarNativeBarPos', routerLink: { name: 'ComponentGantScrollbarNativeBarPos' } }
           ]
         },
         {
           // 虚拟滚动条
-          i18nKey: 'app.aside.menu.ganttVirtualScrollbar',
+          i18nKey: 'app.compMenu.ganttVirtualScrollbar',
           children: [
             // 使用滚动条
-            { i18nKey: 'app.aside.menu.ganttUseScrollbar', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarScrollbar' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarScrollbar', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarScrollbar' } },
             // 滚动条宽度
-            { i18nKey: 'app.aside.menu.ganttScrollbarWidth', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarBarWidth' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarBarWidth', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarBarWidth' } },
             // 滚动条颜色
-            { i18nKey: 'app.aside.menu.ganttScrollbarColor', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarBarColor' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarBarColor', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarBarColor' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.ganttDisplayPosition', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarPosition' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarPosition', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarPosition' } },
             // 自动隐藏
-            { i18nKey: 'app.aside.menu.ganttAutoHide', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarAutoHide' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarAutoHide', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarAutoHide' } },
             // 悬浮滚动条
-            { i18nKey: 'app.aside.menu.ganttFloatingScrollbar', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarFluentOverlay' } }
+            { i18nKey: 'app.compMenu.ganttScrollbarUseScrollbarFluentOverlay', routerLink: { name: 'ComponentGanttScrollbarUseScrollbarFluentOverlay' } }
           ]
         }
       ]
     },
     {
       // 自定义插槽模板
-      i18nKey: 'app.aside.menu.ganttCustomSlotTemplate',
+      i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
       children: [
         // 自定义布局模板
-        { i18nKey: 'app.aside.menu.ganttCustomLayoutTemplate', routerLink: { name: 'ComponentGantTemplateLayout' } },
+        { i18nKey: 'app.compMenu.gantTemplateLayout', routerLink: { name: 'ComponentGantTemplateLayout' } },
         // 自定义表单模板
-        { i18nKey: 'app.aside.menu.ganttCustomFormTemplate', routerLink: { name: 'ComponentGantTemplateForm' } },
+        { i18nKey: 'app.compMenu.gantTemplateForm', routerLink: { name: 'ComponentGantTemplateForm' } },
         // 自定义单元格模板
-        { i18nKey: 'app.aside.menu.ganttCustomCellTemplate', routerLink: { name: 'ComponentGantTemplateDefault' } },
+        { i18nKey: 'app.compMenu.gantTemplateDefault', routerLink: { name: 'ComponentGantTemplateDefault' } },
         // 自定义表头模板
-        { i18nKey: 'app.aside.menu.ganttCustomHeaderTemplate', routerLink: { name: 'ComponentGantTemplateHeader' } },
+        { i18nKey: 'app.compMenu.gantTemplateHeader', routerLink: { name: 'ComponentGantTemplateHeader' } },
         // 自定义表尾模板
-        { i18nKey: 'app.aside.menu.ganttCustomFooterTemplate', routerLink: { name: 'ComponentGantTemplateFooter' } },
+        { i18nKey: 'app.compMenu.gantTemplateFooter', routerLink: { name: 'ComponentGantTemplateFooter' } },
         // 自定义单元格提示模板
-        { i18nKey: 'app.aside.menu.ganttCustomCellTipTemplate', routerLink: { name: 'ComponentGantTemplateTooltip' } },
+        { i18nKey: 'app.compMenu.gantTemplateTooltip', routerLink: { name: 'ComponentGantTemplateTooltip' } },
         // 自定义分页模板
-        { i18nKey: 'app.aside.menu.ganttCustomPagerTemplate', routerLink: { name: 'ComponentGantTemplatePager' } },
+        { i18nKey: 'app.compMenu.gantTemplatePager', routerLink: { name: 'ComponentGantTemplatePager' } },
         // 自定义此刻线模板
-        { i18nKey: 'app.aside.menu.ganttCustomNowLineTemplate', routerLink: { name: 'ComponentGantTemplateTaskNowLine' } },
+        { i18nKey: 'app.compMenu.gantTemplateTaskNowLine', routerLink: { name: 'ComponentGantTemplateTaskNowLine' } },
         // 自定义任务条模板
-        { i18nKey: 'app.aside.menu.ganttCustomTaskBarTemplate', routerLink: { name: 'ComponentGantTemplateTaskBar' } },
+        { i18nKey: 'app.compMenu.gantTemplateTaskBar', routerLink: { name: 'ComponentGantTemplateTaskBar' } },
         // 自定义任务视图标题模板
-        { i18nKey: 'app.aside.menu.ganttCustomTaskViewTitleTemplate', routerLink: { name: 'ComponentGantTemplateTaskCellTitle' } },
+        { i18nKey: 'app.compMenu.gantTemplateTaskCellTitle', routerLink: { name: 'ComponentGantTemplateTaskCellTitle' } },
         // 自定义任务条提示模板
-        { i18nKey: 'app.aside.menu.ganttCustomTaskBarTipTemplate', routerLink: { name: 'ComponentGantTemplateTaskBarTip' } },
+        { i18nKey: 'app.compMenu.gantTemplateTaskBarTip', routerLink: { name: 'ComponentGantTemplateTaskBarTip' } },
         // 自定义复选框模板
-        { i18nKey: 'app.aside.menu.ganttCustomCheckboxTemplate', routerLink: { name: 'ComponentGantTemplateCheckbox' } },
+        { i18nKey: 'app.compMenu.gantTemplateCheckbox', routerLink: { name: 'ComponentGantTemplateCheckbox' } },
         // 自定义单选框模板
-        { i18nKey: 'app.aside.menu.ganttCustomRadioTemplate', routerLink: { name: 'ComponentGantTemplateRadio' } },
+        { i18nKey: 'app.compMenu.gantTemplateRadio', routerLink: { name: 'ComponentGantTemplateRadio' } },
         // 自定义筛选模板
-        { i18nKey: 'app.aside.menu.ganttCustomFilterTemplate', routerLink: { name: 'ComponentGantTemplateFilter' } },
+        { i18nKey: 'app.compMenu.gantTemplateFilter', routerLink: { name: 'ComponentGantTemplateFilter' } },
         // 自定义编辑模板
-        { i18nKey: 'app.aside.menu.ganttCustomEditTemplate', routerLink: { name: 'ComponentGantTemplateEdit' } },
+        { i18nKey: 'app.compMenu.gantTemplateEdit', routerLink: { name: 'ComponentGantTemplateEdit' } },
         // 自定义单元格校验模板
-        { i18nKey: 'app.aside.menu.ganttCustomCellValidationTemplate', routerLink: { name: 'ComponentGantTemplateValid' } }
+        { i18nKey: 'app.compMenu.gantTemplateValid', routerLink: { name: 'ComponentGantTemplateValid' } }
       ]
     },
     {
       // 功能示例
-      i18nKey: 'app.aside.menu.ganttFeatureExamples',
+      i18nKey: 'app.compMenu.ganttFeatureExamples',
       children: [
         // 商品计划进度
-        { i18nKey: 'app.aside.menu.ganttProductPlanProgress', routerLink: { name: 'ComponentGanttOtherProductPlan' } },
+        { i18nKey: 'app.compMenu.ganttOtherProductPlan', routerLink: { name: 'ComponentGanttOtherProductPlan' } },
         // 实现任务拆分双进度条
-        { i18nKey: 'app.aside.menu.ganttDoubleBar', routerLink: { name: 'ComponentGanttOtherDoubleBar' } },
+        { i18nKey: 'app.compMenu.ganttOtherDoubleBar', routerLink: { name: 'ComponentGanttOtherDoubleBar' } },
         // 实现拆分多个任务条
-        { i18nKey: 'app.aside.menu.ganttSplitMultipleTaskBars', routerLink: { name: 'ComponentGanttOtherMultiBar' } },
+        { i18nKey: 'app.compMenu.ganttOtherMultiBar', routerLink: { name: 'ComponentGanttOtherMultiBar' } },
         // 实现子任务拆分多个任务条
-        { i18nKey: 'app.aside.menu.ganttMultipleSubTaskBars', routerLink: { name: 'ComponentGanttOtherMultiSubBar' } },
+        { i18nKey: 'app.compMenu.ganttOtherMultiSubBar', routerLink: { name: 'ComponentGanttOtherMultiSubBar' } },
         // 定位行、定位列、定位任务
-        { i18nKey: 'app.aside.menu.ganttScrollToRowColumnTask', routerLink: { name: 'ComponentGanttOtherScrollTo' } }
+        { i18nKey: 'app.compMenu.ganttOtherScrollTo', routerLink: { name: 'ComponentGanttOtherScrollTo' } }
       ]
     }
   ]
