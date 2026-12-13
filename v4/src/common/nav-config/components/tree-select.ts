@@ -1,81 +1,118 @@
 import { NavVO } from '@/common/nav'
 
 export const treeSelectNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataTreeSelectTitle',
+  // TreeSelect 下拉树选择
+  i18nKey: 'app.compNames.treeSelect',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tree-select' } } },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectBase',
+      // 基础
+      i18nKey: 'app.compMenu.treeSelectBase',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectSize', routerLink: { name: 'ComponentTreeSelectBaseSize' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectLoading', routerLink: { name: 'ComponentTreeSelectBaseLoading' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectHierarchy', routerLink: { name: 'ComponentTreeSelectBaseHierarchy' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectLeveling', routerLink: { name: 'ComponentTreeSelectBaseLeveling' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectMultiple', routerLink: { name: 'ComponentTreeSelectBaseMultiple' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomIcon', routerLink: { name: 'ComponentTreeSelectBaseIcon' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomField', routerLink: { name: 'ComponentTreeSelectBaseOptionProps' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectFullLabel', routerLink: { name: 'ComponentTreeSelectBaseFullLabel' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectPopupWH', routerLink: { name: 'ComponentTreeSelectBasePopupWH' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectExpandAll', routerLink: { name: 'ComponentTreeSelectBaseExpandAll' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectSelectChildNode', routerLink: { name: 'ComponentTreeSelectBaseTrigger' } }
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.treeSelectBaseSize', routerLink: { name: 'ComponentTreeSelectBaseSize' } },
+        // 加载中
+        { i18nKey: 'app.compMenu.treeSelectBaseLoading', routerLink: { name: 'ComponentTreeSelectBaseLoading' } },
+        // 层级结构
+        { i18nKey: 'app.compMenu.treeSelectBaseHierarchy', routerLink: { name: 'ComponentTreeSelectBaseHierarchy' } },
+        // 平级结构
+        { i18nKey: 'app.compMenu.treeSelectBaseLeveling', routerLink: { name: 'ComponentTreeSelectBaseLeveling' } },
+        // 多选
+        { i18nKey: 'app.compMenu.treeSelectBaseMultiple', routerLink: { name: 'ComponentTreeSelectBaseMultiple' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.treeSelectBaseIcon', routerLink: { name: 'ComponentTreeSelectBaseIcon' } },
+        // 自定义字段
+        { i18nKey: 'app.compMenu.treeSelectBaseOptionProps', routerLink: { name: 'ComponentTreeSelectBaseOptionProps' } },
+        // 显示完整路径
+        { i18nKey: 'app.compMenu.treeSelectBaseFullLabel', routerLink: { name: 'ComponentTreeSelectBaseFullLabel' } },
+        // 自定义宽高
+        { i18nKey: 'app.compMenu.treeSelectBasePopupWH', routerLink: { name: 'ComponentTreeSelectBasePopupWH' } },
+        // 默认展开
+        { i18nKey: 'app.compMenu.treeSelectBaseExpandAll', routerLink: { name: 'ComponentTreeSelectBaseExpandAll' } },
+        // 选中子节点
+        { i18nKey: 'app.compMenu.treeSelectBaseTrigger', routerLink: { name: 'ComponentTreeSelectBaseTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectRadio',
+      // 单选框
+      i18nKey: 'app.compMenu.treeSelectRadio',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectShowRadio', routerLink: { name: 'ComponentTreeSelectRadioBase' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCheckMethod', routerLink: { name: 'ComponentTreeSelectRadioCheckMethod' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectVisibleMethod', routerLink: { name: 'ComponentTreeSelectRadioVisibleMethod' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectSelectChildNode', routerLink: { name: 'ComponentTreeSelectRadioTrigger' } }
+        // 显示单选框
+        { i18nKey: 'app.compMenu.treeSelectRadioBase', routerLink: { name: 'ComponentTreeSelectRadioBase' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.treeSelectRadioCheckMethod', routerLink: { name: 'ComponentTreeSelectRadioCheckMethod' } },
+        // 是否显示
+        { i18nKey: 'app.compMenu.treeSelectRadioVisibleMethod', routerLink: { name: 'ComponentTreeSelectRadioVisibleMethod' } },
+        // 选中子节点
+        { i18nKey: 'app.compMenu.treeSelectRadioTrigger', routerLink: { name: 'ComponentTreeSelectRadioTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectCheckbox',
+      // 复选框
+      i18nKey: 'app.compMenu.treeSelectCheckbox',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectShowCheckbox', routerLink: { name: 'ComponentTreeSelectCheckboxBase' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCheckStrictly', routerLink: { name: 'ComponentTreeSelectCheckboxCheckStrictly' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCheckMethod', routerLink: { name: 'ComponentTreeSelectCheckboxCheckMethod' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectVisibleMethod', routerLink: { name: 'ComponentTreeSelectCheckboxVisibleMethod' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectSelectChildNode', routerLink: { name: 'ComponentTreeSelectCheckboxTrigger' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectNodeColor', routerLink: { name: 'ComponentTreeSelectCheckboxColor' } }
+        // 显示复选框
+        { i18nKey: 'app.compMenu.treeSelectCheckboxBase', routerLink: { name: 'ComponentTreeSelectCheckboxBase' } },
+        // 节点不关联
+        { i18nKey: 'app.compMenu.treeSelectCheckboxCheckStrictly', routerLink: { name: 'ComponentTreeSelectCheckboxCheckStrictly' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.treeSelectCheckboxCheckMethod', routerLink: { name: 'ComponentTreeSelectCheckboxCheckMethod' } },
+        // 是否显示
+        { i18nKey: 'app.compMenu.treeSelectCheckboxVisibleMethod', routerLink: { name: 'ComponentTreeSelectCheckboxVisibleMethod' } },
+        // 选中子节点
+        { i18nKey: 'app.compMenu.treeSelectCheckboxTrigger', routerLink: { name: 'ComponentTreeSelectCheckboxTrigger' } },
+        // 自定义节点字体颜色
+        { i18nKey: 'app.compMenu.treeSelectCheckboxColor', routerLink: { name: 'ComponentTreeSelectCheckboxColor' } }
       ]
     },
     {
       // 连接线
-      i18nKey: 'app.aside.menu.treeConnectionLine',
+      i18nKey: 'app.compMenu.treeSelectConnectionLine',
       children: [
         // 连接线
-        { i18nKey: 'app.aside.menu.treeShowLine', routerLink: { name: 'ComponentTreeSelectLineShowLine' } },
-        // 线类型
-        { i18nKey: 'app.aside.menu.treeLineType', routerLink: { name: 'ComponentTreeSelectLineType' } }
+        { i18nKey: 'app.compMenu.treeSelectLineShowLine', routerLink: { name: 'ComponentTreeSelectLineShowLine' } },
+        // 线样式类型
+        { i18nKey: 'app.compMenu.treeSelectLineType', routerLink: { name: 'ComponentTreeSelectLineType' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectLocalSearch',
+      // 本地搜索
+      i18nKey: 'app.compMenu.treeSelectLocalSearch',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectFilterValue', routerLink: { name: 'ComponentTreeSelectSearchFilterValue' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomFilterMethod', routerLink: { name: 'ComponentTreeSelectSearchFilterMethod' } }
+        // 过滤节点
+        { i18nKey: 'app.compMenu.treeSelectSearchFilterValue', routerLink: { name: 'ComponentTreeSelectSearchFilterValue' } },
+        // 自定义过滤方法
+        { i18nKey: 'app.compMenu.treeSelectSearchFilterMethod', routerLink: { name: 'ComponentTreeSelectSearchFilterMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectRemoteSearch',
+      // 远程搜索
+      i18nKey: 'app.compMenu.treeSelectRemoteSearch',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectAutoLoad', routerLink: { name: 'ComponentTreeSelectRemoteAutoLoad' } }
+        // 自动加载
+        { i18nKey: 'app.compMenu.treeSelectRemoteAutoLoad', routerLink: { name: 'ComponentTreeSelectRemoteAutoLoad' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectOperBtn',
+      // 操作按钮
+      i18nKey: 'app.compMenu.treeSelectOperBtn',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectCheckedButton', routerLink: { name: 'ComponentTreeSelectOperBtnChecked' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectToggleButton', routerLink: { name: 'ComponentTreeSelectOperBtnAll' } }
+        // 多选按钮
+        { i18nKey: 'app.compMenu.treeSelectOperBtnChecked', routerLink: { name: 'ComponentTreeSelectOperBtnChecked' } },
+        // 展开收起按钮
+        { i18nKey: 'app.compMenu.treeSelectOperBtnAll', routerLink: { name: 'ComponentTreeSelectOperBtnAll' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectLazyLoad',
+      // 懒加载
+      i18nKey: 'app.compMenu.treeSelectLazyLoad',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectLazyBase', routerLink: { name: 'ComponentTreeSelectLazyBase' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectLazyMultiple', routerLink: { name: 'ComponentTreeSelectLazyMultiple' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectLazyOptions', routerLink: { name: 'ComponentTreeSelectLazyLazyOptions' } }
+        // 加载子节点
+        { i18nKey: 'app.compMenu.treeSelectLazyBase', routerLink: { name: 'ComponentTreeSelectLazyBase' } },
+        // 多选
+        { i18nKey: 'app.compMenu.treeSelectLazyMultiple', routerLink: { name: 'ComponentTreeSelectLazyMultiple' } },
+        // 处理回显
+        { i18nKey: 'app.compMenu.treeSelectLazyLazyOptions', routerLink: { name: 'ComponentTreeSelectLazyLazyOptions' } }
       ]
     },
     // {
@@ -86,26 +123,37 @@ export const treeSelectNavConfig: NavVO = {
     //   ]
     // },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectVirtualScroll',
+      // 虚拟滚动 - 海量数据
+      i18nKey: 'app.compMenu.treeSelectVirtualScroll',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectScrollBase', routerLink: { name: 'ComponentTreeSelectScrollBasics' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectScrollFilter', routerLink: { name: 'ComponentTreeSelectScrollFilter' } }
+        // 纵向虚拟滚动
+        { i18nKey: 'app.compMenu.treeSelectScrollBasics', routerLink: { name: 'ComponentTreeSelectScrollBasics' } },
+        // 可过滤
+        { i18nKey: 'app.compMenu.treeSelectScrollFilter', routerLink: { name: 'ComponentTreeSelectScrollFilter' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.treeSelectCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomHeaderTemplate', routerLink: { name: 'ComponentTreeSelectTemplateHeader' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomFooterTemplate', routerLink: { name: 'ComponentTreeSelectTemplateFooter' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomTreeTitleTemplate', routerLink: { name: 'ComponentTreeSelectTemplateTreeTitle' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomTreeIconTemplate', routerLink: { name: 'ComponentTreeSelectTemplateTreeIcon' } },
-        { i18nKey: 'app.aside.menu.dataTreeSelectCustomTreeExtraTemplate', routerLink: { name: 'ComponentTreeSelectTemplateTreeExtra' } }
+        // 自定义头部模板
+        { i18nKey: 'app.compMenu.treeSelectTemplateHeader', routerLink: { name: 'ComponentTreeSelectTemplateHeader' } },
+        // 自定义尾部模板
+        { i18nKey: 'app.compMenu.treeSelectTemplateFooter', routerLink: { name: 'ComponentTreeSelectTemplateFooter' } },
+        // 自定义树节点标题模板
+        { i18nKey: 'app.compMenu.treeSelectTemplateTreeTitle', routerLink: { name: 'ComponentTreeSelectTemplateTreeTitle' } },
+        // 自定义树节点图标模板
+        { i18nKey: 'app.compMenu.treeSelectTemplateTreeIcon', routerLink: { name: 'ComponentTreeSelectTemplateTreeIcon' } },
+        // 自定义树节点右侧模板
+        { i18nKey: 'app.compMenu.treeSelectTemplateTreeExtra', routerLink: { name: 'ComponentTreeSelectTemplateTreeExtra' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTreeSelectFeatureExamples',
+      // 功能示例
+      i18nKey: 'app.compMenu.treeSelectFeatureExamples',
       children: [
-        { i18nKey: 'app.aside.menu.dataTreeSelectRegion', routerLink: { name: 'ComponentTreeSelectOtherRegion' } }
+        // 省市区
+        { i18nKey: 'app.compMenu.treeSelectOtherRegion', routerLink: { name: 'ComponentTreeSelectOtherRegion' } }
       ]
     }
   ]

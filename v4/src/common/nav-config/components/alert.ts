@@ -2,16 +2,16 @@ import { NavVO } from '@/common/nav'
 
 export const alertNavConfig: NavVO = {
   // 警告提示
-  i18nKey: 'app.aside.menu.alertTitle',
+  i18nKey: 'app.compNames.alert',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'alert' } } },
     // 基础用法
-    { i18nKey: 'app.aside.menu.feedbackAlertBase', routerLink: { name: 'ComponentAlertBase' } },
+    { i18nKey: 'app.compMenu.alertBase', routerLink: { name: 'ComponentAlertBase' } },
     // 图标
-    { i18nKey: 'app.aside.menu.feedbackAlertIcon', routerLink: { name: 'ComponentAlertIcon' } },
+    { i18nKey: 'app.compMenu.alertIcon', routerLink: { name: 'ComponentAlertIcon' } },
     // 标题
-    { i18nKey: 'app.aside.menu.feedbackAlertTitle', routerLink: { name: 'ComponentAlertTitle' } },
+    { i18nKey: 'app.compMenu.alertTitle', routerLink: { name: 'ComponentAlertTitle' } },
     // 可关闭
-    { i18nKey: 'app.aside.menu.feedbackAlertClose', routerLink: { name: 'ComponentAlertClose' } }
+    { i18nKey: 'app.compMenu.alertClose', routerLink: { name: 'ComponentAlertClose' } }
   ]
 }
