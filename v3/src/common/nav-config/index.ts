@@ -1,26 +1,74 @@
 import { NavVO, otherUrl } from '@/common/nav'
 
+import { alertNavConfig } from './components/alert'
+import { anchorNavConfig } from './components/anchor'
+import { avatarNavConfig } from './components/avatar'
+import { backtopNavConfig } from './components/backtop'
+import { badgeNavConfig } from './components/badge'
+import { breadcrumbNavConfig } from './components/breadcrumb'
+import { buttonNavConfig } from './components/button'
+import { calendarNavConfig } from './components/calendar'
+import { cardNavConfig } from './components/card'
+import { carouselNavConfig } from './components/carousel'
+import { cascaderNavConfig } from './components/cascader'
+import { checkboxNavConfig } from './components/checkbox'
+import { collapseNavConfig } from './components/collapse'
+import { colorPickerNavConfig } from './components/color-picker'
+import { contextMenuNavConfig } from './components/context-menu'
+import { countdownNavConfig } from './components/countdown'
 import { datePickerNavConfig } from './components/date-picker'
 import { dateRangePickerNavConfig } from './components/date-range-picker'
-import { modalNavConfig } from './components/modal'
+import { dividerNavConfig } from './components/divider'
+import { drawerNavConfig } from './components/drawer'
+import { emptyNavConfig } from './components/empty'
 import { formNavConfig } from './components/form'
+import { formDesignNavConfig } from './components/form-design'
+import { iconNavConfig } from './components/icon'
+import { iconPickerNavConfig } from './components/icon-picker'
+import { imageNavConfig } from './components/image'
+import { imageGroupNavConfig } from './components/image-group'
+import { imagePreviewNavConfig } from './components/image-preview'
+import { inputNavConfig } from './components/input'
+import { layoutNavConfig } from './components/layout'
+import { linkNavConfig } from './components/link'
 import { listNavConfig } from './components/list'
+import { listDesignNavConfig } from './components/list-design'
+import { loadingNavConfig } from './components/loading'
+import { menuNavConfig } from './components/menu'
+import { modalNavConfig } from './components/modal'
+import { noticeBarNavConfig } from './components/notice-bar'
+import { numberInputNavConfig } from './components/number-input'
+import { pagerNavConfig } from './components/pager'
+import { passwordInputNavConfig } from './components/password-input'
+import { printNavConfig } from './components/print'
+import { pulldownNavConfig } from './components/pulldown'
+import { radioNavConfig } from './components/radio'
+import { rateNavConfig } from './components/rate'
+import { resultNavConfig } from './components/result'
+import { rowNavConfig } from './components/row'
+import { scrollbarNavConfig } from './components/scrollbar'
+import { segmentedNavConfig } from './components/segmented'
+import { selectNavConfig } from './components/select'
+import { splitterNavConfig } from './components/splitter'
+import { spaceNavConfig } from './components/space'
+import { sliderNavConfig } from './components/slider'
+import { stepsNavConfig } from './components/steps'
+import { switchNavConfig } from './components/switch'
+import { tableNavConfig } from './components/table'
+import { tableSelectNavConfig } from './components/table-select'
+import { tabsNavConfig } from './components/tabs'
+import { tagNavConfig } from './components/tag'
+import { textEllipsisNavConfig } from './components/text-ellipsis'
+import { textNavConfig } from './components/text'
+import { textareaNavConfig } from './components/textarea'
+import { timelineNavConfig } from './components/timeline'
+import { tipNavConfig } from './components/tip'
+import { tooltipNavConfig } from './components/tooltip'
 import { treeNavConfig } from './components/tree'
 import { treeSelectNavConfig } from './components/tree-select'
 import { uploadNavConfig } from './components/upload'
-import { tableNavConfig } from './components/table'
-import { ganttNavConfig } from './components/gantt'
-import { timelineNavConfig } from './components/timeline'
-import { stepsNavConfig } from './components/steps'
-import { buttonNavConfig } from './components/button'
-import { drawerNavConfig } from './components/drawer'
-import { formDesignNavConfig } from './components/form-design'
-import { listDesignNavConfig } from './components/list-design'
-import { tableSelectNavConfig } from './components/table-select'
-import { tooltipNavConfig } from './components/tooltip'
-import { printNavConfig } from './components/print'
 import { watermarkNavConfig } from './components/watermark'
-import { countdownNavConfig } from './components/countdown'
+import { ganttNavConfig } from './components/gantt'
 
 export const navConfigList: NavVO[] = [
   {
@@ -133,141 +181,21 @@ export const navConfigList: NavVO[] = [
       }
     ]
   },
-  {
-    i18nKey: 'app.aside.menu.iconTitle',
-    icon: 'vxe-icon-star',
-    children: [
-      { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'icon' } }, keywords: 'vxe-icon' },
-      { i18nKey: 'app.aside.menu.iconList', routerLink: { name: 'ComponentIconBase' } },
-      { i18nKey: 'app.aside.menu.iconSize', routerLink: { name: 'ComponentIconSize' } },
-      { i18nKey: 'app.aside.menu.iconEffect', routerLink: { name: 'ComponentIconAnimation' } },
-      { i18nKey: 'app.aside.menu.iconStatusColor', routerLink: { name: 'ComponentIconStatus' } }
-    ]
-  },
+  iconNavConfig,
   {
     i18nKey: 'app.aside.menu.baseTitle',
     icon: 'vxe-icon-layout',
     showCount: true,
     children: [
-      {
-        i18nKey: 'app.aside.menu.layoutContainerTitle',
-        children: [
-          { title: 'Layout Container API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'layout-container' } }, keywords: 'vxe-layout-container' },
-          { title: 'Layout Aside API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'layout-aside' } }, keywords: 'vxe-layout-aside' },
-          { title: 'Layout Header API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'layout-header' } }, keywords: 'vxe-layout-header' },
-          { title: 'Layout Body API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'layout-body' } }, keywords: 'vxe-layout-body' },
-          { title: 'Layout Footer API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'layout-footer' } }, keywords: 'vxe-layout-footer' },
-          { i18nKey: 'app.aside.menu.basicLayoutBaseLayout', routerLink: { name: 'ComponentLayoutBase' } },
-          { i18nKey: 'app.aside.menu.basicLayoutFixed', routerLink: { name: 'ComponentLayoutFixed' } },
-          { i18nKey: 'app.aside.menu.basicLayoutAside', routerLink: { name: 'ComponentLayoutAside' } },
-          { i18nKey: 'app.aside.menu.basicLayoutHeader', routerLink: { name: 'ComponentLayoutHeader' } },
-          { i18nKey: 'app.aside.menu.basicLayoutBody', routerLink: { name: 'ComponentLayoutBody' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.backtopTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'backtop' } }, keywords: 'vxe-backtop' },
-          { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentBacktopSize' } },
-          { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentBacktopStatus' } },
-          { i18nKey: 'app.aside.menu.basicCircle', routerLink: { name: 'ComponentBacktopCircle' } },
-          { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentBacktopIcon' } },
-          { i18nKey: 'app.aside.menu.basicText', routerLink: { name: 'ComponentBacktopContent' } },
-          { i18nKey: 'app.aside.menu.basicCustomPosition', routerLink: { name: 'ComponentBacktopPos' } },
-          {
-            i18nKey: 'app.aside.menu.basicCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.basicCustomContentTemplate', routerLink: { name: 'ComponentBacktopTemplateDefault' } },
-              { i18nKey: 'app.aside.menu.basicCustomTopTemplate', routerLink: { name: 'ComponentBacktopTemplateTop' } },
-              { i18nKey: 'app.aside.menu.basicCustomBottomTemplate', routerLink: { name: 'ComponentBacktopTemplateBottom' } }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.rowcolTitle',
-        children: [
-          { title: 'Row API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'row' } }, keywords: 'vxe-row' },
-          { title: 'Col API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'col' } }, keywords: 'vxe-col' },
-          { i18nKey: 'app.aside.menu.basicRowColRatio', routerLink: { name: 'ComponentRowBase' } },
-          { i18nKey: 'app.aside.menu.basicVerticalLayout', routerLink: { name: 'ComponentRowVertical' } },
-          { i18nKey: 'app.aside.menu.basicAutoWrap', routerLink: { name: 'ComponentRowWrap' } },
-          { i18nKey: 'app.aside.menu.basicGap', routerLink: { name: 'ComponentRowGutter' } },
-          { i18nKey: 'app.aside.menu.basicFixedWidth', routerLink: { name: 'ComponentRowColWidth' } },
-          { i18nKey: 'app.aside.menu.basicFillWidth', routerLink: { name: 'ComponentRowColFill' } },
-          { i18nKey: 'app.aside.menu.basicAlign', routerLink: { name: 'ComponentRowColAlign' } },
-          { i18nKey: 'app.aside.menu.basicOverflowHidden', routerLink: { name: 'ComponentRowColEllipsis' } },
-          { i18nKey: 'app.aside.menu.basicGridLayout', routerLink: { name: 'ComponentRowColGrid' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.textTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'text' } }, keywords: 'vxe-textT' },
-          { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentTextSize' } },
-          { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentTextStatus' } },
-          { i18nKey: 'app.aside.menu.basicLoading', routerLink: { name: 'ComponentTextLoading' } },
-          { i18nKey: 'app.aside.menu.basicPrefixIcon', routerLink: { name: 'ComponentTextIcon' } },
-          { i18nKey: 'app.aside.menu.basicSuffixIcon', routerLink: { name: 'ComponentTextSuffixIcon' } },
-          { i18nKey: 'app.aside.menu.basicClickToCopy', routerLink: { name: 'ComponentTextClickToCopy' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.linkTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'link' } }, keywords: 'vxe-link' },
-          { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentLinkSize' } },
-          { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentLinkStatus' } },
-          { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentLinkIcon' } },
-          { i18nKey: 'app.aside.menu.basicUnderline', routerLink: { name: 'ComponentLinkUnderline' } },
-          { i18nKey: 'app.aside.menu.basicDisabled', routerLink: { name: 'ComponentLinkDisabled' } },
-          { i18nKey: 'app.aside.menu.basicHref', routerLink: { name: 'ComponentLinkHref' } },
-          { i18nKey: 'app.aside.menu.basicRouterMode', routerLink: { name: 'ComponentLinkRouter' } },
-          { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentLinkPermissionCode' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.tagTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tag' } }, keywords: 'vxe-tag' },
-          { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentTagSize' } },
-          { i18nKey: 'app.aside.menu.basicStatus', routerLink: { name: 'ComponentTagStatus' } },
-          { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentTagIcon' } },
-          { i18nKey: 'app.aside.menu.basicRound', routerLink: { name: 'ComponentTagRound' } },
-          { i18nKey: 'app.aside.menu.basicBorder', routerLink: { name: 'ComponentTagBorder' } },
-          { i18nKey: 'app.aside.menu.basicLoading', routerLink: { name: 'ComponentTagLoading' } },
-          { i18nKey: 'app.aside.menu.basicColor', routerLink: { name: 'ComponentTagColor' } },
-          { i18nKey: 'app.aside.menu.basicClosable', routerLink: { name: 'ComponentTagClosable' } }
-        ]
-      },
+      layoutNavConfig,
+      backtopNavConfig,
+      rowNavConfig,
+      textNavConfig,
+      linkNavConfig,
+      tagNavConfig,
       buttonNavConfig,
-      {
-        i18nKey: 'app.aside.menu.basicDividerTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'divider' } }, keywords: 'vxe-divider' },
-          { i18nKey: 'app.aside.menu.basicDividerHorizontal', routerLink: { name: 'ComponentDividerBase' } },
-          { i18nKey: 'app.aside.menu.basicDividerVertical', routerLink: { name: 'ComponentDividerVertical' } },
-          { i18nKey: 'app.aside.menu.basicShowTitle', routerLink: { name: 'ComponentDividerTitle' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.basicSegmentedTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'segmented' } }, keywords: 'vxe-segmented' },
-          { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentSegmentedSize' } },
-          { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentSegmentedStatus' } },
-          { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentSegmentedIcon' } },
-          { i18nKey: 'app.aside.menu.basicDisabled', routerLink: { name: 'ComponentSegmentedDisabled' } },
-          { i18nKey: 'app.aside.menu.basicTypeStyle', routerLink: { name: 'ComponentSegmentedType' } },
-          { i18nKey: 'app.aside.menu.basicWidth', routerLink: { name: 'ComponentSegmentedWidth' } },
-          {
-            i18nKey: 'app.aside.menu.basicCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.basicCustomContentTemplate', routerLink: { name: 'ComponentSegmentedTemplateDefault' } }
-            ]
-          }
-        ]
-      }
+      dividerNavConfig,
+      segmentedNavConfig
     ]
   },
   {
@@ -275,299 +203,20 @@ export const navConfigList: NavVO[] = [
     icon: 'vxe-icon-row-col',
     showCount: true,
     children: [
-      {
-        i18nKey: 'app.aside.menu.displayAvatarTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'avatar' } } },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentAvatarBase' } },
-          { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentAvatarSize' } },
-          { i18nKey: 'app.aside.menu.displayIcon', routerLink: { name: 'ComponentAvatarIcon' } },
-          { i18nKey: 'app.aside.menu.displayCircle', routerLink: { name: 'ComponentAvatarCircle' } },
-          { i18nKey: 'app.aside.menu.displayStatusColor', routerLink: { name: 'ComponentAvatarStatus' } },
-          { i18nKey: 'app.aside.menu.displayDot', routerLink: { name: 'ComponentAvatarDot' } },
-          { i18nKey: 'app.aside.menu.displayBadgeCount', routerLink: { name: 'ComponentAvatarCount' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayBadgeTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'badge' } } },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentBadgeBase' } },
-          { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentBadgerSize' } },
-          { i18nKey: 'app.aside.menu.displayIcon', routerLink: { name: 'ComponentBadgerIcon' } },
-          { i18nKey: 'app.aside.menu.displayDot', routerLink: { name: 'ComponentBadgerDot' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.textEllipsisTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'text-ellipsis' } } },
-          { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentTextEllipsisSize' } },
-          { i18nKey: 'app.aside.menu.displayStatusColor', routerLink: { name: 'ComponentTextEllipsisStatus' } },
-          { i18nKey: 'app.aside.menu.displaySingleLineEllipsis', routerLink: { name: 'ComponentTextEllipsisIconLineSingle' } },
-          { i18nKey: 'app.aside.menu.displayMultiLineEllipsis', routerLink: { name: 'ComponentTextEllipsisLineClamp' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayImageTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'image' } } },
-          { i18nKey: 'app.aside.menu.displaySetWidthHeight', routerLink: { name: 'ComponentImageBase' } },
-          { i18nKey: 'app.aside.menu.displayCircleImage', routerLink: { name: 'ComponentImageCircle' } },
-          { i18nKey: 'app.aside.menu.displayPreviewLink', routerLink: { name: 'ComponentImageThumbnail' } },
-          { i18nKey: 'app.aside.menu.displayPreviewMultipleImages', routerLink: { name: 'ComponentImageMultiple' } },
-          { i18nKey: 'app.aside.menu.displayLazyLoad', routerLink: { name: 'ComponentImageLazy' } },
-          { i18nKey: 'app.aside.menu.displayPreview', routerLink: { name: 'ComponentImageShowPreview' } },
-          { i18nKey: 'app.aside.menu.displayMaskClosable', routerLink: { name: 'ComponentImageMaskClosable' } },
-          // { title: '打印按钮', routerLink: { name: 'ComponentImageShowPrintButton' } },
-          { i18nKey: 'app.aside.menu.displayToolbarButton', routerLink: { name: 'ComponentImageToolBtn' } },
-          { i18nKey: 'app.aside.menu.displayToolbarIcon', routerLink: { name: 'ComponentImageToolIcon' } },
-          { i18nKey: 'app.aside.menu.displayEventListen', routerLink: { name: 'ComponentImageEvents' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayImageGroupTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'image-group' } } },
-          { i18nKey: 'app.aside.menu.displaySetWidthHeight', routerLink: { name: 'ComponentImageGroupBase' } },
-          { i18nKey: 'app.aside.menu.displayPreview', routerLink: { name: 'ComponentImageGroupShowPreview' } },
-          { i18nKey: 'app.aside.menu.displayPrintButton', routerLink: { name: 'ComponentImageGroupShowPrintButton' } },
-          { i18nKey: 'app.aside.menu.displayDownloadButton', routerLink: { name: 'ComponentImageGroupShowDownloadButton' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayImagePreviewTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'image-preview' } } },
-          { i18nKey: 'app.aside.menu.displayOpenPreview', routerLink: { name: 'ComponentImagePreview' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayCalendarTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'calendar' } } },
-          { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentCalendarSize' } },
-          { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentCalendarHeight' } },
-          { i18nKey: 'app.aside.menu.displayDateView', routerLink: { name: 'ComponentCalendarDate' } },
-          { i18nKey: 'app.aside.menu.displayWeekView', routerLink: { name: 'ComponentCalendarWeek' } },
-          { i18nKey: 'app.aside.menu.displayMonthView', routerLink: { name: 'ComponentCalendarMonth' } },
-          { i18nKey: 'app.aside.menu.displayQuarterView', routerLink: { name: 'ComponentCalendarQuarter' } },
-          { i18nKey: 'app.aside.menu.displayYearView', routerLink: { name: 'ComponentCalendarYear' } },
-          { i18nKey: 'app.aside.menu.displayCustomStyle', routerLink: { name: 'ComponentCalendarCellStyle' } },
-          { i18nKey: 'app.aside.menu.displayShowFestival', routerLink: { name: 'ComponentCalendarFestivalMethod' } },
-          { i18nKey: 'app.aside.menu.displayEventListen', routerLink: { name: 'ComponentCalendarFestivalEvents' } },
-          {
-            i18nKey: 'app.aside.menu.displayContextMenu',
-            children: [
-              { i18nKey: 'app.aside.menu.displayConfigMenu', routerLink: { name: 'ComponentCalendarMenuBasics' } },
-              { i18nKey: 'app.aside.menu.displayPrefixAndSuffix', routerLink: { name: 'ComponentCalendarMenuIcon' } },
-              { i18nKey: 'app.aside.menu.displayIsDisabled', routerLink: { name: 'ComponentCalendarMenuDisabled' } },
-              { i18nKey: 'app.aside.menu.displayIsVisible', routerLink: { name: 'ComponentCalendarMenuVisible' } },
-              { i18nKey: 'app.aside.menu.displayAsyncLoading', routerLink: { name: 'ComponentCalendarMenuLoading' } },
-              { i18nKey: 'app.aside.menu.displayPermissionControl', routerLink: { name: 'ComponentCalendarMenuVisibleMethod' } }
-            ]
-          }
-        ]
-      },
-      // { title: 'Progress 进度条' },
-      {
-        i18nKey: 'app.aside.menu.displayCardTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'card' } }, keywords: 'vxe-card' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentCardBase' } },
-          { i18nKey: 'app.aside.menu.displayWidth', routerLink: { name: 'ComponentCardWidth' } },
-          { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentCardHeight' } },
-          { i18nKey: 'app.aside.menu.displayLoading', routerLink: { name: 'ComponentCardLoading' } },
-          { i18nKey: 'app.aside.menu.displayToggleBorder', routerLink: { name: 'ComponentCardBorder' } },
-          { i18nKey: 'app.aside.menu.displayTogglePadding', routerLink: { name: 'ComponentCardPadding' } },
-          { i18nKey: 'app.aside.menu.displayBorderShadow', routerLink: { name: 'ComponentCardShadow' } },
-          { i18nKey: 'app.aside.menu.displayCustomTemplate', routerLink: { name: 'ComponentCardTemplate' } },
-          { i18nKey: 'app.aside.menu.displayImplementRefresh', routerLink: { name: 'ComponentCardRefresh' } },
-          {
-            i18nKey: 'app.aside.menu.displayScrollbar',
-            children: [
-              {
-                i18nKey: 'app.aside.menu.displayNativeScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentCardScrollbarNativeScrollbar' } }
-                ]
-              },
-              {
-                i18nKey: 'app.aside.menu.displayVirtualScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentCardScrollbarUseScrollbarScrollbar' } }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayCarouselTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'carousel' } }, keywords: 'vxe-carousel' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentCarouselBase' } },
-          { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentCarouselHeight' } },
-          { i18nKey: 'app.aside.menu.displayVerticalLayout', routerLink: { name: 'ComponentCarouselVertical' } },
-          { i18nKey: 'app.aside.menu.displayConfigDriven', routerLink: { name: 'ComponentCarouselOptions' } },
-          { i18nKey: 'app.aside.menu.carouselModel', routerLink: { name: 'ComponentCarouselModel' } },
-          { i18nKey: 'app.aside.menu.carouselShowPreview', routerLink: { name: 'ComponentCarouselShowPreview' } },
-          { i18nKey: 'app.aside.menu.displayCustomSlotTemplate', routerLink: { name: 'ComponentCarouselTemplate' } },
-          { i18nKey: 'app.aside.menu.displayAutoPlay', routerLink: { name: 'ComponentCarouselAutoPlay' } },
-          { i18nKey: 'app.aside.menu.displayIndicators', routerLink: { name: 'ComponentCarouselShowIndicators' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displaySpaceTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'space' } }, keywords: 'vxe-space' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentSpaceBase' } },
-          { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentSpaceSize' } },
-          { i18nKey: 'app.aside.menu.displayWidth', routerLink: { name: 'ComponentSpaceWidth' } },
-          { i18nKey: 'app.aside.menu.displayFillContainer', routerLink: { name: 'ComponentSpaceFill' } },
-          { i18nKey: 'app.aside.menu.displayCustomGap', routerLink: { name: 'ComponentSpaceGap' } },
-          { i18nKey: 'app.aside.menu.displayVerticalLayout', routerLink: { name: 'ComponentSpaceVertical' } },
-          { i18nKey: 'app.aside.menu.displayAutoWrap', routerLink: { name: 'ComponentSpaceWrap' } },
-          { i18nKey: 'app.aside.menu.displayAlign', routerLink: { name: 'ComponentSpaceAlign' } },
-          { i18nKey: 'app.aside.menu.displayItemWidth', routerLink: { name: 'ComponentSpaceItemWidth' } },
-          { i18nKey: 'app.aside.menu.displaySeparator', routerLink: { name: 'ComponentSpaceSeparator' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayCollapseTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'collapse' } }, keywords: 'vxe-collapse' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentCollapseBase' } },
-          { i18nKey: 'app.aside.menu.displayBindValue', routerLink: { name: 'ComponentCollapseModel' } },
-          { i18nKey: 'app.aside.menu.displayPadding', routerLink: { name: 'ComponentCollapsePadding' } },
-          { i18nKey: 'app.aside.menu.displayBorder', routerLink: { name: 'ComponentCollapseBorder' } },
-          { i18nKey: 'app.aside.menu.displayIcon', routerLink: { name: 'ComponentCollapseIon' } },
-          { i18nKey: 'app.aside.menu.displayPreload', routerLink: { name: 'ComponentCollapsePreload' } },
-          { i18nKey: 'app.aside.menu.displayConfigDriven', routerLink: { name: 'ComponentCollapseOptions' } },
-          { i18nKey: 'app.aside.menu.displayCustomTitleTemplate', routerLink: { name: 'ComponentCollapseTemplateTitle' } },
-          { i18nKey: 'app.aside.menu.displayCustomContentTemplate', routerLink: { name: 'ComponentCollapseTemplateDefault' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displaySplitterTitle',
-        children: [
-          { title: 'Splitter API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'splitter' } }, keywords: 'vxe-splitter' },
-          { title: 'Splitter Panel API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'splitter-panel' } }, keywords: 'vxe-splitter-panel' },
-          {
-            i18nKey: 'app.aside.menu.displayBase',
-            children: [
-              { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentSplitterBasicsBase' } },
-              { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentSplitterBasicsHeight' } },
-              { i18nKey: 'app.aside.menu.displayBorder', routerLink: { name: 'ComponentSplitterBasicsBorder' } },
-              { i18nKey: 'app.aside.menu.displayPadding', routerLink: { name: 'ComponentSplitterBasicsPadding' } },
-              { i18nKey: 'app.aside.menu.displayVerticalLayout', routerLink: { name: 'ComponentSplitterBasicsVertical' } },
-              { i18nKey: 'app.aside.menu.displayDragResizeWidth', routerLink: { name: 'ComponentSplitterBasicsResize' } },
-              { i18nKey: 'app.aside.menu.displayCombinedLayout', routerLink: { name: 'ComponentSplitterBasicsLayout' } },
-              { i18nKey: 'app.aside.menu.displayCollapsible', routerLink: { name: 'ComponentSplitterBasicsAction' } },
-              { i18nKey: 'app.aside.menu.displayToggleCollapseButton', routerLink: { name: 'ComponentSplitterBasicsActionConfig' } },
-              { i18nKey: 'app.aside.menu.displayModifyStyle', routerLink: { name: 'ComponentSplitterBasicsStyle' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.displayConfigDriven',
-            children: [
-              { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentSplitterConfigBase' } },
-              { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentSplitterConfigHeight' } },
-              { i18nKey: 'app.aside.menu.displayBorder', routerLink: { name: 'ComponentSplitterConfigBorder' } },
-              { i18nKey: 'app.aside.menu.displayPadding', routerLink: { name: 'ComponentSplitterConfigPadding' } },
-              { i18nKey: 'app.aside.menu.displayVerticalLayout', routerLink: { name: 'ComponentSplitterConfigVertical' } },
-              { i18nKey: 'app.aside.menu.displayDragResizeWidth', routerLink: { name: 'ComponentSplitterConfigResize' } },
-              { i18nKey: 'app.aside.menu.displayCombinedLayout', routerLink: { name: 'ComponentSplitterConfigLayout' } },
-              { i18nKey: 'app.aside.menu.displayCollapsible', routerLink: { name: 'ComponentSplitterConfigAction' } },
-              { i18nKey: 'app.aside.menu.displayToggleCollapseButton', routerLink: { name: 'ComponentSplitterConfigActionConfig' } },
-              { i18nKey: 'app.aside.menu.displayModifyStyle', routerLink: { name: 'ComponentSplitterConfigStyle' } }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayTabsTitle',
-        children: [
-          { title: 'Tabs API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tabs' } }, keywords: 'vxe-tabs' },
-          { title: 'Tab Pane API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tab-pane' } }, keywords: 'vxe-tab-pane' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentTabsBase' } },
-          { i18nKey: 'app.aside.menu.displayCardStyle', routerLink: { name: 'ComponentTabsCard' } },
-          { i18nKey: 'app.aside.menu.displayBorderBgStyle', routerLink: { name: 'ComponentTabsBorderCard' } },
-          { i18nKey: 'app.aside.menu.displayRoundCardStyle', routerLink: { name: 'ComponentTabsRoundCard' } },
-          { i18nKey: 'app.aside.menu.displaySetHeight', routerLink: { name: 'ComponentTabsHeight' } },
-          { i18nKey: 'app.aside.menu.displayConfigDriven', routerLink: { name: 'ComponentTabsOptions' } },
-          { i18nKey: 'app.aside.menu.displayTabIcon', routerLink: { name: 'ComponentTabsIcon' } },
-          { i18nKey: 'app.aside.menu.displayTabTriggerMode', routerLink: { name: 'ComponentTabsRoundTrigger' } },
-          { i18nKey: 'app.aside.menu.displayTabPosition', routerLink: { name: 'ComponentTabsRoundPosition' } },
-          { i18nKey: 'app.aside.menu.displayShowPanelContent', routerLink: { name: 'ComponentTabsRoundShowContent' } },
-          { i18nKey: 'app.aside.menu.displayPreloadTab', routerLink: { name: 'ComponentTabsRoundPreload' } },
-          { i18nKey: 'app.aside.menu.displayTabOverflowScroll', routerLink: { name: 'ComponentTabsOver' } },
-          { i18nKey: 'app.aside.menu.displayInterceptTabSwitch', routerLink: { name: 'ComponentTabsBeforeChangeMethod' } },
-          { i18nKey: 'app.aside.menu.displayClosable', routerLink: { name: 'ComponentTabsCloseConfig' } },
-          { i18nKey: 'app.aside.menu.displayInterceptTabClose', routerLink: { name: 'ComponentTabsBeforeClose' } },
-          { i18nKey: 'app.aside.menu.displayRefreshable', routerLink: { name: 'ComponentTabsRefreshConfig' } },
-          {
-            i18nKey: 'app.aside.menu.displayScrollbar',
-            children: [
-              {
-                i18nKey: 'app.aside.menu.displayNativeScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentTabsScrollbarNativeScrollbar' } }
-                ]
-              },
-              {
-                i18nKey: 'app.aside.menu.displayVirtualScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentTabsScrollbarUseScrollbarScrollbar' } }
-                ]
-              }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.displayCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.displayCustomTitle', routerLink: { name: 'ComponentTabsTemplateTitle' } },
-              { i18nKey: 'app.aside.menu.displayCustomTitlePrefix', routerLink: { name: 'ComponentTabsTemplateTitlePrefix' } },
-              { i18nKey: 'app.aside.menu.displayCustomTitleSuffix', routerLink: { name: 'ComponentTabsTemplateTitleSuffix' } },
-              { i18nKey: 'app.aside.menu.displayCustomTabPrefix', routerLink: { name: 'ComponentTabsTemplatePrefix' } },
-              { i18nKey: 'app.aside.menu.displayCustomTabSuffix', routerLink: { name: 'ComponentTabsTemplateSuffix' } },
-              { i18nKey: 'app.aside.menu.displayCustomPanelHeaderTemplate', routerLink: { name: 'ComponentTabsTemplateHeader' } },
-              { i18nKey: 'app.aside.menu.displayCustomPanelFooterTemplate', routerLink: { name: 'ComponentTabsTemplateFooter' } }
-            ]
-          },
-          { i18nKey: 'app.aside.menu.displayPermissionCode', routerLink: { name: 'ComponentTabsPermissionCode' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.displayScrollbarTitle',
-        children: [
-          { title: 'Scrollbar API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'scrollbar' } }, keywords: 'vxe-scrollbar' },
-          { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentScrollbarBase' } },
-          { i18nKey: 'app.aside.menu.displayLoading', routerLink: { name: 'ComponentScrollbarLoading' } },
-          { i18nKey: 'app.aside.menu.displayNativeScrollbar', routerLink: { name: 'ComponentScrollbarNative' } },
-          { i18nKey: 'app.aside.menu.displayPadding', routerLink: { name: 'ComponentScrollbarPadding' } },
-          { i18nKey: 'app.aside.menu.displayScrollbarWidth', routerLink: { name: 'ComponentScrollbarBarWidth' } },
-          { i18nKey: 'app.aside.menu.displayDisableScrollbar', routerLink: { name: 'ComponentScrollbarScrollbar' } },
-          { i18nKey: 'app.aside.menu.displayFloatingScrollbar', routerLink: { name: 'ComponentScrollbarFluentOverlay' } },
-          { i18nKey: 'app.aside.menu.displayDisplayPosition', routerLink: { name: 'ComponentScrollbarPosition' } },
-          { i18nKey: 'app.aside.menu.displayAutoHide', routerLink: { name: 'ComponentScrollbarAutoHide' } },
-          { i18nKey: 'app.aside.menu.displayManualScroll', routerLink: { name: 'ComponentScrollbarScrollTo' } },
-          { i18nKey: 'app.aside.menu.displayScrollEvent', routerLink: { name: 'ComponentScrollbarEvents' } },
-          {
-            i18nKey: 'app.aside.menu.displayInfiniteLoading',
-            children: [
-              { i18nKey: 'app.aside.menu.displayLoadRowsByThreshold', routerLink: { name: 'ComponentScrollbarLoadMoreBoundaryY' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.cssVar',
-            children: [
-              { i18nKey: 'app.aside.menu.displayScrollbarWidth', routerLink: { name: 'CssScrollBarWidth' } },
-              { i18nKey: 'app.aside.menu.displayScrollbarBgColor', routerLink: { name: 'CssScrollBgColor' } }
-            ]
-          }
-        ]
-      },
+      avatarNavConfig,
+      badgeNavConfig,
+      textEllipsisNavConfig,
+      imageNavConfig,
+      imageGroupNavConfig,
+      imagePreviewNavConfig,
+      calendarNavConfig,
+      cardNavConfig,
+      carouselNavConfig,
+      spaceNavConfig,
+      collapseNavConfig,
+      splitterNavConfig,
+      tabsNavConfig,
+      scrollbarNavConfig,
       timelineNavConfig
     ]
   },
@@ -576,90 +225,11 @@ export const navConfigList: NavVO[] = [
     icon: 'vxe-icon-menu',
     showCount: true,
     children: [
-      {
-        i18nKey: 'app.aside.menu.navigationBreadcrumbTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'breadcrumb' } } },
-          { i18nKey: 'app.aside.menu.navigationBase', routerLink: { name: 'ComponentBreadcrumb' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.navigationMenuTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'menu' } } },
-          { i18nKey: 'app.aside.menu.navigationBase', routerLink: { name: 'ComponentMenuBase' } },
-          { i18nKey: 'app.aside.menu.navigationLoading', routerLink: { name: 'ComponentMenuLoading' } },
-          { i18nKey: 'app.aside.menu.navigationIcon', routerLink: { name: 'ComponentMenuIcon' } },
-          { i18nKey: 'app.aside.menu.navigationAccordion', routerLink: { name: 'ComponentMenuAccordion' } },
-          { i18nKey: 'app.aside.menu.navigationCollapsible', routerLink: { name: 'ComponentMenuCollapsed' } },
-          { i18nKey: 'app.aside.menu.navigationLinkMode', routerLink: { name: 'ComponentMenuLinkUrl' } },
-          { i18nKey: 'app.aside.menu.navigationRouterMode', routerLink: { name: 'ComponentMenuRouterLink' } },
-          { i18nKey: 'app.aside.menu.navigationPermissionCode', routerLink: { name: 'ComponentMenuPermissionCode' } },
-          {
-            i18nKey: 'app.aside.menu.navigationContextMenu',
-            children: [
-              { i18nKey: 'app.aside.menu.navigationConfigMenu', routerLink: { name: 'ComponentMenuMenuBasics' } },
-              { i18nKey: 'app.aside.menu.navigationPrefixAndSuffix', routerLink: { name: 'ComponentMenuMenuIcon' } },
-              { i18nKey: 'app.aside.menu.navigationIsDisabled', routerLink: { name: 'ComponentMenuMenuDisabled' } },
-              { i18nKey: 'app.aside.menu.navigationIsVisible', routerLink: { name: 'ComponentMenuMenuVisible' } },
-              { i18nKey: 'app.aside.menu.navigationAsyncLoading', routerLink: { name: 'ComponentMenuMenuLoading' } },
-              { i18nKey: 'app.aside.menu.navigationPermissionControl', routerLink: { name: 'ComponentMenuMenuVisibleMethod' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.navigationCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.navigationCustomMenuIcon', routerLink: { name: 'ComponentMenuTemplateIcon' } },
-              { i18nKey: 'app.aside.menu.navigationCustomMenuTitle', routerLink: { name: 'ComponentMenuTemplateTitle' } },
-              { i18nKey: 'app.aside.menu.navigationCustomMenuItem', routerLink: { name: 'ComponentMenuTemplateOption' } }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.navigationAnchorTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'anchor' } } },
-          { i18nKey: 'app.aside.menu.navigationCustomContainer', routerLink: { name: 'ComponentAnchor' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.navigationPagerTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'pager' } } },
-          { i18nKey: 'app.aside.menu.navigationSize', routerLink: { name: 'ComponentPagerSize' } },
-          { i18nKey: 'app.aside.menu.navigationAlign', routerLink: { name: 'ComponentPagerAlign' } },
-          { i18nKey: 'app.aside.menu.navigationCustomPageSizeList', routerLink: { name: 'ComponentPagerPageSize' } },
-          { i18nKey: 'app.aside.menu.navigationCustomLayout', routerLink: { name: 'ComponentPagerLayout' } },
-          {
-            i18nKey: 'app.aside.menu.navigationCustomTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.navigationLeftArea', routerLink: { name: 'ComponentPagerTemplateLeft' } },
-              { i18nKey: 'app.aside.menu.navigationRightArea', routerLink: { name: 'ComponentPagerTemplateRight' } },
-              { i18nKey: 'app.aside.menu.navigationFunctionArea', routerLink: { name: 'ComponentPagerTemplateFunc' } }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.navigationContextMenuTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'context-menu' } } },
-          {
-            i18nKey: 'app.aside.menu.navigationGlobalInvoke',
-            children: [
-              { i18nKey: 'app.aside.menu.navigationContextMenu', routerLink: { name: 'ComponentContextMenuGlobalContextMenu' } }
-            ]
-          },
-          { i18nKey: 'app.aside.menu.navigationMenuConfig', routerLink: { name: 'ComponentContextMenuBase' } },
-          { i18nKey: 'app.aside.menu.navigationPrefixAndSuffix', routerLink: { name: 'ComponentContextMenuIcon' } },
-          { i18nKey: 'app.aside.menu.navigationIsDisabled', routerLink: { name: 'ComponentContextMenuDisabled' } },
-          { i18nKey: 'app.aside.menu.navigationIsVisible', routerLink: { name: 'ComponentContextMenuVisible' } },
-          { i18nKey: 'app.aside.menu.navigationIsLoading', routerLink: { name: 'ComponentContextMenuLoading' } },
-          { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentContextMenuPermissionCode' } },
-          { i18nKey: 'app.aside.menu.navigationCustomStyle', routerLink: { name: 'ComponentContextMenuStyle' } }
-        ]
-      },
+      breadcrumbNavConfig,
+      menuNavConfig,
+      anchorNavConfig,
+      pagerNavConfig,
+      contextMenuNavConfig,
       stepsNavConfig
     ]
   },
@@ -669,440 +239,25 @@ export const navConfigList: NavVO[] = [
     showCount: true,
     children: [
       formNavConfig,
-      {
-        i18nKey: 'app.aside.menu.dataSwitchTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'switch' } } },
-          { i18nKey: 'app.aside.menu.dataSwitchSize', routerLink: { name: 'ComponentSwitchSize' } },
-          { i18nKey: 'app.aside.menu.dataSwitchDisabled', routerLink: { name: 'ComponentSwitchDisabled' } },
-          { i18nKey: 'app.aside.menu.dataSwitchCustomLabel', routerLink: { name: 'ComponentSwitchLabel' } },
-          { i18nKey: 'app.aside.menu.dataSwitchCustomValue', routerLink: { name: 'ComponentSwitchValue' } },
-          { i18nKey: 'app.aside.menu.dataSwitchCustomIcon', routerLink: { name: 'ComponentSwitchIcon' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataRadioTitle',
-        children: [
-          { title: 'Radio API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio' } } },
-          { title: 'Radio Button API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio-button' } } },
-          { title: 'Radio Group API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio-group' } } },
-          { i18nKey: 'app.aside.menu.dataRadioSize', routerLink: { name: 'ComponentRadioSize' } },
-          { i18nKey: 'app.aside.menu.dataRadioCustomValue', routerLink: { name: 'ComponentRadioValue' } },
-          { i18nKey: 'app.aside.menu.dataRadioDisabled', routerLink: { name: 'ComponentRadioDisabled' } },
-          { i18nKey: 'app.aside.menu.dataRadioAllowCancel', routerLink: { name: 'ComponentRadioStrict' } },
-          { i18nKey: 'app.aside.menu.dataRadioGroup', routerLink: { name: 'ComponentRadioGroup' } },
-          { i18nKey: 'app.aside.menu.radioVertical', routerLink: { name: 'ComponentRadioVertical' } },
-          { i18nKey: 'app.aside.menu.dataRadioButton', routerLink: { name: 'ComponentRadioButton' } },
-          { i18nKey: 'app.aside.menu.dataRadioButtonStatus', routerLink: { name: 'ComponentRadioButtonStatus' } },
-          { i18nKey: 'app.aside.menu.dataRadioButtonDisabled', routerLink: { name: 'ComponentRadioButtonDisabled' } },
-          { i18nKey: 'app.aside.menu.dataRadioButtonIcon', routerLink: { name: 'ComponentRadioButtonIcon' } },
-          { i18nKey: 'app.aside.menu.dataRadioOptions', routerLink: { name: 'ComponentRadioOptions' } },
-          { i18nKey: 'app.aside.menu.dataRadioDefaultValue', routerLink: { name: 'ComponentRadioDefaultValue' } },
-          { i18nKey: 'app.aside.menu.radioTemplate', routerLink: { name: 'ComponentRadioTemplate' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataCheckboxTitle',
-        children: [
-          { title: 'Checkbox API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'checkbox' } } },
-          { title: 'Checkbox Button API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'checkbox-button' } } },
-          { title: 'Checkbox Group API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'checkbox-group' } } },
-          { i18nKey: 'app.aside.menu.dataCheckboxSize', routerLink: { name: 'ComponentCheckboxSize' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxIndeterminate', routerLink: { name: 'ComponentCheckboxIndeterminate' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxCustomValue', routerLink: { name: 'ComponentCheckboxValue' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxDisabled', routerLink: { name: 'ComponentCheckboxDisabled' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxGroup', routerLink: { name: 'ComponentCheckboxGroup' } },
-          { i18nKey: 'app.aside.menu.checkboxVertical', routerLink: { name: 'ComponentCheckboxVertical' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxButton', routerLink: { name: 'ComponentCheckboxButton' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxButtonStatus', routerLink: { name: 'ComponentCheckboxButtonStatus' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxButtonDisabled', routerLink: { name: 'ComponentCheckboxButtonDisabled' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxButtonIcon', routerLink: { name: 'ComponentCheckboxButtonIcon' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxMax', routerLink: { name: 'ComponentCheckboxMax' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxOptions', routerLink: { name: 'ComponentCheckboxOptions' } },
-          { i18nKey: 'app.aside.menu.dataCheckboxDefaultValue', routerLink: { name: 'ComponentCheckboxDefaultValue' } },
-          { i18nKey: 'app.aside.menu.checkboxTemplate', routerLink: { name: 'ComponentCheckboxTemplate' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataRateTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'rate' } } },
-          { i18nKey: 'app.aside.menu.dataRateSize', routerLink: { name: 'ComponentRateSize' } },
-          { i18nKey: 'app.aside.menu.dataRateStatusColor', routerLink: { name: 'ComponentRateStatus' } },
-          { i18nKey: 'app.aside.menu.dataRateDisabled', routerLink: { name: 'ComponentRateDisabled' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataSliderTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'slider' } } },
-          { i18nKey: 'app.aside.menu.dataSliderSize', routerLink: { name: 'ComponentSliderSize' } },
-          { i18nKey: 'app.aside.menu.dataSliderBase', routerLink: { name: 'ComponentSliderBase' } },
-          { i18nKey: 'app.aside.menu.dataSliderStatusColor', routerLink: { name: 'ComponentSliderStatus' } },
-          { i18nKey: 'app.aside.menu.dataSliderReadonly', routerLink: { name: 'ComponentSliderReadonly' } },
-          { i18nKey: 'app.aside.menu.dataSliderDisabled', routerLink: { name: 'ComponentSliderDisabled' } },
-          { i18nKey: 'app.aside.menu.dataSliderRange', routerLink: { name: 'ComponentSliderRange' } },
-          { i18nKey: 'app.aside.menu.dataSliderValue', routerLink: { name: 'ComponentSliderValue' } },
-          { i18nKey: 'app.aside.menu.dataSliderImmediate', routerLink: { name: 'ComponentSliderImmediate' } },
-          { i18nKey: 'app.aside.menu.dataSliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataInputTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'input' } } },
-          { i18nKey: 'app.aside.menu.dataInputSize', routerLink: { name: 'ComponentInputSize' } },
-          { i18nKey: 'app.aside.menu.dataInputType', routerLink: { name: 'ComponentInputType' } },
-          { i18nKey: 'app.aside.menu.dataInputReadonly', routerLink: { name: 'ComponentInputReadonly' } },
-          { i18nKey: 'app.aside.menu.dataInputEditable', routerLink: { name: 'ComponentInputEditable' } },
-          { i18nKey: 'app.aside.menu.dataInputDisabled', routerLink: { name: 'ComponentInputDisabled' } },
-          { i18nKey: 'app.aside.menu.dataInputClearable', routerLink: { name: 'ComponentInputClearable' } },
-          { i18nKey: 'app.aside.menu.dataInputWidth', routerLink: { name: 'ComponentInputWidth' } },
-          { i18nKey: 'app.aside.menu.dataInputTrim', routerLink: { name: 'ComponentInputTrim' } },
-          // { title: '密码类型', routerLink: { name: 'ComponentInputPassword' } },
-          // { title: '时间类型', routerLink: { name: 'ComponentInputTime' } },
-          // { title: '日期类型', routerLink: { name: 'ComponentInputDate' } },
-          // { title: '日期带时间类型', routerLink: { name: 'ComponentInputDatetime' } },
-          // { title: '周类型', routerLink: { name: 'ComponentInputWeek' } },
-          // { title: '月度类型', routerLink: { name: 'ComponentInputMonth' } },
-          // { title: '季度类型', routerLink: { name: 'ComponentInputQuarter' } },
-          // { title: '年度类型', routerLink: { name: 'ComponentInputYear' } },
-          // { title: '数值类型', routerLink: { name: 'ComponentInputNumber' } },
-          // { title: '整数类型', routerLink: { name: 'ComponentInputInteger' } },
-          // { title: '小数类型', routerLink: { name: 'ComponentInputFloat' } },
-          { i18nKey: 'app.aside.menu.dataInputFloatContent', routerLink: { name: 'ComponentInputFloatContent' } },
-          { i18nKey: 'app.aside.menu.dataInputCount', routerLink: { name: 'ComponentInputCount' } },
-          { i18nKey: 'app.aside.menu.dataInputPrefix', routerLink: { name: 'ComponentInputPrefix' } },
-          { i18nKey: 'app.aside.menu.dataInputSuffix', routerLink: { name: 'ComponentInputSuffix' } },
-          {
-            i18nKey: 'app.aside.menu.dataInputCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.dataInputPrefixTemplate', routerLink: { name: 'ComponentInputTemplatePrefix' } },
-              { i18nKey: 'app.aside.menu.dataInputSuffixTemplate', routerLink: { name: 'ComponentInputTemplateSuffix' } }
-            ]
-          }
-        ]
-      },
-      // { title: 'TextInput 单行文本输入' },
-      {
-        i18nKey: 'app.aside.menu.dataTextareaTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'textarea' } } },
-          { i18nKey: 'app.aside.menu.dataTextareaSize', routerLink: { name: 'ComponentTextareaSize' } },
-          { i18nKey: 'app.aside.menu.dataTextareaReadonly', routerLink: { name: 'ComponentTextareaReadonly' } },
-          { i18nKey: 'app.aside.menu.dataTextareaEditable', routerLink: { name: 'ComponentTextareaEditable' } },
-          { i18nKey: 'app.aside.menu.dataTextareaClearable', routerLink: { name: 'ComponentTextareaClearable' } },
-          { i18nKey: 'app.aside.menu.dataTextareaTrim', routerLink: { name: 'ComponentTextareaTrim' } },
-          { i18nKey: 'app.aside.menu.dataTextareaDisabled', routerLink: { name: 'ComponentTextareaDisabled' } },
-          { i18nKey: 'app.aside.menu.dataTextareaCount', routerLink: { name: 'ComponentTextareaCount' } },
-          { i18nKey: 'app.aside.menu.dataTextareaAutosize', routerLink: { name: 'ComponentTextareaAutosize' } },
-          { i18nKey: 'app.aside.menu.dataTextareaResize', routerLink: { name: 'ComponentTextareaResize' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataNumberInputTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'number-input' } } },
-          {
-            i18nKey: 'app.aside.menu.dataNumberInputNumberType',
-            children: [
-              { i18nKey: 'app.aside.menu.dataNumberInputSize', routerLink: { name: 'ComponentNumberInputNumberSize' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputNumberBase' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputNumberClearable' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputNumberReadonly' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputWidth', routerLink: { name: 'ComponentNumberInputNumberWidth' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputNumberNegative' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputNumberStep' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputNumberRange' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputNumberControls' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputLayout', routerLink: { name: 'ComponentNumberInputNumberLayout' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControlIcon', routerLink: { name: 'ComponentNumberInputNumberControlIcon' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputIcon', routerLink: { name: 'ComponentNumberInputNumberIcon' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputFloatContent', routerLink: { name: 'ComponentNumberInputNumberFloatContent' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputShowTip', routerLink: { name: 'ComponentNumberInputNumberShowTip' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputTemplate', routerLink: { name: 'ComponentNumberInputNumberTemplate' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataNumberInputIntegerType',
-            children: [
-              { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputIntegerBase' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputIntegerClearable' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputIntegerReadonly' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputIntegerNegative' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputIntegerStep' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputIntegerRange' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputIntegerControls' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataNumberInputFloatType',
-            children: [
-              { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputFloatBase' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputFloatClearable' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputFloatReadonly' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputFloatStep' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputDigits', routerLink: { name: 'ComponentNumberInputFloatDigits' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputMode', routerLink: { name: 'ComponentNumberInputFloatMode' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputFloatRange' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputAutoFill', routerLink: { name: 'ComponentNumberInputFloatAutoFill' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputFloatControls' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataNumberInputAmountType',
-            children: [
-              { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputAmountBase' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputAlign', routerLink: { name: 'ComponentNumberInputAmountAlign' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputAmountClearable' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputAmountReadonly' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputAmountNegative' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputAmountStep' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputDigits', routerLink: { name: 'ComponentNumberInputAmountDigits' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputMode', routerLink: { name: 'ComponentNumberInputAmountMode' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputAmountRange' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputAutoFill', routerLink: { name: 'ComponentNumberInputAmountAutoFill' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputShowCurrency', routerLink: { name: 'ComponentNumberInputAmountShowCurrency' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputAmountControls' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputLayout', routerLink: { name: 'ComponentNumberInputAmountLayout' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputControlIcon', routerLink: { name: 'ComponentNumberInputAmountControlIcon' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputIcon', routerLink: { name: 'ComponentNumberInputAmountIcon' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputFloatContent', routerLink: { name: 'ComponentNumberInputAmountFloatContent' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputShowTip', routerLink: { name: 'ComponentNumberInputAmountShowTip' } },
-              { i18nKey: 'app.aside.menu.dataNumberInputTemplate', routerLink: { name: 'ComponentNumberInputAmountTemplate' } }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataPasswordInputTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'password-input' } } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputSize', routerLink: { name: 'ComponentPasswordInputSize' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputClearable', routerLink: { name: 'ComponentPasswordInputClearable' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputReadonly', routerLink: { name: 'ComponentPasswordInputReadonly' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputEditable', routerLink: { name: 'ComponentPasswordInputEditable' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputWidth', routerLink: { name: 'ComponentPasswordInputWidth' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputIcon', routerLink: { name: 'ComponentPasswordInputIcon' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputFloatContent', routerLink: { name: 'ComponentPasswordInputFloatContent' } },
-          // { title: '显示 Tooltip 提示', routerLink: { name: 'ComponentPasswordInputShowTip' } },
-          { i18nKey: 'app.aside.menu.dataPasswordInputControls', routerLink: { name: 'ComponentPasswordInputControls' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataColorPickerTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'color-picker' } } },
-          {
-            i18nKey: 'app.aside.menu.dataColorPickerGlobalInvoke',
-            children: [
-              { i18nKey: 'app.aside.menu.dataColorPickerFormatConversion', routerLink: { name: 'ComponentUploadGlobalColorType' } },
-              { i18nKey: 'app.aside.menu.dataColorPickerParseToFormat', routerLink: { name: 'ComponentUploadGlobalColorParse' } },
-              { i18nKey: 'app.aside.menu.dataColorPickerEffectProcessing', routerLink: { name: 'ComponentUploadGlobalColorEffect' } }
-            ]
-          },
-          { i18nKey: 'app.aside.menu.dataColorPickerSize', routerLink: { name: 'ComponentColorPickerSize' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerClearable', routerLink: { name: 'ComponentColorPickerClearable' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerDefaultColor', routerLink: { name: 'ComponentColorPickerDefaultColor' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerColors', routerLink: { name: 'ComponentColorPickerColors' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerRgb', routerLink: { name: 'ComponentColorPickerRgb' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerHex', routerLink: { name: 'ComponentColorPickerHex' } },
-          { i18nKey: 'app.aside.menu.dataColorPickerEyeDropper', routerLink: { name: 'ComponentColorPickerShowEyeDropper' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataIconPickerTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'icon-picker' } } },
-          {
-            i18nKey: 'app.aside.menu.dataIconPickerBase',
-            children: [
-              { i18nKey: 'app.aside.menu.dataIconPickerSize', routerLink: { name: 'ComponentIconPickerBaseSize' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerClearable', routerLink: { name: 'ComponentIconPickerBaseClearable' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerReadonly', routerLink: { name: 'ComponentIconPickerBaseReadonly' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerDisabled', routerLink: { name: 'ComponentIconPickerBaseDisabled' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerBuiltinIcons', routerLink: { name: 'ComponentIconPickerBaseIcons' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerCustomIcon', routerLink: { name: 'ComponentIconPickerBaseCustomIcon' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerShowIconTitle', routerLink: { name: 'ComponentIconPickerBaseTitle' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerIconColor', routerLink: { name: 'ComponentIconPickerBaseColor' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataIconPickerSearchable',
-            children: [
-              { i18nKey: 'app.aside.menu.dataIconPickerSearchable', routerLink: { name: 'ComponentIconPickerSearchFilterable' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerCustomFilterMethod', routerLink: { name: 'ComponentIconPickerSearchFilterMethod' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataIconPickerPanelSettings',
-            children: [
-              { i18nKey: 'app.aside.menu.dataIconPickerPanelWH', routerLink: { name: 'ComponentIconPickerPopupWh' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerPanelChunkSize', routerLink: { name: 'ComponentIconPickerPopupChunkSize' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.iconPickerGlobalRenderer',
-            children: [
-              { title: 'API', routerLink: { name: 'GlobalRendererIconPickerAPI' } },
-              { i18nKey: 'app.aside.menu.dataIconPickerOptionIcon', routerLink: { name: 'GlobalRendererIconPickerIcon' } }
-            ]
-          },
-          { i18nKey: 'app.aside.menu.dataIconPickerUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/icon-picker/icons`, linkTarget: '_blank' }
-        ]
-      },
+      switchNavConfig,
+      radioNavConfig,
+      checkboxNavConfig,
+      rateNavConfig,
+      sliderNavConfig,
+      inputNavConfig,
+      textareaNavConfig,
+      numberInputNavConfig,
+      passwordInputNavConfig,
+      colorPickerNavConfig,
+      iconPickerNavConfig,
       datePickerNavConfig,
       dateRangePickerNavConfig,
-      {
-        i18nKey: 'app.aside.menu.dataPulldownTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'pulldown' } }, keywords: 'vxe-pulldown' },
-          { i18nKey: 'app.aside.menu.dataPulldownBase', routerLink: { name: 'ComponentPulldownBase' } },
-          { i18nKey: 'app.aside.menu.dataPulldownOptions', routerLink: { name: 'ComponentPulldownOptions' } },
-          {
-            i18nKey: 'app.aside.menu.dataPulldownCustomSlotTemplate',
-            children: [
-              { i18nKey: 'app.aside.menu.dataPulldownCustomHeaderTemplate', routerLink: { name: 'ComponentPulldownTemplateHeader' } },
-              { i18nKey: 'app.aside.menu.dataPulldownCustomFooterTemplate', routerLink: { name: 'ComponentPulldownTemplateFooter' } },
-              { i18nKey: 'app.aside.menu.dataPulldownCustomDropdownTemplate', routerLink: { name: 'ComponentPulldownTemplateDropdown' } }
-            ]
-          },
-          { i18nKey: 'app.aside.menu.dataPulldownSearchable', routerLink: { name: 'ComponentPulldownSelect' } },
-          { i18nKey: 'app.aside.menu.dataPulldownUserSelect', routerLink: { name: 'ComponentPulldownSelectUser' } },
-          { i18nKey: 'app.aside.menu.dataPulldownTable', routerLink: { name: 'ComponentPulldownTable' } }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataSelectTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'select' } } },
-          {
-            i18nKey: 'app.aside.menu.dataSelectBase',
-            children: [
-              { i18nKey: 'app.aside.menu.dataSelectSize', routerLink: { name: 'ComponentSelectBaseSize' } },
-              { i18nKey: 'app.aside.menu.dataSelectClearable', routerLink: { name: 'ComponentSelectBaseClearable' } },
-              { i18nKey: 'app.aside.menu.dataSelectDisabled', routerLink: { name: 'ComponentSelectBaseDisabled' } },
-              { i18nKey: 'app.aside.menu.dataSelectCustomIcon', routerLink: { name: 'ComponentSelectBaseIcon' } },
-              { i18nKey: 'app.aside.menu.dataSelectRadio', routerLink: { name: 'ComponentSelectBaseRadio' } },
-              { i18nKey: 'app.aside.menu.dataSelectLoading', routerLink: { name: 'ComponentSelectBaseLoading' } },
-              { i18nKey: 'app.aside.menu.dataSelectFilterable', routerLink: { name: 'ComponentSelectBaseFilterable' } },
-              { i18nKey: 'app.aside.menu.dataSelectRemote', routerLink: { name: 'ComponentSelectBaseRemote' } },
-              { i18nKey: 'app.aside.menu.dataSelectGroup', routerLink: { name: 'ComponentSelectBaseGroup' } },
-              { i18nKey: 'app.aside.menu.dataSelectEmptyValue', routerLink: { name: 'ComponentSelectBaseEmptyValue' } },
-              { i18nKey: 'app.aside.menu.dataSelectDefaultValue', routerLink: { name: 'ComponentSelectBaseDefaultValue' } },
-              { i18nKey: 'app.aside.menu.dataSelectMultiple', routerLink: { name: 'ComponentSelectBaseMultiple' } },
-              { i18nKey: 'app.aside.menu.dataSelectCheckbox', routerLink: { name: 'ComponentSelectBaseCheckbox' } },
-              { i18nKey: 'app.aside.menu.dataSelectMax', routerLink: { name: 'ComponentSelectBaseMax' } },
-              { i18nKey: 'app.aside.menu.dataSelectPopupWH', routerLink: { name: 'ComponentSelectBasePopupWH' } },
-              { i18nKey: 'app.aside.menu.dataSelectAllowCreate', routerLink: { name: 'ComponentSelectBaseAllowCreate' } },
-              { i18nKey: 'app.aside.menu.dataSelectOperBtn', routerLink: { name: 'ComponentSelectBaseOperBtn' } },
-              { i18nKey: 'app.aside.menu.dataSelectTrigger', routerLink: { name: 'ComponentSelectBaseTrigger' } },
-              { i18nKey: 'app.aside.menu.dataSelectTemplate', routerLink: { name: 'ComponentSelectBaseTemplate' } },
-              { i18nKey: 'app.aside.menu.dataSelectScroll', routerLink: { name: 'ComponentSelectBaseScroll' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataSelectConfig',
-            children: [
-              { i18nKey: 'app.aside.menu.dataSelectClearable', routerLink: { name: 'ComponentSelectConfigClearable' } },
-              { i18nKey: 'app.aside.menu.dataSelectDisabled', routerLink: { name: 'ComponentSelectConfigDisabled' } },
-              { i18nKey: 'app.aside.menu.dataSelectWidth', routerLink: { name: 'ComponentSelectConfigWidth' } },
-              { i18nKey: 'app.aside.menu.dataSelectRadio', routerLink: { name: 'ComponentSelectConfigRadio' } },
-              { i18nKey: 'app.aside.menu.dataSelectLoading', routerLink: { name: 'ComponentSelectConfigLoading' } },
-              { i18nKey: 'app.aside.menu.dataSelectShowBadge', routerLink: { name: 'ComponentSelectConfigBadge' } },
-              { i18nKey: 'app.aside.menu.dataSelectFilterable', routerLink: { name: 'ComponentSelectConfigFilterable' } },
-              { i18nKey: 'app.aside.menu.dataSelectRemote', routerLink: { name: 'ComponentSelectConfigRemote' } },
-              { i18nKey: 'app.aside.menu.dataSelectGroup', routerLink: { name: 'ComponentSelectConfigGroup' } },
-              { i18nKey: 'app.aside.menu.dataSelectEmptyValue', routerLink: { name: 'ComponentSelectConfigEmptyValue' } },
-              { i18nKey: 'app.aside.menu.dataSelectDefaultValue', routerLink: { name: 'ComponentSelectConfigDefaultValue' } },
-              { i18nKey: 'app.aside.menu.dataSelectMultiple', routerLink: { name: 'ComponentSelectConfigMultiple' } },
-              { i18nKey: 'app.aside.menu.dataSelectCheckbox', routerLink: { name: 'ComponentSelectConfigCheckbox' } },
-              { i18nKey: 'app.aside.menu.dataSelectMax', routerLink: { name: 'ComponentSelectConfigMax' } },
-              { i18nKey: 'app.aside.menu.dataSelectPopupWH', routerLink: { name: 'ComponentSelectConfigPopupWH' } },
-              { i18nKey: 'app.aside.menu.dataSelectAllowCreate', routerLink: { name: 'ComponentSelectConfigAllowCreate' } },
-              { i18nKey: 'app.aside.menu.dataSelectOperBtn', routerLink: { name: 'ComponentSelectConfigOperBtn' } },
-              { i18nKey: 'app.aside.menu.dataSelectTrigger', routerLink: { name: 'ComponentSelectConfigTrigger' } },
-              { i18nKey: 'app.aside.menu.dataSelectTemplate', routerLink: { name: 'ComponentSelectConfigTemplate' } },
-              { i18nKey: 'app.aside.menu.dataSelectScroll', routerLink: { name: 'ComponentSelectConfigScroll' } },
-              { i18nKey: 'app.aside.menu.dataSelectUserSelect', routerLink: { name: 'ComponentSelectConfigUserSelect' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.displayScrollbar',
-            children: [
-              {
-                i18nKey: 'app.aside.menu.displayNativeScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentSelectScrollbarNativeScrollbar' } }
-                ]
-              },
-              {
-                i18nKey: 'app.aside.menu.displayVirtualScrollbar',
-                children: [
-                  { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentSelectScrollbarUseScrollbarScrollbar' } }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        i18nKey: 'app.aside.menu.dataCascaderTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'cascader' } } },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderBase',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderSize', routerLink: { name: 'ComponentCascaderBaseSize' } },
-              { i18nKey: 'app.aside.menu.dataCascaderHierarchy', routerLink: { name: 'ComponentCascaderBaseHierarchy' } },
-              { i18nKey: 'app.aside.menu.dataCascaderLeveling', routerLink: { name: 'ComponentCascaderBaseLeveling' } },
-              { i18nKey: 'app.aside.menu.dataCascaderMultiple', routerLink: { name: 'ComponentCascaderBaseMultiple' } },
-              { i18nKey: 'app.aside.menu.dataCascaderCustomIcon', routerLink: { name: 'ComponentCascaderBaseIcon' } },
-              { i18nKey: 'app.aside.menu.dataCascaderCustomField', routerLink: { name: 'ComponentCascaderBaseOptionProps' } },
-              { i18nKey: 'app.aside.menu.dataCascaderFullLabel', routerLink: { name: 'ComponentCascaderBaseFullLabel' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderRadio',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderShowRadio', routerLink: { name: 'ComponentCascaderRadioBase' } },
-              { i18nKey: 'app.aside.menu.dataCascaderSelectChildNode', routerLink: { name: 'ComponentCascaderRadioTrigger' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderCheckbox',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderShowCheckbox', routerLink: { name: 'ComponentCascaderCheckboxBase' } },
-              { i18nKey: 'app.aside.menu.dataCascaderCheckStrictly', routerLink: { name: 'ComponentCascaderCheckboxCheckStrictly' } },
-              { i18nKey: 'app.aside.menu.dataCascaderSelectChildNode', routerLink: { name: 'ComponentCascaderCheckboxTrigger' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderSearch',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderFilterValue', routerLink: { name: 'ComponentCascaderSearchFilterValue' } },
-              { i18nKey: 'app.aside.menu.dataCascaderCustomFilterMethod', routerLink: { name: 'ComponentCascaderSearchFilterMethod' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderOperBtn',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderCloseButton', routerLink: { name: 'ComponentCascaderOperBtnClose' } },
-              { i18nKey: 'app.aside.menu.dataCascaderCheckedButton', routerLink: { name: 'ComponentCascaderOperBtnChecked' } }
-            ]
-          },
-          {
-            i18nKey: 'app.aside.menu.dataCascaderFeatureExamples',
-            children: [
-              { i18nKey: 'app.aside.menu.dataCascaderRegion', routerLink: { name: 'ComponentCascaderOtherRegion' } }
-            ]
-          }
-        ]
-      },
+      pulldownNavConfig,
+      selectNavConfig,
+      cascaderNavConfig,
       treeSelectNavConfig,
       tableSelectNavConfig,
       uploadNavConfig
-      // { title: 'Transfer 穿梭框' }
     ]
   },
   listNavConfig,
@@ -1114,118 +269,13 @@ export const navConfigList: NavVO[] = [
     icon: 'vxe-icon-info-circle',
     showCount: true,
     children: [
-      {
-        // 空状态
-        i18nKey: 'app.aside.menu.emptyTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'empty' } } },
-          // 基础用法
-          { i18nKey: 'app.aside.menu.feedbackEmptyBase', routerLink: { name: 'ComponentEmptyBase' } },
-          // 图标
-          { i18nKey: 'app.aside.menu.feedbackEmptyIcon', routerLink: { name: 'ComponentEmptyIcon' } },
-          // 状态颜色
-          { i18nKey: 'app.aside.menu.feedbackEmptyStatusColor', routerLink: { name: 'ComponentEmptyStatus' } },
-          // 自定义图片地址
-          { i18nKey: 'app.aside.menu.feedbackEmptyImageUrl', routerLink: { name: 'ComponentEmptyImageUrl' } }
-        ]
-      },
-      {
-        // 结果页
-        i18nKey: 'app.aside.menu.resultTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'result' } } },
-          // 基础用法
-          { i18nKey: 'app.aside.menu.feedbackResultBase', routerLink: { name: 'ComponentResultBase' } },
-          // 图标
-          { i18nKey: 'app.aside.menu.feedbackResultIcon', routerLink: { name: 'ComponentResultIcon' } },
-          // 状态颜色
-          { i18nKey: 'app.aside.menu.feedbackResultStatusColor', routerLink: { name: 'ComponentResultStatus' } },
-          // 自定义图片地址
-          { i18nKey: 'app.aside.menu.feedbackResultImageUrl', routerLink: { name: 'ComponentResultImageUrl' } },
-          // 额外内容
-          { i18nKey: 'app.aside.menu.feedbackResultExtra', routerLink: { name: 'ComponentResultExtra' } }
-        ]
-      },
-      {
-        // 通告栏
-        i18nKey: 'app.aside.menu.noticeBarTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'notice-bar' } } },
-          // 尺寸
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarSize', routerLink: { name: 'ComponentNoticeBarSize' } },
-          // 横向滚动
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarHorizontal', routerLink: { name: 'ComponentNoticeBarHorizontal' } },
-          // 滚动方向
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarDirection', routerLink: { name: 'ComponentNoticeBarDirection' } },
-          // 滚动速度
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarSpeed', routerLink: { name: 'ComponentNoticeBarSpeed' } },
-          // 停留时长
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarDuration', routerLink: { name: 'ComponentNoticeBarDuration' } },
-          // 循环次数
-          { i18nKey: 'app.aside.menu.feedbackNoticeBarLoop', routerLink: { name: 'ComponentNoticeBarLoop' } },
-          {
-          // 自定义插槽模板
-            i18nKey: 'app.aside.menu.feedbackNoticeBarCustomSlotTemplate',
-            children: [
-            // 自定义内容模板
-              { i18nKey: 'app.aside.menu.feedbackNoticeBarCustomContentTemplate', routerLink: { name: 'ComponentNoticeBarTemplateDefault' } },
-              // 自定义前缀模板
-              { i18nKey: 'app.aside.menu.feedbackNoticeBarCustomPrefixTemplate', routerLink: { name: 'ComponentNoticeBarTemplatePrefix' } },
-              // 自定义后缀模板
-              { i18nKey: 'app.aside.menu.feedbackNoticeBarCustomSuffixTemplate', routerLink: { name: 'ComponentNoticeBarTemplateSuffix' } }
-            ]
-          }
-        ]
-      },
-      {
-        // 加载中
-        i18nKey: 'app.aside.menu.loadingTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'loading' } } },
-          // 全局调用
-          { i18nKey: 'app.aside.menu.feedbackLoadingGlobalInvoke', routerLink: { name: 'ComponentLoadingGlobalLoading' } },
-          // 基础用法
-          { i18nKey: 'app.aside.menu.feedbackLoadingBase', routerLink: { name: 'ComponentLoadingBase' } },
-          // 状态
-          { i18nKey: 'app.aside.menu.feedbackLoadingStatus', routerLink: { name: 'ComponentLoadingStatus' } },
-          // 图标
-          { i18nKey: 'app.aside.menu.feedbackLoadingIcon', routerLink: { name: 'ComponentLoadingIcon' } },
-          // 文字
-          { i18nKey: 'app.aside.menu.feedbackLoadingText', routerLink: { name: 'ComponentLoadingText' } },
-          // 自定义插槽模板
-          { i18nKey: 'app.aside.menu.feedbackLoadingCustomSlotTemplate', routerLink: { name: 'ComponentLoadingTemplate' } }
-        ]
-      },
-      {
-        // 提示
-        i18nKey: 'app.aside.menu.tipTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tip' } } },
-          // 基础用法
-          { i18nKey: 'app.aside.menu.feedbackTipBase', routerLink: { name: 'ComponentTipBase' } },
-          // 图标
-          { i18nKey: 'app.aside.menu.feedbackTipIcon', routerLink: { name: 'ComponentTipIcon' } },
-          // 标题
-          { i18nKey: 'app.aside.menu.feedbackTipTitle', routerLink: { name: 'ComponentTipTitle' } }
-        ]
-      },
-      {
-        // 警告提示
-        i18nKey: 'app.aside.menu.alertTitle',
-        children: [
-          { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'alert' } } },
-          // 基础用法
-          { i18nKey: 'app.aside.menu.feedbackAlertBase', routerLink: { name: 'ComponentAlertBase' } },
-          // 图标
-          { i18nKey: 'app.aside.menu.feedbackAlertIcon', routerLink: { name: 'ComponentAlertIcon' } },
-          // 标题
-          { i18nKey: 'app.aside.menu.feedbackAlertTitle', routerLink: { name: 'ComponentAlertTitle' } },
-          // 可关闭
-          { i18nKey: 'app.aside.menu.feedbackAlertClose', routerLink: { name: 'ComponentAlertClose' } }
-        ]
-      },
+      emptyNavConfig,
+      resultNavConfig,
+      noticeBarNavConfig,
+      loadingNavConfig,
+      tipNavConfig,
+      alertNavConfig,
       drawerNavConfig,
-      // { title: 'Popover 气泡提示框' },
       tooltipNavConfig
     ]
   },
@@ -1240,8 +290,6 @@ export const navConfigList: NavVO[] = [
     children: [
       formDesignNavConfig,
       listDesignNavConfig
-      // { title: 'FlowDesign 流程设计器' },
-      // { title: 'PrintDesign 打印设计器' },
     ]
   },
   {

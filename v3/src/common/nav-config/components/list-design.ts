@@ -5,7 +5,7 @@ export const listDesignNavConfig: NavVO = {
   i18nKey: 'app.aside.menu.listDesignTitle',
   icon: 'vxe-icon-num-list',
   children: [
-    // { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'list-design' } } }
+    // { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'list-design' } } },
     // {
     //   // 使用设计器
     //   i18nKey: 'app.aside.menu.listDesignUse',
