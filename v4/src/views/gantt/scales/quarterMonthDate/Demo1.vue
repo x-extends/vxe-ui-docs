@@ -62,7 +62,7 @@ const loadList = () => {
       selectDate.setMonth(selectDate.getMonth() + XEUtils.random(0, 2))
       const endDate = XEUtils.toDateString(selectDate)
       mockList.push(
-        { id: 10000 + i, title: `任务${i + 1}`, start: startDate, end: endDate, owner: '张三', progress: XEUtils.random(20, 90) }
+        { id: 10000 + i, title: `项目任务 ${i + 1}`, start: startDate, end: endDate, owner: ['张三', '李四', '王五', '赵六'][i % 4], progress: XEUtils.random(70, 100) }
       )
     }
     ganttOptions.loading = false

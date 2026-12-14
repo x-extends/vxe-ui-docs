@@ -115,7 +115,7 @@ const handleMultiTask = (list: RowVO[]) => {
         newParentId: item.parentId ? `g${item.parentId}` : null,
         start: '',
         end: '',
-        progress: 0,
+        progress: 73,
         type: VxeGanttTaskType.Subview
       }
       multiRest.push(groupRow)

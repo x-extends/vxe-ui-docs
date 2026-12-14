@@ -46,7 +46,7 @@ const handleMultiTask = (list: RowVO[]) => {
         newParentId: `g${item.parentId}`,
         start: item.planStartDate,
         end: item.planEndDate,
-        progress: 0,
+        progress: 90,
         type: ''
       }
       multiRest.push(groupRow)
@@ -59,7 +59,7 @@ const handleMultiTask = (list: RowVO[]) => {
         newParentId: `g${item.parentId}`,
         start: '',
         end: '',
-        progress: 0,
+        progress: 86,
         type: VxeGanttTaskType.Subview
       }
       // 计划

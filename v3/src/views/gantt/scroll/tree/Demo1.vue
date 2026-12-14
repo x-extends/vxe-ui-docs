@@ -95,7 +95,7 @@ export default Vue.extend({
             title: `任务${i + 1}`,
             start: i % 3 ? '2024-03-03' : i % 2 ? '2024-03-10' : '2024-03-22',
             end: i % 3 ? '2024-03-11' : i % 2 ? '2024-03-19' : '2024-04-04',
-            progress: i % 2 ? 50 : 30
+            progress: 70 + (i * 7 % 31)
           }
           roots.push(rootNode)
           cacheList.push(rootNode)
@@ -115,7 +115,7 @@ export default Vue.extend({
             title: `任务${i + 1}`,
             start: i % 3 ? '2024-03-05' : i % 2 ? '2024-03-8' : '2024-03-17',
             end: i % 3 ? '2024-03-09' : i % 2 ? '2024-03-18' : '2024-03-27',
-            progress: i % 2 ? 50 : 30
+            progress: 70 + (i * 7 % 31)
           }
           secondLevelNodes.push(node)
           cacheList.push(node)
@@ -137,7 +137,7 @@ export default Vue.extend({
               title: `任务${i + 1}`,
               start: i % 3 ? '2024-04-03' : i % 2 ? '2024-04-08' : '2024-04-14',
               end: i % 3 ? '2024-04-07' : i % 2 ? '2024-04-15' : '2024-04-22',
-              progress: i % 2 ? 50 : 30
+              progress: 70 + (i * 7 % 31)
             }
             cacheList.push(node)
             generatedCount++

@@ -51,14 +51,15 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
 
 // 模拟行数据
 const loadList = (size = 200) => {
+  const nameList = ['需求分析', '方案设计', '前端开发', '后端开发', '联调测试', '上线验收']
   const dataList: RowVO[] = []
   for (let i = 0; i < size; i++) {
     dataList.push({
       id: 10000 + i,
-      title: `任务计划${i + 1}`,
+      title: `${nameList[i % nameList.length]} ${i + 1}`,
       start: i % 3 ? '2024-03-03' : i % 2 ? '2024-03-05' : '2024-03-09',
       end: i % 3 ? '2024-03-11' : i % 2 ? '2024-03-19' : '2024-03-14',
-      progress: i % 2 ? 50 : 30
+      progress: 70 + (i * 7 % 31)
     })
   }
   ganttOptions.data = dataList

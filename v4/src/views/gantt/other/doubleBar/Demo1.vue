@@ -110,7 +110,7 @@ const handleMultiTask = (list: RowVO[]) => {
       newParentId: null,
       start: '',
       end: '',
-      progress: 0,
+      progress: 97,
       type: VxeGanttTaskType.Subview
     }
     // 计划

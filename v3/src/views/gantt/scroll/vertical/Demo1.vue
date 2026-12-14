@@ -60,7 +60,7 @@ export default Vue.extend({
           title: `任务计划${i + 1}`,
           start: i % 3 ? '2024-03-03' : i % 2 ? '2024-03-05' : '2024-03-09',
           end: i % 3 ? '2024-03-11' : i % 2 ? '2024-03-19' : '2024-03-14',
-          progress: i % 2 ? 50 : 30
+          progress: 70 + (i * 7 % 31)
         })
       }
       this.ganttOptions.data = dataList
