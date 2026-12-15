@@ -1,55 +1,86 @@
 import { NavVO } from '@/common/nav'
 
 export const tabsNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.displayTabsTitle',
+  // Tabs 页签
+  i18nKey: 'app.compNames.tabs',
   children: [
     { title: 'Tabs API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tabs' } }, keywords: 'vxe-tabs' },
     { title: 'Tab Pane API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tab-pane' } }, keywords: 'vxe-tab-pane' },
-    { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentTabsBase' } },
-    { i18nKey: 'app.aside.menu.displayCardStyle', routerLink: { name: 'ComponentTabsCard' } },
-    { i18nKey: 'app.aside.menu.displayBorderBgStyle', routerLink: { name: 'ComponentTabsBorderCard' } },
-    { i18nKey: 'app.aside.menu.displayRoundCardStyle', routerLink: { name: 'ComponentTabsRoundCard' } },
-    { i18nKey: 'app.aside.menu.displaySetHeight', routerLink: { name: 'ComponentTabsHeight' } },
-    { i18nKey: 'app.aside.menu.displayConfigDriven', routerLink: { name: 'ComponentTabsOptions' } },
-    { i18nKey: 'app.aside.menu.displayTabIcon', routerLink: { name: 'ComponentTabsIcon' } },
-    { i18nKey: 'app.aside.menu.displayTabTriggerMode', routerLink: { name: 'ComponentTabsRoundTrigger' } },
-    { i18nKey: 'app.aside.menu.displayTabPosition', routerLink: { name: 'ComponentTabsRoundPosition' } },
-    { i18nKey: 'app.aside.menu.displayShowPanelContent', routerLink: { name: 'ComponentTabsRoundShowContent' } },
-    { i18nKey: 'app.aside.menu.displayPreloadTab', routerLink: { name: 'ComponentTabsRoundPreload' } },
-    { i18nKey: 'app.aside.menu.displayTabOverflowScroll', routerLink: { name: 'ComponentTabsOver' } },
-    { i18nKey: 'app.aside.menu.displayInterceptTabSwitch', routerLink: { name: 'ComponentTabsBeforeChangeMethod' } },
-    { i18nKey: 'app.aside.menu.displayClosable', routerLink: { name: 'ComponentTabsCloseConfig' } },
-    { i18nKey: 'app.aside.menu.displayInterceptTabClose', routerLink: { name: 'ComponentTabsBeforeClose' } },
-    { i18nKey: 'app.aside.menu.displayRefreshable', routerLink: { name: 'ComponentTabsRefreshConfig' } },
+    // 基础
+    { i18nKey: 'app.compMenu.tabsBase', routerLink: { name: 'ComponentTabsBase' } },
+    // 样式 - 卡片风格
+    { i18nKey: 'app.compMenu.tabsCard', routerLink: { name: 'ComponentTabsCard' } },
+    // 样式 - 边框背景
+    { i18nKey: 'app.compMenu.tabsBorderCard', routerLink: { name: 'ComponentTabsBorderCard' } },
+    // 样式 - 圆角边框背景
+    { i18nKey: 'app.compMenu.tabsRoundCard', routerLink: { name: 'ComponentTabsRoundCard' } },
+    // 设置高度
+    { i18nKey: 'app.compMenu.tabsHeight', routerLink: { name: 'ComponentTabsHeight' } },
+    // 配置式
+    { i18nKey: 'app.compMenu.tabsOptions', routerLink: { name: 'ComponentTabsOptions' } },
+    // 页签图标
+    { i18nKey: 'app.compMenu.tabsIcon', routerLink: { name: 'ComponentTabsIcon' } },
+    // 页签触发方式
+    { i18nKey: 'app.compMenu.tabsRoundTrigger', routerLink: { name: 'ComponentTabsRoundTrigger' } },
+    // 页签显示位置
+    { i18nKey: 'app.compMenu.tabsRoundPosition', routerLink: { name: 'ComponentTabsRoundPosition' } },
+    // 是否显示面板内容
+    { i18nKey: 'app.compMenu.tabsRoundShowContent', routerLink: { name: 'ComponentTabsRoundShowContent' } },
+    // 预加载页签
+    { i18nKey: 'app.compMenu.tabsRoundPreload', routerLink: { name: 'ComponentTabsRoundPreload' } },
+    // 页签超出可滚动
+    { i18nKey: 'app.compMenu.tabsOver', routerLink: { name: 'ComponentTabsOver' } },
+    // 拦截页签切换
+    { i18nKey: 'app.compMenu.tabsBeforeChangeMethod', routerLink: { name: 'ComponentTabsBeforeChangeMethod' } },
+    // 可关闭
+    { i18nKey: 'app.compMenu.tabsCloseConfig', routerLink: { name: 'ComponentTabsCloseConfig' } },
+    // 拦截页签关闭
+    { i18nKey: 'app.compMenu.tabsBeforeClose', routerLink: { name: 'ComponentTabsBeforeClose' } },
+    // 可刷新
+    { i18nKey: 'app.compMenu.tabsRefreshConfig', routerLink: { name: 'ComponentTabsRefreshConfig' } },
     {
-      i18nKey: 'app.aside.menu.displayScrollbar',
+      // 滚动条
+      i18nKey: 'app.compMenu.tabsScrollbar',
       children: [
         {
-          i18nKey: 'app.aside.menu.displayNativeScrollbar',
+          // 原生滚动条
+          i18nKey: 'app.compMenu.tabsNativeScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentTabsScrollbarNativeScrollbar' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.tabsScrollbarNativeScrollbar', routerLink: { name: 'ComponentTabsScrollbarNativeScrollbar' } }
           ]
         },
         {
-          i18nKey: 'app.aside.menu.displayVirtualScrollbar',
+          // 虚拟滚动条
+          i18nKey: 'app.compMenu.tabsVirtualScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.displayUseScrollbar', routerLink: { name: 'ComponentTabsScrollbarUseScrollbarScrollbar' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.tabsScrollbarUseScrollbarScrollbar', routerLink: { name: 'ComponentTabsScrollbarUseScrollbarScrollbar' } }
           ]
         }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.displayCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.tabsCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.displayCustomTitle', routerLink: { name: 'ComponentTabsTemplateTitle' } },
-        { i18nKey: 'app.aside.menu.displayCustomTitlePrefix', routerLink: { name: 'ComponentTabsTemplateTitlePrefix' } },
-        { i18nKey: 'app.aside.menu.displayCustomTitleSuffix', routerLink: { name: 'ComponentTabsTemplateTitleSuffix' } },
-        { i18nKey: 'app.aside.menu.displayCustomTabPrefix', routerLink: { name: 'ComponentTabsTemplatePrefix' } },
-        { i18nKey: 'app.aside.menu.displayCustomTabSuffix', routerLink: { name: 'ComponentTabsTemplateSuffix' } },
-        { i18nKey: 'app.aside.menu.displayCustomPanelHeaderTemplate', routerLink: { name: 'ComponentTabsTemplateHeader' } },
-        { i18nKey: 'app.aside.menu.displayCustomPanelFooterTemplate', routerLink: { name: 'ComponentTabsTemplateFooter' } }
+        // 自定义标题
+        { i18nKey: 'app.compMenu.tabsTemplateTitle', routerLink: { name: 'ComponentTabsTemplateTitle' } },
+        // 自定义标题前缀
+        { i18nKey: 'app.compMenu.tabsTemplateTitlePrefix', routerLink: { name: 'ComponentTabsTemplateTitlePrefix' } },
+        // 自定义标题后缀
+        { i18nKey: 'app.compMenu.tabsTemplateTitleSuffix', routerLink: { name: 'ComponentTabsTemplateTitleSuffix' } },
+        // 自定义页签前缀
+        { i18nKey: 'app.compMenu.tabsTemplatePrefix', routerLink: { name: 'ComponentTabsTemplatePrefix' } },
+        // 自定义页签后缀
+        { i18nKey: 'app.compMenu.tabsTemplateSuffix', routerLink: { name: 'ComponentTabsTemplateSuffix' } },
+        // 自定义面板头部模板
+        { i18nKey: 'app.compMenu.tabsTemplateHeader', routerLink: { name: 'ComponentTabsTemplateHeader' } },
+        // 自定义面板底部模板
+        { i18nKey: 'app.compMenu.tabsTemplateFooter', routerLink: { name: 'ComponentTabsTemplateFooter' } }
       ]
     },
-    { i18nKey: 'app.aside.menu.displayPermissionCode', routerLink: { name: 'ComponentTabsPermissionCode' } }
+    // 权限码
+    { i18nKey: 'app.compMenu.tabsPermissionCode', routerLink: { name: 'ComponentTabsPermissionCode' } }
   ]
 }

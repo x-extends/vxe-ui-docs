@@ -1,12 +1,17 @@
 import { NavVO } from '@/common/nav'
 
 export const countdownNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.otherCountdownTitle',
+  // Countdown 倒计时
+  i18nKey: 'app.compNames.countdown',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'countdown' } } },
-    { i18nKey: 'app.aside.menu.otherCountdownSize', routerLink: { name: 'ComponentCountdownSize' } },
-    { i18nKey: 'app.aside.menu.otherCountdownBase', routerLink: { name: 'ComponentCountdownBase' } },
-    { i18nKey: 'app.aside.menu.otherCountdownFormat', routerLink: { name: 'ComponentCountdownFormat' } },
-    { i18nKey: 'app.aside.menu.otherCountdownCustomSlotTemplate', routerLink: { name: 'ComponentCountdownTemplate' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.countdownSize', routerLink: { name: 'ComponentCountdownSize' } },
+    // 基础
+    { i18nKey: 'app.compMenu.countdownBase', routerLink: { name: 'ComponentCountdownBase' } },
+    // 格式化
+    { i18nKey: 'app.compMenu.countdownFormat', routerLink: { name: 'ComponentCountdownFormat' } },
+    // 自定义插槽模板
+    { i18nKey: 'app.compMenu.countdownTemplate', routerLink: { name: 'ComponentCountdownTemplate' } }
   ]
 }

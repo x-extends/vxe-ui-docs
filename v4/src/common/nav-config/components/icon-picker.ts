@@ -1,43 +1,62 @@
 import { NavVO, otherUrl } from '@/common/nav'
 
 export const iconPickerNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataIconPickerTitle',
+  // IconPicker 图标选择
+  i18nKey: 'app.compNames.iconPicker',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'icon-picker' } } },
     {
-      i18nKey: 'app.aside.menu.dataIconPickerBase',
+      // 基础
+      i18nKey: 'app.compMenu.iconPickerBase',
       children: [
-        { i18nKey: 'app.aside.menu.dataIconPickerSize', routerLink: { name: 'ComponentIconPickerBaseSize' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerClearable', routerLink: { name: 'ComponentIconPickerBaseClearable' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerReadonly', routerLink: { name: 'ComponentIconPickerBaseReadonly' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerDisabled', routerLink: { name: 'ComponentIconPickerBaseDisabled' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerBuiltinIcons', routerLink: { name: 'ComponentIconPickerBaseIcons' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerCustomIcon', routerLink: { name: 'ComponentIconPickerBaseCustomIcon' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerShowIconTitle', routerLink: { name: 'ComponentIconPickerBaseTitle' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerIconColor', routerLink: { name: 'ComponentIconPickerBaseColor' } }
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.iconPickerBaseSize', routerLink: { name: 'ComponentIconPickerBaseSize' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.iconPickerBaseClearable', routerLink: { name: 'ComponentIconPickerBaseClearable' } },
+        // 只读
+        { i18nKey: 'app.compMenu.iconPickerBaseReadonly', routerLink: { name: 'ComponentIconPickerBaseReadonly' } },
+        // 禁用
+        { i18nKey: 'app.compMenu.iconPickerBaseDisabled', routerLink: { name: 'ComponentIconPickerBaseDisabled' } },
+        // 内置图标
+        { i18nKey: 'app.compMenu.iconPickerBaseIcons', routerLink: { name: 'ComponentIconPickerBaseIcons' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.iconPickerBaseCustomIcon', routerLink: { name: 'ComponentIconPickerBaseCustomIcon' } },
+        // 显示图标标题
+        { i18nKey: 'app.compMenu.iconPickerBaseTitle', routerLink: { name: 'ComponentIconPickerBaseTitle' } },
+        // 图标颜色
+        { i18nKey: 'app.compMenu.iconPickerBaseColor', routerLink: { name: 'ComponentIconPickerBaseColor' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataIconPickerSearchable',
+      // 可搜索
+      i18nKey: 'app.compMenu.iconPickerSearchable',
       children: [
-        { i18nKey: 'app.aside.menu.dataIconPickerSearchable', routerLink: { name: 'ComponentIconPickerSearchFilterable' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerCustomFilterMethod', routerLink: { name: 'ComponentIconPickerSearchFilterMethod' } }
+        // 可搜索
+        { i18nKey: 'app.compMenu.iconPickerSearchFilterable', routerLink: { name: 'ComponentIconPickerSearchFilterable' } },
+        // 自定义查找方法
+        { i18nKey: 'app.compMenu.iconPickerSearchFilterMethod', routerLink: { name: 'ComponentIconPickerSearchFilterMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataIconPickerPanelSettings',
+      // 面板设置
+      i18nKey: 'app.compMenu.iconPickerPanelSettings',
       children: [
-        { i18nKey: 'app.aside.menu.dataIconPickerPanelWH', routerLink: { name: 'ComponentIconPickerPopupWh' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerPanelChunkSize', routerLink: { name: 'ComponentIconPickerPopupChunkSize' } }
+        // 宽高
+        { i18nKey: 'app.compMenu.iconPickerPopupWh', routerLink: { name: 'ComponentIconPickerPopupWh' } },
+        // 展示数量
+        { i18nKey: 'app.compMenu.iconPickerPopupChunkSize', routerLink: { name: 'ComponentIconPickerPopupChunkSize' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.iconPickerGlobalRenderer',
+      // 渲染器（高阶复用）
+      i18nKey: 'app.compMenu.iconPickerGlobalRenderer',
       children: [
         { title: 'API', routerLink: { name: 'GlobalRendererIconPickerAPI' } },
-        { i18nKey: 'app.aside.menu.dataIconPickerOptionIcon', routerLink: { name: 'GlobalRendererIconPickerIcon' } }
+        // 选项图标
+        { i18nKey: 'app.compMenu.globalRendererIconPickerIcon', routerLink: { name: 'GlobalRendererIconPickerIcon' } }
       ]
     },
-    { i18nKey: 'app.aside.menu.dataIconPickerUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/icon-picker/icons`, linkTarget: '_blank' }
+    // 使用第三方图标
+    { i18nKey: 'app.compMenu.iconPickerUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/icon-picker/icons`, linkTarget: '_blank' }
   ]
 }

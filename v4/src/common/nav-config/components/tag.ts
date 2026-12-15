@@ -1,16 +1,25 @@
 import { NavVO } from '@/common/nav'
 
 export const tagNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.tagTitle',
+  // Tag 标签
+  i18nKey: 'app.compNames.tag',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tag' } }, keywords: 'vxe-tag' },
-    { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentTagSize' } },
-    { i18nKey: 'app.aside.menu.basicStatus', routerLink: { name: 'ComponentTagStatus' } },
-    { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentTagIcon' } },
-    { i18nKey: 'app.aside.menu.basicRound', routerLink: { name: 'ComponentTagRound' } },
-    { i18nKey: 'app.aside.menu.basicBorder', routerLink: { name: 'ComponentTagBorder' } },
-    { i18nKey: 'app.aside.menu.basicLoading', routerLink: { name: 'ComponentTagLoading' } },
-    { i18nKey: 'app.aside.menu.basicColor', routerLink: { name: 'ComponentTagColor' } },
-    { i18nKey: 'app.aside.menu.basicClosable', routerLink: { name: 'ComponentTagClosable' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.tagSize', routerLink: { name: 'ComponentTagSize' } },
+    // 状态
+    { i18nKey: 'app.compMenu.tagStatus', routerLink: { name: 'ComponentTagStatus' } },
+    // 图标
+    { i18nKey: 'app.compMenu.tagIcon', routerLink: { name: 'ComponentTagIcon' } },
+    // 圆角
+    { i18nKey: 'app.compMenu.tagRound', routerLink: { name: 'ComponentTagRound' } },
+    // 边框
+    { i18nKey: 'app.compMenu.tagBorder', routerLink: { name: 'ComponentTagBorder' } },
+    // 加载中
+    { i18nKey: 'app.compMenu.tagLoading', routerLink: { name: 'ComponentTagLoading' } },
+    // 颜色
+    { i18nKey: 'app.compMenu.tagColor', routerLink: { name: 'ComponentTagColor' } },
+    // 可关闭
+    { i18nKey: 'app.compMenu.tagClosable', routerLink: { name: 'ComponentTagClosable' } }
   ]
 }

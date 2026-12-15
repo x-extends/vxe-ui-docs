@@ -1,11 +1,15 @@
 import { NavVO } from '@/common/nav'
 
 export const rateNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataRateTitle',
+  // Rate 评分
+  i18nKey: 'app.compNames.rate',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'rate' } } },
-    { i18nKey: 'app.aside.menu.dataRateSize', routerLink: { name: 'ComponentRateSize' } },
-    { i18nKey: 'app.aside.menu.dataRateStatusColor', routerLink: { name: 'ComponentRateStatus' } },
-    { i18nKey: 'app.aside.menu.dataRateDisabled', routerLink: { name: 'ComponentRateDisabled' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.rateSize', routerLink: { name: 'ComponentRateSize' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.rateStatus', routerLink: { name: 'ComponentRateStatus' } },
+    // 禁用状态
+    { i18nKey: 'app.compMenu.rateDisabled', routerLink: { name: 'ComponentRateDisabled' } }
   ]
 }

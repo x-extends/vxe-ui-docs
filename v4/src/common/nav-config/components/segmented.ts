@@ -1,19 +1,28 @@
 import { NavVO } from '@/common/nav'
 
 export const segmentedNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.basicSegmentedTitle',
+  // Segmented 分段器
+  i18nKey: 'app.compNames.segmented',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'segmented' } }, keywords: 'vxe-segmented' },
-    { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentSegmentedSize' } },
-    { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentSegmentedStatus' } },
-    { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentSegmentedIcon' } },
-    { i18nKey: 'app.aside.menu.basicDisabled', routerLink: { name: 'ComponentSegmentedDisabled' } },
-    { i18nKey: 'app.aside.menu.basicTypeStyle', routerLink: { name: 'ComponentSegmentedType' } },
-    { i18nKey: 'app.aside.menu.basicWidth', routerLink: { name: 'ComponentSegmentedWidth' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.segmentedSize', routerLink: { name: 'ComponentSegmentedSize' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.segmentedStatus', routerLink: { name: 'ComponentSegmentedStatus' } },
+    // 图标
+    { i18nKey: 'app.compMenu.segmentedIcon', routerLink: { name: 'ComponentSegmentedIcon' } },
+    // 禁用
+    { i18nKey: 'app.compMenu.segmentedDisabled', routerLink: { name: 'ComponentSegmentedDisabled' } },
+    // 类型样式
+    { i18nKey: 'app.compMenu.segmentedType', routerLink: { name: 'ComponentSegmentedType' } },
+    // 宽度
+    { i18nKey: 'app.compMenu.segmentedWidth', routerLink: { name: 'ComponentSegmentedWidth' } },
     {
-      i18nKey: 'app.aside.menu.basicCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.segmentedCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.basicCustomContentTemplate', routerLink: { name: 'ComponentSegmentedTemplateDefault' } }
+        // 自定义内容模板
+        { i18nKey: 'app.compMenu.segmentedTemplateDefault', routerLink: { name: 'ComponentSegmentedTemplateDefault' } }
       ]
     }
   ]

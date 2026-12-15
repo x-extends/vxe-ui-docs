@@ -1,17 +1,27 @@
 import { NavVO } from '@/common/nav'
 
 export const sliderNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataSliderTitle',
+  // Slider 滑块
+  i18nKey: 'app.compNames.slider',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'slider' } } },
-    { i18nKey: 'app.aside.menu.dataSliderSize', routerLink: { name: 'ComponentSliderSize' } },
-    { i18nKey: 'app.aside.menu.dataSliderBase', routerLink: { name: 'ComponentSliderBase' } },
-    { i18nKey: 'app.aside.menu.dataSliderStatusColor', routerLink: { name: 'ComponentSliderStatus' } },
-    { i18nKey: 'app.aside.menu.dataSliderReadonly', routerLink: { name: 'ComponentSliderReadonly' } },
-    { i18nKey: 'app.aside.menu.dataSliderDisabled', routerLink: { name: 'ComponentSliderDisabled' } },
-    { i18nKey: 'app.aside.menu.dataSliderRange', routerLink: { name: 'ComponentSliderRange' } },
-    { i18nKey: 'app.aside.menu.dataSliderValue', routerLink: { name: 'ComponentSliderValue' } },
-    { i18nKey: 'app.aside.menu.dataSliderImmediate', routerLink: { name: 'ComponentSliderImmediate' } },
-    { i18nKey: 'app.aside.menu.dataSliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.sliderSize', routerLink: { name: 'ComponentSliderSize' } },
+    // 基础
+    { i18nKey: 'app.compMenu.sliderBase', routerLink: { name: 'ComponentSliderBase' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.sliderStatus', routerLink: { name: 'ComponentSliderStatus' } },
+    // 只读
+    { i18nKey: 'app.compMenu.sliderReadonly', routerLink: { name: 'ComponentSliderReadonly' } },
+    // 禁用
+    { i18nKey: 'app.compMenu.sliderDisabled', routerLink: { name: 'ComponentSliderDisabled' } },
+    // 范围滑动
+    { i18nKey: 'app.compMenu.sliderRange', routerLink: { name: 'ComponentSliderRange' } },
+    // 绑定值
+    { i18nKey: 'app.compMenu.sliderValue', routerLink: { name: 'ComponentSliderValue' } },
+    // 实时更新
+    { i18nKey: 'app.compMenu.sliderImmediate', routerLink: { name: 'ComponentSliderImmediate' } },
+    // 显示 Tooltip 提示
+    { i18nKey: 'app.compMenu.sliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } }
   ]
 }

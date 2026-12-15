@@ -1,12 +1,17 @@
 import { NavVO } from '@/common/nav'
 
 export const textEllipsisNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.textEllipsisTitle',
+  // TextEllipsis 文本溢出省略
+  i18nKey: 'app.compNames.textEllipsis',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'text-ellipsis' } } },
-    { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentTextEllipsisSize' } },
-    { i18nKey: 'app.aside.menu.displayStatusColor', routerLink: { name: 'ComponentTextEllipsisStatus' } },
-    { i18nKey: 'app.aside.menu.displaySingleLineEllipsis', routerLink: { name: 'ComponentTextEllipsisIconLineSingle' } },
-    { i18nKey: 'app.aside.menu.displayMultiLineEllipsis', routerLink: { name: 'ComponentTextEllipsisLineClamp' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.textEllipsisSize', routerLink: { name: 'ComponentTextEllipsisSize' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.textEllipsisStatus', routerLink: { name: 'ComponentTextEllipsisStatus' } },
+    // 单行溢出省略
+    { i18nKey: 'app.compMenu.textEllipsisIconLineSingle', routerLink: { name: 'ComponentTextEllipsisIconLineSingle' } },
+    // 多行溢出省略
+    { i18nKey: 'app.compMenu.textEllipsisLineClamp', routerLink: { name: 'ComponentTextEllipsisLineClamp' } }
   ]
 }

@@ -1,13 +1,19 @@
 import { NavVO } from '@/common/nav'
 
 export const switchNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataSwitchTitle',
+  // Switch 开关
+  i18nKey: 'app.compNames.switch',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'switch' } } },
-    { i18nKey: 'app.aside.menu.dataSwitchSize', routerLink: { name: 'ComponentSwitchSize' } },
-    { i18nKey: 'app.aside.menu.dataSwitchDisabled', routerLink: { name: 'ComponentSwitchDisabled' } },
-    { i18nKey: 'app.aside.menu.dataSwitchCustomLabel', routerLink: { name: 'ComponentSwitchLabel' } },
-    { i18nKey: 'app.aside.menu.dataSwitchCustomValue', routerLink: { name: 'ComponentSwitchValue' } },
-    { i18nKey: 'app.aside.menu.dataSwitchCustomIcon', routerLink: { name: 'ComponentSwitchIcon' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.switchSize', routerLink: { name: 'ComponentSwitchSize' } },
+    // 禁用状态
+    { i18nKey: 'app.compMenu.switchDisabled', routerLink: { name: 'ComponentSwitchDisabled' } },
+    // 自定义显示值
+    { i18nKey: 'app.compMenu.switchLabel', routerLink: { name: 'ComponentSwitchLabel' } },
+    // 自定义实际值
+    { i18nKey: 'app.compMenu.switchValue', routerLink: { name: 'ComponentSwitchValue' } },
+    // 自定义图标
+    { i18nKey: 'app.compMenu.switchIcon', routerLink: { name: 'ComponentSwitchIcon' } }
   ]
 }

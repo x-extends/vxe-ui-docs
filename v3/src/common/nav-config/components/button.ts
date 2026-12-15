@@ -2,69 +2,69 @@ import { NavVO, otherUrl } from '@/common/nav'
 
 export const buttonNavConfig: NavVO = {
   // Button 按钮
-  i18nKey: 'app.aside.menu.buttonTitle',
+  i18nKey: 'app.compNames.button',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'button' } }, keywords: 'vxe-button' },
     // 尺寸大小
-    { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentButtonSize' } },
+    { i18nKey: 'app.compMenu.buttonSize', routerLink: { name: 'ComponentButtonSize' } },
     // 状态颜色
-    { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentButtonStatus' } },
+    { i18nKey: 'app.compMenu.buttonStatus', routerLink: { name: 'ComponentButtonStatus' } },
     // 圆角
-    { i18nKey: 'app.aside.menu.basicRound', routerLink: { name: 'ComponentButtonRound' } },
+    { i18nKey: 'app.compMenu.buttonRound', routerLink: { name: 'ComponentButtonRound' } },
     // 圆形
-    { i18nKey: 'app.aside.menu.basicCircle', routerLink: { name: 'ComponentButtonCircle' } },
+    { i18nKey: 'app.compMenu.buttonCircle', routerLink: { name: 'ComponentButtonCircle' } },
     // 图标
-    { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentButtonIcon' } },
+    { i18nKey: 'app.compMenu.buttonIcon', routerLink: { name: 'ComponentButtonIcon' } },
     // 提示图标
-    { i18nKey: 'app.aside.menu.basicTipIcon', routerLink: { name: 'ComponentButtonTipIcon' } },
+    { i18nKey: 'app.compMenu.buttonTipIcon', routerLink: { name: 'ComponentButtonTipIcon' } },
     // 加载中
-    { i18nKey: 'app.aside.menu.basicLoading', routerLink: { name: 'ComponentButtonLoading' } },
+    { i18nKey: 'app.compMenu.buttonLoading', routerLink: { name: 'ComponentButtonLoading' } },
     // 路由模式
-    { i18nKey: 'app.aside.menu.basicRouterMode', routerLink: { name: 'ComponentButtonRouter' } },
+    { i18nKey: 'app.compMenu.buttonRouter', routerLink: { name: 'ComponentButtonRouter' } },
     // 按钮组
-    { i18nKey: 'app.aside.menu.basicButtonGroup', routerLink: { name: 'ComponentButtonGroup' } },
+    { i18nKey: 'app.compMenu.buttonGroup', routerLink: { name: 'ComponentButtonGroup' } },
     // 排版方式
-    { i18nKey: 'app.aside.menu.basicLayoutMode', routerLink: { name: 'ComponentButtonVertical' } },
+    { i18nKey: 'app.compMenu.buttonVertical', routerLink: { name: 'ComponentButtonVertical' } },
     {
       // 下拉按钮
-      i18nKey: 'app.aside.menu.basicDropdownButton',
+      i18nKey: 'app.compMenu.buttonDropdownButton',
       children: [
         // 下拉按钮
-        { i18nKey: 'app.aside.menu.basicDropdownButton', routerLink: { name: 'ComponentButtonDropdownOptions' } },
+        { i18nKey: 'app.compMenu.buttonDropdownOptions', routerLink: { name: 'ComponentButtonDropdownOptions' } },
         // 状态颜色
-        { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentButtonDropdownStatus' } },
+        { i18nKey: 'app.compMenu.buttonDropdownStatus', routerLink: { name: 'ComponentButtonDropdownStatus' } },
         // 触发方式
-        { i18nKey: 'app.aside.menu.basicTriggerMode', routerLink: { name: 'ComponentButtonDropdownTrigger' } },
+        { i18nKey: 'app.compMenu.buttonDropdownTrigger', routerLink: { name: 'ComponentButtonDropdownTrigger' } },
         // 提示图标
-        { i18nKey: 'app.aside.menu.basicTipIcon', routerLink: { name: 'ComponentButtonDropdownTipIcon' } },
+        { i18nKey: 'app.compMenu.buttonDropdownTipIcon', routerLink: { name: 'ComponentButtonDropdownTipIcon' } },
         // 固定方向
-        { i18nKey: 'app.aside.menu.basicFixedDirection', routerLink: { name: 'ComponentButtonDropdownPlacement' } },
+        { i18nKey: 'app.compMenu.buttonDropdownPlacement', routerLink: { name: 'ComponentButtonDropdownPlacement' } },
         // 下拉面板挂载 Body
-        { i18nKey: 'app.aside.menu.basicDropdownTeleportTo', routerLink: { name: 'ComponentButtonDropdownTeleportTo' } },
+        { i18nKey: 'app.compMenu.buttonDropdownTeleportTo', routerLink: { name: 'ComponentButtonDropdownTeleportTo' } },
         // 自定义插槽模板
-        { i18nKey: 'app.aside.menu.basicCustomSlotTemplate', routerLink: { name: 'ComponentButtonDropdownTemplate' } },
+        { i18nKey: 'app.compMenu.buttonDropdownTemplate', routerLink: { name: 'ComponentButtonDropdownTemplate' } },
         // 权限码
-        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentButtonDropdownPermissionCode' } }
+        { i18nKey: 'app.compMenu.buttonDropdownPermissionCode', routerLink: { name: 'ComponentButtonDropdownPermissionCode' } }
       ]
     },
     // 禁用
-    { i18nKey: 'app.aside.menu.basicDisabled', routerLink: { name: 'ComponentButtonDisabled' } },
+    { i18nKey: 'app.compMenu.buttonDisabled', routerLink: { name: 'ComponentButtonDisabled' } },
     // 使用右键菜单
-    { i18nKey: 'app.aside.menu.basicUseContextMenu', routerLink: { name: 'ComponentButtonMenu' } },
+    { i18nKey: 'app.compMenu.buttonMenu', routerLink: { name: 'ComponentButtonMenu' } },
     // 权限码
-    { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentButtonPermissionCode' } },
+    { i18nKey: 'app.compMenu.buttonPermissionCode', routerLink: { name: 'ComponentButtonPermissionCode' } },
     {
       // 渲染器（高阶复用）
-      i18nKey: 'app.aside.menu.buttonGlobalRenderer',
+      i18nKey: 'app.compMenu.buttonGlobalRenderer',
       children: [
         { title: 'API', routerLink: { name: 'GlobalRendererButtonAPI' } },
         // 前缀图标
-        { i18nKey: 'app.aside.menu.basicPrefixIcon', routerLink: { name: 'GlobalRendererButtonPrefix' } },
+        { i18nKey: 'app.compMenu.globalRendererButtonPrefix', routerLink: { name: 'GlobalRendererButtonPrefix' } },
         // 后缀图标
-        { i18nKey: 'app.aside.menu.basicSuffixIcon', routerLink: { name: 'GlobalRendererButtonSuffix' } }
+        { i18nKey: 'app.compMenu.globalRendererButtonSuffix', routerLink: { name: 'GlobalRendererButtonSuffix' } }
       ]
     },
     // 使用第三方图标
-    { i18nKey: 'app.aside.menu.basicUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/button/icon`, linkTarget: '_blank' }
+    { i18nKey: 'app.compMenu.buttonUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/button/icon`, linkTarget: '_blank' }
   ]
 }

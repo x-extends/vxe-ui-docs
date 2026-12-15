@@ -2,7 +2,7 @@ import { NavVO, otherUrl } from '@/common/nav'
 
 export const formNavConfig: NavVO = {
   // Form 表单
-  i18nKey: 'app.aside.menu.formTitle',
+  i18nKey: 'app.compNames.form',
   showCount: true,
   children: [
     { title: 'Form API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'form' } }, keywords: 'vxe-form' },
@@ -10,460 +10,460 @@ export const formNavConfig: NavVO = {
     { title: 'Form Item API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'form-item' } }, keywords: 'vxe-form-item' },
     {
       // 基础表单
-      i18nKey: 'app.aside.menu.formBaseTitle',
+      i18nKey: 'app.compMenu.formBaseTitle',
       children: [
         // 基础功能
-        { i18nKey: 'app.aside.menu.formBasicFeatures', routerLink: { name: 'ComponentFormBasicsBase' } },
+        { i18nKey: 'app.compMenu.formBasicsBase', routerLink: { name: 'ComponentFormBasicsBase' } },
         // 尺寸大小
-        { i18nKey: 'app.aside.menu.formSize', routerLink: { name: 'ComponentFormBasicsSize' } },
+        { i18nKey: 'app.compMenu.formBasicsSize', routerLink: { name: 'ComponentFormBasicsSize' } },
         // 数据类型
-        { i18nKey: 'app.aside.menu.formDataType', routerLink: { name: 'ComponentFormBasicsField' } },
+        { i18nKey: 'app.compMenu.formBasicsField', routerLink: { name: 'ComponentFormBasicsField' } },
         // 横向排列
-        { i18nKey: 'app.aside.menu.formHorizontal', routerLink: { name: 'ComponentFormBasicsHorizontal' } },
+        { i18nKey: 'app.compMenu.formBasicsHorizontal', routerLink: { name: 'ComponentFormBasicsHorizontal' } },
         // 上下布局
-        { i18nKey: 'app.aside.menu.formVertical', routerLink: { name: 'ComponentFormBasicsVertical' } },
+        { i18nKey: 'app.compMenu.formBasicsVertical', routerLink: { name: 'ComponentFormBasicsVertical' } },
         // 边距
-        { i18nKey: 'app.aside.menu.formPadding', routerLink: { name: 'ComponentFormBasicsPadding' } },
+        { i18nKey: 'app.compMenu.formBasicsPadding', routerLink: { name: 'ComponentFormBasicsPadding' } },
         // 标题冒号
-        { i18nKey: 'app.aside.menu.formColon', routerLink: { name: 'ComponentFormBasicsColon' } },
+        { i18nKey: 'app.compMenu.formBasicsColon', routerLink: { name: 'ComponentFormBasicsColon' } },
         // 标题加粗
-        { i18nKey: 'app.aside.menu.formBold', routerLink: { name: 'ComponentFormBasicsBold' } },
+        { i18nKey: 'app.compMenu.formBasicsBold', routerLink: { name: 'ComponentFormBasicsBold' } },
         // 标题宽度
-        { i18nKey: 'app.aside.menu.formTitleWidth', routerLink: { name: 'ComponentFormBasicsWidth' } },
+        { i18nKey: 'app.compMenu.formBasicsWidth', routerLink: { name: 'ComponentFormBasicsWidth' } },
         // 标题对齐方式
-        { i18nKey: 'app.aside.menu.formTitleAlign', routerLink: { name: 'ComponentFormBasicsTitleAlign' } },
+        { i18nKey: 'app.compMenu.formBasicsTitleAlign', routerLink: { name: 'ComponentFormBasicsTitleAlign' } },
         // 内容对齐方式
-        { i18nKey: 'app.aside.menu.formContentAlign', routerLink: { name: 'ComponentFormBasicsAlign' } },
+        { i18nKey: 'app.compMenu.formBasicsAlign', routerLink: { name: 'ComponentFormBasicsAlign' } },
         // 溢出隐藏
-        { i18nKey: 'app.aside.menu.formOverflowHidden', routerLink: { name: 'ComponentFormBasicsOverflow' } },
+        { i18nKey: 'app.compMenu.formBasicsOverflow', routerLink: { name: 'ComponentFormBasicsOverflow' } },
         // 标题前缀图标
-        { i18nKey: 'app.aside.menu.formTitlePrefixIcon', routerLink: { name: 'ComponentFormBasicsTitlePrefix' } },
+        { i18nKey: 'app.compMenu.formBasicsTitlePrefix', routerLink: { name: 'ComponentFormBasicsTitlePrefix' } },
         // 标题后缀图标
-        { i18nKey: 'app.aside.menu.formTitleSuffixIcon', routerLink: { name: 'ComponentFormBasicsTitleSuffix' } },
+        { i18nKey: 'app.compMenu.formBasicsTitleSuffix', routerLink: { name: 'ComponentFormBasicsTitleSuffix' } },
         // 边框
-        { i18nKey: 'app.aside.menu.formBorder', routerLink: { name: 'ComponentFormBasicsBorder' } },
+        { i18nKey: 'app.compMenu.formBasicsBorder', routerLink: { name: 'ComponentFormBasicsBorder' } },
         // 标题背景
-        { i18nKey: 'app.aside.menu.formTitleBackground', routerLink: { name: 'ComponentFormBasicsTitleBackground' } },
+        { i18nKey: 'app.compMenu.formBasicsTitleBackground', routerLink: { name: 'ComponentFormBasicsTitleBackground' } },
         // 格式化内容
-        { i18nKey: 'app.aside.menu.formFormatContent', routerLink: { name: 'ComponentFormBasicsFormat' } },
+        { i18nKey: 'app.compMenu.formBasicsFormat', routerLink: { name: 'ComponentFormBasicsFormat' } },
         // 分行/分列
-        { i18nKey: 'app.aside.menu.formSplitRowColumn', routerLink: { name: 'ComponentFormBasicsChildren' } },
+        { i18nKey: 'app.compMenu.formBasicsChildren', routerLink: { name: 'ComponentFormBasicsChildren' } },
         // 分组
-        { i18nKey: 'app.aside.menu.formGroup', routerLink: { name: 'ComponentFormBasicsGroup' } },
+        { i18nKey: 'app.compMenu.formBasicsGroup', routerLink: { name: 'ComponentFormBasicsGroup' } },
         // 显示与隐藏项
-        { i18nKey: 'app.aside.menu.formShowHideItem', routerLink: { name: 'ComponentFormBasicsVisible' } },
+        { i18nKey: 'app.compMenu.formBasicsVisible', routerLink: { name: 'ComponentFormBasicsVisible' } },
         // 权限码
-        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentFormBasicsPermissionCode' } },
+        { i18nKey: 'app.compMenu.formBasicsPermissionCode', routerLink: { name: 'ComponentFormBasicsPermissionCode' } },
         // 自定义布局
-        { i18nKey: 'app.aside.menu.formCustomLayout', routerLink: { name: 'ComponentFormBasicsCustomLayout' } },
+        { i18nKey: 'app.compMenu.formBasicsCustomLayout', routerLink: { name: 'ComponentFormBasicsCustomLayout' } },
         {
           // 折叠表单
-          i18nKey: 'app.aside.menu.formCollapseForm',
+          i18nKey: 'app.compMenu.formCollapseForm',
           children: [
             // 展开与收起
-            { i18nKey: 'app.aside.menu.formExpandCollapse', routerLink: { name: 'ComponentFormBasicsCollapseBase' } },
+            { i18nKey: 'app.compMenu.formBasicsCollapseBase', routerLink: { name: 'ComponentFormBasicsCollapseBase' } },
             // 自定义按钮文字
-            { i18nKey: 'app.aside.menu.formCustomButtonText', routerLink: { name: 'ComponentFormBasicsCollapseButtonText' } },
+            { i18nKey: 'app.compMenu.formBasicsCollapseButtonText', routerLink: { name: 'ComponentFormBasicsCollapseButtonText' } },
             // 自定义按钮图标
-            { i18nKey: 'app.aside.menu.formCustomButtonIcon', routerLink: { name: 'ComponentFormBasicsCollapseButtonIcon' } }
+            { i18nKey: 'app.compMenu.formBasicsCollapseButtonIcon', routerLink: { name: 'ComponentFormBasicsCollapseButtonIcon' } }
           ]
         },
         {
           // 数据校验
-          i18nKey: 'app.aside.menu.formDataValidation',
+          i18nKey: 'app.compMenu.formDataValidation',
           children: [
             // 校验规则配置
-            { i18nKey: 'app.aside.menu.formValidationRulesConfig', routerLink: { name: 'ComponentFormBasicsValidateRules' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateRules', routerLink: { name: 'ComponentFormBasicsValidateRules' } },
             // 字符串校验规则
-            { i18nKey: 'app.aside.menu.formStringValidationRule', routerLink: { name: 'ComponentFormBasicsValidateString' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateString', routerLink: { name: 'ComponentFormBasicsValidateString' } },
             // 数值校验规则
-            { i18nKey: 'app.aside.menu.formNumberValidationRule', routerLink: { name: 'ComponentFormBasicsValidateNumber' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateNumber', routerLink: { name: 'ComponentFormBasicsValidateNumber' } },
             // 正则校验规则
-            { i18nKey: 'app.aside.menu.formRegexpValidationRule', routerLink: { name: 'ComponentFormBasicsValidateRegexp' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateRegexp', routerLink: { name: 'ComponentFormBasicsValidateRegexp' } },
             // 数组校验规则
-            { i18nKey: 'app.aside.menu.formArrayValidationRule', routerLink: { name: 'ComponentFormBasicsValidateArray' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateArray', routerLink: { name: 'ComponentFormBasicsValidateArray' } },
             // 多关联字段校验规则
-            { i18nKey: 'app.aside.menu.formMultiFieldValidationRule', routerLink: { name: 'ComponentFormBasicsValidateField' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateField', routerLink: { name: 'ComponentFormBasicsValidateField' } },
             // 自定义校验规则
-            { i18nKey: 'app.aside.menu.formCustomValidationRule', routerLink: { name: 'ComponentFormBasicsValidateCustom' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateCustom', routerLink: { name: 'ComponentFormBasicsValidateCustom' } },
             // 显示提示消息
-            { i18nKey: 'app.aside.menu.formShowTipMessage', routerLink: { name: 'ComponentFormBasicsValidateShowMessage' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateShowMessage', routerLink: { name: 'ComponentFormBasicsValidateShowMessage' } },
             // 显示提示图标
-            { i18nKey: 'app.aside.menu.formShowTipIcon', routerLink: { name: 'ComponentFormBasicsValidateShowErrorIcon' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateShowErrorIcon', routerLink: { name: 'ComponentFormBasicsValidateShowErrorIcon' } },
             // 错误提示样式
-            { i18nKey: 'app.aside.menu.formErrorTipStyle', routerLink: { name: 'ComponentFormBasicsValidateTheme' } },
+            { i18nKey: 'app.compMenu.formBasicsValidateTheme', routerLink: { name: 'ComponentFormBasicsValidateTheme' } },
             // { title: '值改变时自动提交', routerLink: { name: 'ComponentFormBasicsValidateChangeToSubmit' } },
             // 手动调用
-            { i18nKey: 'app.aside.menu.formManualCall', routerLink: { name: 'ComponentFormBasicsValidateManual' } }
+            { i18nKey: 'app.compMenu.formBasicsValidateManual', routerLink: { name: 'ComponentFormBasicsValidateManual' } }
           ]
         },
         {
           // 渲染 - 配置式
-          i18nKey: 'app.aside.menu.formRenderConfig',
+          i18nKey: 'app.compMenu.formRenderConfig',
           children: [
             // input 原生-输入框
-            { i18nKey: 'app.aside.menu.formNativeInput', routerLink: { name: 'ComponentFormBasicsItemRenderInput' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderInput', routerLink: { name: 'ComponentFormBasicsItemRenderInput' } },
             // textarea 原生-文本域
-            { i18nKey: 'app.aside.menu.formNativeTextarea', routerLink: { name: 'ComponentFormBasicsItemRenderTextarea' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderTextarea', routerLink: { name: 'ComponentFormBasicsItemRenderTextarea' } },
             // select 原生-下拉框
-            { i18nKey: 'app.aside.menu.formNativeSelect', routerLink: { name: 'ComponentFormBasicsItemRenderSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderSelect', routerLink: { name: 'ComponentFormBasicsItemRenderSelect' } },
             // VxeButtonGroup 按钮组
-            { i18nKey: 'app.aside.menu.formVxeButtonGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeButtonGroup' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeButtonGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeButtonGroup' } },
             // VxeInput 单行输入框
-            { i18nKey: 'app.aside.menu.formVxeInput', routerLink: { name: 'ComponentFormBasicsItemRenderVxeInput' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeInput', routerLink: { name: 'ComponentFormBasicsItemRenderVxeInput' } },
             // VxeNumberInput 数值输入框
-            { i18nKey: 'app.aside.menu.formVxeNumberInput', routerLink: { name: 'ComponentFormBasicsItemRenderVxeNumberInput' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeNumberInput', routerLink: { name: 'ComponentFormBasicsItemRenderVxeNumberInput' } },
             // VxeTextarea 文本域
-            { i18nKey: 'app.aside.menu.formVxeTextarea', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTextarea' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeTextarea', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTextarea' } },
             // VxeSelect 下拉框
-            { i18nKey: 'app.aside.menu.formVxeSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSelect' } },
             // VxeDatePicker 日期选择
-            { i18nKey: 'app.aside.menu.formVxeDatePicker', routerLink: { name: 'ComponentFormBasicsItemRenderVxeDatePicker' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeDatePicker', routerLink: { name: 'ComponentFormBasicsItemRenderVxeDatePicker' } },
             // VxeDateRangePicker 日期范围选择
-            { i18nKey: 'app.aside.menu.formVxeDateRangePicker', routerLink: { name: 'ComponentFormBasicsItemRenderVxeDateRangePicker' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeDateRangePicker', routerLink: { name: 'ComponentFormBasicsItemRenderVxeDateRangePicker' } },
             // VxeCascader 级联选择
-            { i18nKey: 'app.aside.menu.formVxeCascader', routerLink: { name: 'ComponentFormBasicsItemRenderVxeCascader' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeCascader', routerLink: { name: 'ComponentFormBasicsItemRenderVxeCascader' } },
             // VxeTreeSelect 下拉树选择
-            { i18nKey: 'app.aside.menu.formVxeTreeSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTreeSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeTreeSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTreeSelect' } },
             // VxeTableSelect 下拉表格选择
-            { i18nKey: 'app.aside.menu.formVxeTableSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTableSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeTableSelect', routerLink: { name: 'ComponentFormBasicsItemRenderVxeTableSelect' } },
             // VxeSwitch 开关
-            { i18nKey: 'app.aside.menu.formVxeSwitch', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSwitch' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeSwitch', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSwitch' } },
             // VxeRadioGroup 单选组
-            { i18nKey: 'app.aside.menu.formVxeRadioGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeRadioGroup' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeRadioGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeRadioGroup' } },
             // VxeCheckboxGroup 复选组
-            { i18nKey: 'app.aside.menu.formVxeCheckboxGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeCheckboxGroup' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeCheckboxGroup', routerLink: { name: 'ComponentFormBasicsItemRenderVxeCheckboxGroup' } },
             // VxeRate 评分
-            { i18nKey: 'app.aside.menu.formVxeRate', routerLink: { name: 'ComponentFormBasicsItemRenderVxeRate' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeRate', routerLink: { name: 'ComponentFormBasicsItemRenderVxeRate' } },
             // VxeSlider 滑块
-            { i18nKey: 'app.aside.menu.formVxeSlider', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSlider' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeSlider', routerLink: { name: 'ComponentFormBasicsItemRenderVxeSlider' } },
             // VxeUpload 上传
-            { i18nKey: 'app.aside.menu.formVxeUpload', routerLink: { name: 'ComponentFormBasicsItemRenderVxeUpload' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderVxeUpload', routerLink: { name: 'ComponentFormBasicsItemRenderVxeUpload' } },
             // { title: 'WangEditor 第三方扩展-富文本', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-wangeditor/form/itemTemplate/wang-editor`, linkTarget: '_blank' },
             // 集成第三方扩展插件
-            { i18nKey: 'app.aside.menu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemTemplate/el-input`, linkTarget: '_blank' },
+            { i18nKey: 'app.compMenu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemTemplate/el-input`, linkTarget: '_blank' },
             // 只读模式
-            { i18nKey: 'app.aside.menu.formReadonlyMode', routerLink: { name: 'ComponentFormBasicsItemRenderReadonly' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderReadonly', routerLink: { name: 'ComponentFormBasicsItemRenderReadonly' } },
             // 禁用模式
-            { i18nKey: 'app.aside.menu.formDisabledMode', routerLink: { name: 'ComponentFormBasicsItemRenderDisabled' } },
+            { i18nKey: 'app.compMenu.formBasicsItemRenderDisabled', routerLink: { name: 'ComponentFormBasicsItemRenderDisabled' } },
             // 实现联动禁用
-            { i18nKey: 'app.aside.menu.formLinkageDisabled', routerLink: { name: 'ComponentFormBasicsItemRenderLinkageDisabled' } }
+            { i18nKey: 'app.compMenu.formBasicsItemRenderLinkageDisabled', routerLink: { name: 'ComponentFormBasicsItemRenderLinkageDisabled' } }
           ]
         },
         {
           // 渲染 - 插槽式
-          i18nKey: 'app.aside.menu.formRenderSlot',
+          i18nKey: 'app.compMenu.formRenderSlot',
           children: [
             // VxeButton 按钮
-            { i18nKey: 'app.aside.menu.formVxeButton', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeButton' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeButton', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeButton' } },
             // VxeInput 单行输入框
-            { i18nKey: 'app.aside.menu.formVxeInput', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeInput' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeInput', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeInput' } },
             // VxeNumberInput 数值输入框
-            { i18nKey: 'app.aside.menu.formVxeNumberInput', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeNumberInput' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeNumberInput', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeNumberInput' } },
             // VxeTextarea 文本域
-            { i18nKey: 'app.aside.menu.formVxeTextarea', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeTextarea' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeTextarea', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeTextarea' } },
             // VxeSelect 下拉框
-            { i18nKey: 'app.aside.menu.formVxeSelect', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeSelect', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSelect' } },
             // VxeDatePicker 日期选择
-            { i18nKey: 'app.aside.menu.formVxeDatePicker', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeDatePicker' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeDatePicker', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeDatePicker' } },
             // VxeDateRangePicker 日期范围选择
-            { i18nKey: 'app.aside.menu.formVxeDateRangePicker', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeDateRangePicker' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeDateRangePicker', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeDateRangePicker' } },
             // VxeCascader 级联选择
-            { i18nKey: 'app.aside.menu.formVxeCascader', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeCascader' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeCascader', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeCascader' } },
             // VxeTreeSelect 下拉树选择
-            { i18nKey: 'app.aside.menu.formVxeTreeSelect', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeTreeSelect' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeTreeSelect', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeTreeSelect' } },
             // VxeSwitch 开关
-            { i18nKey: 'app.aside.menu.formVxeSwitch', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSwitch' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeSwitch', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSwitch' } },
             // VxeRadioGroup 单选组
-            { i18nKey: 'app.aside.menu.formVxeRadioGroup', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeRadioGroup' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeRadioGroup', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeRadioGroup' } },
             // VxeCheckboxGroup 复选组
-            { i18nKey: 'app.aside.menu.formVxeCheckboxGroup', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeCheckboxGroup' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeCheckboxGroup', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeCheckboxGroup' } },
             // VxeRate 评分
-            { i18nKey: 'app.aside.menu.formVxeRate', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeRate' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeRate', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeRate' } },
             // VxeSlider 滑块
-            { i18nKey: 'app.aside.menu.formVxeSlider', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSlider' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeSlider', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeSlider' } },
             // VxeUpload 上传
-            { i18nKey: 'app.aside.menu.formVxeUpload', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeUpload' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateVxeUpload', routerLink: { name: 'ComponentFormBasicsItemTemplateVxeUpload' } },
             // 只读模式
-            { i18nKey: 'app.aside.menu.formReadonlyMode', routerLink: { name: 'ComponentFormBasicsItemTemplateReadonly' } },
+            { i18nKey: 'app.compMenu.formBasicsItemTemplateReadonly', routerLink: { name: 'ComponentFormBasicsItemTemplateReadonly' } },
             // { title: 'WangEditor 第三方扩展-富文本', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-wangeditor/form/itemTemplate/wang-editor`, linkTarget: '_blank' },
             // 集成第三方扩展插件
-            { i18nKey: 'app.aside.menu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemTemplate/el-input`, linkTarget: '_blank' }
+            { i18nKey: 'app.compMenu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemTemplate/el-input`, linkTarget: '_blank' }
           ]
         },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.formCustomSlotTemplate',
+          i18nKey: 'app.compMenu.formCustomSlotTemplate',
           children: [
             // 自定义标题模板
-            { i18nKey: 'app.aside.menu.formCustomTitleTemplate', routerLink: { name: 'ComponentFormBasicsTemplateTitle' } },
+            { i18nKey: 'app.compMenu.formBasicsTemplateTitle', routerLink: { name: 'ComponentFormBasicsTemplateTitle' } },
             // 自定义标题前缀模板
-            { i18nKey: 'app.aside.menu.formCustomTitlePrefixTemplate', routerLink: { name: 'ComponentFormBasicsTemplatePrefix' } },
+            { i18nKey: 'app.compMenu.formBasicsTemplatePrefix', routerLink: { name: 'ComponentFormBasicsTemplatePrefix' } },
             // 自定义标题后缀模板
-            { i18nKey: 'app.aside.menu.formCustomTitleSuffixTemplate', routerLink: { name: 'ComponentFormBasicsTemplateSuffix' } },
+            { i18nKey: 'app.compMenu.formBasicsTemplateSuffix', routerLink: { name: 'ComponentFormBasicsTemplateSuffix' } },
             // 自定义内容模板
-            { i18nKey: 'app.aside.menu.formCustomContentTemplate', routerLink: { name: 'ComponentFormBasicsTemplateContent' } }
+            { i18nKey: 'app.compMenu.formBasicsTemplateContent', routerLink: { name: 'ComponentFormBasicsTemplateContent' } }
           ]
         },
         // 在页签中使用
-        { i18nKey: 'app.aside.menu.formUseInTabs', routerLink: { name: 'ComponentFormBasicsTabs' } },
+        { i18nKey: 'app.compMenu.formBasicsTabs', routerLink: { name: 'ComponentFormBasicsTabs' } },
         // 实现简历模板
-        { i18nKey: 'app.aside.menu.formResumeTemplate', routerLink: { name: 'ComponentFormBasicsResumeTemplate' } }
+        { i18nKey: 'app.compMenu.formBasicsResumeTemplate', routerLink: { name: 'ComponentFormBasicsResumeTemplate' } }
       ]
     },
     {
       // 配置式表单
-      i18nKey: 'app.aside.menu.formConfigTitle',
+      i18nKey: 'app.compMenu.formConfigTitle',
       children: [
         // 基础功能
-        { i18nKey: 'app.aside.menu.formBasicFeatures', routerLink: { name: 'ComponentFormConfigBase' } },
+        { i18nKey: 'app.compMenu.formConfigBase', routerLink: { name: 'ComponentFormConfigBase' } },
         // 数据类型
-        { i18nKey: 'app.aside.menu.formDataType', routerLink: { name: 'ComponentFormConfigField' } },
+        { i18nKey: 'app.compMenu.formConfigField', routerLink: { name: 'ComponentFormConfigField' } },
         // 横向排列
-        { i18nKey: 'app.aside.menu.formHorizontal', routerLink: { name: 'ComponentFormConfigHorizontal' } },
+        { i18nKey: 'app.compMenu.formConfigHorizontal', routerLink: { name: 'ComponentFormConfigHorizontal' } },
         // 上下布局
-        { i18nKey: 'app.aside.menu.formVertical', routerLink: { name: 'ComponentFormConfigVertical' } },
+        { i18nKey: 'app.compMenu.formConfigVertical', routerLink: { name: 'ComponentFormConfigVertical' } },
         // 边距
-        { i18nKey: 'app.aside.menu.formPadding', routerLink: { name: 'ComponentFormConfigPadding' } },
+        { i18nKey: 'app.compMenu.formConfigPadding', routerLink: { name: 'ComponentFormConfigPadding' } },
         // 标题冒号
-        { i18nKey: 'app.aside.menu.formColon', routerLink: { name: 'ComponentFormConfigColon' } },
+        { i18nKey: 'app.compMenu.formConfigColon', routerLink: { name: 'ComponentFormConfigColon' } },
         // 标题加粗
-        { i18nKey: 'app.aside.menu.formBold', routerLink: { name: 'ComponentFormConfigBold' } },
+        { i18nKey: 'app.compMenu.formConfigBold', routerLink: { name: 'ComponentFormConfigBold' } },
         // 标题宽度
-        { i18nKey: 'app.aside.menu.formTitleWidth', routerLink: { name: 'ComponentFormConfigWidth' } },
+        { i18nKey: 'app.compMenu.formConfigWidth', routerLink: { name: 'ComponentFormConfigWidth' } },
         // 标题对齐方式
-        { i18nKey: 'app.aside.menu.formTitleAlign', routerLink: { name: 'ComponentFormConfigTitleAlign' } },
+        { i18nKey: 'app.compMenu.formConfigTitleAlign', routerLink: { name: 'ComponentFormConfigTitleAlign' } },
         // 内容对齐方式
-        { i18nKey: 'app.aside.menu.formContentAlign', routerLink: { name: 'ComponentFormConfigAlign' } },
+        { i18nKey: 'app.compMenu.formConfigAlign', routerLink: { name: 'ComponentFormConfigAlign' } },
         // 溢出隐藏
-        { i18nKey: 'app.aside.menu.formOverflowHidden', routerLink: { name: 'ComponentFormConfigOverflow' } },
+        { i18nKey: 'app.compMenu.formConfigOverflow', routerLink: { name: 'ComponentFormConfigOverflow' } },
         // 标题前缀图标
-        { i18nKey: 'app.aside.menu.formTitlePrefixIcon', routerLink: { name: 'ComponentFormConfigTitlePrefix' } },
+        { i18nKey: 'app.compMenu.formConfigTitlePrefix', routerLink: { name: 'ComponentFormConfigTitlePrefix' } },
         // 标题后缀图标
-        { i18nKey: 'app.aside.menu.formTitleSuffixIcon', routerLink: { name: 'ComponentFormConfigTitleSuffix' } },
+        { i18nKey: 'app.compMenu.formConfigTitleSuffix', routerLink: { name: 'ComponentFormConfigTitleSuffix' } },
         // 边框
-        { i18nKey: 'app.aside.menu.formBorder', routerLink: { name: 'ComponentFormConfigBorder' } },
+        { i18nKey: 'app.compMenu.formConfigBorder', routerLink: { name: 'ComponentFormConfigBorder' } },
         // 标题背景
-        { i18nKey: 'app.aside.menu.formTitleBackground', routerLink: { name: 'ComponentFormConfigTitleBackground' } },
+        { i18nKey: 'app.compMenu.formConfigTitleBackground', routerLink: { name: 'ComponentFormConfigTitleBackground' } },
         // 格式化内容
-        { i18nKey: 'app.aside.menu.formFormatContent', routerLink: { name: 'ComponentFormConfigFormat' } },
+        { i18nKey: 'app.compMenu.formConfigFormat', routerLink: { name: 'ComponentFormConfigFormat' } },
         // 分行/分列
-        { i18nKey: 'app.aside.menu.formSplitRowColumn', routerLink: { name: 'ComponentFormConfigChildren' } },
+        { i18nKey: 'app.compMenu.formConfigChildren', routerLink: { name: 'ComponentFormConfigChildren' } },
         // 分组
-        { i18nKey: 'app.aside.menu.formGroup', routerLink: { name: 'ComponentFormConfigGroup' } },
+        { i18nKey: 'app.compMenu.formConfigGroup', routerLink: { name: 'ComponentFormConfigGroup' } },
         // 显示与隐藏项
-        { i18nKey: 'app.aside.menu.formShowHideItem', routerLink: { name: 'ComponentFormConfigVisible' } },
+        { i18nKey: 'app.compMenu.formConfigVisible', routerLink: { name: 'ComponentFormConfigVisible' } },
         // 权限码
-        { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentFormConfigPermissionCode' } },
+        { i18nKey: 'app.compMenu.formConfigPermissionCode', routerLink: { name: 'ComponentFormConfigPermissionCode' } },
         // 重置表单值
-        { i18nKey: 'app.aside.menu.formResetFormValue', routerLink: { name: 'ComponentFormConfigReset' } },
+        { i18nKey: 'app.compMenu.formConfigReset', routerLink: { name: 'ComponentFormConfigReset' } },
         {
           // 折叠表单
-          i18nKey: 'app.aside.menu.formCollapseForm',
+          i18nKey: 'app.compMenu.formCollapseForm',
           children: [
             // 展开与收起
-            { i18nKey: 'app.aside.menu.formExpandCollapse', routerLink: { name: 'ComponentFormConfigCollapseBase' } },
+            { i18nKey: 'app.compMenu.formConfigCollapseBase', routerLink: { name: 'ComponentFormConfigCollapseBase' } },
             // 自定义按钮文字
-            { i18nKey: 'app.aside.menu.formCustomButtonText', routerLink: { name: 'ComponentFormConfigCollapseButtonText' } },
+            { i18nKey: 'app.compMenu.formConfigCollapseButtonText', routerLink: { name: 'ComponentFormConfigCollapseButtonText' } },
             // 自定义按钮图标
-            { i18nKey: 'app.aside.menu.formCustomButtonIcon', routerLink: { name: 'ComponentFormConfigCollapseButtonIcon' } }
+            { i18nKey: 'app.compMenu.formConfigCollapseButtonIcon', routerLink: { name: 'ComponentFormConfigCollapseButtonIcon' } }
           ]
         },
         {
           // 数据校验
-          i18nKey: 'app.aside.menu.formDataValidation',
+          i18nKey: 'app.compMenu.formDataValidation',
           children: [
             // 校验规则配置
-            { i18nKey: 'app.aside.menu.formValidationRulesConfig', routerLink: { name: 'ComponentFormConfigValidateRules' } },
+            { i18nKey: 'app.compMenu.formConfigValidateRules', routerLink: { name: 'ComponentFormConfigValidateRules' } },
             // 字符串校验规则
-            { i18nKey: 'app.aside.menu.formStringValidationRule', routerLink: { name: 'ComponentFormConfigValidateString' } },
+            { i18nKey: 'app.compMenu.formConfigValidateString', routerLink: { name: 'ComponentFormConfigValidateString' } },
             // 数值校验规则
-            { i18nKey: 'app.aside.menu.formNumberValidationRule', routerLink: { name: 'ComponentFormConfigValidateNumber' } },
+            { i18nKey: 'app.compMenu.formConfigValidateNumber', routerLink: { name: 'ComponentFormConfigValidateNumber' } },
             // 正则校验规则
-            { i18nKey: 'app.aside.menu.formRegexpValidationRule', routerLink: { name: 'ComponentFormConfigValidateRegexp' } },
+            { i18nKey: 'app.compMenu.formConfigValidateRegexp', routerLink: { name: 'ComponentFormConfigValidateRegexp' } },
             // 数组校验规则
-            { i18nKey: 'app.aside.menu.formArrayValidationRule', routerLink: { name: 'ComponentFormConfigValidateArray' } },
+            { i18nKey: 'app.compMenu.formConfigValidateArray', routerLink: { name: 'ComponentFormConfigValidateArray' } },
             // 多关联字段校验规则
-            { i18nKey: 'app.aside.menu.formMultiFieldValidationRule', routerLink: { name: 'ComponentFormConfigValidateField' } },
+            { i18nKey: 'app.compMenu.formConfigValidateField', routerLink: { name: 'ComponentFormConfigValidateField' } },
             // 自定义校验规则
-            { i18nKey: 'app.aside.menu.formCustomValidationRule', routerLink: { name: 'ComponentFormConfigValidateCustom' } },
+            { i18nKey: 'app.compMenu.formConfigValidateCustom', routerLink: { name: 'ComponentFormConfigValidateCustom' } },
             // 显示提示消息
-            { i18nKey: 'app.aside.menu.formShowTipMessage', routerLink: { name: 'ComponentFormConfigValidateShowMessage' } },
+            { i18nKey: 'app.compMenu.formConfigValidateShowMessage', routerLink: { name: 'ComponentFormConfigValidateShowMessage' } },
             // 显示提示图标
-            { i18nKey: 'app.aside.menu.formShowTipIcon', routerLink: { name: 'ComponentFormConfigValidateShowErrorIcon' } },
+            { i18nKey: 'app.compMenu.formConfigValidateShowErrorIcon', routerLink: { name: 'ComponentFormConfigValidateShowErrorIcon' } },
             // 错误提示样式
-            { i18nKey: 'app.aside.menu.formErrorTipStyle', routerLink: { name: 'ComponentFormConfigValidateTheme' } },
+            { i18nKey: 'app.compMenu.formConfigValidateTheme', routerLink: { name: 'ComponentFormConfigValidateTheme' } },
             // 值改变时自动提交
-            { i18nKey: 'app.aside.menu.formAutoSubmitOnChange', routerLink: { name: 'ComponentFormConfigValidateChangeToSubmit' } },
+            { i18nKey: 'app.compMenu.formConfigValidateChangeToSubmit', routerLink: { name: 'ComponentFormConfigValidateChangeToSubmit' } },
             // 手动调用
-            { i18nKey: 'app.aside.menu.formManualCall', routerLink: { name: 'ComponentFormConfigValidateManual' } }
+            { i18nKey: 'app.compMenu.formConfigValidateManual', routerLink: { name: 'ComponentFormConfigValidateManual' } }
           ]
         },
         {
           // 渲染 - 配置式
-          i18nKey: 'app.aside.menu.formRenderConfig',
+          i18nKey: 'app.compMenu.formRenderConfig',
           children: [
             // input 原生-输入框
-            { i18nKey: 'app.aside.menu.formNativeInput', routerLink: { name: 'ComponentFormConfigItemRenderInput' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderInput', routerLink: { name: 'ComponentFormConfigItemRenderInput' } },
             // textarea 原生-文本域
-            { i18nKey: 'app.aside.menu.formNativeTextarea', routerLink: { name: 'ComponentFormConfigItemRenderTextarea' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderTextarea', routerLink: { name: 'ComponentFormConfigItemRenderTextarea' } },
             // select 原生-下拉框
-            { i18nKey: 'app.aside.menu.formNativeSelect', routerLink: { name: 'ComponentFormConfigItemRenderSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderSelect', routerLink: { name: 'ComponentFormConfigItemRenderSelect' } },
             // VxeInput 单行输入框
-            { i18nKey: 'app.aside.menu.formVxeInput', routerLink: { name: 'ComponentFormConfigItemRenderVxeInput' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeInput', routerLink: { name: 'ComponentFormConfigItemRenderVxeInput' } },
             // VxeButtonGroup 按钮组
-            { i18nKey: 'app.aside.menu.formVxeButtonGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeButtonGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeButtonGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeButtonGroup' } },
             // VxeTextarea 文本域
-            { i18nKey: 'app.aside.menu.formVxeTextarea', routerLink: { name: 'ComponentFormConfigItemRenderVxeTextarea' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeTextarea', routerLink: { name: 'ComponentFormConfigItemRenderVxeTextarea' } },
             // VxeNumberInput 数值输入
-            { i18nKey: 'app.aside.menu.formVxeNumberInputValue', routerLink: { name: 'ComponentFormConfigItemRenderVxeNumberInput' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeNumberInput', routerLink: { name: 'ComponentFormConfigItemRenderVxeNumberInput' } },
             // VxeSelect 下拉框
-            { i18nKey: 'app.aside.menu.formVxeSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeSelect' } },
             // VxeDatePicker 日期选择
-            { i18nKey: 'app.aside.menu.formVxeDatePicker', routerLink: { name: 'ComponentFormConfigItemRenderVxeDatePicker' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeDatePicker', routerLink: { name: 'ComponentFormConfigItemRenderVxeDatePicker' } },
             // VxeDateRangePicker 日期范围选择
-            { i18nKey: 'app.aside.menu.formVxeDateRangePicker', routerLink: { name: 'ComponentFormConfigItemRenderVxeDateRangePicker' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeDateRangePicker', routerLink: { name: 'ComponentFormConfigItemRenderVxeDateRangePicker' } },
             // VxeCascader 级联选择
-            { i18nKey: 'app.aside.menu.formVxeCascader', routerLink: { name: 'ComponentFormConfigItemRenderVxeCascader' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeCascader', routerLink: { name: 'ComponentFormConfigItemRenderVxeCascader' } },
             // VxeTreeSelect 下拉树选择
-            { i18nKey: 'app.aside.menu.formVxeTreeSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeTreeSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeTreeSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeTreeSelect' } },
             // VxeTableSelect 下拉表格选择
-            { i18nKey: 'app.aside.menu.formVxeTableSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeTableSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeTableSelect', routerLink: { name: 'ComponentFormConfigItemRenderVxeTableSelect' } },
             // VxeSwitch 开关
-            { i18nKey: 'app.aside.menu.formVxeSwitch', routerLink: { name: 'ComponentFormConfigItemRenderVxeSwitch' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeSwitch', routerLink: { name: 'ComponentFormConfigItemRenderVxeSwitch' } },
             // VxeRadioGroup 单选组件
-            { i18nKey: 'app.aside.menu.formVxeRadioGroupComponent', routerLink: { name: 'ComponentFormConfigItemRenderVxeRadioGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeRadioGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeRadioGroup' } },
             // VxeCheckboxGroup 复选组
-            { i18nKey: 'app.aside.menu.formVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeCheckboxGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeCheckboxGroup' } },
             // VxeRate 评分
-            { i18nKey: 'app.aside.menu.formVxeRate', routerLink: { name: 'ComponentFormConfigItemRenderVxeRate' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeRate', routerLink: { name: 'ComponentFormConfigItemRenderVxeRate' } },
             // VxeRate 滑块
-            { i18nKey: 'app.aside.menu.formVxeRateSlider', routerLink: { name: 'ComponentFormConfigItemRenderVxeSlider' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeSlider', routerLink: { name: 'ComponentFormConfigItemRenderVxeSlider' } },
             // VxeImage 图片
-            { i18nKey: 'app.aside.menu.formVxeImage', routerLink: { name: 'ComponentFormConfigItemRenderVxeImage' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeImage', routerLink: { name: 'ComponentFormConfigItemRenderVxeImage' } },
             // VxeImageGroup 图片组
-            { i18nKey: 'app.aside.menu.formVxeImageGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeImageGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeImageGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeImageGroup' } },
             // VxeUpload 上传
-            { i18nKey: 'app.aside.menu.formVxeUpload', routerLink: { name: 'ComponentFormConfigItemRenderVxeUpload' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderVxeUpload', routerLink: { name: 'ComponentFormConfigItemRenderVxeUpload' } },
             // { title: 'WangEditor 第三方扩展-富文本', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-wangeditor/form/itemRender/wang-editor`, linkTarget: '_blank' },
             // 集成第三方扩展插件
-            { i18nKey: 'app.aside.menu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' },
+            { i18nKey: 'app.compMenu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' },
             // 只读模式
-            { i18nKey: 'app.aside.menu.formReadonlyMode', routerLink: { name: 'ComponentFormConfigItemRenderReadonly' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderReadonly', routerLink: { name: 'ComponentFormConfigItemRenderReadonly' } },
             // 禁用模式
-            { i18nKey: 'app.aside.menu.formDisabledMode', routerLink: { name: 'ComponentFormConfigItemRenderDisabled' } },
+            { i18nKey: 'app.compMenu.formConfigItemRenderDisabled', routerLink: { name: 'ComponentFormConfigItemRenderDisabled' } },
             // 实现联动禁用
-            { i18nKey: 'app.aside.menu.formLinkageDisabled', routerLink: { name: 'ComponentFormConfigItemRenderLinkageDisabled' } }
+            { i18nKey: 'app.compMenu.formConfigItemRenderLinkageDisabled', routerLink: { name: 'ComponentFormConfigItemRenderLinkageDisabled' } }
           ]
         },
         {
           // 渲染 - 插槽式
-          i18nKey: 'app.aside.menu.formRenderSlot',
+          i18nKey: 'app.compMenu.formRenderSlot',
           children: [
             // VxeButton 按钮
-            { i18nKey: 'app.aside.menu.formVxeButton', routerLink: { name: 'ComponentFormConfigItemTemplateVxeButton' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeButton', routerLink: { name: 'ComponentFormConfigItemTemplateVxeButton' } },
             // VxeInput 单行输入框
-            { i18nKey: 'app.aside.menu.formVxeInput', routerLink: { name: 'ComponentFormConfigItemTemplateVxeInput' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeInput', routerLink: { name: 'ComponentFormConfigItemTemplateVxeInput' } },
             // VxeTextarea 文本域
-            { i18nKey: 'app.aside.menu.formVxeTextarea', routerLink: { name: 'ComponentFormConfigItemTemplateVxeTextarea' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeTextarea', routerLink: { name: 'ComponentFormConfigItemTemplateVxeTextarea' } },
             // VxeNumberInput 数值输入
-            { i18nKey: 'app.aside.menu.formVxeNumberInputValue', routerLink: { name: 'ComponentFormConfigItemTemplateVxeNumberInput' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeNumberInput', routerLink: { name: 'ComponentFormConfigItemTemplateVxeNumberInput' } },
             // VxeSelect 下拉框
-            { i18nKey: 'app.aside.menu.formVxeSelect', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeSelect', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSelect' } },
             // VxeDatePicker 日期选择
-            { i18nKey: 'app.aside.menu.formVxeDatePicker', routerLink: { name: 'ComponentFormConfigItemTemplateVxeDatePicker' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeDatePicker', routerLink: { name: 'ComponentFormConfigItemTemplateVxeDatePicker' } },
             // VxeDateRangePicker 日期范围选择
-            { i18nKey: 'app.aside.menu.formVxeDateRangePicker', routerLink: { name: 'ComponentFormConfigItemTemplateVxeDateRangePicker' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeDateRangePicker', routerLink: { name: 'ComponentFormConfigItemTemplateVxeDateRangePicker' } },
             // VxeCascader 级联选择
-            { i18nKey: 'app.aside.menu.formVxeCascader', routerLink: { name: 'ComponentFormConfigItemTemplateVxeCascader' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeCascader', routerLink: { name: 'ComponentFormConfigItemTemplateVxeCascader' } },
             // VxeTreeSelect 下拉树选择
-            { i18nKey: 'app.aside.menu.formVxeTreeSelect', routerLink: { name: 'ComponentFormConfigItemTemplateVxeTreeSelect' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeTreeSelect', routerLink: { name: 'ComponentFormConfigItemTemplateVxeTreeSelect' } },
             // VxeSwitch 开关
-            { i18nKey: 'app.aside.menu.formVxeSwitch', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSwitch' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeSwitch', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSwitch' } },
             // VxeRadioGroup 单选组
-            { i18nKey: 'app.aside.menu.formVxeRadioGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeRadioGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeRadioGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeRadioGroup' } },
             // VxeCheckboxGroup 复选组
-            { i18nKey: 'app.aside.menu.formVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeCheckboxGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeCheckboxGroup' } },
             // VxeRate 评分
-            { i18nKey: 'app.aside.menu.formVxeRate', routerLink: { name: 'ComponentFormConfigItemTemplateVxeRate' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeRate', routerLink: { name: 'ComponentFormConfigItemTemplateVxeRate' } },
             // VxeRate 滑块
-            { i18nKey: 'app.aside.menu.formVxeRateSlider', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSlider' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeSlider', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSlider' } },
             // VxeImage 图片
-            { i18nKey: 'app.aside.menu.formVxeImage', routerLink: { name: 'ComponentFormConfigItemTemplateVxeImage' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeImage', routerLink: { name: 'ComponentFormConfigItemTemplateVxeImage' } },
             // VxeImageGroup 图片组
-            { i18nKey: 'app.aside.menu.formVxeImageGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeImageGroup' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeImageGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeImageGroup' } },
             // VxeUpload 上传
-            { i18nKey: 'app.aside.menu.formVxeUpload', routerLink: { name: 'ComponentFormConfigItemTemplateVxeUpload' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateVxeUpload', routerLink: { name: 'ComponentFormConfigItemTemplateVxeUpload' } },
             // 只读模式
-            { i18nKey: 'app.aside.menu.formReadonlyMode', routerLink: { name: 'ComponentFormConfigItemTemplateReadonly' } },
+            { i18nKey: 'app.compMenu.formConfigItemTemplateReadonly', routerLink: { name: 'ComponentFormConfigItemTemplateReadonly' } },
             // { title: 'WangEditor 第三方扩展-富文本', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-wangeditor/form/itemRender/wang-editor`, linkTarget: '_blank' },
             // 集成第三方扩展插件
-            { i18nKey: 'app.aside.menu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' }
+            { i18nKey: 'app.compMenu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' }
           ]
         },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.formCustomSlotTemplate',
+          i18nKey: 'app.compMenu.formCustomSlotTemplate',
           children: [
             // 自定义标题模板
-            { i18nKey: 'app.aside.menu.formCustomTitleTemplate', routerLink: { name: 'ComponentFormConfigTemplateTitle' } },
+            { i18nKey: 'app.compMenu.formConfigTemplateTitle', routerLink: { name: 'ComponentFormConfigTemplateTitle' } },
             // 自定义标题前缀模板
-            { i18nKey: 'app.aside.menu.formCustomTitlePrefixTemplate', routerLink: { name: 'ComponentFormConfigTemplatePrefix' } },
+            { i18nKey: 'app.compMenu.formConfigTemplatePrefix', routerLink: { name: 'ComponentFormConfigTemplatePrefix' } },
             // 自定义标题后缀模板
-            { i18nKey: 'app.aside.menu.formCustomTitleSuffixTemplate', routerLink: { name: 'ComponentFormConfigTemplateSuffix' } },
+            { i18nKey: 'app.compMenu.formConfigTemplateSuffix', routerLink: { name: 'ComponentFormConfigTemplateSuffix' } },
             // 自定义内容模板
-            { i18nKey: 'app.aside.menu.formCustomContentTemplate', routerLink: { name: 'ComponentFormConfigTemplateContent' } }
+            { i18nKey: 'app.compMenu.formConfigTemplateContent', routerLink: { name: 'ComponentFormConfigTemplateContent' } }
           ]
         },
         // 在页签中使用
-        { i18nKey: 'app.aside.menu.formUseInTabs', routerLink: { name: 'ComponentFormConfigTabs' } },
+        { i18nKey: 'app.compMenu.formConfigTabs', routerLink: { name: 'ComponentFormConfigTabs' } },
         // 实现简历模板
-        { i18nKey: 'app.aside.menu.formResumeTemplate', routerLink: { name: 'ComponentFormConfigResumeTemplate' } }
+        { i18nKey: 'app.compMenu.formConfigResumeTemplate', routerLink: { name: 'ComponentFormConfigResumeTemplate' } }
       ]
     },
     {
       // Css 变量
-      i18nKey: 'app.aside.menu.cssVar',
+      i18nKey: 'app.compMenu.formVar',
       children: [
         // 校验提示框
-        { i18nKey: 'app.aside.menu.formValidationTipBox', routerLink: { name: 'CssVarFormValid' } }
+        { i18nKey: 'app.compMenu.cssVarFormValid', routerLink: { name: 'CssVarFormValid' } }
       ]
     },
     {
       // 校验（全局复用）
-      i18nKey: 'app.aside.menu.formGlobalValidators',
+      i18nKey: 'app.compMenu.formGlobalValidators',
       children: [
         { title: 'API', routerLink: { name: 'GlobalValidatorsFormAPI' } },
         // 表单项校验
-        { i18nKey: 'app.aside.menu.formFormItemValidation', routerLink: { name: 'GlobalValidatorsFormBase' } },
+        { i18nKey: 'app.compMenu.globalValidatorsFormBase', routerLink: { name: 'GlobalValidatorsFormBase' } },
         // 便捷校验配置插件
-        { i18nKey: 'app.aside.menu.formConvenientValidationConfigPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-validator/form/base`, linkTarget: '_blank' }
+        { i18nKey: 'app.compMenu.formConvenientValidationConfigPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-validator/form/base`, linkTarget: '_blank' }
       ]
     },
     {
       // 表单项 - 格式化（全局复用）
-      i18nKey: 'app.aside.menu.formGlobalFormats',
+      i18nKey: 'app.compMenu.formGlobalFormats',
       children: [
         { title: 'API', routerLink: { name: 'GlobalFormatsFormAPI' } },
         // 表单项
-        { i18nKey: 'app.aside.menu.formFormItem', routerLink: { name: 'GlobalFormatsFormBase' } }
+        { i18nKey: 'app.compMenu.globalFormatsFormBase', routerLink: { name: 'GlobalFormatsFormBase' } }
       ]
     },
     {
       // 渲染器（高阶复用）
-      i18nKey: 'app.aside.menu.formGlobalRenderer',
+      i18nKey: 'app.compMenu.formGlobalRenderer',
       children: [
         { title: 'API', routerLink: { name: 'GlobalRendererFormAPI' } },
         {
           // 表单项
-          i18nKey: 'app.aside.menu.formFormItem',
+          i18nKey: 'app.compMenu.formFormItem',
           children: [
             // 实现一个金额输入
-            { i18nKey: 'app.aside.menu.formAmountInputExample', routerLink: { name: 'GlobalRendererFormItemMyItemAmount' } },
+            { i18nKey: 'app.compMenu.globalRendererFormItemMyItemAmount', routerLink: { name: 'GlobalRendererFormItemMyItemAmount' } },
             // 实现一个附件上传
-            { i18nKey: 'app.aside.menu.formAttachmentUploadExample', routerLink: { name: 'GlobalRendererFormItemMyItemUpload' } },
+            { i18nKey: 'app.compMenu.globalRendererFormItemMyItemUpload', routerLink: { name: 'GlobalRendererFormItemMyItemUpload' } },
             // 集成第三方扩展插件
-            { i18nKey: 'app.aside.menu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' }
+            { i18nKey: 'app.compMenu.formIntegrateThirdPartyPlugin', isPlugin: true, linkUrl: `${otherUrl}#/plugin-render-element/form/itemRender/el-input`, linkTarget: '_blank' }
           ]
         }
       ]

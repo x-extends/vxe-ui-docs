@@ -1,82 +1,122 @@
 import { NavVO } from '@/common/nav'
 
 export const tableSelectNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataTableSelectTitle',
+  // TableSelect 下拉表格选择
+  i18nKey: 'app.compNames.tableSelect',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'table-select' } } },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectBase',
+      // 基础
+      i18nKey: 'app.compMenu.tableSelectBase',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectSize', routerLink: { name: 'ComponentTableSelectBaseSize' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectColumns', routerLink: { name: 'ComponentTableSelectBaseColumns' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectLoading', routerLink: { name: 'ComponentTableSelectBaseLoading' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectBorder', routerLink: { name: 'ComponentTableSelectBaseBorder' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectBaseClearable' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectCustomField', routerLink: { name: 'ComponentTableSelectBaseOptionProps' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectBaseRadioTrigger' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectPopupWH', routerLink: { name: 'ComponentTableSelectBasePopupWH' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectFooter', routerLink: { name: 'ComponentTableSelectBaseFooter' } }
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.tableSelectBaseSize', routerLink: { name: 'ComponentTableSelectBaseSize' } },
+        // 列配置
+        { i18nKey: 'app.compMenu.tableSelectBaseColumns', routerLink: { name: 'ComponentTableSelectBaseColumns' } },
+        // 加载中
+        { i18nKey: 'app.compMenu.tableSelectBaseLoading', routerLink: { name: 'ComponentTableSelectBaseLoading' } },
+        // 边框
+        { i18nKey: 'app.compMenu.tableSelectBaseBorder', routerLink: { name: 'ComponentTableSelectBaseBorder' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.tableSelectBaseClearable', routerLink: { name: 'ComponentTableSelectBaseClearable' } },
+        // 自定义字段
+        { i18nKey: 'app.compMenu.tableSelectBaseOptionProps', routerLink: { name: 'ComponentTableSelectBaseOptionProps' } },
+        // 点击行自动选中
+        { i18nKey: 'app.compMenu.tableSelectBaseRadioTrigger', routerLink: { name: 'ComponentTableSelectBaseRadioTrigger' } },
+        // 自定义宽高
+        { i18nKey: 'app.compMenu.tableSelectBasePopupWH', routerLink: { name: 'ComponentTableSelectBasePopupWH' } },
+        // 表尾数据
+        { i18nKey: 'app.compMenu.tableSelectBaseFooter', routerLink: { name: 'ComponentTableSelectBaseFooter' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectRadio',
+      // 单选框
+      i18nKey: 'app.compMenu.tableSelectRadio',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectShowCheckbox', routerLink: { name: 'ComponentTableSelectRadioBase' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectRadioClearable' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectRadioTrigger' } }
+        // 显示复选框
+        { i18nKey: 'app.compMenu.tableSelectRadioBase', routerLink: { name: 'ComponentTableSelectRadioBase' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.tableSelectRadioClearable', routerLink: { name: 'ComponentTableSelectRadioClearable' } },
+        // 点击行自动选中
+        { i18nKey: 'app.compMenu.tableSelectRadioTrigger', routerLink: { name: 'ComponentTableSelectRadioTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectCheckbox',
+      // 复选框
+      i18nKey: 'app.compMenu.tableSelectCheckbox',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectShowCheckbox', routerLink: { name: 'ComponentTableSelectCheckboxBase' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClearable', routerLink: { name: 'ComponentTableSelectCheckboxClearable' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectClickRowSelect', routerLink: { name: 'ComponentTableSelectCheckboxTrigger' } }
+        // 显示复选框
+        { i18nKey: 'app.compMenu.tableSelectCheckboxBase', routerLink: { name: 'ComponentTableSelectCheckboxBase' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.tableSelectCheckboxClearable', routerLink: { name: 'ComponentTableSelectCheckboxClearable' } },
+        // 点击行自动选中
+        { i18nKey: 'app.compMenu.tableSelectCheckboxTrigger', routerLink: { name: 'ComponentTableSelectCheckboxTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectLocalSearch',
+      // 本地搜索
+      i18nKey: 'app.compMenu.tableSelectLocalSearch',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectFilterable', routerLink: { name: 'ComponentTableSelectSearchFilterable' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectCustomFilterMethod', routerLink: { name: 'ComponentTableSelectSearchFilterMethod' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectShowResultCount', routerLink: { name: 'ComponentTableSelectSearchShowResultCount' } }
+        // 过滤数据
+        { i18nKey: 'app.compMenu.tableSelectSearchFilterable', routerLink: { name: 'ComponentTableSelectSearchFilterable' } },
+        // 自定义过滤方法
+        { i18nKey: 'app.compMenu.tableSelectSearchFilterMethod', routerLink: { name: 'ComponentTableSelectSearchFilterMethod' } },
+        // 显示结果统计
+        { i18nKey: 'app.compMenu.tableSelectSearchShowResultCount', routerLink: { name: 'ComponentTableSelectSearchShowResultCount' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectRemoteSearch',
+      // 远程搜索
+      i18nKey: 'app.compMenu.tableSelectRemoteSearch',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectAutoLoad', routerLink: { name: 'ComponentTableSelectRemoteAutoLoad' } }
+        // 自动加载
+        { i18nKey: 'app.compMenu.tableSelectRemoteAutoLoad', routerLink: { name: 'ComponentTableSelectRemoteAutoLoad' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectQueryForm',
+      // 查询表单
+      i18nKey: 'app.compMenu.tableSelectQueryForm',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectQueryForm', routerLink: { name: 'ComponentTableSelectFormSearch' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectCollapseForm', routerLink: { name: 'ComponentTableSelectFormCollapse' } }
+        // 查询表单
+        { i18nKey: 'app.compMenu.tableSelectFormSearch', routerLink: { name: 'ComponentTableSelectFormSearch' } },
+        // 折叠表单
+        { i18nKey: 'app.compMenu.tableSelectFormCollapse', routerLink: { name: 'ComponentTableSelectFormCollapse' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectPager',
+      // 分页
+      i18nKey: 'app.compMenu.tableSelectPager',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectPagerSingle', routerLink: { name: 'ComponentTableSelectPagerPage' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectPagerMultiple', routerLink: { name: 'ComponentTableSelectPagerCheckbox' } }
+        // 分页单选
+        { i18nKey: 'app.compMenu.tableSelectPagerPage', routerLink: { name: 'ComponentTableSelectPagerPage' } },
+        // 分页多选
+        { i18nKey: 'app.compMenu.tableSelectPagerCheckbox', routerLink: { name: 'ComponentTableSelectPagerCheckbox' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectDataProxy',
+      // 数据代理
+      i18nKey: 'app.compMenu.tableSelectDataProxy',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectQueryApi', routerLink: { name: 'ComponentTableSelectProxyQuery' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectPagerQueryApi', routerLink: { name: 'ComponentTableSelectProxyPager' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectIntegratedFormQuery', routerLink: { name: 'ComponentTableSelectProxyForm' } }
+        // 查询接口
+        { i18nKey: 'app.compMenu.tableSelectProxyQuery', routerLink: { name: 'ComponentTableSelectProxyQuery' } },
+        // 分页查询接口
+        { i18nKey: 'app.compMenu.tableSelectProxyPager', routerLink: { name: 'ComponentTableSelectProxyPager' } },
+        // 集成表单查询
+        { i18nKey: 'app.compMenu.tableSelectProxyForm', routerLink: { name: 'ComponentTableSelectProxyForm' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataTableSelectVirtualScroll',
+      // 虚拟滚动（大量数据选项）
+      i18nKey: 'app.compMenu.tableSelectVirtualScroll',
       children: [
-        { i18nKey: 'app.aside.menu.dataTableSelectScrollVertical', routerLink: { name: 'ComponentTableSelectScrollVertical' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectScrollHorizontal', routerLink: { name: 'ComponentTableSelectScrollHorizontal' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectScrollHV', routerLink: { name: 'ComponentTableSelectScrollHV' } },
-        { i18nKey: 'app.aside.menu.dataTableSelectScrollGroup', routerLink: { name: 'ComponentTableSelectScrollGroup' } }
+        // 纵向虚拟滚动
+        { i18nKey: 'app.compMenu.tableSelectScrollVertical', routerLink: { name: 'ComponentTableSelectScrollVertical' } },
+        // 横向虚拟滚动
+        { i18nKey: 'app.compMenu.tableSelectScrollHorizontal', routerLink: { name: 'ComponentTableSelectScrollHorizontal' } },
+        // 纵向和横向虚拟滚动
+        { i18nKey: 'app.compMenu.tableSelectScrollHV', routerLink: { name: 'ComponentTableSelectScrollHV' } },
+        // 使用分组表头
+        { i18nKey: 'app.compMenu.tableSelectScrollGroup', routerLink: { name: 'ComponentTableSelectScrollGroup' } }
       ]
     }
   ]

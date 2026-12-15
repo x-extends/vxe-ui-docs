@@ -1,21 +1,32 @@
 import { NavVO } from '@/common/nav'
 
 export const backtopNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.backtopTitle',
+  // Backtop 回到顶部
+  i18nKey: 'app.compNames.backtop',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'backtop' } }, keywords: 'vxe-backtop' },
-    { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentBacktopSize' } },
-    { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentBacktopStatus' } },
-    { i18nKey: 'app.aside.menu.basicCircle', routerLink: { name: 'ComponentBacktopCircle' } },
-    { i18nKey: 'app.aside.menu.basicIcon', routerLink: { name: 'ComponentBacktopIcon' } },
-    { i18nKey: 'app.aside.menu.basicText', routerLink: { name: 'ComponentBacktopContent' } },
-    { i18nKey: 'app.aside.menu.basicCustomPosition', routerLink: { name: 'ComponentBacktopPos' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.backtopSize', routerLink: { name: 'ComponentBacktopSize' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.backtopStatus', routerLink: { name: 'ComponentBacktopStatus' } },
+    // 圆形
+    { i18nKey: 'app.compMenu.backtopCircle', routerLink: { name: 'ComponentBacktopCircle' } },
+    // 图标
+    { i18nKey: 'app.compMenu.backtopIcon', routerLink: { name: 'ComponentBacktopIcon' } },
+    // 文字
+    { i18nKey: 'app.compMenu.backtopContent', routerLink: { name: 'ComponentBacktopContent' } },
+    // 自定义位置
+    { i18nKey: 'app.compMenu.backtopPos', routerLink: { name: 'ComponentBacktopPos' } },
     {
-      i18nKey: 'app.aside.menu.basicCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.backtopCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.basicCustomContentTemplate', routerLink: { name: 'ComponentBacktopTemplateDefault' } },
-        { i18nKey: 'app.aside.menu.basicCustomTopTemplate', routerLink: { name: 'ComponentBacktopTemplateTop' } },
-        { i18nKey: 'app.aside.menu.basicCustomBottomTemplate', routerLink: { name: 'ComponentBacktopTemplateBottom' } }
+        // 自定义内容模板
+        { i18nKey: 'app.compMenu.backtopTemplateDefault', routerLink: { name: 'ComponentBacktopTemplateDefault' } },
+        // 自定义顶部模板
+        { i18nKey: 'app.compMenu.backtopTemplateTop', routerLink: { name: 'ComponentBacktopTemplateTop' } },
+        // 自定义底部模板
+        { i18nKey: 'app.compMenu.backtopTemplateBottom', routerLink: { name: 'ComponentBacktopTemplateBottom' } }
       ]
     }
   ]

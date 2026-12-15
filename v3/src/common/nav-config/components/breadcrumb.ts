@@ -1,9 +1,11 @@
 import { NavVO } from '@/common/nav'
 
 export const breadcrumbNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.navigationBreadcrumbTitle',
+  // Breadcrumb 面包屑
+  i18nKey: 'app.compNames.breadcrumb',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'breadcrumb' } } },
-    { i18nKey: 'app.aside.menu.navigationBase', routerLink: { name: 'ComponentBreadcrumb' } }
+    // 基础
+    { i18nKey: 'app.compMenu.breadcrumb', routerLink: { name: 'ComponentBreadcrumb' } }
   ]
 }

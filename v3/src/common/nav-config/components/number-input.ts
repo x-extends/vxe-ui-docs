@@ -1,76 +1,130 @@
 import { NavVO } from '@/common/nav'
 
 export const numberInputNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataNumberInputTitle',
+  // NumberInput 数值输入
+  i18nKey: 'app.compNames.numberInput',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'number-input' } } },
     {
-      i18nKey: 'app.aside.menu.dataNumberInputNumberType',
+      // 数值
+      i18nKey: 'app.compMenu.numberInputNumberType',
       children: [
-        { i18nKey: 'app.aside.menu.dataNumberInputSize', routerLink: { name: 'ComponentNumberInputNumberSize' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputNumberBase' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputNumberClearable' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputNumberReadonly' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputWidth', routerLink: { name: 'ComponentNumberInputNumberWidth' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputNumberNegative' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputNumberStep' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputNumberRange' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputNumberControls' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputLayout', routerLink: { name: 'ComponentNumberInputNumberLayout' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControlIcon', routerLink: { name: 'ComponentNumberInputNumberControlIcon' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputIcon', routerLink: { name: 'ComponentNumberInputNumberIcon' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputFloatContent', routerLink: { name: 'ComponentNumberInputNumberFloatContent' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputShowTip', routerLink: { name: 'ComponentNumberInputNumberShowTip' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputTemplate', routerLink: { name: 'ComponentNumberInputNumberTemplate' } }
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.numberInputNumberSize', routerLink: { name: 'ComponentNumberInputNumberSize' } },
+        // 基础
+        { i18nKey: 'app.compMenu.numberInputNumberBase', routerLink: { name: 'ComponentNumberInputNumberBase' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.numberInputNumberClearable', routerLink: { name: 'ComponentNumberInputNumberClearable' } },
+        // 只读模式
+        { i18nKey: 'app.compMenu.numberInputNumberReadonly', routerLink: { name: 'ComponentNumberInputNumberReadonly' } },
+        // 宽度
+        { i18nKey: 'app.compMenu.numberInputNumberWidth', routerLink: { name: 'ComponentNumberInputNumberWidth' } },
+        // 输入负数
+        { i18nKey: 'app.compMenu.numberInputNumberNegative', routerLink: { name: 'ComponentNumberInputNumberNegative' } },
+        // 设置步数
+        { i18nKey: 'app.compMenu.numberInputNumberStep', routerLink: { name: 'ComponentNumberInputNumberStep' } },
+        // 最小值与最大值
+        { i18nKey: 'app.compMenu.numberInputNumberRange', routerLink: { name: 'ComponentNumberInputNumberRange' } },
+        // 控制按钮
+        { i18nKey: 'app.compMenu.numberInputNumberControls', routerLink: { name: 'ComponentNumberInputNumberControls' } },
+        // 按钮布局
+        { i18nKey: 'app.compMenu.numberInputNumberLayout', routerLink: { name: 'ComponentNumberInputNumberLayout' } },
+        // 自定义按钮图标
+        { i18nKey: 'app.compMenu.numberInputNumberControlIcon', routerLink: { name: 'ComponentNumberInputNumberControlIcon' } },
+        // 前缀后缀图标
+        { i18nKey: 'app.compMenu.numberInputNumberIcon', routerLink: { name: 'ComponentNumberInputNumberIcon' } },
+        // 浮动文字
+        { i18nKey: 'app.compMenu.numberInputNumberFloatContent', routerLink: { name: 'ComponentNumberInputNumberFloatContent' } },
+        // 显示 Tooltip 提示
+        { i18nKey: 'app.compMenu.numberInputNumberShowTip', routerLink: { name: 'ComponentNumberInputNumberShowTip' } },
+        // 自定义模板
+        { i18nKey: 'app.compMenu.numberInputNumberTemplate', routerLink: { name: 'ComponentNumberInputNumberTemplate' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataNumberInputIntegerType',
+      // 整数
+      i18nKey: 'app.compMenu.numberInputIntegerType',
       children: [
-        { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputIntegerBase' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputIntegerClearable' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputIntegerReadonly' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputIntegerNegative' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputIntegerStep' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputIntegerRange' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputIntegerControls' } }
+        // 基础
+        { i18nKey: 'app.compMenu.numberInputIntegerBase', routerLink: { name: 'ComponentNumberInputIntegerBase' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.numberInputIntegerClearable', routerLink: { name: 'ComponentNumberInputIntegerClearable' } },
+        // 只读模式
+        { i18nKey: 'app.compMenu.numberInputIntegerReadonly', routerLink: { name: 'ComponentNumberInputIntegerReadonly' } },
+        // 输入负数
+        { i18nKey: 'app.compMenu.numberInputIntegerNegative', routerLink: { name: 'ComponentNumberInputIntegerNegative' } },
+        // 设置步数
+        { i18nKey: 'app.compMenu.numberInputIntegerStep', routerLink: { name: 'ComponentNumberInputIntegerStep' } },
+        // 最小值与最大值
+        { i18nKey: 'app.compMenu.numberInputIntegerRange', routerLink: { name: 'ComponentNumberInputIntegerRange' } },
+        // 控制按钮
+        { i18nKey: 'app.compMenu.numberInputIntegerControls', routerLink: { name: 'ComponentNumberInputIntegerControls' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataNumberInputFloatType',
+      // 小数
+      i18nKey: 'app.compMenu.numberInputFloatType',
       children: [
-        { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputFloatBase' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputFloatClearable' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputFloatReadonly' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputFloatStep' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputDigits', routerLink: { name: 'ComponentNumberInputFloatDigits' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputMode', routerLink: { name: 'ComponentNumberInputFloatMode' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputFloatRange' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputAutoFill', routerLink: { name: 'ComponentNumberInputFloatAutoFill' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputFloatControls' } }
+        // 基础
+        { i18nKey: 'app.compMenu.numberInputFloatBase', routerLink: { name: 'ComponentNumberInputFloatBase' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.numberInputFloatClearable', routerLink: { name: 'ComponentNumberInputFloatClearable' } },
+        // 只读模式
+        { i18nKey: 'app.compMenu.numberInputFloatReadonly', routerLink: { name: 'ComponentNumberInputFloatReadonly' } },
+        // 设置步数
+        { i18nKey: 'app.compMenu.numberInputFloatStep', routerLink: { name: 'ComponentNumberInputFloatStep' } },
+        // 小数位数
+        { i18nKey: 'app.compMenu.numberInputFloatDigits', routerLink: { name: 'ComponentNumberInputFloatDigits' } },
+        // 舍入方式
+        { i18nKey: 'app.compMenu.numberInputFloatMode', routerLink: { name: 'ComponentNumberInputFloatMode' } },
+        // 最小值与最大值
+        { i18nKey: 'app.compMenu.numberInputFloatRange', routerLink: { name: 'ComponentNumberInputFloatRange' } },
+        // 自动补0
+        { i18nKey: 'app.compMenu.numberInputFloatAutoFill', routerLink: { name: 'ComponentNumberInputFloatAutoFill' } },
+        // 控制按钮
+        { i18nKey: 'app.compMenu.numberInputFloatControls', routerLink: { name: 'ComponentNumberInputFloatControls' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataNumberInputAmountType',
+      // 金额
+      i18nKey: 'app.compMenu.numberInputAmountType',
       children: [
-        { i18nKey: 'app.aside.menu.dataNumberInputBase', routerLink: { name: 'ComponentNumberInputAmountBase' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputAlign', routerLink: { name: 'ComponentNumberInputAmountAlign' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputClearable', routerLink: { name: 'ComponentNumberInputAmountClearable' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputReadonly', routerLink: { name: 'ComponentNumberInputAmountReadonly' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputNegative', routerLink: { name: 'ComponentNumberInputAmountNegative' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputStep', routerLink: { name: 'ComponentNumberInputAmountStep' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputDigits', routerLink: { name: 'ComponentNumberInputAmountDigits' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputMode', routerLink: { name: 'ComponentNumberInputAmountMode' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputRange', routerLink: { name: 'ComponentNumberInputAmountRange' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputAutoFill', routerLink: { name: 'ComponentNumberInputAmountAutoFill' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputShowCurrency', routerLink: { name: 'ComponentNumberInputAmountShowCurrency' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControls', routerLink: { name: 'ComponentNumberInputAmountControls' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputLayout', routerLink: { name: 'ComponentNumberInputAmountLayout' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputControlIcon', routerLink: { name: 'ComponentNumberInputAmountControlIcon' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputIcon', routerLink: { name: 'ComponentNumberInputAmountIcon' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputFloatContent', routerLink: { name: 'ComponentNumberInputAmountFloatContent' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputShowTip', routerLink: { name: 'ComponentNumberInputAmountShowTip' } },
-        { i18nKey: 'app.aside.menu.dataNumberInputTemplate', routerLink: { name: 'ComponentNumberInputAmountTemplate' } }
+        // 基础
+        { i18nKey: 'app.compMenu.numberInputAmountBase', routerLink: { name: 'ComponentNumberInputAmountBase' } },
+        // 对齐方式
+        { i18nKey: 'app.compMenu.numberInputAmountAlign', routerLink: { name: 'ComponentNumberInputAmountAlign' } },
+        // 可清除
+        { i18nKey: 'app.compMenu.numberInputAmountClearable', routerLink: { name: 'ComponentNumberInputAmountClearable' } },
+        // 只读模式
+        { i18nKey: 'app.compMenu.numberInputAmountReadonly', routerLink: { name: 'ComponentNumberInputAmountReadonly' } },
+        // 输入负数
+        { i18nKey: 'app.compMenu.numberInputAmountNegative', routerLink: { name: 'ComponentNumberInputAmountNegative' } },
+        // 设置步数
+        { i18nKey: 'app.compMenu.numberInputAmountStep', routerLink: { name: 'ComponentNumberInputAmountStep' } },
+        // 小数位数
+        { i18nKey: 'app.compMenu.numberInputAmountDigits', routerLink: { name: 'ComponentNumberInputAmountDigits' } },
+        // 舍入方式
+        { i18nKey: 'app.compMenu.numberInputAmountMode', routerLink: { name: 'ComponentNumberInputAmountMode' } },
+        // 最小值与最大值
+        { i18nKey: 'app.compMenu.numberInputAmountRange', routerLink: { name: 'ComponentNumberInputAmountRange' } },
+        // 自动补0
+        { i18nKey: 'app.compMenu.numberInputAmountAutoFill', routerLink: { name: 'ComponentNumberInputAmountAutoFill' } },
+        // 显示货币符号
+        { i18nKey: 'app.compMenu.numberInputAmountShowCurrency', routerLink: { name: 'ComponentNumberInputAmountShowCurrency' } },
+        // 控制按钮
+        { i18nKey: 'app.compMenu.numberInputAmountControls', routerLink: { name: 'ComponentNumberInputAmountControls' } },
+        // 按钮布局
+        { i18nKey: 'app.compMenu.numberInputAmountLayout', routerLink: { name: 'ComponentNumberInputAmountLayout' } },
+        // 自定义按钮图标
+        { i18nKey: 'app.compMenu.numberInputAmountControlIcon', routerLink: { name: 'ComponentNumberInputAmountControlIcon' } },
+        // 前缀后缀图标
+        { i18nKey: 'app.compMenu.numberInputAmountIcon', routerLink: { name: 'ComponentNumberInputAmountIcon' } },
+        // 浮动文字
+        { i18nKey: 'app.compMenu.numberInputAmountFloatContent', routerLink: { name: 'ComponentNumberInputAmountFloatContent' } },
+        // 显示 Tooltip 提示
+        { i18nKey: 'app.compMenu.numberInputAmountShowTip', routerLink: { name: 'ComponentNumberInputAmountShowTip' } },
+        // 自定义模板
+        { i18nKey: 'app.compMenu.numberInputAmountTemplate', routerLink: { name: 'ComponentNumberInputAmountTemplate' } }
       ]
     }
   ]

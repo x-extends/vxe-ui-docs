@@ -1,21 +1,31 @@
 import { NavVO } from '@/common/nav'
 
 export const contextMenuNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.navigationContextMenuTitle',
+  // ContextMenu 右键菜单
+  i18nKey: 'app.compNames.contextMenu',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'context-menu' } } },
     {
-      i18nKey: 'app.aside.menu.navigationGlobalInvoke',
+      // 全局调用
+      i18nKey: 'app.compMenu.contextMenuGlobalInvoke',
       children: [
-        { i18nKey: 'app.aside.menu.navigationContextMenu', routerLink: { name: 'ComponentContextMenuGlobalContextMenu' } }
+        // 右键菜单
+        { i18nKey: 'app.compMenu.contextMenuGlobalContextMenu', routerLink: { name: 'ComponentContextMenuGlobalContextMenu' } }
       ]
     },
-    { i18nKey: 'app.aside.menu.navigationMenuConfig', routerLink: { name: 'ComponentContextMenuBase' } },
-    { i18nKey: 'app.aside.menu.navigationPrefixAndSuffix', routerLink: { name: 'ComponentContextMenuIcon' } },
-    { i18nKey: 'app.aside.menu.navigationIsDisabled', routerLink: { name: 'ComponentContextMenuDisabled' } },
-    { i18nKey: 'app.aside.menu.navigationIsVisible', routerLink: { name: 'ComponentContextMenuVisible' } },
-    { i18nKey: 'app.aside.menu.navigationIsLoading', routerLink: { name: 'ComponentContextMenuLoading' } },
-    { i18nKey: 'app.aside.menu.basicPermissionCode', routerLink: { name: 'ComponentContextMenuPermissionCode' } },
-    { i18nKey: 'app.aside.menu.navigationCustomStyle', routerLink: { name: 'ComponentContextMenuStyle' } }
+    // 菜单配置
+    { i18nKey: 'app.compMenu.contextMenuBase', routerLink: { name: 'ComponentContextMenuBase' } },
+    // 前缀与后缀
+    { i18nKey: 'app.compMenu.contextMenuIcon', routerLink: { name: 'ComponentContextMenuIcon' } },
+    // 是否禁用
+    { i18nKey: 'app.compMenu.contextMenuDisabled', routerLink: { name: 'ComponentContextMenuDisabled' } },
+    // 是否显示
+    { i18nKey: 'app.compMenu.contextMenuVisible', routerLink: { name: 'ComponentContextMenuVisible' } },
+    // 是否加载中
+    { i18nKey: 'app.compMenu.contextMenuLoading', routerLink: { name: 'ComponentContextMenuLoading' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.contextMenuPermissionCode', routerLink: { name: 'ComponentContextMenuPermissionCode' } },
+    // 自定义样式
+    { i18nKey: 'app.compMenu.contextMenuStyle', routerLink: { name: 'ComponentContextMenuStyle' } }
   ]
 }

@@ -2,413 +2,413 @@ import { NavVO } from '@/common/nav'
 
 export const datePickerNavConfig: NavVO = {
   // DatePicker 日期选择
-  i18nKey: 'app.aside.menu.datePickerTitle',
+  i18nKey: 'app.compNames.datePicker',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'date-picker' } } },
     {
       // 日期类型
-      i18nKey: 'app.aside.menu.datePickerDateType',
+      i18nKey: 'app.compMenu.datePickerDateType',
       children: [
         // 尺寸大小
-        { i18nKey: 'app.aside.menu.datePickerSize', routerLink: { name: 'ComponentDatePickerDateSize' } },
+        { i18nKey: 'app.compMenu.datePickerDateSize', routerLink: { name: 'ComponentDatePickerDateSize' } },
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerDateBase' } },
+        { i18nKey: 'app.compMenu.datePickerDateBase', routerLink: { name: 'ComponentDatePickerDateBase' } },
         // 显示值格式
-        { i18nKey: 'app.aside.menu.datePickerLabelFormat', routerLink: { name: 'ComponentDatePickerDateLabelFormat' } },
+        { i18nKey: 'app.compMenu.datePickerDateLabelFormat', routerLink: { name: 'ComponentDatePickerDateLabelFormat' } },
         // 自定义解析
-        { i18nKey: 'app.aside.menu.datePickerParseMethod', routerLink: { name: 'ComponentDatePickerDateParseMethod' } },
+        { i18nKey: 'app.compMenu.datePickerDateParseMethod', routerLink: { name: 'ComponentDatePickerDateParseMethod' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerDateClearable' } },
+        { i18nKey: 'app.compMenu.datePickerDateClearable', routerLink: { name: 'ComponentDatePickerDateClearable' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.datePickerDisabled', routerLink: { name: 'ComponentDatePickerDateDisabled' } },
+        { i18nKey: 'app.compMenu.datePickerDateDisabled', routerLink: { name: 'ComponentDatePickerDateDisabled' } },
         // 查看模式
-        { i18nKey: 'app.aside.menu.datePickerReadonly', routerLink: { name: 'ComponentDatePickerDateReadonly' } },
+        { i18nKey: 'app.compMenu.datePickerDateReadonly', routerLink: { name: 'ComponentDatePickerDateReadonly' } },
         // 禁用输入
-        { i18nKey: 'app.aside.menu.datePickerEditable', routerLink: { name: 'ComponentDatePickerDateEditable' } },
+        { i18nKey: 'app.compMenu.datePickerDateEditable', routerLink: { name: 'ComponentDatePickerDateEditable' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerDateMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerDateMultiple', routerLink: { name: 'ComponentDatePickerDateMultiple' } },
         // 自动关闭
-        { i18nKey: 'app.aside.menu.datePickerAutoClose', routerLink: { name: 'ComponentDatePickerDateAutoClose' } },
+        { i18nKey: 'app.compMenu.datePickerDateAutoClose', routerLink: { name: 'ComponentDatePickerDateAutoClose' } },
         {
           // 掩码输入
-          i18nKey: 'app.aside.menu.datePickerMaskedInput',
+          i18nKey: 'app.compMenu.datePickerMaskedInput',
           children: [
             // 掩码输入
-            { i18nKey: 'app.aside.menu.datePickerMaskedInput', routerLink: { name: 'ComponentDatePickerDateMaskedIsMasked' } },
+            { i18nKey: 'app.compMenu.datePickerDateMaskedIsMasked', routerLink: { name: 'ComponentDatePickerDateMaskedIsMasked' } },
             // 方向键操作
-            { i18nKey: 'app.aside.menu.datePickerArrowKey', routerLink: { name: 'ComponentDatePickerDateMaskedIsArrow' } },
+            { i18nKey: 'app.compMenu.datePickerDateMaskedIsArrow', routerLink: { name: 'ComponentDatePickerDateMaskedIsArrow' } },
             // 掩码格式
-            { i18nKey: 'app.aside.menu.datePickerMaskFormat', routerLink: { name: 'ComponentDatePickerDateMaskedFormat' } },
+            { i18nKey: 'app.compMenu.datePickerDateMaskedFormat', routerLink: { name: 'ComponentDatePickerDateMaskedFormat' } },
             // 自定义占位符
-            { i18nKey: 'app.aside.menu.datePickerMaskPlaceholder', routerLink: { name: 'ComponentDatePickerDateMaskedMaskPlaceholder' } },
+            { i18nKey: 'app.compMenu.datePickerDateMaskedMaskPlaceholder', routerLink: { name: 'ComponentDatePickerDateMaskedMaskPlaceholder' } },
             // 对齐方式
-            { i18nKey: 'app.aside.menu.datePickerAlign', routerLink: { name: 'ComponentDatePickerDateMaskedAlign' } }
+            { i18nKey: 'app.compMenu.datePickerDateMaskedAlign', routerLink: { name: 'ComponentDatePickerDateMaskedAlign' } }
           ]
         },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerDateShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerDateShortcutCode', routerLink: { name: 'ComponentDatePickerDateShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerDateShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerDateShortcutStatus', routerLink: { name: 'ComponentDatePickerDateShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerDateShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerDateShortcutPosition', routerLink: { name: 'ComponentDatePickerDateShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerDateShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerDateShortcutCustom', routerLink: { name: 'ComponentDatePickerDateShortcutCustom' } }
           ]
         },
         // 限制日期范围
-        { i18nKey: 'app.aside.menu.datePickerMinMax', routerLink: { name: 'ComponentDatePickerDateMinMax' } },
+        { i18nKey: 'app.compMenu.datePickerDateMinMax', routerLink: { name: 'ComponentDatePickerDateMinMax' } },
         // 限制指定日期
-        { i18nKey: 'app.aside.menu.datePickerDisabledMethod', routerLink: { name: 'ComponentDatePickerDateDisabledMethod' } },
+        { i18nKey: 'app.compMenu.datePickerDateDisabledMethod', routerLink: { name: 'ComponentDatePickerDateDisabledMethod' } },
         // 前缀图标
-        { i18nKey: 'app.aside.menu.datePickerPrefixIcon', routerLink: { name: 'ComponentDatePickerDatePrefixIcon' } },
+        { i18nKey: 'app.compMenu.datePickerDatePrefixIcon', routerLink: { name: 'ComponentDatePickerDatePrefixIcon' } },
         // 后缀图标
-        { i18nKey: 'app.aside.menu.datePickerSuffixIcon', routerLink: { name: 'ComponentDatePickerDateSuffixIcon' } },
+        { i18nKey: 'app.compMenu.datePickerDateSuffixIcon', routerLink: { name: 'ComponentDatePickerDateSuffixIcon' } },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerDateDefVal' } },
+        { i18nKey: 'app.compMenu.datePickerDateDefVal', routerLink: { name: 'ComponentDatePickerDateDefVal' } },
         // 面板的触发方式
-        { i18nKey: 'app.aside.menu.datePickerTrigger', routerLink: { name: 'ComponentDatePickerDateTrigger' } },
+        { i18nKey: 'app.compMenu.datePickerDateTrigger', routerLink: { name: 'ComponentDatePickerDateTrigger' } },
         // 小圆点
-        { i18nKey: 'app.aside.menu.datePickerDot', routerLink: { name: 'ComponentDatePickerDateDot' } },
+        { i18nKey: 'app.compMenu.datePickerDateDot', routerLink: { name: 'ComponentDatePickerDateDot' } },
         // 农历及节假日
-        { i18nKey: 'app.aside.menu.datePickerHolidays', routerLink: { name: 'ComponentDatePickerDateHolidays' } },
+        { i18nKey: 'app.compMenu.datePickerDateHolidays', routerLink: { name: 'ComponentDatePickerDateHolidays' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.datePickerCustomSlotTemplate',
+          i18nKey: 'app.compMenu.datePickerCustomSlotTemplate',
           children: [
             // 自定义顶部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomTopTemplate', routerLink: { name: 'ComponentDatePickerDateTemplateTop' } },
+            { i18nKey: 'app.compMenu.datePickerDateTemplateTop', routerLink: { name: 'ComponentDatePickerDateTemplateTop' } },
             // 自定义底部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomBottomTemplate', routerLink: { name: 'ComponentDatePickerDateTemplateBottom' } },
+            { i18nKey: 'app.compMenu.datePickerDateTemplateBottom', routerLink: { name: 'ComponentDatePickerDateTemplateBottom' } },
             // 自定义左侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomLeftTemplate', routerLink: { name: 'ComponentDatePickerDateTemplateLeft' } },
+            { i18nKey: 'app.compMenu.datePickerDateTemplateLeft', routerLink: { name: 'ComponentDatePickerDateTemplateLeft' } },
             // 自定义右侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomRightTemplate', routerLink: { name: 'ComponentDatePickerDateTemplateRight' } }
+            { i18nKey: 'app.compMenu.datePickerDateTemplateRight', routerLink: { name: 'ComponentDatePickerDateTemplateRight' } }
           ]
         }
       ]
     },
     {
       // 时间类型
-      i18nKey: 'app.aside.menu.datePickerTimeType',
+      i18nKey: 'app.compMenu.datePickerTimeType',
       children: [
         // 尺寸大小
-        { i18nKey: 'app.aside.menu.datePickerSize', routerLink: { name: 'ComponentDatePickerTimeSize' } },
+        { i18nKey: 'app.compMenu.datePickerTimeSize', routerLink: { name: 'ComponentDatePickerTimeSize' } },
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerTimeBase' } },
+        { i18nKey: 'app.compMenu.datePickerTimeBase', routerLink: { name: 'ComponentDatePickerTimeBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerTimeClearable' } },
+        { i18nKey: 'app.compMenu.datePickerTimeClearable', routerLink: { name: 'ComponentDatePickerTimeClearable' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.datePickerDisabled', routerLink: { name: 'ComponentDatePickerTimeDisabled' } },
+        { i18nKey: 'app.compMenu.datePickerTimeDisabled', routerLink: { name: 'ComponentDatePickerTimeDisabled' } },
         // 自定义格式
-        { i18nKey: 'app.aside.menu.datePickerCustomFormat', routerLink: { name: 'ComponentDatePickerTimeValueFormat' } },
+        { i18nKey: 'app.compMenu.datePickerTimeValueFormat', routerLink: { name: 'ComponentDatePickerTimeValueFormat' } },
         {
           // 掩码输入
-          i18nKey: 'app.aside.menu.datePickerMaskedInput',
+          i18nKey: 'app.compMenu.datePickerMaskedInput',
           children: [
             // 掩码输入
-            { i18nKey: 'app.aside.menu.datePickerMaskedInput', routerLink: { name: 'ComponentDatePickerTimeMaskedIsMasked' } },
+            { i18nKey: 'app.compMenu.datePickerTimeMaskedIsMasked', routerLink: { name: 'ComponentDatePickerTimeMaskedIsMasked' } },
             // 方向键操作
-            { i18nKey: 'app.aside.menu.datePickerArrowKey', routerLink: { name: 'ComponentDatePickerTimeMaskedIsArrow' } },
+            { i18nKey: 'app.compMenu.datePickerTimeMaskedIsArrow', routerLink: { name: 'ComponentDatePickerTimeMaskedIsArrow' } },
             // 掩码格式
-            { i18nKey: 'app.aside.menu.datePickerMaskFormat', routerLink: { name: 'ComponentDatePickerTimeMaskedFormat' } },
+            { i18nKey: 'app.compMenu.datePickerTimeMaskedFormat', routerLink: { name: 'ComponentDatePickerTimeMaskedFormat' } },
             // 自定义占位符
-            { i18nKey: 'app.aside.menu.datePickerMaskPlaceholder', routerLink: { name: 'ComponentDatePickerTimeMaskedMaskPlaceholder' } },
+            { i18nKey: 'app.compMenu.datePickerTimeMaskedMaskPlaceholder', routerLink: { name: 'ComponentDatePickerTimeMaskedMaskPlaceholder' } },
             // 对齐方式
-            { i18nKey: 'app.aside.menu.datePickerAlign', routerLink: { name: 'ComponentDatePickerTimeMaskedAlign' } }
+            { i18nKey: 'app.compMenu.datePickerTimeMaskedAlign', routerLink: { name: 'ComponentDatePickerTimeMaskedAlign' } }
           ]
         },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // { title: '内置 Code', routerLink: { name: 'ComponentDatePickerTimeShortcutCode' } },
             // { title: '按钮状态颜色', routerLink: { name: 'ComponentDatePickerTimeShortcutStatus' } },
             // { title: '显示位置', routerLink: { name: 'ComponentDatePickerTimeShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerTimeShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerTimeShortcutCustom', routerLink: { name: 'ComponentDatePickerTimeShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerTimeDefVal' } },
+        { i18nKey: 'app.compMenu.datePickerTimeDefVal', routerLink: { name: 'ComponentDatePickerTimeDefVal' } },
         // 禁用时间选项
-        { i18nKey: 'app.aside.menu.datePickerDisabledOpt', routerLink: { name: 'ComponentDatePickerTimeDisabledOpt' } },
+        { i18nKey: 'app.compMenu.datePickerTimeDisabledOpt', routerLink: { name: 'ComponentDatePickerTimeDisabledOpt' } },
         // 自定义时间选项
-        { i18nKey: 'app.aside.menu.datePickerOpts', routerLink: { name: 'ComponentDatePickerTimeOpts' } },
+        { i18nKey: 'app.compMenu.datePickerTimeOpts', routerLink: { name: 'ComponentDatePickerTimeOpts' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.datePickerCustomSlotTemplate',
+          i18nKey: 'app.compMenu.datePickerCustomSlotTemplate',
           children: [
             // 自定义顶部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomTopTemplate', routerLink: { name: 'ComponentDatePickerTimeTemplateTop' } },
+            { i18nKey: 'app.compMenu.datePickerTimeTemplateTop', routerLink: { name: 'ComponentDatePickerTimeTemplateTop' } },
             // 自定义底部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomBottomTemplate', routerLink: { name: 'ComponentDatePickerTimeTemplateBottom' } },
+            { i18nKey: 'app.compMenu.datePickerTimeTemplateBottom', routerLink: { name: 'ComponentDatePickerTimeTemplateBottom' } },
             // 自定义左侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomLeftTemplate', routerLink: { name: 'ComponentDatePickerTimeTemplateLeft' } },
+            { i18nKey: 'app.compMenu.datePickerTimeTemplateLeft', routerLink: { name: 'ComponentDatePickerTimeTemplateLeft' } },
             // 自定义右侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomRightTemplate', routerLink: { name: 'ComponentDatePickerTimeTemplateRight' } }
+            { i18nKey: 'app.compMenu.datePickerTimeTemplateRight', routerLink: { name: 'ComponentDatePickerTimeTemplateRight' } }
           ]
         }
       ]
     },
     {
       // 日期带时间类型
-      i18nKey: 'app.aside.menu.datePickerDatetimeType',
+      i18nKey: 'app.compMenu.datePickerDatetimeType',
       children: [
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerDatetimeBase' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeBase', routerLink: { name: 'ComponentDatePickerDatetimeBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerDatetimeClearable' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeClearable', routerLink: { name: 'ComponentDatePickerDatetimeClearable' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.datePickerDisabled', routerLink: { name: 'ComponentDatePickerDatetimeDisabled' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeDisabled', routerLink: { name: 'ComponentDatePickerDatetimeDisabled' } },
         // 禁止输入
-        { i18nKey: 'app.aside.menu.datePickerProhibitInput', routerLink: { name: 'ComponentDatePickerDatetimeEditable' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeEditable', routerLink: { name: 'ComponentDatePickerDatetimeEditable' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerDatetimeMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeMultiple', routerLink: { name: 'ComponentDatePickerDatetimeMultiple' } },
         // 自定义格式
-        { i18nKey: 'app.aside.menu.datePickerCustomFormat', routerLink: { name: 'ComponentDatePickerDatetimeValueFormat' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeValueFormat', routerLink: { name: 'ComponentDatePickerDatetimeValueFormat' } },
         // 自定义解析
-        { i18nKey: 'app.aside.menu.datePickerParseMethod', routerLink: { name: 'ComponentDatePickerDatetimeParseMethod' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeParseMethod', routerLink: { name: 'ComponentDatePickerDatetimeParseMethod' } },
         {
           // 掩码输入
-          i18nKey: 'app.aside.menu.datePickerMaskedInput',
+          i18nKey: 'app.compMenu.datePickerMaskedInput',
           children: [
             // 掩码输入
-            { i18nKey: 'app.aside.menu.datePickerMaskedInput', routerLink: { name: 'ComponentDatePickerDatetimeMaskedIsMasked' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeMaskedIsMasked', routerLink: { name: 'ComponentDatePickerDatetimeMaskedIsMasked' } },
             // 方向键操作
-            { i18nKey: 'app.aside.menu.datePickerArrowKey', routerLink: { name: 'ComponentDatePickerDatetimeMaskedIsArrow' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeMaskedIsArrow', routerLink: { name: 'ComponentDatePickerDatetimeMaskedIsArrow' } },
             // 掩码格式
-            { i18nKey: 'app.aside.menu.datePickerMaskFormat', routerLink: { name: 'ComponentDatePickerDatetimeMaskedFormat' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeMaskedFormat', routerLink: { name: 'ComponentDatePickerDatetimeMaskedFormat' } },
             // 自定义占位符
-            { i18nKey: 'app.aside.menu.datePickerMaskPlaceholder', routerLink: { name: 'ComponentDatePickerDatetimeMaskedMaskPlaceholder' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeMaskedMaskPlaceholder', routerLink: { name: 'ComponentDatePickerDatetimeMaskedMaskPlaceholder' } },
             // 对齐方式
-            { i18nKey: 'app.aside.menu.datePickerAlign', routerLink: { name: 'ComponentDatePickerDatetimeMaskedAlign' } }
+            { i18nKey: 'app.compMenu.datePickerDatetimeMaskedAlign', routerLink: { name: 'ComponentDatePickerDatetimeMaskedAlign' } }
           ]
         },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerDatetimeShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeShortcutCode', routerLink: { name: 'ComponentDatePickerDatetimeShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerDatetimeShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeShortcutStatus', routerLink: { name: 'ComponentDatePickerDatetimeShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerDatetimeShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeShortcutPosition', routerLink: { name: 'ComponentDatePickerDatetimeShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerDatetimeShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerDatetimeShortcutCustom', routerLink: { name: 'ComponentDatePickerDatetimeShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerDatetimeDefVal' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeDefVal', routerLink: { name: 'ComponentDatePickerDatetimeDefVal' } },
         // 禁用时间选项
-        { i18nKey: 'app.aside.menu.datePickerDisabledOpt', routerLink: { name: 'ComponentDatePickerDatetimeDisabledOpt' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeDisabledOpt', routerLink: { name: 'ComponentDatePickerDatetimeDisabledOpt' } },
         // 自定义时间选项
-        { i18nKey: 'app.aside.menu.datePickerOpts', routerLink: { name: 'ComponentDatePickerDatetimeOpts' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeOpts', routerLink: { name: 'ComponentDatePickerDatetimeOpts' } },
         // 小圆点
-        { i18nKey: 'app.aside.menu.datePickerDot', routerLink: { name: 'ComponentDatePickerDatetimeDot' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeDot', routerLink: { name: 'ComponentDatePickerDatetimeDot' } },
         // 农历及节假日
-        { i18nKey: 'app.aside.menu.datePickerHolidays', routerLink: { name: 'ComponentDatePickerDatetimeHolidays' } },
+        { i18nKey: 'app.compMenu.datePickerDatetimeHolidays', routerLink: { name: 'ComponentDatePickerDatetimeHolidays' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.datePickerCustomSlotTemplate',
+          i18nKey: 'app.compMenu.datePickerCustomSlotTemplate',
           children: [
             // 自定义顶部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomTopTemplate', routerLink: { name: 'ComponentDatePickerDatetimeTemplateTop' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeTemplateTop', routerLink: { name: 'ComponentDatePickerDatetimeTemplateTop' } },
             // 自定义底部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomBottomTemplate', routerLink: { name: 'ComponentDatePickerDatetimeTemplateBottom' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeTemplateBottom', routerLink: { name: 'ComponentDatePickerDatetimeTemplateBottom' } },
             // 自定义左侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomLeftTemplate', routerLink: { name: 'ComponentDatePickerDatetimeTemplateLeft' } },
+            { i18nKey: 'app.compMenu.datePickerDatetimeTemplateLeft', routerLink: { name: 'ComponentDatePickerDatetimeTemplateLeft' } },
             // 自定义右侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomRightTemplate', routerLink: { name: 'ComponentDatePickerDatetimeTemplateRight' } }
+            { i18nKey: 'app.compMenu.datePickerDatetimeTemplateRight', routerLink: { name: 'ComponentDatePickerDatetimeTemplateRight' } }
           ]
         }
       ]
     },
     {
       // 周类型
-      i18nKey: 'app.aside.menu.datePickerWeekType',
+      i18nKey: 'app.compMenu.datePickerWeekType',
       children: [
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerWeekBase' } },
+        { i18nKey: 'app.compMenu.datePickerWeekBase', routerLink: { name: 'ComponentDatePickerWeekBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerWeekClearable' } },
+        { i18nKey: 'app.compMenu.datePickerWeekClearable', routerLink: { name: 'ComponentDatePickerWeekClearable' } },
         // 禁用
-        { i18nKey: 'app.aside.menu.datePickerDisabled', routerLink: { name: 'ComponentDatePickerWeekDisabled' } },
+        { i18nKey: 'app.compMenu.datePickerWeekDisabled', routerLink: { name: 'ComponentDatePickerWeekDisabled' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerWeekMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerWeekMultiple', routerLink: { name: 'ComponentDatePickerWeekMultiple' } },
         // 自定义周的开始日
-        { i18nKey: 'app.aside.menu.datePickerStartDay', routerLink: { name: 'ComponentDatePickerWeekStartDay' } },
+        { i18nKey: 'app.compMenu.datePickerWeekStartDay', routerLink: { name: 'ComponentDatePickerWeekStartDay' } },
         // 自定义返回值
-        { i18nKey: 'app.aside.menu.datePickerSelectDay', routerLink: { name: 'ComponentDatePickerWeekSelectDay' } },
+        { i18nKey: 'app.compMenu.datePickerWeekSelectDay', routerLink: { name: 'ComponentDatePickerWeekSelectDay' } },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerWeekShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerWeekShortcutCode', routerLink: { name: 'ComponentDatePickerWeekShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerWeekShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerWeekShortcutStatus', routerLink: { name: 'ComponentDatePickerWeekShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerWeekShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerWeekShortcutPosition', routerLink: { name: 'ComponentDatePickerWeekShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerWeekShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerWeekShortcutCustom', routerLink: { name: 'ComponentDatePickerWeekShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerWeekDefVal' } },
+        { i18nKey: 'app.compMenu.datePickerWeekDefVal', routerLink: { name: 'ComponentDatePickerWeekDefVal' } },
         {
           // 自定义插槽模板
-          i18nKey: 'app.aside.menu.datePickerCustomSlotTemplate',
+          i18nKey: 'app.compMenu.datePickerCustomSlotTemplate',
           children: [
             // 自定义顶部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomTopTemplate', routerLink: { name: 'ComponentDatePickerWeekTemplateTop' } },
+            { i18nKey: 'app.compMenu.datePickerWeekTemplateTop', routerLink: { name: 'ComponentDatePickerWeekTemplateTop' } },
             // 自定义底部模板
-            { i18nKey: 'app.aside.menu.datePickerCustomBottomTemplate', routerLink: { name: 'ComponentDatePickerWeekTemplateBottom' } },
+            { i18nKey: 'app.compMenu.datePickerWeekTemplateBottom', routerLink: { name: 'ComponentDatePickerWeekTemplateBottom' } },
             // 自定义左侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomLeftTemplate', routerLink: { name: 'ComponentDatePickerWeekTemplateLeft' } },
+            { i18nKey: 'app.compMenu.datePickerWeekTemplateLeft', routerLink: { name: 'ComponentDatePickerWeekTemplateLeft' } },
             // 自定义右侧模板
-            { i18nKey: 'app.aside.menu.datePickerCustomRightTemplate', routerLink: { name: 'ComponentDatePickerWeekTemplateRight' } }
+            { i18nKey: 'app.compMenu.datePickerWeekTemplateRight', routerLink: { name: 'ComponentDatePickerWeekTemplateRight' } }
           ]
         }
       ]
     },
     {
       // 月度类型
-      i18nKey: 'app.aside.menu.datePickerMonthType',
+      i18nKey: 'app.compMenu.datePickerMonthType',
       children: [
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerMonthBase' } },
+        { i18nKey: 'app.compMenu.datePickerMonthBase', routerLink: { name: 'ComponentDatePickerMonthBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerMonthClearable' } },
+        { i18nKey: 'app.compMenu.datePickerMonthClearable', routerLink: { name: 'ComponentDatePickerMonthClearable' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerMonthMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerMonthMultiple', routerLink: { name: 'ComponentDatePickerMonthMultiple' } },
         {
           // 掩码输入
-          i18nKey: 'app.aside.menu.datePickerMaskedInput',
+          i18nKey: 'app.compMenu.datePickerMaskedInput',
           children: [
             // 掩码输入
-            { i18nKey: 'app.aside.menu.datePickerMaskedInput', routerLink: { name: 'ComponentDatePickerMonthMaskedIsMasked' } },
+            { i18nKey: 'app.compMenu.datePickerMonthMaskedIsMasked', routerLink: { name: 'ComponentDatePickerMonthMaskedIsMasked' } },
             // 方向键操作
-            { i18nKey: 'app.aside.menu.datePickerArrowKey', routerLink: { name: 'ComponentDatePickerMonthMaskedIsArrow' } },
+            { i18nKey: 'app.compMenu.datePickerMonthMaskedIsArrow', routerLink: { name: 'ComponentDatePickerMonthMaskedIsArrow' } },
             // 掩码格式
-            { i18nKey: 'app.aside.menu.datePickerMaskFormat', routerLink: { name: 'ComponentDatePickerMonthMaskedFormat' } },
+            { i18nKey: 'app.compMenu.datePickerMonthMaskedFormat', routerLink: { name: 'ComponentDatePickerMonthMaskedFormat' } },
             // 自定义占位符
-            { i18nKey: 'app.aside.menu.datePickerMaskPlaceholder', routerLink: { name: 'ComponentDatePickerMonthMaskedMaskPlaceholder' } },
+            { i18nKey: 'app.compMenu.datePickerMonthMaskedMaskPlaceholder', routerLink: { name: 'ComponentDatePickerMonthMaskedMaskPlaceholder' } },
             // 对齐方式
-            { i18nKey: 'app.aside.menu.datePickerAlign', routerLink: { name: 'ComponentDatePickerMonthMaskedAlign' } }
+            { i18nKey: 'app.compMenu.datePickerMonthMaskedAlign', routerLink: { name: 'ComponentDatePickerMonthMaskedAlign' } }
           ]
         },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerMonthShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerMonthShortcutCode', routerLink: { name: 'ComponentDatePickerMonthShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerMonthShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerMonthShortcutStatus', routerLink: { name: 'ComponentDatePickerMonthShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerMonthShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerMonthShortcutPosition', routerLink: { name: 'ComponentDatePickerMonthShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerMonthShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerMonthShortcutCustom', routerLink: { name: 'ComponentDatePickerMonthShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerMonthDefVal' } }
+        { i18nKey: 'app.compMenu.datePickerMonthDefVal', routerLink: { name: 'ComponentDatePickerMonthDefVal' } }
       ]
     },
     {
       // 季度类型
-      i18nKey: 'app.aside.menu.datePickerQuarterType',
+      i18nKey: 'app.compMenu.datePickerQuarterType',
       children: [
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerQuarterBase' } },
+        { i18nKey: 'app.compMenu.datePickerQuarterBase', routerLink: { name: 'ComponentDatePickerQuarterBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerQuarterClearable' } },
+        { i18nKey: 'app.compMenu.datePickerQuarterClearable', routerLink: { name: 'ComponentDatePickerQuarterClearable' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerQuarterMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerQuarterMultiple', routerLink: { name: 'ComponentDatePickerQuarterMultiple' } },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerQuarterShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerQuarterShortcutCode', routerLink: { name: 'ComponentDatePickerQuarterShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerQuarterShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerQuarterShortcutStatus', routerLink: { name: 'ComponentDatePickerQuarterShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerQuarterShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerQuarterShortcutPosition', routerLink: { name: 'ComponentDatePickerQuarterShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerQuarterShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerQuarterShortcutCustom', routerLink: { name: 'ComponentDatePickerQuarterShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerQuarterDefVal' } }
+        { i18nKey: 'app.compMenu.datePickerQuarterDefVal', routerLink: { name: 'ComponentDatePickerQuarterDefVal' } }
       ]
     },
     {
       // 年度类型
-      i18nKey: 'app.aside.menu.datePickerYearType',
+      i18nKey: 'app.compMenu.datePickerYearType',
       children: [
         // 绑定值格式
-        { i18nKey: 'app.aside.menu.datePickerValueFormat', routerLink: { name: 'ComponentDatePickerYearBase' } },
+        { i18nKey: 'app.compMenu.datePickerYearBase', routerLink: { name: 'ComponentDatePickerYearBase' } },
         // 可清除
-        { i18nKey: 'app.aside.menu.datePickerClearable', routerLink: { name: 'ComponentDatePickerYearClearable' } },
+        { i18nKey: 'app.compMenu.datePickerYearClearable', routerLink: { name: 'ComponentDatePickerYearClearable' } },
         // 多选
-        { i18nKey: 'app.aside.menu.datePickerMultiple', routerLink: { name: 'ComponentDatePickerYearMultiple' } },
+        { i18nKey: 'app.compMenu.datePickerYearMultiple', routerLink: { name: 'ComponentDatePickerYearMultiple' } },
         {
           // 掩码输入
-          i18nKey: 'app.aside.menu.datePickerMaskedInput',
+          i18nKey: 'app.compMenu.datePickerMaskedInput',
           children: [
             // 掩码输入
-            { i18nKey: 'app.aside.menu.datePickerMaskedInput', routerLink: { name: 'ComponentDatePickerYearMaskedIsMasked' } },
+            { i18nKey: 'app.compMenu.datePickerYearMaskedIsMasked', routerLink: { name: 'ComponentDatePickerYearMaskedIsMasked' } },
             // 方向键操作
-            { i18nKey: 'app.aside.menu.datePickerArrowKey', routerLink: { name: 'ComponentDatePickerYearMaskedIsArrow' } },
+            { i18nKey: 'app.compMenu.datePickerYearMaskedIsArrow', routerLink: { name: 'ComponentDatePickerYearMaskedIsArrow' } },
             // 掩码格式
-            { i18nKey: 'app.aside.menu.datePickerMaskFormat', routerLink: { name: 'ComponentDatePickerYearMaskedFormat' } },
+            { i18nKey: 'app.compMenu.datePickerYearMaskedFormat', routerLink: { name: 'ComponentDatePickerYearMaskedFormat' } },
             // 自定义占位符
-            { i18nKey: 'app.aside.menu.datePickerMaskPlaceholder', routerLink: { name: 'ComponentDatePickerYearMaskedMaskPlaceholder' } },
+            { i18nKey: 'app.compMenu.datePickerYearMaskedMaskPlaceholder', routerLink: { name: 'ComponentDatePickerYearMaskedMaskPlaceholder' } },
             // 对齐方式
-            { i18nKey: 'app.aside.menu.datePickerAlign', routerLink: { name: 'ComponentDatePickerYearMaskedAlign' } }
+            { i18nKey: 'app.compMenu.datePickerYearMaskedAlign', routerLink: { name: 'ComponentDatePickerYearMaskedAlign' } }
           ]
         },
         {
           // 快捷按钮
-          i18nKey: 'app.aside.menu.datePickerShortcut',
+          i18nKey: 'app.compMenu.datePickerShortcut',
           children: [
             // 内置 Code
-            { i18nKey: 'app.aside.menu.datePickerShortcutCode', routerLink: { name: 'ComponentDatePickerYearShortcutCode' } },
+            { i18nKey: 'app.compMenu.datePickerYearShortcutCode', routerLink: { name: 'ComponentDatePickerYearShortcutCode' } },
             // 按钮状态颜色
-            { i18nKey: 'app.aside.menu.datePickerShortcutStatus', routerLink: { name: 'ComponentDatePickerYearShortcutStatus' } },
+            { i18nKey: 'app.compMenu.datePickerYearShortcutStatus', routerLink: { name: 'ComponentDatePickerYearShortcutStatus' } },
             // 显示位置
-            { i18nKey: 'app.aside.menu.datePickerShortcutPosition', routerLink: { name: 'ComponentDatePickerYearShortcutPosition' } },
+            { i18nKey: 'app.compMenu.datePickerYearShortcutPosition', routerLink: { name: 'ComponentDatePickerYearShortcutPosition' } },
             // 自定义按钮
-            { i18nKey: 'app.aside.menu.datePickerShortcutCustom', routerLink: { name: 'ComponentDatePickerYearShortcutCustom' } }
+            { i18nKey: 'app.compMenu.datePickerYearShortcutCustom', routerLink: { name: 'ComponentDatePickerYearShortcutCustom' } }
           ]
         },
         // 面板的默认日期
-        { i18nKey: 'app.aside.menu.datePickerDefVal', routerLink: { name: 'ComponentDatePickerYearDefVal' } }
+        { i18nKey: 'app.compMenu.datePickerYearDefVal', routerLink: { name: 'ComponentDatePickerYearDefVal' } }
       ]
     },
     {
       // 功能示例
-      i18nKey: 'app.aside.menu.datePickerFeatureExamples',
+      i18nKey: 'app.compMenu.datePickerFeatureExamples',
       children: [
         // 实现日期带小圆点
-        { i18nKey: 'app.aside.menu.datePickerFestivalMethod', routerLink: { name: 'ComponentDatePickerFestivalMethod' } },
+        { i18nKey: 'app.compMenu.datePickerFestivalMethod', routerLink: { name: 'ComponentDatePickerFestivalMethod' } },
         // 实现农历及节假日
-        { i18nKey: 'app.aside.menu.datePickerHolidaysExample', routerLink: { name: 'ComponentDatePickerHolidays' } }
+        { i18nKey: 'app.compMenu.datePickerHolidays', routerLink: { name: 'ComponentDatePickerHolidays' } }
       ]
     },
     {
       // 快捷按钮指令（全局复用）
-      i18nKey: 'app.aside.menu.datePickerShortcutGlobalCommands',
+      i18nKey: 'app.compMenu.datePickerShortcutGlobalCommands',
       children: [
         { title: 'API', routerLink: { name: 'GlobalCommandsDatePickerAPI' } },
         // 快捷按钮
-        { i18nKey: 'app.aside.menu.datePickerShortcut', routerLink: { name: 'GlobalCommandsDatePickerBase' } }
+        { i18nKey: 'app.compMenu.globalCommandsDatePickerBase', routerLink: { name: 'GlobalCommandsDatePickerBase' } }
       ]
     }
   ]

@@ -1,15 +1,23 @@
 import { NavVO } from '@/common/nav'
 
 export const avatarNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.displayAvatarTitle',
+  // Avatar 头像
+  i18nKey: 'app.compNames.avatar',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'avatar' } } },
-    { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentAvatarBase' } },
-    { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentAvatarSize' } },
-    { i18nKey: 'app.aside.menu.displayIcon', routerLink: { name: 'ComponentAvatarIcon' } },
-    { i18nKey: 'app.aside.menu.displayCircle', routerLink: { name: 'ComponentAvatarCircle' } },
-    { i18nKey: 'app.aside.menu.displayStatusColor', routerLink: { name: 'ComponentAvatarStatus' } },
-    { i18nKey: 'app.aside.menu.displayDot', routerLink: { name: 'ComponentAvatarDot' } },
-    { i18nKey: 'app.aside.menu.displayBadgeCount', routerLink: { name: 'ComponentAvatarCount' } }
+    // 基础
+    { i18nKey: 'app.compMenu.avatarBase', routerLink: { name: 'ComponentAvatarBase' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.avatarSize', routerLink: { name: 'ComponentAvatarSize' } },
+    // 图标
+    { i18nKey: 'app.compMenu.avatarIcon', routerLink: { name: 'ComponentAvatarIcon' } },
+    // 圆形
+    { i18nKey: 'app.compMenu.avatarCircle', routerLink: { name: 'ComponentAvatarCircle' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.avatarStatus', routerLink: { name: 'ComponentAvatarStatus' } },
+    // 小圆点
+    { i18nKey: 'app.compMenu.avatarDot', routerLink: { name: 'ComponentAvatarDot' } },
+    // 微标数量
+    { i18nKey: 'app.compMenu.avatarCount', routerLink: { name: 'ComponentAvatarCount' } }
   ]
 }

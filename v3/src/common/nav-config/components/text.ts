@@ -1,14 +1,21 @@
 import { NavVO } from '@/common/nav'
 
 export const textNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.textTitle',
+  // Text 文本
+  i18nKey: 'app.compNames.text',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'text' } }, keywords: 'vxe-textT' },
-    { i18nKey: 'app.aside.menu.basicSize', routerLink: { name: 'ComponentTextSize' } },
-    { i18nKey: 'app.aside.menu.basicStatusColor', routerLink: { name: 'ComponentTextStatus' } },
-    { i18nKey: 'app.aside.menu.basicLoading', routerLink: { name: 'ComponentTextLoading' } },
-    { i18nKey: 'app.aside.menu.basicPrefixIcon', routerLink: { name: 'ComponentTextIcon' } },
-    { i18nKey: 'app.aside.menu.basicSuffixIcon', routerLink: { name: 'ComponentTextSuffixIcon' } },
-    { i18nKey: 'app.aside.menu.basicClickToCopy', routerLink: { name: 'ComponentTextClickToCopy' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.textSize', routerLink: { name: 'ComponentTextSize' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.textStatus', routerLink: { name: 'ComponentTextStatus' } },
+    // 加载中
+    { i18nKey: 'app.compMenu.textLoading', routerLink: { name: 'ComponentTextLoading' } },
+    // 前缀图标
+    { i18nKey: 'app.compMenu.textIcon', routerLink: { name: 'ComponentTextIcon' } },
+    // 后缀图标
+    { i18nKey: 'app.compMenu.textSuffixIcon', routerLink: { name: 'ComponentTextSuffixIcon' } },
+    // 点击复制内容
+    { i18nKey: 'app.compMenu.textClickToCopy', routerLink: { name: 'ComponentTextClickToCopy' } }
   ]
 }

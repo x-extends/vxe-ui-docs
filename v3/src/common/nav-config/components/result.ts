@@ -1,19 +1,19 @@
 import { NavVO } from '@/common/nav'
 
 export const resultNavConfig: NavVO = {
-  // 结果页
-  i18nKey: 'app.aside.menu.resultTitle',
+  // Result 结果
+  i18nKey: 'app.compNames.result',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'result' } } },
-    // 基础用法
-    { i18nKey: 'app.aside.menu.feedbackResultBase', routerLink: { name: 'ComponentResultBase' } },
-    // 图标
-    { i18nKey: 'app.aside.menu.feedbackResultIcon', routerLink: { name: 'ComponentResultIcon' } },
+    // 基础
+    { i18nKey: 'app.compMenu.resultBase', routerLink: { name: 'ComponentResultBase' } },
+    // 自定义图标
+    { i18nKey: 'app.compMenu.resultIcon', routerLink: { name: 'ComponentResultIcon' } },
     // 状态颜色
-    { i18nKey: 'app.aside.menu.feedbackResultStatusColor', routerLink: { name: 'ComponentResultStatus' } },
-    // 自定义图片地址
-    { i18nKey: 'app.aside.menu.feedbackResultImageUrl', routerLink: { name: 'ComponentResultImageUrl' } },
-    // 额外内容
-    { i18nKey: 'app.aside.menu.feedbackResultExtra', routerLink: { name: 'ComponentResultExtra' } }
+    { i18nKey: 'app.compMenu.resultStatus', routerLink: { name: 'ComponentResultStatus' } },
+    // 自定义图片
+    { i18nKey: 'app.compMenu.resultImageUrl', routerLink: { name: 'ComponentResultImageUrl' } },
+    // 自定义操作按钮
+    { i18nKey: 'app.compMenu.resultExtra', routerLink: { name: 'ComponentResultExtra' } }
   ]
 }

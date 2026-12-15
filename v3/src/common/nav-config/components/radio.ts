@@ -1,23 +1,37 @@
 import { NavVO } from '@/common/nav'
 
 export const radioNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataRadioTitle',
+  // Radio 单选框
+  i18nKey: 'app.compNames.radio',
   children: [
     { title: 'Radio API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio' } } },
     { title: 'Radio Button API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio-button' } } },
     { title: 'Radio Group API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'radio-group' } } },
-    { i18nKey: 'app.aside.menu.dataRadioSize', routerLink: { name: 'ComponentRadioSize' } },
-    { i18nKey: 'app.aside.menu.dataRadioCustomValue', routerLink: { name: 'ComponentRadioValue' } },
-    { i18nKey: 'app.aside.menu.dataRadioDisabled', routerLink: { name: 'ComponentRadioDisabled' } },
-    { i18nKey: 'app.aside.menu.dataRadioAllowCancel', routerLink: { name: 'ComponentRadioStrict' } },
-    { i18nKey: 'app.aside.menu.dataRadioGroup', routerLink: { name: 'ComponentRadioGroup' } },
-    { i18nKey: 'app.aside.menu.radioVertical', routerLink: { name: 'ComponentRadioVertical' } },
-    { i18nKey: 'app.aside.menu.dataRadioButton', routerLink: { name: 'ComponentRadioButton' } },
-    { i18nKey: 'app.aside.menu.dataRadioButtonStatus', routerLink: { name: 'ComponentRadioButtonStatus' } },
-    { i18nKey: 'app.aside.menu.dataRadioButtonDisabled', routerLink: { name: 'ComponentRadioButtonDisabled' } },
-    { i18nKey: 'app.aside.menu.dataRadioButtonIcon', routerLink: { name: 'ComponentRadioButtonIcon' } },
-    { i18nKey: 'app.aside.menu.dataRadioOptions', routerLink: { name: 'ComponentRadioOptions' } },
-    { i18nKey: 'app.aside.menu.dataRadioDefaultValue', routerLink: { name: 'ComponentRadioDefaultValue' } },
-    { i18nKey: 'app.aside.menu.radioTemplate', routerLink: { name: 'ComponentRadioTemplate' } }
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.radioSize', routerLink: { name: 'ComponentRadioSize' } },
+    // 自定义值
+    { i18nKey: 'app.compMenu.radioValue', routerLink: { name: 'ComponentRadioValue' } },
+    // 禁用状态
+    { i18nKey: 'app.compMenu.radioDisabled', routerLink: { name: 'ComponentRadioDisabled' } },
+    // 允许取消
+    { i18nKey: 'app.compMenu.radioStrict', routerLink: { name: 'ComponentRadioStrict' } },
+    // 单选组
+    { i18nKey: 'app.compMenu.radioGroup', routerLink: { name: 'ComponentRadioGroup' } },
+    // 垂直布局
+    { i18nKey: 'app.compMenu.radioVertical', routerLink: { name: 'ComponentRadioVertical' } },
+    // 单选按钮
+    { i18nKey: 'app.compMenu.radioButton', routerLink: { name: 'ComponentRadioButton' } },
+    // 按钮状态颜色
+    { i18nKey: 'app.compMenu.radioButtonStatus', routerLink: { name: 'ComponentRadioButtonStatus' } },
+    // 按钮禁用
+    { i18nKey: 'app.compMenu.radioButtonDisabled', routerLink: { name: 'ComponentRadioButtonDisabled' } },
+    // 按钮图标
+    { i18nKey: 'app.compMenu.radioButtonIcon', routerLink: { name: 'ComponentRadioButtonIcon' } },
+    // 配置式选项
+    { i18nKey: 'app.compMenu.radioOptions', routerLink: { name: 'ComponentRadioOptions' } },
+    // 默认值
+    { i18nKey: 'app.compMenu.radioDefaultValue', routerLink: { name: 'ComponentRadioDefaultValue' } },
+    // 自定义插槽模板
+    { i18nKey: 'app.compMenu.radioTemplate', routerLink: { name: 'ComponentRadioTemplate' } }
   ]
 }

@@ -1,119 +1,195 @@
 import { NavVO } from '@/common/nav'
 
 export const modalNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.modalTitle',
+  // Modal 弹窗
+  i18nKey: 'app.compNames.modal',
   icon: 'vxe-icon-modal',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'modal' } } },
     {
-      i18nKey: 'app.aside.menu.modalMessageTitle',
+      // 消息框
+      i18nKey: 'app.compMenu.modalMessageTitle',
       children: [
-        { i18nKey: 'app.aside.menu.modalGlobalInvoke', routerLink: { name: 'ComponentModalMessageGlobal' } },
-        { i18nKey: 'app.aside.menu.modalUnique', routerLink: { name: 'ComponentModalMessageMultiple' } },
-        { i18nKey: 'app.aside.menu.modalStatusTip', routerLink: { name: 'ComponentModalMessageStatus' } },
-        { i18nKey: 'app.aside.menu.modalHtml', routerLink: { name: 'ComponentModalMessageHtml' } },
-        { i18nKey: 'app.aside.menu.modalCustomSlotTemplate', routerLink: { name: 'ComponentModalMessageTemplate' } }
+        // 全局调用
+        { i18nKey: 'app.compMenu.modalMessageGlobal', routerLink: { name: 'ComponentModalMessageGlobal' } },
+        // 唯一
+        { i18nKey: 'app.compMenu.modalMessageMultiple', routerLink: { name: 'ComponentModalMessageMultiple' } },
+        // 状态提示
+        { i18nKey: 'app.compMenu.modalMessageStatus', routerLink: { name: 'ComponentModalMessageStatus' } },
+        // 显示HTML标签
+        { i18nKey: 'app.compMenu.modalMessageHtml', routerLink: { name: 'ComponentModalMessageHtml' } },
+        // 自定义插槽模板
+        { i18nKey: 'app.compMenu.modalMessageTemplate', routerLink: { name: 'ComponentModalMessageTemplate' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalNotificationTitle',
+      // 通知框
+      i18nKey: 'app.compMenu.modalNotificationTitle',
       children: [
-        { i18nKey: 'app.aside.menu.modalGlobalInvoke', routerLink: { name: 'ComponentModalNotificationGlobal' } },
-        { i18nKey: 'app.aside.menu.modalUnique', routerLink: { name: 'ComponentModalNotificationMultiple' } },
-        { i18nKey: 'app.aside.menu.modalStatusTip', routerLink: { name: 'ComponentModalNotificationStatus' } },
-        { i18nKey: 'app.aside.menu.modalHtml', routerLink: { name: 'ComponentModalNotificationHtml' } },
-        { i18nKey: 'app.aside.menu.modalWithActionButtons', routerLink: { name: 'ComponentModalNotificationFooter' } },
-        { i18nKey: 'app.aside.menu.modalCustomSlotTemplate', routerLink: { name: 'ComponentModalNotificationTemplate' } }
+        // 全局调用
+        { i18nKey: 'app.compMenu.modalNotificationGlobal', routerLink: { name: 'ComponentModalNotificationGlobal' } },
+        // 唯一
+        { i18nKey: 'app.compMenu.modalNotificationMultiple', routerLink: { name: 'ComponentModalNotificationMultiple' } },
+        // 状态提示
+        { i18nKey: 'app.compMenu.modalNotificationStatus', routerLink: { name: 'ComponentModalNotificationStatus' } },
+        // 显示HTML标签
+        { i18nKey: 'app.compMenu.modalNotificationHtml', routerLink: { name: 'ComponentModalNotificationHtml' } },
+        // 带操作按钮
+        { i18nKey: 'app.compMenu.modalNotificationFooter', routerLink: { name: 'ComponentModalNotificationFooter' } },
+        // 自定义插槽模板
+        { i18nKey: 'app.compMenu.modalNotificationTemplate', routerLink: { name: 'ComponentModalNotificationTemplate' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalAlertTitle',
+      // 提示框
+      i18nKey: 'app.compMenu.modalAlertTitle',
       children: [
-        { i18nKey: 'app.aside.menu.modalGlobalInvoke', routerLink: { name: 'ComponentModalAlertGlobal' } },
-        { i18nKey: 'app.aside.menu.modalHtml', routerLink: { name: 'ComponentModalAlertHtml' } },
-        { i18nKey: 'app.aside.menu.modalMultiplePopup', routerLink: { name: 'ComponentModalAlertMultiple' } },
-        { i18nKey: 'app.aside.menu.modalDraggableDisabled', routerLink: { name: 'ComponentModalAlertDraggable' } },
-        { i18nKey: 'app.aside.menu.modalEscClosable', routerLink: { name: 'ComponentModalAlertEscClosable' } },
-        { i18nKey: 'app.aside.menu.modalStatusTip', routerLink: { name: 'ComponentModalAlertStatus' } },
-        { i18nKey: 'app.aside.menu.modalManualClose', routerLink: { name: 'ComponentModalAlertManual' } },
-        { i18nKey: 'app.aside.menu.modalCustomSlotTemplate', routerLink: { name: 'ComponentModalAlertTemplate' } }
+        // 全局调用
+        { i18nKey: 'app.compMenu.modalAlertGlobal', routerLink: { name: 'ComponentModalAlertGlobal' } },
+        // 显示HTML标签
+        { i18nKey: 'app.compMenu.modalAlertHtml', routerLink: { name: 'ComponentModalAlertHtml' } },
+        // 弹出多个
+        { i18nKey: 'app.compMenu.modalAlertMultiple', routerLink: { name: 'ComponentModalAlertMultiple' } },
+        // 禁止拖动
+        { i18nKey: 'app.compMenu.modalAlertDraggable', routerLink: { name: 'ComponentModalAlertDraggable' } },
+        // 按 Esc 键可关闭
+        { i18nKey: 'app.compMenu.modalAlertEscClosable', routerLink: { name: 'ComponentModalAlertEscClosable' } },
+        // 状态提示
+        { i18nKey: 'app.compMenu.modalAlertStatus', routerLink: { name: 'ComponentModalAlertStatus' } },
+        // 手动关闭
+        { i18nKey: 'app.compMenu.modalAlertManual', routerLink: { name: 'ComponentModalAlertManual' } },
+        // 自定义插槽模板
+        { i18nKey: 'app.compMenu.modalAlertTemplate', routerLink: { name: 'ComponentModalAlertTemplate' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalConfirmTitle',
+      // 确认框
+      i18nKey: 'app.compMenu.modalConfirmTitle',
       children: [
-        { i18nKey: 'app.aside.menu.modalGlobalInvoke', routerLink: { name: 'ComponentModalConfirmGlobal' } },
-        { i18nKey: 'app.aside.menu.modalLoading', routerLink: { name: 'ComponentModalConfirmLoading' } },
-        { i18nKey: 'app.aside.menu.modalHtml', routerLink: { name: 'ComponentModalConfirmHtml' } },
-        { i18nKey: 'app.aside.menu.modalMultiplePopup', routerLink: { name: 'ComponentModalConfirmMultiple' } },
-        { i18nKey: 'app.aside.menu.modalDraggableDisabled', routerLink: { name: 'ComponentModalConfirmDraggable' } },
-        { i18nKey: 'app.aside.menu.modalEscClosable', routerLink: { name: 'ComponentModalConfirmEscClosable' } },
-        { i18nKey: 'app.aside.menu.modalManualClose', routerLink: { name: 'ComponentModalConfirmManual' } },
-        { i18nKey: 'app.aside.menu.modalCustomSlotTemplate', routerLink: { name: 'ComponentModalConfirmTemplate' } }
+        // 全局调用
+        { i18nKey: 'app.compMenu.modalConfirmGlobal', routerLink: { name: 'ComponentModalConfirmGlobal' } },
+        // 加载中
+        { i18nKey: 'app.compMenu.modalConfirmLoading', routerLink: { name: 'ComponentModalConfirmLoading' } },
+        // 显示HTML标签
+        { i18nKey: 'app.compMenu.modalConfirmHtml', routerLink: { name: 'ComponentModalConfirmHtml' } },
+        // 弹出多个
+        { i18nKey: 'app.compMenu.modalConfirmMultiple', routerLink: { name: 'ComponentModalConfirmMultiple' } },
+        // 禁止拖动
+        { i18nKey: 'app.compMenu.modalConfirmDraggable', routerLink: { name: 'ComponentModalConfirmDraggable' } },
+        // 按 Esc 键可关闭
+        { i18nKey: 'app.compMenu.modalConfirmEscClosable', routerLink: { name: 'ComponentModalConfirmEscClosable' } },
+        // 手动关闭
+        { i18nKey: 'app.compMenu.modalConfirmManual', routerLink: { name: 'ComponentModalConfirmManual' } },
+        // 自定义插槽模板
+        { i18nKey: 'app.compMenu.modalConfirmTemplate', routerLink: { name: 'ComponentModalConfirmTemplate' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalModalTitle',
+      // 窗口模式
+      i18nKey: 'app.compMenu.modalModalTitle',
       children: [
-        { i18nKey: 'app.aside.menu.modalGlobalInvoke', routerLink: { name: 'ComponentModalModalGlobal' } },
-        { i18nKey: 'app.aside.menu.modalDialog', routerLink: { name: 'ComponentModalModalBase' } },
-        { i18nKey: 'app.aside.menu.modalSize', routerLink: { name: 'ComponentModalModalSize' } },
-        { i18nKey: 'app.aside.menu.modalCustomTemplate', routerLink: { name: 'ComponentModalModalTemplateFooter' } },
-        { i18nKey: 'app.aside.menu.modalFullSlotTemplate', routerLink: { name: 'ComponentModalModalTemplateLayout' } },
-        { i18nKey: 'app.aside.menu.modalBorder', routerLink: { name: 'ComponentModalModalBorder' } },
-        { i18nKey: 'app.aside.menu.modalTitleBg', routerLink: { name: 'ComponentModalModalTitleBg' } },
-        { i18nKey: 'app.aside.menu.modalPadding', routerLink: { name: 'ComponentModalModalPadding' } },
-        { i18nKey: 'app.aside.menu.modalLoading', routerLink: { name: 'ComponentModalModalLoading' } },
-        { i18nKey: 'app.aside.menu.modalPreload', routerLink: { name: 'ComponentModalModalPreload' } },
-        { i18nKey: 'app.aside.menu.modalHtml', routerLink: { name: 'ComponentModalModalHtml' } },
-        { i18nKey: 'app.aside.menu.modalMask', routerLink: { name: 'ComponentModalModalMask' } },
-        { i18nKey: 'app.aside.menu.modalLockScroll', routerLink: { name: 'ComponentModalModalLockScroll' } },
-        { i18nKey: 'app.aside.menu.modalLockView', routerLink: { name: 'ComponentModalModalLockView' } },
-        { i18nKey: 'app.aside.menu.modalDraggable', routerLink: { name: 'ComponentModalModalDraggable' } },
-        { i18nKey: 'app.aside.menu.modalMultipleWindows', routerLink: { name: 'ComponentModalModalMultiple' } },
-        { i18nKey: 'app.aside.menu.modalEscClosable', routerLink: { name: 'ComponentModalModalEscClosable' } },
-        { i18nKey: 'app.aside.menu.modalBeforeHide', routerLink: { name: 'ComponentModalModalBeforeHide' } },
-        { i18nKey: 'app.aside.menu.modalButton', routerLink: { name: 'ComponentModalModalButton' } },
-        { i18nKey: 'app.aside.menu.modalConfirmClosable', routerLink: { name: 'ComponentModalModalConfirmClosable' } },
-        { i18nKey: 'app.aside.menu.modalCancelClosable', routerLink: { name: 'ComponentModalModalCancelClosable' } },
-        { i18nKey: 'app.aside.menu.modalResize', routerLink: { name: 'ComponentModalModalResize' } },
-        { i18nKey: 'app.aside.menu.modalFullscreen', routerLink: { name: 'ComponentModalModalFullscreen' } },
-        { i18nKey: 'app.aside.menu.modalMaximize', routerLink: { name: 'ComponentModalModalMaximize' } },
-        { i18nKey: 'app.aside.menu.modalMinimize', routerLink: { name: 'ComponentModalModalMinimize' } },
-        { i18nKey: 'app.aside.menu.modalZoom', routerLink: { name: 'ComponentModalModalZoom' } },
-        { i18nKey: 'app.aside.menu.modalMinimizeLayout', routerLink: { name: 'ComponentModalModalMinimizeLayout' } },
-        { i18nKey: 'app.aside.menu.modalRemember', routerLink: { name: 'ComponentModalModalRemember' } },
-        { i18nKey: 'app.aside.menu.modalStorage', routerLink: { name: 'ComponentModalModalStorage' } },
-        { i18nKey: 'app.aside.menu.modalWithin', routerLink: { name: 'ComponentModalModalWithin' } },
-        { i18nKey: 'app.aside.menu.modalIframe', routerLink: { name: 'ComponentModalModalIframe' } },
-        { i18nKey: 'app.aside.menu.modalManual', routerLink: { name: 'ComponentModalModalManual' } },
-        { i18nKey: 'app.aside.menu.modalFull', routerLink: { name: 'ComponentModalModalFull' } }
+        // 全局调用
+        { i18nKey: 'app.compMenu.modalModalGlobal', routerLink: { name: 'ComponentModalModalGlobal' } },
+        // 弹窗
+        { i18nKey: 'app.compMenu.modalModalBase', routerLink: { name: 'ComponentModalModalBase' } },
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.modalModalSize', routerLink: { name: 'ComponentModalModalSize' } },
+        // 自定义模板
+        { i18nKey: 'app.compMenu.modalModalTemplateFooter', routerLink: { name: 'ComponentModalModalTemplateFooter' } },
+        // 完整插槽模板
+        { i18nKey: 'app.compMenu.modalModalTemplateLayout', routerLink: { name: 'ComponentModalModalTemplateLayout' } },
+        // 边框
+        { i18nKey: 'app.compMenu.modalModalBorder', routerLink: { name: 'ComponentModalModalBorder' } },
+        // 标题背景
+        { i18nKey: 'app.compMenu.modalModalTitleBg', routerLink: { name: 'ComponentModalModalTitleBg' } },
+        // 内边距
+        { i18nKey: 'app.compMenu.modalModalPadding', routerLink: { name: 'ComponentModalModalPadding' } },
+        // 加载中
+        { i18nKey: 'app.compMenu.modalModalLoading', routerLink: { name: 'ComponentModalModalLoading' } },
+        // 预加载
+        { i18nKey: 'app.compMenu.modalModalPreload', routerLink: { name: 'ComponentModalModalPreload' } },
+        // 显示HTML标签
+        { i18nKey: 'app.compMenu.modalModalHtml', routerLink: { name: 'ComponentModalModalHtml' } },
+        // 遮罩层
+        { i18nKey: 'app.compMenu.modalModalMask', routerLink: { name: 'ComponentModalModalMask' } },
+        // 锁页面滚动条
+        { i18nKey: 'app.compMenu.modalModalLockScroll', routerLink: { name: 'ComponentModalModalLockScroll' } },
+        // 锁定页面操作
+        { i18nKey: 'app.compMenu.modalModalLockView', routerLink: { name: 'ComponentModalModalLockView' } },
+        // 拖动窗口
+        { i18nKey: 'app.compMenu.modalModalDraggable', routerLink: { name: 'ComponentModalModalDraggable' } },
+        // 同时弹出多个窗口
+        { i18nKey: 'app.compMenu.modalModalMultiple', routerLink: { name: 'ComponentModalModalMultiple' } },
+        // 按 Esc 键可关闭
+        { i18nKey: 'app.compMenu.modalModalEscClosable', routerLink: { name: 'ComponentModalModalEscClosable' } },
+        // 拦截关闭
+        { i18nKey: 'app.compMenu.modalModalBeforeHide', routerLink: { name: 'ComponentModalModalBeforeHide' } },
+        // 操作按钮
+        { i18nKey: 'app.compMenu.modalModalButton', routerLink: { name: 'ComponentModalModalButton' } },
+        // 点击确认按钮不可关闭
+        { i18nKey: 'app.compMenu.modalModalConfirmClosable', routerLink: { name: 'ComponentModalModalConfirmClosable' } },
+        // 点击取消按钮不可关闭
+        { i18nKey: 'app.compMenu.modalModalCancelClosable', routerLink: { name: 'ComponentModalModalCancelClosable' } },
+        // 拖动调整宽高
+        { i18nKey: 'app.compMenu.modalModalResize', routerLink: { name: 'ComponentModalModalResize' } },
+        // 全屏展示
+        { i18nKey: 'app.compMenu.modalModalFullscreen', routerLink: { name: 'ComponentModalModalFullscreen' } },
+        // 窗口最大化
+        { i18nKey: 'app.compMenu.modalModalMaximize', routerLink: { name: 'ComponentModalModalMaximize' } },
+        // 窗口最小化
+        { i18nKey: 'app.compMenu.modalModalMinimize', routerLink: { name: 'ComponentModalModalMinimize' } },
+        // 最大化与最小化
+        { i18nKey: 'app.compMenu.modalModalZoom', routerLink: { name: 'ComponentModalModalZoom' } },
+        // 自定义窗口最小化的排列方式
+        { i18nKey: 'app.compMenu.modalModalMinimizeLayout', routerLink: { name: 'ComponentModalModalMinimizeLayout' } },
+        // 保留状态
+        { i18nKey: 'app.compMenu.modalModalRemember', routerLink: { name: 'ComponentModalModalRemember' } },
+        // 记忆功能
+        { i18nKey: 'app.compMenu.modalModalStorage', routerLink: { name: 'ComponentModalModalStorage' } },
+        // 显示到挂载区域中
+        { i18nKey: 'app.compMenu.modalModalWithin', routerLink: { name: 'ComponentModalModalWithin' } },
+        // 嵌入 iframe
+        { i18nKey: 'app.compMenu.modalModalIframe', routerLink: { name: 'ComponentModalModalIframe' } },
+        // 手动操作
+        { i18nKey: 'app.compMenu.modalModalManual', routerLink: { name: 'ComponentModalModalManual' } },
+        // 完整功能
+        { i18nKey: 'app.compMenu.modalModalFull', routerLink: { name: 'ComponentModalModalFull' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalScrollbar',
+      // 滚动条
+      i18nKey: 'app.compMenu.modalScrollbar',
       children: [
         {
-          i18nKey: 'app.aside.menu.modalNativeScrollbar',
+          // 原生滚动条
+          i18nKey: 'app.compMenu.modalNativeScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.modalUseScrollbar', routerLink: { name: 'ComponentModalModalScrollbarNativeScrollbar' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.modalModalScrollbarNativeScrollbar', routerLink: { name: 'ComponentModalModalScrollbarNativeScrollbar' } }
           ]
         },
         {
-          i18nKey: 'app.aside.menu.modalVirtualScrollbar',
+          // 虚拟滚动条
+          i18nKey: 'app.compMenu.modalVirtualScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.modalUseScrollbar', routerLink: { name: 'ComponentModalModalScrollbarUseScrollbarScrollbar' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.modalModalScrollbarUseScrollbarScrollbar', routerLink: { name: 'ComponentModalModalScrollbarUseScrollbarScrollbar' } }
           ]
         }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.modalFeatureExamples',
+      // 功能示例
+      i18nKey: 'app.compMenu.modalFeatureExamples',
       children: [
-        { i18nKey: 'app.aside.menu.modalWithForm', routerLink: { name: 'ComponentModalModalOtherForm' } },
-        { i18nKey: 'app.aside.menu.modalWithTable', routerLink: { name: 'ComponentModalModalOtherTable' } },
-        { i18nKey: 'app.aside.menu.modalLeftRightInModal', routerLink: { name: 'ComponentModalModalOtherLeftRight' } },
-        { i18nKey: 'app.aside.menu.modalSplitTableInModal', routerLink: { name: 'ComponentModalModalOtherSplitTable' } }
+        // 弹窗与表单
+        { i18nKey: 'app.compMenu.modalModalOtherForm', routerLink: { name: 'ComponentModalModalOtherForm' } },
+        // 弹窗与表格
+        { i18nKey: 'app.compMenu.modalModalOtherTable', routerLink: { name: 'ComponentModalModalOtherTable' } },
+        // 弹窗中实现左边树和右边表格
+        { i18nKey: 'app.compMenu.modalModalOtherLeftRight', routerLink: { name: 'ComponentModalModalOtherLeftRight' } },
+        // 弹窗中展示多表格
+        { i18nKey: 'app.compMenu.modalModalOtherSplitTable', routerLink: { name: 'ComponentModalModalOtherSplitTable' } }
       ]
     }
   ]

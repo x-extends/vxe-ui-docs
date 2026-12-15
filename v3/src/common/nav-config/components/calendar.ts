@@ -1,28 +1,46 @@
 import { NavVO } from '@/common/nav'
 
 export const calendarNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.displayCalendarTitle',
+  // Calendar 日历
+  i18nKey: 'app.compNames.calendar',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'calendar' } } },
-    { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentCalendarSize' } },
-    { i18nKey: 'app.aside.menu.displayHeight', routerLink: { name: 'ComponentCalendarHeight' } },
-    { i18nKey: 'app.aside.menu.displayDateView', routerLink: { name: 'ComponentCalendarDate' } },
-    { i18nKey: 'app.aside.menu.displayWeekView', routerLink: { name: 'ComponentCalendarWeek' } },
-    { i18nKey: 'app.aside.menu.displayMonthView', routerLink: { name: 'ComponentCalendarMonth' } },
-    { i18nKey: 'app.aside.menu.displayQuarterView', routerLink: { name: 'ComponentCalendarQuarter' } },
-    { i18nKey: 'app.aside.menu.displayYearView', routerLink: { name: 'ComponentCalendarYear' } },
-    { i18nKey: 'app.aside.menu.displayCustomStyle', routerLink: { name: 'ComponentCalendarCellStyle' } },
-    { i18nKey: 'app.aside.menu.displayShowFestival', routerLink: { name: 'ComponentCalendarFestivalMethod' } },
-    { i18nKey: 'app.aside.menu.displayEventListen', routerLink: { name: 'ComponentCalendarFestivalEvents' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.calendarSize', routerLink: { name: 'ComponentCalendarSize' } },
+    // 高度
+    { i18nKey: 'app.compMenu.calendarHeight', routerLink: { name: 'ComponentCalendarHeight' } },
+    // 日期视图
+    { i18nKey: 'app.compMenu.calendarDate', routerLink: { name: 'ComponentCalendarDate' } },
+    // 周视图
+    { i18nKey: 'app.compMenu.calendarWeek', routerLink: { name: 'ComponentCalendarWeek' } },
+    // 月度图
+    { i18nKey: 'app.compMenu.calendarMonth', routerLink: { name: 'ComponentCalendarMonth' } },
+    // 季度图
+    { i18nKey: 'app.compMenu.calendarQuarter', routerLink: { name: 'ComponentCalendarQuarter' } },
+    // 年度视图
+    { i18nKey: 'app.compMenu.calendarYear', routerLink: { name: 'ComponentCalendarYear' } },
+    // 自定义样式
+    { i18nKey: 'app.compMenu.calendarCellStyle', routerLink: { name: 'ComponentCalendarCellStyle' } },
+    // 显示节假日
+    { i18nKey: 'app.compMenu.calendarFestivalMethod', routerLink: { name: 'ComponentCalendarFestivalMethod' } },
+    // 事件监听
+    { i18nKey: 'app.compMenu.calendarFestivalEvents', routerLink: { name: 'ComponentCalendarFestivalEvents' } },
     {
-      i18nKey: 'app.aside.menu.displayContextMenu',
+      // 右键菜单
+      i18nKey: 'app.compMenu.calendarContextMenu',
       children: [
-        { i18nKey: 'app.aside.menu.displayConfigMenu', routerLink: { name: 'ComponentCalendarMenuBasics' } },
-        { i18nKey: 'app.aside.menu.displayPrefixAndSuffix', routerLink: { name: 'ComponentCalendarMenuIcon' } },
-        { i18nKey: 'app.aside.menu.displayIsDisabled', routerLink: { name: 'ComponentCalendarMenuDisabled' } },
-        { i18nKey: 'app.aside.menu.displayIsVisible', routerLink: { name: 'ComponentCalendarMenuVisible' } },
-        { i18nKey: 'app.aside.menu.displayAsyncLoading', routerLink: { name: 'ComponentCalendarMenuLoading' } },
-        { i18nKey: 'app.aside.menu.displayPermissionControl', routerLink: { name: 'ComponentCalendarMenuVisibleMethod' } }
+        // 配置菜单
+        { i18nKey: 'app.compMenu.calendarMenuBasics', routerLink: { name: 'ComponentCalendarMenuBasics' } },
+        // 前缀与后缀
+        { i18nKey: 'app.compMenu.calendarMenuIcon', routerLink: { name: 'ComponentCalendarMenuIcon' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.calendarMenuDisabled', routerLink: { name: 'ComponentCalendarMenuDisabled' } },
+        // 是否显示
+        { i18nKey: 'app.compMenu.calendarMenuVisible', routerLink: { name: 'ComponentCalendarMenuVisible' } },
+        // 异步加载中
+        { i18nKey: 'app.compMenu.calendarMenuLoading', routerLink: { name: 'ComponentCalendarMenuLoading' } },
+        // 权限控制
+        { i18nKey: 'app.compMenu.calendarMenuVisibleMethod', routerLink: { name: 'ComponentCalendarMenuVisibleMethod' } }
       ]
     }
   ]

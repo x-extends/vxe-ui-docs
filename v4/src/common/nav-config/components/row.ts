@@ -1,18 +1,28 @@
 import { NavVO } from '@/common/nav'
 
 export const rowNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.rowcolTitle',
+  // Row 行 Col 列
+  i18nKey: 'app.compNames.row',
   children: [
     { title: 'Row API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'row' } }, keywords: 'vxe-row' },
     { title: 'Col API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'col' } }, keywords: 'vxe-col' },
-    { i18nKey: 'app.aside.menu.basicRowColRatio', routerLink: { name: 'ComponentRowBase' } },
-    { i18nKey: 'app.aside.menu.basicVerticalLayout', routerLink: { name: 'ComponentRowVertical' } },
-    { i18nKey: 'app.aside.menu.basicAutoWrap', routerLink: { name: 'ComponentRowWrap' } },
-    { i18nKey: 'app.aside.menu.basicGap', routerLink: { name: 'ComponentRowGutter' } },
-    { i18nKey: 'app.aside.menu.basicFixedWidth', routerLink: { name: 'ComponentRowColWidth' } },
-    { i18nKey: 'app.aside.menu.basicFillWidth', routerLink: { name: 'ComponentRowColFill' } },
-    { i18nKey: 'app.aside.menu.basicAlign', routerLink: { name: 'ComponentRowColAlign' } },
-    { i18nKey: 'app.aside.menu.basicOverflowHidden', routerLink: { name: 'ComponentRowColEllipsis' } },
-    { i18nKey: 'app.aside.menu.basicGridLayout', routerLink: { name: 'ComponentRowColGrid' } }
+    // 占比
+    { i18nKey: 'app.compMenu.rowBase', routerLink: { name: 'ComponentRowBase' } },
+    // 垂直布局
+    { i18nKey: 'app.compMenu.rowVertical', routerLink: { name: 'ComponentRowVertical' } },
+    // 自动换行
+    { i18nKey: 'app.compMenu.rowWrap', routerLink: { name: 'ComponentRowWrap' } },
+    // 间距
+    { i18nKey: 'app.compMenu.rowGutter', routerLink: { name: 'ComponentRowGutter' } },
+    // 固定宽度
+    { i18nKey: 'app.compMenu.rowColWidth', routerLink: { name: 'ComponentRowColWidth' } },
+    // 铺满宽度
+    { i18nKey: 'app.compMenu.rowColFill', routerLink: { name: 'ComponentRowColFill' } },
+    // 对齐方式
+    { i18nKey: 'app.compMenu.rowColAlign', routerLink: { name: 'ComponentRowColAlign' } },
+    // 溢出隐藏
+    { i18nKey: 'app.compMenu.rowColEllipsis', routerLink: { name: 'ComponentRowColEllipsis' } },
+    // Grid 布局
+    { i18nKey: 'app.compMenu.rowColGrid', routerLink: { name: 'ComponentRowColGrid' } }
   ]
 }

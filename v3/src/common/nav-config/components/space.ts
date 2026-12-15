@@ -1,18 +1,29 @@
 import { NavVO } from '@/common/nav'
 
 export const spaceNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.displaySpaceTitle',
+  // Space 间距
+  i18nKey: 'app.compNames.space',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'space' } }, keywords: 'vxe-space' },
-    { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentSpaceBase' } },
-    { i18nKey: 'app.aside.menu.displaySize', routerLink: { name: 'ComponentSpaceSize' } },
-    { i18nKey: 'app.aside.menu.displayWidth', routerLink: { name: 'ComponentSpaceWidth' } },
-    { i18nKey: 'app.aside.menu.displayFillContainer', routerLink: { name: 'ComponentSpaceFill' } },
-    { i18nKey: 'app.aside.menu.displayCustomGap', routerLink: { name: 'ComponentSpaceGap' } },
-    { i18nKey: 'app.aside.menu.displayVerticalLayout', routerLink: { name: 'ComponentSpaceVertical' } },
-    { i18nKey: 'app.aside.menu.displayAutoWrap', routerLink: { name: 'ComponentSpaceWrap' } },
-    { i18nKey: 'app.aside.menu.displayAlign', routerLink: { name: 'ComponentSpaceAlign' } },
-    { i18nKey: 'app.aside.menu.displayItemWidth', routerLink: { name: 'ComponentSpaceItemWidth' } },
-    { i18nKey: 'app.aside.menu.displaySeparator', routerLink: { name: 'ComponentSpaceSeparator' } }
+    // 基础
+    { i18nKey: 'app.compMenu.spaceBase', routerLink: { name: 'ComponentSpaceBase' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.spaceSize', routerLink: { name: 'ComponentSpaceSize' } },
+    // 宽度
+    { i18nKey: 'app.compMenu.spaceWidth', routerLink: { name: 'ComponentSpaceWidth' } },
+    // 填充容器
+    { i18nKey: 'app.compMenu.spaceFill', routerLink: { name: 'ComponentSpaceFill' } },
+    // 自定义间距
+    { i18nKey: 'app.compMenu.spaceGap', routerLink: { name: 'ComponentSpaceGap' } },
+    // 纵向排版
+    { i18nKey: 'app.compMenu.spaceVertical', routerLink: { name: 'ComponentSpaceVertical' } },
+    // 自动换行
+    { i18nKey: 'app.compMenu.spaceWrap', routerLink: { name: 'ComponentSpaceWrap' } },
+    // 对齐方式
+    { i18nKey: 'app.compMenu.spaceAlign', routerLink: { name: 'ComponentSpaceAlign' } },
+    // 项宽度
+    { i18nKey: 'app.compMenu.spaceItemWidth', routerLink: { name: 'ComponentSpaceItemWidth' } },
+    // 间隔符
+    { i18nKey: 'app.compMenu.spaceSeparator', routerLink: { name: 'ComponentSpaceSeparator' } }
   ]
 }

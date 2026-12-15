@@ -1,31 +1,48 @@
 import { NavVO } from '@/common/nav'
 
 export const scrollbarNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.displayScrollbarTitle',
+  // Scrollbar 滚动条
+  i18nKey: 'app.compNames.scrollbar',
   children: [
     { title: 'Scrollbar API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'scrollbar' } }, keywords: 'vxe-scrollbar' },
-    { i18nKey: 'app.aside.menu.displayBase', routerLink: { name: 'ComponentScrollbarBase' } },
-    { i18nKey: 'app.aside.menu.displayLoading', routerLink: { name: 'ComponentScrollbarLoading' } },
-    { i18nKey: 'app.aside.menu.displayNativeScrollbar', routerLink: { name: 'ComponentScrollbarNative' } },
-    { i18nKey: 'app.aside.menu.displayPadding', routerLink: { name: 'ComponentScrollbarPadding' } },
-    { i18nKey: 'app.aside.menu.displayScrollbarWidth', routerLink: { name: 'ComponentScrollbarBarWidth' } },
-    { i18nKey: 'app.aside.menu.displayDisableScrollbar', routerLink: { name: 'ComponentScrollbarScrollbar' } },
-    { i18nKey: 'app.aside.menu.displayFloatingScrollbar', routerLink: { name: 'ComponentScrollbarFluentOverlay' } },
-    { i18nKey: 'app.aside.menu.displayDisplayPosition', routerLink: { name: 'ComponentScrollbarPosition' } },
-    { i18nKey: 'app.aside.menu.displayAutoHide', routerLink: { name: 'ComponentScrollbarAutoHide' } },
-    { i18nKey: 'app.aside.menu.displayManualScroll', routerLink: { name: 'ComponentScrollbarScrollTo' } },
-    { i18nKey: 'app.aside.menu.displayScrollEvent', routerLink: { name: 'ComponentScrollbarEvents' } },
+    // 基础
+    { i18nKey: 'app.compMenu.scrollbarBase', routerLink: { name: 'ComponentScrollbarBase' } },
+    // 加载中
+    { i18nKey: 'app.compMenu.scrollbarLoading', routerLink: { name: 'ComponentScrollbarLoading' } },
+    // 原生滚动条
+    { i18nKey: 'app.compMenu.scrollbarNative', routerLink: { name: 'ComponentScrollbarNative' } },
+    // 边距
+    { i18nKey: 'app.compMenu.scrollbarPadding', routerLink: { name: 'ComponentScrollbarPadding' } },
+    // 滚动条宽度
+    { i18nKey: 'app.compMenu.scrollbarBarWidth', routerLink: { name: 'ComponentScrollbarBarWidth' } },
+    // 禁用滚动条
+    { i18nKey: 'app.compMenu.scrollbarScrollbar', routerLink: { name: 'ComponentScrollbarScrollbar' } },
+    // 悬浮滚动条
+    { i18nKey: 'app.compMenu.scrollbarFluentOverlay', routerLink: { name: 'ComponentScrollbarFluentOverlay' } },
+    // 显示位置
+    { i18nKey: 'app.compMenu.scrollbarPosition', routerLink: { name: 'ComponentScrollbarPosition' } },
+    // 自动隐藏
+    { i18nKey: 'app.compMenu.scrollbarAutoHide', routerLink: { name: 'ComponentScrollbarAutoHide' } },
+    // 手动滚动
+    { i18nKey: 'app.compMenu.scrollbarScrollTo', routerLink: { name: 'ComponentScrollbarScrollTo' } },
+    // 滚动事件
+    { i18nKey: 'app.compMenu.scrollbarEvents', routerLink: { name: 'ComponentScrollbarEvents' } },
     {
-      i18nKey: 'app.aside.menu.displayInfiniteLoading',
+      // 无限加载
+      i18nKey: 'app.compMenu.scrollbarInfiniteLoading',
       children: [
-        { i18nKey: 'app.aside.menu.displayLoadRowsByThreshold', routerLink: { name: 'ComponentScrollbarLoadMoreBoundaryY' } }
+        // 指定阈值加载行
+        { i18nKey: 'app.compMenu.scrollbarLoadMoreBoundaryY', routerLink: { name: 'ComponentScrollbarLoadMoreBoundaryY' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.cssVar',
+      // Css 变量
+      i18nKey: 'app.compMenu.scrollbarVar',
       children: [
-        { i18nKey: 'app.aside.menu.displayScrollbarWidth', routerLink: { name: 'CssScrollBarWidth' } },
-        { i18nKey: 'app.aside.menu.displayScrollbarBgColor', routerLink: { name: 'CssScrollBgColor' } }
+        // 滚动条宽度
+        { i18nKey: 'app.compMenu.cssScrollBarWidth', routerLink: { name: 'CssScrollBarWidth' } },
+        // 滚动条背景色
+        { i18nKey: 'app.compMenu.cssScrollBgColor', routerLink: { name: 'CssScrollBgColor' } }
       ]
     }
   ]

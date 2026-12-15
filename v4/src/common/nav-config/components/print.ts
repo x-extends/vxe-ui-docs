@@ -1,35 +1,52 @@
 import { NavVO } from '@/common/nav'
 
 export const printNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.printTitle',
+  // Print 打印
+  i18nKey: 'app.compNames.print',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'print' } } },
     {
-      i18nKey: 'app.aside.menu.otherPrintGlobalInvoke',
+      // 全局调用
+      i18nKey: 'app.compMenu.printGlobalInvoke',
       children: [
-        { i18nKey: 'app.aside.menu.otherPrint', routerLink: { name: 'ComponentPrintGlobalPrint' } }
+        // 打印
+        { i18nKey: 'app.compMenu.printGlobalPrint', routerLink: { name: 'ComponentPrintGlobalPrint' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.otherPrintNormal',
+      // 常规打印
+      i18nKey: 'app.compMenu.printNormal',
       children: [
-        { i18nKey: 'app.aside.menu.otherPrintHtml', routerLink: { name: 'ComponentPrintBaseHtml' } },
-        { i18nKey: 'app.aside.menu.otherPrintImage', routerLink: { name: 'ComponentPrintBaseImg' } },
-        { i18nKey: 'app.aside.menu.otherPrintTable', routerLink: { name: 'ComponentPrintBaseTable' } }
+        // 打印 HTML
+        { i18nKey: 'app.compMenu.printBaseHtml', routerLink: { name: 'ComponentPrintBaseHtml' } },
+        // 打印图片
+        { i18nKey: 'app.compMenu.printBaseImg', routerLink: { name: 'ComponentPrintBaseImg' } },
+        // 打印表格
+        { i18nKey: 'app.compMenu.printBaseTable', routerLink: { name: 'ComponentPrintBaseTable' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.otherPrintPagination',
+      // 分页打印
+      i18nKey: 'app.compMenu.printPagination',
       children: [
-        { i18nKey: 'app.aside.menu.otherPrintPaginationBase', routerLink: { name: 'ComponentPrintPageBasics' } },
-        { i18nKey: 'app.aside.menu.otherPrintSetStyle', routerLink: { name: 'ComponentPrintPageStyle' } },
-        { i18nKey: 'app.aside.menu.otherPrintStyleUrls', routerLink: { name: 'ComponentPrintPageStyleUrls' } },
-        { i18nKey: 'app.aside.menu.otherPrintHeader', routerLink: { name: 'ComponentPrintPageHeader' } },
-        { i18nKey: 'app.aside.menu.otherPrintFooter', routerLink: { name: 'ComponentPrintPageFooter' } },
-        { i18nKey: 'app.aside.menu.otherPrintMargin', routerLink: { name: 'ComponentPrintPageMargin' } },
-        { i18nKey: 'app.aside.menu.otherPrintBatchImage', routerLink: { name: 'ComponentPrintPageImage' } },
-        { i18nKey: 'app.aside.menu.otherPrintPaginationTable', routerLink: { name: 'ComponentPrintPageTable' } },
-        { i18nKey: 'app.aside.menu.otherPrintCustomTemplate', routerLink: { name: 'ComponentPrintPageTemplate' } }
+        // 基础
+        { i18nKey: 'app.compMenu.printPageBasics', routerLink: { name: 'ComponentPrintPageBasics' } },
+        // 设置样式
+        { i18nKey: 'app.compMenu.printPageStyle', routerLink: { name: 'ComponentPrintPageStyle' } },
+        // 引入样式文件
+        { i18nKey: 'app.compMenu.printPageStyleUrls', routerLink: { name: 'ComponentPrintPageStyleUrls' } },
+        // 页眉/标题
+        { i18nKey: 'app.compMenu.printPageHeader', routerLink: { name: 'ComponentPrintPageHeader' } },
+        // 页尾/页码
+        { i18nKey: 'app.compMenu.printPageFooter', routerLink: { name: 'ComponentPrintPageFooter' } },
+        // 设置边距
+        { i18nKey: 'app.compMenu.printPageMargin', routerLink: { name: 'ComponentPrintPageMargin' } },
+        // 批量打印图片
+        { i18nKey: 'app.compMenu.printPageImage', routerLink: { name: 'ComponentPrintPageImage' } },
+        // 分页打印表格
+        { i18nKey: 'app.compMenu.printPageTable', routerLink: { name: 'ComponentPrintPageTable' } },
+        // 自定义模板
+        { i18nKey: 'app.compMenu.printPageTemplate', routerLink: { name: 'ComponentPrintPageTemplate' } }
       ]
     }
   ]

@@ -1,54 +1,78 @@
 import { NavVO } from '@/common/nav'
 
 export const cascaderNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataCascaderTitle',
+  // Cascader 级联选择
+  i18nKey: 'app.compNames.cascader',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'cascader' } } },
     {
-      i18nKey: 'app.aside.menu.dataCascaderBase',
+      // 基础
+      i18nKey: 'app.compMenu.cascaderBase',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderSize', routerLink: { name: 'ComponentCascaderBaseSize' } },
-        { i18nKey: 'app.aside.menu.dataCascaderHierarchy', routerLink: { name: 'ComponentCascaderBaseHierarchy' } },
-        { i18nKey: 'app.aside.menu.dataCascaderLeveling', routerLink: { name: 'ComponentCascaderBaseLeveling' } },
-        { i18nKey: 'app.aside.menu.dataCascaderMultiple', routerLink: { name: 'ComponentCascaderBaseMultiple' } },
-        { i18nKey: 'app.aside.menu.dataCascaderCustomIcon', routerLink: { name: 'ComponentCascaderBaseIcon' } },
-        { i18nKey: 'app.aside.menu.dataCascaderCustomField', routerLink: { name: 'ComponentCascaderBaseOptionProps' } },
-        { i18nKey: 'app.aside.menu.dataCascaderFullLabel', routerLink: { name: 'ComponentCascaderBaseFullLabel' } }
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.cascaderBaseSize', routerLink: { name: 'ComponentCascaderBaseSize' } },
+        // 层级结构
+        { i18nKey: 'app.compMenu.cascaderBaseHierarchy', routerLink: { name: 'ComponentCascaderBaseHierarchy' } },
+        // 平级结构
+        { i18nKey: 'app.compMenu.cascaderBaseLeveling', routerLink: { name: 'ComponentCascaderBaseLeveling' } },
+        // 多选
+        { i18nKey: 'app.compMenu.cascaderBaseMultiple', routerLink: { name: 'ComponentCascaderBaseMultiple' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.cascaderBaseIcon', routerLink: { name: 'ComponentCascaderBaseIcon' } },
+        // 自定义字段
+        { i18nKey: 'app.compMenu.cascaderBaseOptionProps', routerLink: { name: 'ComponentCascaderBaseOptionProps' } },
+        // 显示完整路径
+        { i18nKey: 'app.compMenu.cascaderBaseFullLabel', routerLink: { name: 'ComponentCascaderBaseFullLabel' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataCascaderRadio',
+      // 单选框
+      i18nKey: 'app.compMenu.cascaderRadio',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderShowRadio', routerLink: { name: 'ComponentCascaderRadioBase' } },
-        { i18nKey: 'app.aside.menu.dataCascaderSelectChildNode', routerLink: { name: 'ComponentCascaderRadioTrigger' } }
+        // 显示单选框
+        { i18nKey: 'app.compMenu.cascaderRadioBase', routerLink: { name: 'ComponentCascaderRadioBase' } },
+        // 选中子节点
+        { i18nKey: 'app.compMenu.cascaderRadioTrigger', routerLink: { name: 'ComponentCascaderRadioTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataCascaderCheckbox',
+      // 复选框
+      i18nKey: 'app.compMenu.cascaderCheckbox',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderShowCheckbox', routerLink: { name: 'ComponentCascaderCheckboxBase' } },
-        { i18nKey: 'app.aside.menu.dataCascaderCheckStrictly', routerLink: { name: 'ComponentCascaderCheckboxCheckStrictly' } },
-        { i18nKey: 'app.aside.menu.dataCascaderSelectChildNode', routerLink: { name: 'ComponentCascaderCheckboxTrigger' } }
+        // 显示复选框
+        { i18nKey: 'app.compMenu.cascaderCheckboxBase', routerLink: { name: 'ComponentCascaderCheckboxBase' } },
+        // 节点不关联
+        { i18nKey: 'app.compMenu.cascaderCheckboxCheckStrictly', routerLink: { name: 'ComponentCascaderCheckboxCheckStrictly' } },
+        // 选中子节点
+        { i18nKey: 'app.compMenu.cascaderCheckboxTrigger', routerLink: { name: 'ComponentCascaderCheckboxTrigger' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataCascaderSearch',
+      // 搜索
+      i18nKey: 'app.compMenu.cascaderSearch',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderFilterValue', routerLink: { name: 'ComponentCascaderSearchFilterValue' } },
-        { i18nKey: 'app.aside.menu.dataCascaderCustomFilterMethod', routerLink: { name: 'ComponentCascaderSearchFilterMethod' } }
+        // 过滤节点
+        { i18nKey: 'app.compMenu.cascaderSearchFilterValue', routerLink: { name: 'ComponentCascaderSearchFilterValue' } },
+        // 自定义过滤方法
+        { i18nKey: 'app.compMenu.cascaderSearchFilterMethod', routerLink: { name: 'ComponentCascaderSearchFilterMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataCascaderOperBtn',
+      // 操作按钮
+      i18nKey: 'app.compMenu.cascaderOperBtn',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderCloseButton', routerLink: { name: 'ComponentCascaderOperBtnClose' } },
-        { i18nKey: 'app.aside.menu.dataCascaderCheckedButton', routerLink: { name: 'ComponentCascaderOperBtnChecked' } }
+        // 关闭按钮
+        { i18nKey: 'app.compMenu.cascaderOperBtnClose', routerLink: { name: 'ComponentCascaderOperBtnClose' } },
+        // 多选按钮
+        { i18nKey: 'app.compMenu.cascaderOperBtnChecked', routerLink: { name: 'ComponentCascaderOperBtnChecked' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.dataCascaderFeatureExamples',
+      // 功能示例
+      i18nKey: 'app.compMenu.cascaderFeatureExamples',
       children: [
-        { i18nKey: 'app.aside.menu.dataCascaderRegion', routerLink: { name: 'ComponentCascaderOtherRegion' } }
+        // 省市区
+        { i18nKey: 'app.compMenu.cascaderOtherRegion', routerLink: { name: 'ComponentCascaderOtherRegion' } }
       ]
     }
   ]

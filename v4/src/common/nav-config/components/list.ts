@@ -1,127 +1,195 @@
 import { NavVO } from '@/common/nav'
 
 export const listNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.listTitle',
+  // List 列表
+  i18nKey: 'app.compNames.list',
   icon: 'vxe-icon-num-list',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'list' } }, keywords: 'vxe-list' },
     {
-      i18nKey: 'app.aside.menu.listBase',
+      // 基础
+      i18nKey: 'app.compMenu.listBase',
       children: [
-        { i18nKey: 'app.aside.menu.listBase', routerLink: { name: 'ComponentListBaseBasics' } },
-        { i18nKey: 'app.aside.menu.listHeight', routerLink: { name: 'ComponentListBaseAutoResize' } },
-        { i18nKey: 'app.aside.menu.listRowHeight', routerLink: { name: 'ComponentListBaseItemHeight' } },
-        { i18nKey: 'app.aside.menu.listPadding', routerLink: { name: 'ComponentListBasePadding' } },
-        { i18nKey: 'app.aside.menu.listHighlightRow', routerLink: { name: 'ComponentListBaseHover' } }
+        // 基础
+        { i18nKey: 'app.compMenu.listBaseBasics', routerLink: { name: 'ComponentListBaseBasics' } },
+        // 高度
+        { i18nKey: 'app.compMenu.listBaseAutoResize', routerLink: { name: 'ComponentListBaseAutoResize' } },
+        // 行高度
+        { i18nKey: 'app.compMenu.listBaseItemHeight', routerLink: { name: 'ComponentListBaseItemHeight' } },
+        // 内边距
+        { i18nKey: 'app.compMenu.listBasePadding', routerLink: { name: 'ComponentListBasePadding' } },
+        // 高亮行
+        { i18nKey: 'app.compMenu.listBaseHover', routerLink: { name: 'ComponentListBaseHover' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listCurrentRow',
+      // 当前行
+      i18nKey: 'app.compMenu.listCurrentRow',
       children: [
-        { i18nKey: 'app.aside.menu.listHighlightCurrentRow', routerLink: { name: 'ComponentListCurrentBase' } },
-        { i18nKey: 'app.aside.menu.listDisabled', routerLink: { name: 'ComponentListCurrentCurrentMethod' } }
+        // 高亮当前行
+        { i18nKey: 'app.compMenu.listCurrentBase', routerLink: { name: 'ComponentListCurrentBase' } },
+        // 禁用
+        { i18nKey: 'app.compMenu.listCurrentCurrentMethod', routerLink: { name: 'ComponentListCurrentCurrentMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listRadio',
+      // 单选框
+      i18nKey: 'app.compMenu.listRadio',
       children: [
-        { i18nKey: 'app.aside.menu.listSingleSelect', routerLink: { name: 'ComponentListRadioBase' } },
-        { i18nKey: 'app.aside.menu.listManualOperation', routerLink: { name: 'ComponentListRadioHandleManual' } },
-        { i18nKey: 'app.aside.menu.listHighlightSelectedNode', routerLink: { name: 'ComponentListRadioHighlight' } },
-        { i18nKey: 'app.aside.menu.listTriggerMethod', routerLink: { name: 'ComponentListRadioTrigger' } },
-        { i18nKey: 'app.aside.menu.listIsDisabled', routerLink: { name: 'ComponentListRadioCheckMethod' } },
-        { i18nKey: 'app.aside.menu.listIsHidden', routerLink: { name: 'ComponentListRadioVisibleMethod' } }
+        // 单选
+        { i18nKey: 'app.compMenu.listRadioBase', routerLink: { name: 'ComponentListRadioBase' } },
+        // 手动操作
+        { i18nKey: 'app.compMenu.listRadioHandleManual', routerLink: { name: 'ComponentListRadioHandleManual' } },
+        // 高亮选中节点
+        { i18nKey: 'app.compMenu.listRadioHighlight', routerLink: { name: 'ComponentListRadioHighlight' } },
+        // 触发方法
+        { i18nKey: 'app.compMenu.listRadioTrigger', routerLink: { name: 'ComponentListRadioTrigger' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.listRadioCheckMethod', routerLink: { name: 'ComponentListRadioCheckMethod' } },
+        // 是否隐藏
+        { i18nKey: 'app.compMenu.listRadioVisibleMethod', routerLink: { name: 'ComponentListRadioVisibleMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listCheckbox',
+      // 复选框
+      i18nKey: 'app.compMenu.listCheckbox',
       children: [
-        { i18nKey: 'app.aside.menu.listMultiSelect', routerLink: { name: 'ComponentListCheckboxBase' } },
-        { i18nKey: 'app.aside.menu.listManualOperation', routerLink: { name: 'ComponentListCheckboxHandleManual' } },
-        { i18nKey: 'app.aside.menu.listHighlightSelectedNode', routerLink: { name: 'ComponentListCheckboxHighlight' } },
-        { i18nKey: 'app.aside.menu.listTriggerMethod', routerLink: { name: 'ComponentListCheckboxTrigger' } },
-        { i18nKey: 'app.aside.menu.listIsDisabled', routerLink: { name: 'ComponentListCheckboxCheckMethod' } },
-        { i18nKey: 'app.aside.menu.listIsHidden', routerLink: { name: 'ComponentListCheckboxVisibleMethod' } }
+        // 多选
+        { i18nKey: 'app.compMenu.listCheckboxBase', routerLink: { name: 'ComponentListCheckboxBase' } },
+        // 手动操作
+        { i18nKey: 'app.compMenu.listCheckboxHandleManual', routerLink: { name: 'ComponentListCheckboxHandleManual' } },
+        // 高亮选中节点
+        { i18nKey: 'app.compMenu.listCheckboxHighlight', routerLink: { name: 'ComponentListCheckboxHighlight' } },
+        // 触发方法
+        { i18nKey: 'app.compMenu.listCheckboxTrigger', routerLink: { name: 'ComponentListCheckboxTrigger' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.listCheckboxCheckMethod', routerLink: { name: 'ComponentListCheckboxCheckMethod' } },
+        // 是否隐藏
+        { i18nKey: 'app.compMenu.listCheckboxVisibleMethod', routerLink: { name: 'ComponentListCheckboxVisibleMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listContextMenu',
+      // 右键菜单
+      i18nKey: 'app.compMenu.listContextMenu',
       children: [
-        { i18nKey: 'app.aside.menu.listConfigMenu', routerLink: { name: 'ComponentListMenuBasics' } },
-        { i18nKey: 'app.aside.menu.listPrefixAndSuffix', routerLink: { name: 'ComponentListMenuIcon' } },
-        { i18nKey: 'app.aside.menu.listIsDisabled', routerLink: { name: 'ComponentListMenuDisabled' } },
-        { i18nKey: 'app.aside.menu.listIsVisible', routerLink: { name: 'ComponentListMenuVisible' } },
-        { i18nKey: 'app.aside.menu.listAsyncLoading', routerLink: { name: 'ComponentListMenuLoading' } },
-        { i18nKey: 'app.aside.menu.listPermissionControl', routerLink: { name: 'ComponentListMenuVisibleMethod' } }
+        // 配置菜单
+        { i18nKey: 'app.compMenu.listMenuBasics', routerLink: { name: 'ComponentListMenuBasics' } },
+        // 前缀与后缀
+        { i18nKey: 'app.compMenu.listMenuIcon', routerLink: { name: 'ComponentListMenuIcon' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.listMenuDisabled', routerLink: { name: 'ComponentListMenuDisabled' } },
+        // 是否显示
+        { i18nKey: 'app.compMenu.listMenuVisible', routerLink: { name: 'ComponentListMenuVisible' } },
+        // 异步加载中
+        { i18nKey: 'app.compMenu.listMenuLoading', routerLink: { name: 'ComponentListMenuLoading' } },
+        // 权限控制
+        { i18nKey: 'app.compMenu.listMenuVisibleMethod', routerLink: { name: 'ComponentListMenuVisibleMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listDrag',
+      // 拖拽
+      i18nKey: 'app.compMenu.listDrag',
       children: [
-        { i18nKey: 'app.aside.menu.listDragReorderNode', routerLink: { name: 'ComponentListDragSort' } },
-        { i18nKey: 'app.aside.menu.listCustomIcon', routerLink: { name: 'ComponentListDragIcon' } },
-        { i18nKey: 'app.aside.menu.listDragGuideStyle', routerLink: { name: 'ComponentListDragShowGuidesStatus' } },
-        { i18nKey: 'app.aside.menu.listTriggerMode', routerLink: { name: 'ComponentListDragTrigger' } },
-        { i18nKey: 'app.aside.menu.listDragEvents', routerLink: { name: 'ComponentListDragEvents' } },
-        { i18nKey: 'app.aside.menu.listCustomTip', routerLink: { name: 'ComponentListDragTooltipMethod' } },
-        { i18nKey: 'app.aside.menu.listDisableDragButton', routerLink: { name: 'ComponentListDragDisabledMethod' } },
-        { i18nKey: 'app.aside.menu.listDragButtonVisible', routerLink: { name: 'ComponentListDragVisibleMethod' } },
-        { i18nKey: 'app.aside.menu.listDragIntercept', routerLink: { name: 'ComponentListDragDragMethod' } },
-        { i18nKey: 'app.aside.menu.listCrossListDrag', routerLink: { name: 'ComponentListDragDragCossList' } }
+        // 拖拽调整节点顺序
+        { i18nKey: 'app.compMenu.listDragSort', routerLink: { name: 'ComponentListDragSort' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.listDragIcon', routerLink: { name: 'ComponentListDragIcon' } },
+        // 拖拽辅助样式
+        { i18nKey: 'app.compMenu.listDragShowGuidesStatus', routerLink: { name: 'ComponentListDragShowGuidesStatus' } },
+        // 触发方式
+        { i18nKey: 'app.compMenu.listDragTrigger', routerLink: { name: 'ComponentListDragTrigger' } },
+        // 拖拽事件
+        { i18nKey: 'app.compMenu.listDragEvents', routerLink: { name: 'ComponentListDragEvents' } },
+        // 自定义提示
+        { i18nKey: 'app.compMenu.listDragTooltipMethod', routerLink: { name: 'ComponentListDragTooltipMethod' } },
+        // 禁用拖拽按钮
+        { i18nKey: 'app.compMenu.listDragDisabledMethod', routerLink: { name: 'ComponentListDragDisabledMethod' } },
+        // 拖拽按钮可视
+        { i18nKey: 'app.compMenu.listDragVisibleMethod', routerLink: { name: 'ComponentListDragVisibleMethod' } },
+        // 拖拽拦截
+        { i18nKey: 'app.compMenu.listDragDragMethod', routerLink: { name: 'ComponentListDragDragMethod' } },
+        // 跨列表拖拽
+        { i18nKey: 'app.compMenu.listDragDragCossList', routerLink: { name: 'ComponentListDragDragCossList' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listAddRemoveRow',
+      // 增删行
+      i18nKey: 'app.compMenu.listAddRemoveRow',
       children: [
-        { i18nKey: 'app.aside.menu.listInsertRow', routerLink: { name: 'ComponentListEditInsert' } },
-        { i18nKey: 'app.aside.menu.listRemoveRow', routerLink: { name: 'ComponentListEditRemove' } },
-        { i18nKey: 'app.aside.menu.listAddRemoveOperation', routerLink: { name: 'ComponentListEditFull' } }
+        // 新增行
+        { i18nKey: 'app.compMenu.listEditInsert', routerLink: { name: 'ComponentListEditInsert' } },
+        // 删除行
+        { i18nKey: 'app.compMenu.listEditRemove', routerLink: { name: 'ComponentListEditRemove' } },
+        // 增删操作
+        { i18nKey: 'app.compMenu.listEditFull', routerLink: { name: 'ComponentListEditFull' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listScrollbar',
+      // 滚动条
+      i18nKey: 'app.compMenu.listScrollbar',
       children: [
         {
-          i18nKey: 'app.aside.menu.listNativeScrollbar',
+          // 原生滚动条
+          i18nKey: 'app.compMenu.listNativeScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.listUseScrollbar', routerLink: { name: 'ComponentListScrollbarNativeScrollbar' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.listScrollbarNativeScrollbar', routerLink: { name: 'ComponentListScrollbarNativeScrollbar' } }
           ]
         },
         {
-          i18nKey: 'app.aside.menu.listVirtualScrollbar',
+          // 虚拟滚动条
+          i18nKey: 'app.compMenu.listVirtualScrollbar',
           children: [
-            { i18nKey: 'app.aside.menu.listUseScrollbar', routerLink: { name: 'ComponentListScrollbarUseScrollbarScrollbar' } },
-            { i18nKey: 'app.aside.menu.listScrollbarWidth', routerLink: { name: 'ComponentListScrollbarUseScrollbarBarWidth' } },
-            { i18nKey: 'app.aside.menu.listScrollbarColor', routerLink: { name: 'ComponentListScrollbarUseScrollbarBarColor' } },
-            { i18nKey: 'app.aside.menu.listDisplayPosition', routerLink: { name: 'ComponentListScrollbarUseScrollbarPosition' } },
-            { i18nKey: 'app.aside.menu.listAutoHide', routerLink: { name: 'ComponentListScrollbarUseScrollbarAutoHide' } },
-            { i18nKey: 'app.aside.menu.listFloatingScrollbar', routerLink: { name: 'ComponentListScrollbarUseScrollbarFluentOverlay' } }
+            // 使用滚动条
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarScrollbar', routerLink: { name: 'ComponentListScrollbarUseScrollbarScrollbar' } },
+            // 滚动条宽度
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarBarWidth', routerLink: { name: 'ComponentListScrollbarUseScrollbarBarWidth' } },
+            // 滚动条颜色
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarBarColor', routerLink: { name: 'ComponentListScrollbarUseScrollbarBarColor' } },
+            // 显示位置
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarPosition', routerLink: { name: 'ComponentListScrollbarUseScrollbarPosition' } },
+            // 自动隐藏
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarAutoHide', routerLink: { name: 'ComponentListScrollbarUseScrollbarAutoHide' } },
+            // 悬浮滚动条
+            { i18nKey: 'app.compMenu.listScrollbarUseScrollbarFluentOverlay', routerLink: { name: 'ComponentListScrollbarUseScrollbarFluentOverlay' } }
           ]
         }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listVirtualScrollLargeData',
+      // 虚拟滚动 - 海量数据
+      i18nKey: 'app.compMenu.listVirtualScrollLargeData',
       children: [
-        { i18nKey: 'app.aside.menu.listVerticalVirtualScroll', routerLink: { name: 'ComponentListScrollBasics' } }
+        // 纵向虚拟滚动
+        { i18nKey: 'app.compMenu.listScrollBasics', routerLink: { name: 'ComponentListScrollBasics' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.listCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.listCustomInnerHeaderTemplate', routerLink: { name: 'ComponentListTemplateHeader' } },
-        { i18nKey: 'app.aside.menu.listCustomFooterTemplate', routerLink: { name: 'ComponentListTemplateFooter' } },
-        { i18nKey: 'app.aside.menu.listCustomContentTemplate', routerLink: { name: 'ComponentListTemplateContent' } },
-        { i18nKey: 'app.aside.menu.listCustomListTemplate', routerLink: { name: 'ComponentListTemplateDefault' } }
+        // 自定义内顶部插槽模板
+        { i18nKey: 'app.compMenu.listTemplateHeader', routerLink: { name: 'ComponentListTemplateHeader' } },
+        // 自定义底部插槽模板
+        { i18nKey: 'app.compMenu.listTemplateFooter', routerLink: { name: 'ComponentListTemplateFooter' } },
+        // 自定义内容插槽模板
+        { i18nKey: 'app.compMenu.listTemplateContent', routerLink: { name: 'ComponentListTemplateContent' } },
+        // 自定义列表插槽模板
+        { i18nKey: 'app.compMenu.listTemplateDefault', routerLink: { name: 'ComponentListTemplateDefault' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.listFeatureExamples',
+      // 功能示例
+      i18nKey: 'app.compMenu.listFeatureExamples',
       children: [
-        { i18nKey: 'app.aside.menu.listVerticalVirtualList', routerLink: { name: 'ComponentListOtherVn' } },
-        { i18nKey: 'app.aside.menu.listLightweightVirtualTable', routerLink: { name: 'ComponentListOtherTable' } },
-        { i18nKey: 'app.aside.menu.listTransferSelection', routerLink: { name: 'ComponentListOtherListTransfer' } },
-        { i18nKey: 'app.aside.menu.listGridList', routerLink: { name: 'ComponentListOtherListMultiCol' } }
+        // 纵向虚拟列表
+        { i18nKey: 'app.compMenu.listOtherVn', routerLink: { name: 'ComponentListOtherVn' } },
+        // 实现轻量级虚拟表格
+        { i18nKey: 'app.compMenu.listOtherTable', routerLink: { name: 'ComponentListOtherTable' } },
+        // 实现列表穿梭框选择
+        { i18nKey: 'app.compMenu.listOtherListTransfer', routerLink: { name: 'ComponentListOtherListTransfer' } },
+        // 实现栅格化列表
+        { i18nKey: 'app.compMenu.listOtherListMultiCol', routerLink: { name: 'ComponentListOtherListMultiCol' } }
       ]
     }
   ]

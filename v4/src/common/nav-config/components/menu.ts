@@ -1,34 +1,54 @@
 import { NavVO } from '@/common/nav'
 
 export const menuNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.navigationMenuTitle',
+  // Menu 菜单
+  i18nKey: 'app.compNames.menu',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'menu' } } },
-    { i18nKey: 'app.aside.menu.navigationBase', routerLink: { name: 'ComponentMenuBase' } },
-    { i18nKey: 'app.aside.menu.navigationLoading', routerLink: { name: 'ComponentMenuLoading' } },
-    { i18nKey: 'app.aside.menu.navigationIcon', routerLink: { name: 'ComponentMenuIcon' } },
-    { i18nKey: 'app.aside.menu.navigationAccordion', routerLink: { name: 'ComponentMenuAccordion' } },
-    { i18nKey: 'app.aside.menu.navigationCollapsible', routerLink: { name: 'ComponentMenuCollapsed' } },
-    { i18nKey: 'app.aside.menu.navigationLinkMode', routerLink: { name: 'ComponentMenuLinkUrl' } },
-    { i18nKey: 'app.aside.menu.navigationRouterMode', routerLink: { name: 'ComponentMenuRouterLink' } },
-    { i18nKey: 'app.aside.menu.navigationPermissionCode', routerLink: { name: 'ComponentMenuPermissionCode' } },
+    // 基础
+    { i18nKey: 'app.compMenu.menuBase', routerLink: { name: 'ComponentMenuBase' } },
+    // 加载中
+    { i18nKey: 'app.compMenu.menuLoading', routerLink: { name: 'ComponentMenuLoading' } },
+    // 图标
+    { i18nKey: 'app.compMenu.menuIcon', routerLink: { name: 'ComponentMenuIcon' } },
+    // 手风琴效果
+    { i18nKey: 'app.compMenu.menuAccordion', routerLink: { name: 'ComponentMenuAccordion' } },
+    // 可折叠
+    { i18nKey: 'app.compMenu.menuCollapsed', routerLink: { name: 'ComponentMenuCollapsed' } },
+    // 链接模式
+    { i18nKey: 'app.compMenu.menuLinkUrl', routerLink: { name: 'ComponentMenuLinkUrl' } },
+    // 路由模式
+    { i18nKey: 'app.compMenu.menuRouterLink', routerLink: { name: 'ComponentMenuRouterLink' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.menuPermissionCode', routerLink: { name: 'ComponentMenuPermissionCode' } },
     {
-      i18nKey: 'app.aside.menu.navigationContextMenu',
+      // 右键菜单
+      i18nKey: 'app.compMenu.menuContextMenu',
       children: [
-        { i18nKey: 'app.aside.menu.navigationConfigMenu', routerLink: { name: 'ComponentMenuMenuBasics' } },
-        { i18nKey: 'app.aside.menu.navigationPrefixAndSuffix', routerLink: { name: 'ComponentMenuMenuIcon' } },
-        { i18nKey: 'app.aside.menu.navigationIsDisabled', routerLink: { name: 'ComponentMenuMenuDisabled' } },
-        { i18nKey: 'app.aside.menu.navigationIsVisible', routerLink: { name: 'ComponentMenuMenuVisible' } },
-        { i18nKey: 'app.aside.menu.navigationAsyncLoading', routerLink: { name: 'ComponentMenuMenuLoading' } },
-        { i18nKey: 'app.aside.menu.navigationPermissionControl', routerLink: { name: 'ComponentMenuMenuVisibleMethod' } }
+        // 配置菜单
+        { i18nKey: 'app.compMenu.menuMenuBasics', routerLink: { name: 'ComponentMenuMenuBasics' } },
+        // 前缀与后缀
+        { i18nKey: 'app.compMenu.menuMenuIcon', routerLink: { name: 'ComponentMenuMenuIcon' } },
+        // 是否禁用
+        { i18nKey: 'app.compMenu.menuMenuDisabled', routerLink: { name: 'ComponentMenuMenuDisabled' } },
+        // 是否显示
+        { i18nKey: 'app.compMenu.menuMenuVisible', routerLink: { name: 'ComponentMenuMenuVisible' } },
+        // 异步加载中
+        { i18nKey: 'app.compMenu.menuMenuLoading', routerLink: { name: 'ComponentMenuMenuLoading' } },
+        // 权限控制
+        { i18nKey: 'app.compMenu.menuMenuVisibleMethod', routerLink: { name: 'ComponentMenuMenuVisibleMethod' } }
       ]
     },
     {
-      i18nKey: 'app.aside.menu.navigationCustomSlotTemplate',
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.menuCustomSlotTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.navigationCustomMenuIcon', routerLink: { name: 'ComponentMenuTemplateIcon' } },
-        { i18nKey: 'app.aside.menu.navigationCustomMenuTitle', routerLink: { name: 'ComponentMenuTemplateTitle' } },
-        { i18nKey: 'app.aside.menu.navigationCustomMenuItem', routerLink: { name: 'ComponentMenuTemplateOption' } }
+        // 自定义菜单图标
+        { i18nKey: 'app.compMenu.menuTemplateIcon', routerLink: { name: 'ComponentMenuTemplateIcon' } },
+        // 自定义菜单标题
+        { i18nKey: 'app.compMenu.menuTemplateTitle', routerLink: { name: 'ComponentMenuTemplateTitle' } },
+        // 自定义菜单项
+        { i18nKey: 'app.compMenu.menuTemplateOption', routerLink: { name: 'ComponentMenuTemplateOption' } }
       ]
     }
   ]
