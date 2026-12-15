@@ -1,19 +1,28 @@
 import { NavVO } from '@/common/nav'
 
 export const pagerNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.navigationPagerTitle',
+  // Pager 分页
+  i18nKey: 'app.compNames.pager',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'pager' } } },
-    { i18nKey: 'app.aside.menu.navigationSize', routerLink: { name: 'ComponentPagerSize' } },
-    { i18nKey: 'app.aside.menu.navigationAlign', routerLink: { name: 'ComponentPagerAlign' } },
-    { i18nKey: 'app.aside.menu.navigationCustomPageSizeList', routerLink: { name: 'ComponentPagerPageSize' } },
-    { i18nKey: 'app.aside.menu.navigationCustomLayout', routerLink: { name: 'ComponentPagerLayout' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.pagerSize', routerLink: { name: 'ComponentPagerSize' } },
+    // 对齐方式
+    { i18nKey: 'app.compMenu.pagerAlign', routerLink: { name: 'ComponentPagerAlign' } },
+    // 自定义页大小列表
+    { i18nKey: 'app.compMenu.pagerPageSize', routerLink: { name: 'ComponentPagerPageSize' } },
+    // 自定义布局
+    { i18nKey: 'app.compMenu.pagerLayout', routerLink: { name: 'ComponentPagerLayout' } },
     {
-      i18nKey: 'app.aside.menu.navigationCustomTemplate',
+      // 自定义模板
+      i18nKey: 'app.compMenu.pagerCustomTemplate',
       children: [
-        { i18nKey: 'app.aside.menu.navigationLeftArea', routerLink: { name: 'ComponentPagerTemplateLeft' } },
-        { i18nKey: 'app.aside.menu.navigationRightArea', routerLink: { name: 'ComponentPagerTemplateRight' } },
-        { i18nKey: 'app.aside.menu.navigationFunctionArea', routerLink: { name: 'ComponentPagerTemplateFunc' } }
+        // 左侧区域
+        { i18nKey: 'app.compMenu.pagerTemplateLeft', routerLink: { name: 'ComponentPagerTemplateLeft' } },
+        // 右侧区域
+        { i18nKey: 'app.compMenu.pagerTemplateRight', routerLink: { name: 'ComponentPagerTemplateRight' } },
+        // 功能区
+        { i18nKey: 'app.compMenu.pagerTemplateFunc', routerLink: { name: 'ComponentPagerTemplateFunc' } }
       ]
     }
   ]

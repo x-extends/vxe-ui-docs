@@ -1,20 +1,32 @@
 import { NavVO } from '@/common/nav'
 
 export const passwordInputNavConfig: NavVO = {
-  i18nKey: 'app.aside.menu.dataPasswordInputTitle',
+  // PasswordInput 密码输入
+  i18nKey: 'app.compNames.passwordInput',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'password-input' } } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputSize', routerLink: { name: 'ComponentPasswordInputSize' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputClearable', routerLink: { name: 'ComponentPasswordInputClearable' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputReadonly', routerLink: { name: 'ComponentPasswordInputReadonly' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputEditable', routerLink: { name: 'ComponentPasswordInputEditable' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputDisabled', routerLink: { name: 'ComponentPasswordInputDisabled' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputWidth', routerLink: { name: 'ComponentPasswordInputWidth' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputIcon', routerLink: { name: 'ComponentPasswordInputIcon' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputFloatContent', routerLink: { name: 'ComponentPasswordInputFloatContent' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputFloatAlign', routerLink: { name: 'ComponentPasswordInputFloatAlign' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.passwordInputSize', routerLink: { name: 'ComponentPasswordInputSize' } },
+    // 可清除
+    { i18nKey: 'app.compMenu.passwordInputClearable', routerLink: { name: 'ComponentPasswordInputClearable' } },
+    // 只读模式
+    { i18nKey: 'app.compMenu.passwordInputReadonly', routerLink: { name: 'ComponentPasswordInputReadonly' } },
+    // 不可编辑
+    { i18nKey: 'app.compMenu.passwordInputEditable', routerLink: { name: 'ComponentPasswordInputEditable' } },
+    // 禁用
+    { i18nKey: 'app.compMenu.passwordInputDisabled', routerLink: { name: 'ComponentPasswordInputDisabled' } },
+    // 宽度
+    { i18nKey: 'app.compMenu.passwordInputWidth', routerLink: { name: 'ComponentPasswordInputWidth' } },
+    // 图标
+    { i18nKey: 'app.compMenu.passwordInputIcon', routerLink: { name: 'ComponentPasswordInputIcon' } },
+    // 浮动文字
+    { i18nKey: 'app.compMenu.passwordInputFloatContent', routerLink: { name: 'ComponentPasswordInputFloatContent' } },
+    // 对齐方式
+    { i18nKey: 'app.compMenu.passwordInputFloatAlign', routerLink: { name: 'ComponentPasswordInputFloatAlign' } },
     // { title: '显示 Tooltip 提示', routerLink: { name: 'ComponentPasswordInputShowTip' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputControls', routerLink: { name: 'ComponentPasswordInputControls' } },
-    { i18nKey: 'app.aside.menu.dataPasswordInputTemplate', routerLink: { name: 'ComponentPasswordInputTemplate' } }
+    // 控制按钮
+    { i18nKey: 'app.compMenu.passwordInputControls', routerLink: { name: 'ComponentPasswordInputControls' } },
+    // 自定义模板
+    { i18nKey: 'app.compMenu.passwordInputTemplate', routerLink: { name: 'ComponentPasswordInputTemplate' } }
   ]
 }
