@@ -15,28 +15,12 @@ export const colorPickerRouteConfig: RouteRecordConfig = {
         { path: 'effect', name: 'ComponentUploadGlobalColorEffect', component: () => import('@/views/color-picker/global/effect/CodeExample.vue') }
       ]
     },
-    {
-      path: 'size',
-      name: 'ComponentColorPickerSize',
-      component: () => import('@/views/color-picker/size/CodeExample.vue')
-    },
-    {
-      path: 'clearable',
-      name: 'ComponentColorPickerClearable',
-      component: () => import('@/views/color-picker/clearable/CodeExample.vue')
-    },
+    { path: 'size', name: 'ComponentColorPickerSize', component: () => import('@/views/color-picker/size/CodeExample.vue') },
+    { path: 'clearable', name: 'ComponentColorPickerClearable', component: () => import('@/views/color-picker/clearable/CodeExample.vue') },
     { path: 'defaultColor', name: 'ComponentColorPickerDefaultColor', component: () => import('@/views/color-picker/defaultColor/CodeExample.vue') },
-    {
-      path: 'colors',
-      name: 'ComponentColorPickerColors',
-      component: () => import('@/views/color-picker/colors/CodeExample.vue')
-    },
+    { path: 'colors', name: 'ComponentColorPickerColors', component: () => import('@/views/color-picker/colors/CodeExample.vue') },
     { path: 'rgb', name: 'ComponentColorPickerRgb', component: () => import('@/views/color-picker/rgb/CodeExample.vue') },
     { path: 'hex', name: 'ComponentColorPickerHex', component: () => import('@/views/color-picker/hex/CodeExample.vue') },
-    {
-      path: 'showEyeDropper',
-      name: 'ComponentColorPickerShowEyeDropper',
-      component: () => import('@/views/color-picker/showEyeDropper/CodeExample.vue')
-    }
+    { path: 'showEyeDropper', name: 'ComponentColorPickerShowEyeDropper', component: () => import('@/views/color-picker/showEyeDropper/CodeExample.vue') }
   ]
 }

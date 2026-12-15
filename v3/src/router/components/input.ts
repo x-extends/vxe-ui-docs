@@ -6,11 +6,7 @@ export const inputRouteConfig: RouteRecordConfig = {
   path: 'input',
   component: RouteLayout,
   children: [
-    {
-      path: 'size',
-      name: 'ComponentInputSize',
-      component: () => import('@/views/input/size/CodeExample.vue')
-    },
+    { path: 'size', name: 'ComponentInputSize', component: () => import('@/views/input/size/CodeExample.vue') },
     { path: 'type', name: 'ComponentInputType', component: () => import('@/views/input/type/CodeExample.vue') },
     { path: 'readonly', name: 'ComponentInputReadonly', component: () => import('@/views/input/readonly/CodeExample.vue') },
     { path: 'editable', name: 'ComponentInputEditable', component: () => import('@/views/input/editable/CodeExample.vue') },
@@ -74,35 +70,15 @@ export const inputRouteConfig: RouteRecordConfig = {
     //   component: () => import('@/views/input/float/CodeExample.vue')
     // },
     { path: 'floatContent', name: 'ComponentInputFloatContent', component: () => import('@/views/input/floatContent/CodeExample.vue') },
-    {
-      path: 'count',
-      name: 'ComponentInputCount',
-      component: () => import('@/views/input/count/CodeExample.vue')
-    },
-    {
-      path: 'prefix',
-      name: 'ComponentInputPrefix',
-      component: () => import('@/views/input/prefix/CodeExample.vue')
-    },
-    {
-      path: 'suffix',
-      name: 'ComponentInputSuffix',
-      component: () => import('@/views/input/suffix/CodeExample.vue')
-    },
+    { path: 'count', name: 'ComponentInputCount', component: () => import('@/views/input/count/CodeExample.vue') },
+    { path: 'prefix', name: 'ComponentInputPrefix', component: () => import('@/views/input/prefix/CodeExample.vue') },
+    { path: 'suffix', name: 'ComponentInputSuffix', component: () => import('@/views/input/suffix/CodeExample.vue') },
     {
       path: 'template',
       component: RouteLayout,
       children: [
-        {
-          path: 'prefix',
-          name: 'ComponentInputTemplatePrefix',
-          component: () => import('@/views/input/template/prefix/CodeExample.vue')
-        },
-        {
-          path: 'suffix',
-          name: 'ComponentInputTemplateSuffix',
-          component: () => import('@/views/input/template/suffix/CodeExample.vue')
-        }
+        { path: 'prefix', name: 'ComponentInputTemplatePrefix', component: () => import('@/views/input/template/prefix/CodeExample.vue') },
+        { path: 'suffix', name: 'ComponentInputTemplateSuffix', component: () => import('@/views/input/template/suffix/CodeExample.vue') }
       ]
     }
   ]

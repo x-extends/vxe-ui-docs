@@ -18,16 +18,8 @@ export const datePickerRouteConfig: RouteRecordConfig = {
         { path: 'disabled', name: 'ComponentDatePickerDateDisabled', component: () => import('@/views/date-picker/date/disabled/CodeExample.vue') },
         { path: 'readonly', name: 'ComponentDatePickerDateReadonly', component: () => import('@/views/date-picker/date/readonly/CodeExample.vue') },
         { path: 'editable', name: 'ComponentDatePickerDateEditable', component: () => import('@/views/date-picker/date/editable/CodeExample.vue') },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerDateMultiple',
-          component: () => import('@/views/date-picker/date/multiple/CodeExample.vue')
-        },
-        {
-          path: 'autoClose',
-          name: 'ComponentDatePickerDateAutoClose',
-          component: () => import('@/views/date-picker/date/autoClose/CodeExample.vue')
-        },
+        { path: 'multiple', name: 'ComponentDatePickerDateMultiple', component: () => import('@/views/date-picker/date/multiple/CodeExample.vue') },
+        { path: 'autoClose', name: 'ComponentDatePickerDateAutoClose', component: () => import('@/views/date-picker/date/autoClose/CodeExample.vue') },
         {
           path: 'masked',
           component: RouteLayout,
@@ -43,26 +35,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerDateShortcutCode',
-              component: () => import('@/views/date-picker/date/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerDateShortcutStatus',
-              component: () => import('@/views/date-picker/date/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerDateShortcutPosition',
-              component: () => import('@/views/date-picker/date/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerDateShortcutCustom',
-              component: () => import('@/views/date-picker/date/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerDateShortcutCode', component: () => import('@/views/date-picker/date/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerDateShortcutStatus', component: () => import('@/views/date-picker/date/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerDateShortcutPosition', component: () => import('@/views/date-picker/date/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerDateShortcutCustom', component: () => import('@/views/date-picker/date/shortcut/custom/CodeExample.vue') }
           ]
         },
         { path: 'minMax', name: 'ComponentDatePickerDateMinMax', component: () => import('@/views/date-picker/date/minMax/CodeExample.vue') },
@@ -77,26 +53,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'template',
           component: RouteLayout,
           children: [
-            {
-              path: 'top',
-              name: 'ComponentDatePickerDateTemplateTop',
-              component: () => import('@/views/date-picker/date/template/top/CodeExample.vue')
-            },
-            {
-              path: 'bottom',
-              name: 'ComponentDatePickerDateTemplateBottom',
-              component: () => import('@/views/date-picker/date/template/bottom/CodeExample.vue')
-            },
-            {
-              path: 'left',
-              name: 'ComponentDatePickerDateTemplateLeft',
-              component: () => import('@/views/date-picker/date/template/left/CodeExample.vue')
-            },
-            {
-              path: 'right',
-              name: 'ComponentDatePickerDateTemplateRight',
-              component: () => import('@/views/date-picker/date/template/right/CodeExample.vue')
-            }
+            { path: 'top', name: 'ComponentDatePickerDateTemplateTop', component: () => import('@/views/date-picker/date/template/top/CodeExample.vue') },
+            { path: 'bottom', name: 'ComponentDatePickerDateTemplateBottom', component: () => import('@/views/date-picker/date/template/bottom/CodeExample.vue') },
+            { path: 'left', name: 'ComponentDatePickerDateTemplateLeft', component: () => import('@/views/date-picker/date/template/left/CodeExample.vue') },
+            { path: 'right', name: 'ComponentDatePickerDateTemplateRight', component: () => import('@/views/date-picker/date/template/right/CodeExample.vue') }
           ]
         }
       ]
@@ -105,56 +65,20 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       path: 'week',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentDatePickerWeekBase',
-          component: () => import('@/views/date-picker/week/base/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerWeekBase', component: () => import('@/views/date-picker/week/base/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerWeekClearable', component: () => import('@/views/date-picker/week/clearable/CodeExample.vue') },
-        {
-          path: 'disabled',
-          name: 'ComponentDatePickerWeekDisabled',
-          component: () => import('@/views/date-picker/week/disabled/CodeExample.vue')
-        },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerWeekMultiple',
-          component: () => import('@/views/date-picker/week/multiple/CodeExample.vue')
-        },
-        {
-          path: 'startDay',
-          name: 'ComponentDatePickerWeekStartDay',
-          component: () => import('@/views/date-picker/week/startDay/CodeExample.vue')
-        },
-        {
-          path: 'selectDay',
-          name: 'ComponentDatePickerWeekSelectDay',
-          component: () => import('@/views/date-picker/week/selectDay/CodeExample.vue')
-        },
+        { path: 'disabled', name: 'ComponentDatePickerWeekDisabled', component: () => import('@/views/date-picker/week/disabled/CodeExample.vue') },
+        { path: 'multiple', name: 'ComponentDatePickerWeekMultiple', component: () => import('@/views/date-picker/week/multiple/CodeExample.vue') },
+        { path: 'startDay', name: 'ComponentDatePickerWeekStartDay', component: () => import('@/views/date-picker/week/startDay/CodeExample.vue') },
+        { path: 'selectDay', name: 'ComponentDatePickerWeekSelectDay', component: () => import('@/views/date-picker/week/selectDay/CodeExample.vue') },
         {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerWeekShortcutCode',
-              component: () => import('@/views/date-picker/week/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerWeekShortcutStatus',
-              component: () => import('@/views/date-picker/week/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerWeekShortcutPosition',
-              component: () => import('@/views/date-picker/week/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerWeekShortcutCustom',
-              component: () => import('@/views/date-picker/week/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerWeekShortcutCode', component: () => import('@/views/date-picker/week/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerWeekShortcutStatus', component: () => import('@/views/date-picker/week/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerWeekShortcutPosition', component: () => import('@/views/date-picker/week/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerWeekShortcutCustom', component: () => import('@/views/date-picker/week/shortcut/custom/CodeExample.vue') }
           ]
         },
         { path: 'defVal', name: 'ComponentDatePickerWeekDefVal', component: () => import('@/views/date-picker/week/defVal/CodeExample.vue') },
@@ -162,26 +86,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'template',
           component: RouteLayout,
           children: [
-            {
-              path: 'top',
-              name: 'ComponentDatePickerWeekTemplateTop',
-              component: () => import('@/views/date-picker/week/template/top/CodeExample.vue')
-            },
-            {
-              path: 'bottom',
-              name: 'ComponentDatePickerWeekTemplateBottom',
-              component: () => import('@/views/date-picker/week/template/bottom/CodeExample.vue')
-            },
-            {
-              path: 'left',
-              name: 'ComponentDatePickerWeekTemplateLeft',
-              component: () => import('@/views/date-picker/week/template/left/CodeExample.vue')
-            },
-            {
-              path: 'right',
-              name: 'ComponentDatePickerWeekTemplateRight',
-              component: () => import('@/views/date-picker/week/template/right/CodeExample.vue')
-            }
+            { path: 'top', name: 'ComponentDatePickerWeekTemplateTop', component: () => import('@/views/date-picker/week/template/top/CodeExample.vue') },
+            { path: 'bottom', name: 'ComponentDatePickerWeekTemplateBottom', component: () => import('@/views/date-picker/week/template/bottom/CodeExample.vue') },
+            { path: 'left', name: 'ComponentDatePickerWeekTemplateLeft', component: () => import('@/views/date-picker/week/template/left/CodeExample.vue') },
+            { path: 'right', name: 'ComponentDatePickerWeekTemplateRight', component: () => import('@/views/date-picker/week/template/right/CodeExample.vue') }
           ]
         }
       ]
@@ -190,17 +98,9 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       path: 'month',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentDatePickerMonthBase',
-          component: () => import('@/views/date-picker/month/base/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerMonthBase', component: () => import('@/views/date-picker/month/base/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerMonthClearable', component: () => import('@/views/date-picker/month/clearable/CodeExample.vue') },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerMonthMultiple',
-          component: () => import('@/views/date-picker/month/multiple/CodeExample.vue')
-        },
+        { path: 'multiple', name: 'ComponentDatePickerMonthMultiple', component: () => import('@/views/date-picker/month/multiple/CodeExample.vue') },
         { path: 'defVal', name: 'ComponentDatePickerMonthDefVal', component: () => import('@/views/date-picker/month/defVal/CodeExample.vue') },
         {
           path: 'masked',
@@ -217,26 +117,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerMonthShortcutCode',
-              component: () => import('@/views/date-picker/month/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerMonthShortcutStatus',
-              component: () => import('@/views/date-picker/month/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerMonthShortcutPosition',
-              component: () => import('@/views/date-picker/month/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerMonthShortcutCustom',
-              component: () => import('@/views/date-picker/month/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerMonthShortcutCode', component: () => import('@/views/date-picker/month/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerMonthShortcutStatus', component: () => import('@/views/date-picker/month/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerMonthShortcutPosition', component: () => import('@/views/date-picker/month/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerMonthShortcutCustom', component: () => import('@/views/date-picker/month/shortcut/custom/CodeExample.vue') }
           ]
         }
       ]
@@ -245,42 +129,18 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       path: 'quarter',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentDatePickerQuarterBase',
-          component: () => import('@/views/date-picker/quarter/base/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerQuarterBase', component: () => import('@/views/date-picker/quarter/base/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerQuarterClearable', component: () => import('@/views/date-picker/quarter/clearable/CodeExample.vue') },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerQuarterMultiple',
-          component: () => import('@/views/date-picker/quarter/multiple/CodeExample.vue')
-        },
+        { path: 'multiple', name: 'ComponentDatePickerQuarterMultiple', component: () => import('@/views/date-picker/quarter/multiple/CodeExample.vue') },
         { path: 'defVal', name: 'ComponentDatePickerQuarterDefVal', component: () => import('@/views/date-picker/quarter/defVal/CodeExample.vue') },
         {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerQuarterShortcutCode',
-              component: () => import('@/views/date-picker/quarter/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerQuarterShortcutStatus',
-              component: () => import('@/views/date-picker/quarter/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerQuarterShortcutPosition',
-              component: () => import('@/views/date-picker/quarter/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerQuarterShortcutCustom',
-              component: () => import('@/views/date-picker/quarter/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerQuarterShortcutCode', component: () => import('@/views/date-picker/quarter/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerQuarterShortcutStatus', component: () => import('@/views/date-picker/quarter/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerQuarterShortcutPosition', component: () => import('@/views/date-picker/quarter/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerQuarterShortcutCustom', component: () => import('@/views/date-picker/quarter/shortcut/custom/CodeExample.vue') }
           ]
         }
       ]
@@ -289,17 +149,9 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       path: 'year',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentDatePickerYearBase',
-          component: () => import('@/views/date-picker/year/base/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerYearBase', component: () => import('@/views/date-picker/year/base/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerYearClearable', component: () => import('@/views/date-picker/year/clearable/CodeExample.vue') },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerYearMultiple',
-          component: () => import('@/views/date-picker/year/multiple/CodeExample.vue')
-        },
+        { path: 'multiple', name: 'ComponentDatePickerYearMultiple', component: () => import('@/views/date-picker/year/multiple/CodeExample.vue') },
         { path: 'defVal', name: 'ComponentDatePickerYearDefVal', component: () => import('@/views/date-picker/year/defVal/CodeExample.vue') },
         {
           path: 'masked',
@@ -316,26 +168,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerYearShortcutCode',
-              component: () => import('@/views/date-picker/year/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerYearShortcutStatus',
-              component: () => import('@/views/date-picker/year/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerYearShortcutPosition',
-              component: () => import('@/views/date-picker/year/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerYearShortcutCustom',
-              component: () => import('@/views/date-picker/year/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerYearShortcutCode', component: () => import('@/views/date-picker/year/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerYearShortcutStatus', component: () => import('@/views/date-picker/year/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerYearShortcutPosition', component: () => import('@/views/date-picker/year/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerYearShortcutCustom', component: () => import('@/views/date-picker/year/shortcut/custom/CodeExample.vue') }
           ]
         }
       ]
@@ -345,22 +181,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'size', name: 'ComponentDatePickerTimeSize', component: () => import('@/views/date-picker/time/size/CodeExample.vue') },
-        {
-          path: 'base',
-          name: 'ComponentDatePickerTimeBase',
-          component: () => import('@/views/date-picker/time/base/CodeExample.vue')
-        },
-        {
-          path: 'disabled',
-          name: 'ComponentDatePickerTimeDisabled',
-          component: () => import('@/views/date-picker/time/disabled/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerTimeBase', component: () => import('@/views/date-picker/time/base/CodeExample.vue') },
+        { path: 'disabled', name: 'ComponentDatePickerTimeDisabled', component: () => import('@/views/date-picker/time/disabled/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerTimeClearable', component: () => import('@/views/date-picker/time/clearable/CodeExample.vue') },
-        {
-          path: 'valueFormat',
-          name: 'ComponentDatePickerTimeValueFormat',
-          component: () => import('@/views/date-picker/time/valueFormat/CodeExample.vue')
-        },
+        { path: 'valueFormat', name: 'ComponentDatePickerTimeValueFormat', component: () => import('@/views/date-picker/time/valueFormat/CodeExample.vue') },
         {
           path: 'masked',
           component: RouteLayout,
@@ -391,11 +215,7 @@ export const datePickerRouteConfig: RouteRecordConfig = {
             //   name: 'ComponentDatePickerTimeShortcutPosition',
             //   component: () => import('@/views/date-picker/time/shortcut/position/CodeExample.vue')
             // },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerTimeShortcutCustom',
-              component: () => import('@/views/date-picker/time/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'custom', name: 'ComponentDatePickerTimeShortcutCustom', component: () => import('@/views/date-picker/time/shortcut/custom/CodeExample.vue') }
           ]
         },
         { path: 'defVal', name: 'ComponentDatePickerTimeDefVal', component: () => import('@/views/date-picker/time/defVal/CodeExample.vue') },
@@ -405,26 +225,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'template',
           component: RouteLayout,
           children: [
-            {
-              path: 'top',
-              name: 'ComponentDatePickerTimeTemplateTop',
-              component: () => import('@/views/date-picker/time/template/top/CodeExample.vue')
-            },
-            {
-              path: 'bottom',
-              name: 'ComponentDatePickerTimeTemplateBottom',
-              component: () => import('@/views/date-picker/time/template/bottom/CodeExample.vue')
-            },
-            {
-              path: 'left',
-              name: 'ComponentDatePickerTimeTemplateLeft',
-              component: () => import('@/views/date-picker/time/template/left/CodeExample.vue')
-            },
-            {
-              path: 'right',
-              name: 'ComponentDatePickerTimeTemplateRight',
-              component: () => import('@/views/date-picker/time/template/right/CodeExample.vue')
-            }
+            { path: 'top', name: 'ComponentDatePickerTimeTemplateTop', component: () => import('@/views/date-picker/time/template/top/CodeExample.vue') },
+            { path: 'bottom', name: 'ComponentDatePickerTimeTemplateBottom', component: () => import('@/views/date-picker/time/template/bottom/CodeExample.vue') },
+            { path: 'left', name: 'ComponentDatePickerTimeTemplateLeft', component: () => import('@/views/date-picker/time/template/left/CodeExample.vue') },
+            { path: 'right', name: 'ComponentDatePickerTimeTemplateRight', component: () => import('@/views/date-picker/time/template/right/CodeExample.vue') }
           ]
         }
       ]
@@ -433,28 +237,12 @@ export const datePickerRouteConfig: RouteRecordConfig = {
       path: 'datetime',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentDatePickerDatetimeBase',
-          component: () => import('@/views/date-picker/datetime/base/CodeExample.vue')
-        },
-        {
-          path: 'disabled',
-          name: 'ComponentDatePickerDatetimeDisabled',
-          component: () => import('@/views/date-picker/datetime/disabled/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentDatePickerDatetimeBase', component: () => import('@/views/date-picker/datetime/base/CodeExample.vue') },
+        { path: 'disabled', name: 'ComponentDatePickerDatetimeDisabled', component: () => import('@/views/date-picker/datetime/disabled/CodeExample.vue') },
         { path: 'editable', name: 'ComponentDatePickerDatetimeEditable', component: () => import('@/views/date-picker/datetime/editable/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentDatePickerDatetimeClearable', component: () => import('@/views/date-picker/datetime/clearable/CodeExample.vue') },
-        {
-          path: 'multiple',
-          name: 'ComponentDatePickerDatetimeMultiple',
-          component: () => import('@/views/date-picker/datetime/multiple/CodeExample.vue')
-        },
-        {
-          path: 'valueFormat',
-          name: 'ComponentDatePickerDatetimeValueFormat',
-          component: () => import('@/views/date-picker/datetime/valueFormat/CodeExample.vue')
-        },
+        { path: 'multiple', name: 'ComponentDatePickerDatetimeMultiple', component: () => import('@/views/date-picker/datetime/multiple/CodeExample.vue') },
+        { path: 'valueFormat', name: 'ComponentDatePickerDatetimeValueFormat', component: () => import('@/views/date-picker/datetime/valueFormat/CodeExample.vue') },
         { path: 'parseMethod', name: 'ComponentDatePickerDatetimeParseMethod', component: () => import('@/views/date-picker/datetime/parseMethod/CodeExample.vue') },
         {
           path: 'masked',
@@ -471,26 +259,10 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'shortcut',
           component: RouteLayout,
           children: [
-            {
-              path: 'code',
-              name: 'ComponentDatePickerDatetimeShortcutCode',
-              component: () => import('@/views/date-picker/datetime/shortcut/code/CodeExample.vue')
-            },
-            {
-              path: 'status',
-              name: 'ComponentDatePickerDatetimeShortcutStatus',
-              component: () => import('@/views/date-picker/datetime/shortcut/status/CodeExample.vue')
-            },
-            {
-              path: 'position',
-              name: 'ComponentDatePickerDatetimeShortcutPosition',
-              component: () => import('@/views/date-picker/datetime/shortcut/position/CodeExample.vue')
-            },
-            {
-              path: 'custom',
-              name: 'ComponentDatePickerDatetimeShortcutCustom',
-              component: () => import('@/views/date-picker/datetime/shortcut/custom/CodeExample.vue')
-            }
+            { path: 'code', name: 'ComponentDatePickerDatetimeShortcutCode', component: () => import('@/views/date-picker/datetime/shortcut/code/CodeExample.vue') },
+            { path: 'status', name: 'ComponentDatePickerDatetimeShortcutStatus', component: () => import('@/views/date-picker/datetime/shortcut/status/CodeExample.vue') },
+            { path: 'position', name: 'ComponentDatePickerDatetimeShortcutPosition', component: () => import('@/views/date-picker/datetime/shortcut/position/CodeExample.vue') },
+            { path: 'custom', name: 'ComponentDatePickerDatetimeShortcutCustom', component: () => import('@/views/date-picker/datetime/shortcut/custom/CodeExample.vue') }
           ]
         },
         { path: 'defVal', name: 'ComponentDatePickerDatetimeDefVal', component: () => import('@/views/date-picker/datetime/defVal/CodeExample.vue') },
@@ -502,39 +274,15 @@ export const datePickerRouteConfig: RouteRecordConfig = {
           path: 'template',
           component: RouteLayout,
           children: [
-            {
-              path: 'top',
-              name: 'ComponentDatePickerDatetimeTemplateTop',
-              component: () => import('@/views/date-picker/datetime/template/top/CodeExample.vue')
-            },
-            {
-              path: 'bottom',
-              name: 'ComponentDatePickerDatetimeTemplateBottom',
-              component: () => import('@/views/date-picker/datetime/template/bottom/CodeExample.vue')
-            },
-            {
-              path: 'left',
-              name: 'ComponentDatePickerDatetimeTemplateLeft',
-              component: () => import('@/views/date-picker/datetime/template/left/CodeExample.vue')
-            },
-            {
-              path: 'right',
-              name: 'ComponentDatePickerDatetimeTemplateRight',
-              component: () => import('@/views/date-picker/datetime/template/right/CodeExample.vue')
-            }
+            { path: 'top', name: 'ComponentDatePickerDatetimeTemplateTop', component: () => import('@/views/date-picker/datetime/template/top/CodeExample.vue') },
+            { path: 'bottom', name: 'ComponentDatePickerDatetimeTemplateBottom', component: () => import('@/views/date-picker/datetime/template/bottom/CodeExample.vue') },
+            { path: 'left', name: 'ComponentDatePickerDatetimeTemplateLeft', component: () => import('@/views/date-picker/datetime/template/left/CodeExample.vue') },
+            { path: 'right', name: 'ComponentDatePickerDatetimeTemplateRight', component: () => import('@/views/date-picker/datetime/template/right/CodeExample.vue') }
           ]
         }
       ]
     },
-    {
-      path: 'festivalMethod',
-      name: 'ComponentDatePickerFestivalMethod',
-      component: () => import('@/views/date-picker/festivalMethod/CodeExample.vue')
-    },
-    {
-      path: 'holidays',
-      name: 'ComponentDatePickerHolidays',
-      component: () => import('@/views/date-picker/holidays/CodeExample.vue')
-    }
+    { path: 'festivalMethod', name: 'ComponentDatePickerFestivalMethod', component: () => import('@/views/date-picker/festivalMethod/CodeExample.vue') },
+    { path: 'holidays', name: 'ComponentDatePickerHolidays', component: () => import('@/views/date-picker/holidays/CodeExample.vue') }
   ]
 }

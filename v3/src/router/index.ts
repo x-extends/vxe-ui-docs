@@ -89,18 +89,8 @@ import EnterprisePreview from '@/views/start/EnterprisePreview.vue'
 Vue.use(VueRouter)
 
 const routes: Array<RouteConfig> = [
-  {
-    path: '*',
-    redirect: {
-      name: 'StartUIInstall'
-    }
-  },
-  {
-    path: '/',
-    redirect: {
-      name: 'StartUIInstall'
-    }
-  },
+  { path: '*', redirect: { name: 'StartUIInstall' } },
+  { path: '/', redirect: { name: 'StartUIInstall' } },
   {
     path: '/start',
     component: PageLayout,
@@ -146,79 +136,31 @@ const routes: Array<RouteConfig> = [
           { path: 'cdn', name: 'StartGanttCDN', component: () => import('@/views/start/useGantt/cdn/CodeExample.vue') }
         ]
       },
-      {
-        path: 'globalConfig',
-        name: 'StartConfig',
-        component: () => import('@/views/start/config/CodeExample.vue')
-      },
-      {
-        path: 'icons',
-        name: 'StartIcons',
-        component: () => import('@/views/start/icon/CodeExample.vue')
-      },
-      {
-        path: 'theme',
-        name: 'StartTheme',
-        component: () => import('@/views/start/theme/CodeExample.vue')
-      },
-      {
-        path: 'i18n',
-        name: 'StartI18n',
-        component: () => import('@/views/start/i18n/CodeExample.vue')
-      },
-      {
-        path: 'translate',
-        name: 'StartTranslate',
-        component: () => import('@/views/start/translate/CodeExample.vue')
-      },
-      {
-        path: 'i18nCDN',
-        name: 'StartI18nCDN',
-        component: () => import('@/views/start/i18nCDN/CodeExample.vue')
-      },
-      {
-        path: 'z-index',
-        name: 'StartUseZIndex',
-        component: () => import('@/views/start/z-index/CodeExample.vue')
-      },
-      {
-        path: 'permission',
-        name: 'StartPermission',
-        component: () => import('@/views/start/permission/CodeExample.vue')
-      },
+      { path: 'globalConfig', name: 'StartConfig', component: () => import('@/views/start/config/CodeExample.vue') },
+      { path: 'icons', name: 'StartIcons', component: () => import('@/views/start/icon/CodeExample.vue') },
+      { path: 'theme', name: 'StartTheme', component: () => import('@/views/start/theme/CodeExample.vue') },
+      { path: 'i18n', name: 'StartI18n', component: () => import('@/views/start/i18n/CodeExample.vue') },
+      { path: 'translate', name: 'StartTranslate', component: () => import('@/views/start/translate/CodeExample.vue') },
+      { path: 'i18nCDN', name: 'StartI18nCDN', component: () => import('@/views/start/i18nCDN/CodeExample.vue') },
+      { path: 'z-index', name: 'StartUseZIndex', component: () => import('@/views/start/z-index/CodeExample.vue') },
+      { path: 'permission', name: 'StartPermission', component: () => import('@/views/start/permission/CodeExample.vue') },
       { path: 'scrollbar', name: 'StartScrollbar', component: () => import('@/views/start/scrollbar/CodeExample.vue') },
-      {
-        path: 'freeDonation',
-        name: 'FreeDonation',
-        component: FreeDonation
-      },
-      {
-        path: 'joinSponsor',
-        name: 'JoinSponsor',
-        component: JoinSponsor
-      }
+      { path: 'freeDonation', name: 'FreeDonation', component: FreeDonation },
+      { path: 'joinSponsor', name: 'JoinSponsor', component: JoinSponsor }
     ]
   },
   {
     path: '/enterprise',
     component: PageLayout,
     children: [
-      {
-        path: 'preview/:previewCode',
-        name: 'EnterprisePreview',
-        component: EnterprisePreview
-      }
+      { path: 'preview/:previewCode', name: 'EnterprisePreview', component: EnterprisePreview }
     ]
   },
   {
     path: '/tool',
     component: PageLayout,
     children: [
-      {
-        path: 'clipboard',
-        name: 'ToolClipboard',
-        component: () => import('@/views/tool/clipboard/CodeExample.vue')
-      }
+      { path: 'clipboard', name: 'ToolClipboard', component: () => import('@/views/tool/clipboard/CodeExample.vue') }
     ]
   },
   globalRouteConfig,
@@ -303,11 +245,7 @@ const routes: Array<RouteConfig> = [
     path: '/',
     component: PageLayout,
     children: [
-      {
-        path: ':name/api',
-        name: 'DocsApi',
-        component: () => import('@/views/api/DocsApi.vue')
-      }
+      { path: ':name/api', name: 'DocsApi', component: () => import('@/views/api/DocsApi.vue') }
     ]
   }
 ]

@@ -10,51 +10,15 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
       path: 'basics',
       component: RouteLayout,
       children: [
-        {
-          path: 'size',
-          name: 'ComponentTableSelectBaseSize',
-          component: () => import('@/views/table-select/base/size/CodeExample.vue')
-        },
-        {
-          path: 'columns',
-          name: 'ComponentTableSelectBaseColumns',
-          component: () => import('@/views/table-select/base/columns/CodeExample.vue')
-        },
-        {
-          path: 'loading',
-          name: 'ComponentTableSelectBaseLoading',
-          component: () => import('@/views/table-select/base/loading/CodeExample.vue')
-        },
-        {
-          path: 'border',
-          name: 'ComponentTableSelectBaseBorder',
-          component: () => import('@/views/table-select/base/border/CodeExample.vue')
-        },
-        {
-          path: 'clearable',
-          name: 'ComponentTableSelectBaseClearable',
-          component: () => import('@/views/table-select/base/clearable/CodeExample.vue')
-        },
-        {
-          path: 'optionProps',
-          name: 'ComponentTableSelectBaseOptionProps',
-          component: () => import('@/views/table-select/base/optionProps/CodeExample.vue')
-        },
-        {
-          path: 'radioTrigger',
-          name: 'ComponentTableSelectBaseRadioTrigger',
-          component: () => import('@/views/table-select/base/radioTrigger/CodeExample.vue')
-        },
-        {
-          path: 'popupWH',
-          name: 'ComponentTableSelectBasePopupWH',
-          component: () => import('@/views/table-select/base/popupWH/CodeExample.vue')
-        },
-        {
-          path: 'footer',
-          name: 'ComponentTableSelectBaseFooter',
-          component: () => import('@/views/table-select/base/footer/CodeExample.vue')
-        }
+        { path: 'size', name: 'ComponentTableSelectBaseSize', component: () => import('@/views/table-select/base/size/CodeExample.vue') },
+        { path: 'columns', name: 'ComponentTableSelectBaseColumns', component: () => import('@/views/table-select/base/columns/CodeExample.vue') },
+        { path: 'loading', name: 'ComponentTableSelectBaseLoading', component: () => import('@/views/table-select/base/loading/CodeExample.vue') },
+        { path: 'border', name: 'ComponentTableSelectBaseBorder', component: () => import('@/views/table-select/base/border/CodeExample.vue') },
+        { path: 'clearable', name: 'ComponentTableSelectBaseClearable', component: () => import('@/views/table-select/base/clearable/CodeExample.vue') },
+        { path: 'optionProps', name: 'ComponentTableSelectBaseOptionProps', component: () => import('@/views/table-select/base/optionProps/CodeExample.vue') },
+        { path: 'radioTrigger', name: 'ComponentTableSelectBaseRadioTrigger', component: () => import('@/views/table-select/base/radioTrigger/CodeExample.vue') },
+        { path: 'popupWH', name: 'ComponentTableSelectBasePopupWH', component: () => import('@/views/table-select/base/popupWH/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentTableSelectBaseFooter', component: () => import('@/views/table-select/base/footer/CodeExample.vue') }
       ]
     },
     {
@@ -70,21 +34,9 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
       path: 'checkbox',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentTableSelectCheckboxBase',
-          component: () => import('@/views/table-select/checkbox/base/CodeExample.vue')
-        },
-        {
-          path: 'clearable',
-          name: 'ComponentTableSelectCheckboxClearable',
-          component: () => import('@/views/table-select/checkbox/clearable/CodeExample.vue')
-        },
-        {
-          path: 'trigger',
-          name: 'ComponentTableSelectCheckboxTrigger',
-          component: () => import('@/views/table-select/checkbox/trigger/CodeExample.vue')
-        }
+        { path: 'base', name: 'ComponentTableSelectCheckboxBase', component: () => import('@/views/table-select/checkbox/base/CodeExample.vue') },
+        { path: 'clearable', name: 'ComponentTableSelectCheckboxClearable', component: () => import('@/views/table-select/checkbox/clearable/CodeExample.vue') },
+        { path: 'trigger', name: 'ComponentTableSelectCheckboxTrigger', component: () => import('@/views/table-select/checkbox/trigger/CodeExample.vue') }
       ]
     },
     {
@@ -107,16 +59,8 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
       path: 'form',
       component: RouteLayout,
       children: [
-        {
-          path: 'search',
-          name: 'ComponentTableSelectFormSearch',
-          component: () => import('@/views/table-select/form/search/CodeExample.vue')
-        },
-        {
-          path: 'collapse',
-          name: 'ComponentTableSelectFormCollapse',
-          component: () => import('@/views/table-select/form/collapse/CodeExample.vue')
-        }
+        { path: 'search', name: 'ComponentTableSelectFormSearch', component: () => import('@/views/table-select/form/search/CodeExample.vue') },
+        { path: 'collapse', name: 'ComponentTableSelectFormCollapse', component: () => import('@/views/table-select/form/collapse/CodeExample.vue') }
       ]
     },
     {
@@ -140,26 +84,10 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
       path: 'scroll',
       component: RouteLayout,
       children: [
-        {
-          path: 'vertical',
-          name: 'ComponentTableSelectScrollVertical',
-          component: () => import('@/views/table-select/scroll/vertical/CodeExample.vue')
-        },
-        {
-          path: 'horizontal',
-          name: 'ComponentTableSelectScrollHorizontal',
-          component: () => import('@/views/table-select/scroll/horizontal/CodeExample.vue')
-        },
-        {
-          path: 'hv',
-          name: 'ComponentTableSelectScrollHV',
-          component: () => import('@/views/table-select/scroll/hv/CodeExample.vue')
-        },
-        {
-          path: 'group',
-          name: 'ComponentTableSelectScrollGroup',
-          component: () => import('@/views/table-select/scroll/group/CodeExample.vue')
-        }
+        { path: 'vertical', name: 'ComponentTableSelectScrollVertical', component: () => import('@/views/table-select/scroll/vertical/CodeExample.vue') },
+        { path: 'horizontal', name: 'ComponentTableSelectScrollHorizontal', component: () => import('@/views/table-select/scroll/horizontal/CodeExample.vue') },
+        { path: 'hv', name: 'ComponentTableSelectScrollHV', component: () => import('@/views/table-select/scroll/hv/CodeExample.vue') },
+        { path: 'group', name: 'ComponentTableSelectScrollGroup', component: () => import('@/views/table-select/scroll/group/CodeExample.vue') }
       ]
     }
   ]

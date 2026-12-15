@@ -6,42 +6,14 @@ export const menuRouteConfig: RouteRecordConfig = {
   path: 'menu',
   component: RouteLayout,
   children: [
-    {
-      path: 'base',
-      name: 'ComponentMenuBase',
-      component: () => import('@/views/menu/base/CodeExample.vue')
-    },
-    {
-      path: 'loading',
-      name: 'ComponentMenuLoading',
-      component: () => import('@/views/menu/loading/CodeExample.vue')
-    },
-    {
-      path: 'icon',
-      name: 'ComponentMenuIcon',
-      component: () => import('@/views/menu/icon/CodeExample.vue')
-    },
-    {
-      path: 'accordion',
-      name: 'ComponentMenuAccordion',
-      component: () => import('@/views/menu/accordion/CodeExample.vue')
-    },
-    {
-      path: 'collapsed',
-      name: 'ComponentMenuCollapsed',
-      component: () => import('@/views/menu/collapsed/CodeExample.vue')
-    },
+    { path: 'base', name: 'ComponentMenuBase', component: () => import('@/views/menu/base/CodeExample.vue') },
+    { path: 'loading', name: 'ComponentMenuLoading', component: () => import('@/views/menu/loading/CodeExample.vue') },
+    { path: 'icon', name: 'ComponentMenuIcon', component: () => import('@/views/menu/icon/CodeExample.vue') },
+    { path: 'accordion', name: 'ComponentMenuAccordion', component: () => import('@/views/menu/accordion/CodeExample.vue') },
+    { path: 'collapsed', name: 'ComponentMenuCollapsed', component: () => import('@/views/menu/collapsed/CodeExample.vue') },
     { path: 'linkUrl', name: 'ComponentMenuLinkUrl', component: () => import('@/views/menu/linkUrl/CodeExample.vue') },
-    {
-      path: 'routerLink',
-      name: 'ComponentMenuRouterLink',
-      component: () => import('@/views/menu/routerLink/CodeExample.vue')
-    },
-    {
-      path: 'permissionCode',
-      name: 'ComponentMenuPermissionCode',
-      component: () => import('@/views/menu/permissionCode/CodeExample.vue')
-    },
+    { path: 'routerLink', name: 'ComponentMenuRouterLink', component: () => import('@/views/menu/routerLink/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentMenuPermissionCode', component: () => import('@/views/menu/permissionCode/CodeExample.vue') },
     {
       path: 'menu',
       component: RouteLayout,

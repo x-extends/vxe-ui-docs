@@ -6,52 +6,16 @@ export const buttonRouteConfig: RouteRecordConfig = {
   path: 'button',
   component: RouteLayout,
   children: [
-    {
-      path: 'size',
-      name: 'ComponentButtonSize',
-      component: () => import('@/views/button/size/CodeExample.vue')
-    },
-    {
-      path: 'status',
-      name: 'ComponentButtonStatus',
-      component: () => import('@/views/button/status/CodeExample.vue')
-    },
-    {
-      path: 'icon',
-      name: 'ComponentButtonIcon',
-      component: () => import('@/views/button/icon/CodeExample.vue')
-    },
-    {
-      path: 'circle',
-      name: 'ComponentButtonCircle',
-      component: () => import('@/views/button/circle/CodeExample.vue')
-    },
-    {
-      path: 'round',
-      name: 'ComponentButtonRound',
-      component: () => import('@/views/button/round/CodeExample.vue')
-    },
-    {
-      path: 'tipIcon',
-      name: 'ComponentButtonTipIcon',
-      component: () => import('@/views/button/tipIcon/CodeExample.vue')
-    },
-    {
-      path: 'loading',
-      name: 'ComponentButtonLoading',
-      component: () => import('@/views/button/loading/CodeExample.vue')
-    },
+    { path: 'size', name: 'ComponentButtonSize', component: () => import('@/views/button/size/CodeExample.vue') },
+    { path: 'status', name: 'ComponentButtonStatus', component: () => import('@/views/button/status/CodeExample.vue') },
+    { path: 'icon', name: 'ComponentButtonIcon', component: () => import('@/views/button/icon/CodeExample.vue') },
+    { path: 'circle', name: 'ComponentButtonCircle', component: () => import('@/views/button/circle/CodeExample.vue') },
+    { path: 'round', name: 'ComponentButtonRound', component: () => import('@/views/button/round/CodeExample.vue') },
+    { path: 'tipIcon', name: 'ComponentButtonTipIcon', component: () => import('@/views/button/tipIcon/CodeExample.vue') },
+    { path: 'loading', name: 'ComponentButtonLoading', component: () => import('@/views/button/loading/CodeExample.vue') },
     { path: 'router', name: 'ComponentButtonRouter', component: () => import('@/views/button/router/CodeExample.vue') },
-    {
-      path: 'group',
-      name: 'ComponentButtonGroup',
-      component: () => import('@/views/button/group/CodeExample.vue')
-    },
-    {
-      path: 'vertical',
-      name: 'ComponentButtonVertical',
-      component: () => import('@/views/button/vertical/CodeExample.vue')
-    },
+    { path: 'group', name: 'ComponentButtonGroup', component: () => import('@/views/button/group/CodeExample.vue') },
+    { path: 'vertical', name: 'ComponentButtonVertical', component: () => import('@/views/button/vertical/CodeExample.vue') },
     {
       path: 'dropdown',
       component: RouteLayout,
@@ -66,16 +30,8 @@ export const buttonRouteConfig: RouteRecordConfig = {
         { path: 'permissionCode', name: 'ComponentButtonDropdownPermissionCode', component: () => import('@/views/button/dropdown/permissionCode/CodeExample.vue') }
       ]
     },
-    {
-      path: 'disabled',
-      name: 'ComponentButtonDisabled',
-      component: () => import('@/views/button/disabled/CodeExample.vue')
-    },
+    { path: 'disabled', name: 'ComponentButtonDisabled', component: () => import('@/views/button/disabled/CodeExample.vue') },
     { path: 'menu', name: 'ComponentButtonMenu', component: () => import('@/views/button/menu/CodeExample.vue') },
-    {
-      path: 'permissionCode',
-      name: 'ComponentButtonPermissionCode',
-      component: () => import('@/views/button/permissionCode/CodeExample.vue')
-    }
+    { path: 'permissionCode', name: 'ComponentButtonPermissionCode', component: () => import('@/views/button/permissionCode/CodeExample.vue') }
   ]
 }

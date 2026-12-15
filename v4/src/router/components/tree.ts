@@ -10,72 +10,20 @@ export const treeRouteConfig: RouteRecordConfig = {
       path: 'base',
       component: RouteLayout,
       children: [
-        {
-          path: 'basics',
-          name: 'ComponentTreeBaseBasics',
-          component: () => import('@/views/tree/base/basics/CodeExample.vue')
-        },
-        {
-          path: 'size',
-          name: 'ComponentTreeBaseSize',
-          component: () => import('@/views/tree/base/size/CodeExample.vue')
-        },
+        { path: 'basics', name: 'ComponentTreeBaseBasics', component: () => import('@/views/tree/base/basics/CodeExample.vue') },
+        { path: 'size', name: 'ComponentTreeBaseSize', component: () => import('@/views/tree/base/size/CodeExample.vue') },
         { path: 'emptyText', name: 'ComponentTreeBaseEmptyText', component: () => import('@/views/tree/base/emptyText/CodeExample.vue') },
-        {
-          path: 'height',
-          name: 'ComponentTreeBaseHeight',
-          component: () => import('@/views/tree/base/height/CodeExample.vue')
-        },
-        {
-          path: 'loading',
-          name: 'ComponentTreeBaseLoading',
-          component: () => import('@/views/tree/base/loading/CodeExample.vue')
-        },
-        {
-          path: 'field',
-          name: 'ComponentTreeBaseField',
-          component: () => import('@/views/tree/base/field/CodeExample.vue')
-        },
-        {
-          path: 'hierarchy',
-          name: 'ComponentTreeBaseHierarchy',
-          component: () => import('@/views/tree/base/hierarchy/CodeExample.vue')
-        },
-        {
-          path: 'leveling',
-          name: 'ComponentTreeBaseLeveling',
-          component: () => import('@/views/tree/base/leveling/CodeExample.vue')
-        },
-        {
-          path: 'trigger',
-          name: 'ComponentTreeBaseTrigger',
-          component: () => import('@/views/tree/base/trigger/CodeExample.vue')
-        },
-        {
-          path: 'showIcon',
-          name: 'ComponentTreeBaseShowIcon',
-          component: () => import('@/views/tree/base/showIcon/CodeExample.vue')
-        },
-        {
-          path: 'icon',
-          name: 'ComponentTreeBaseIcon',
-          component: () => import('@/views/tree/base/icon/CodeExample.vue')
-        },
-        {
-          path: 'accordion',
-          name: 'ComponentTreeBaseAccordion',
-          component: () => import('@/views/tree/base/accordion/CodeExample.vue')
-        },
-        {
-          path: 'expandAll',
-          name: 'ComponentTreeBaseExpandAll',
-          component: () => import('@/views/tree/base/expandAll/CodeExample.vue')
-        },
-        {
-          path: 'expandNodeKeys',
-          name: 'ComponentTreeBaseExpandNodeKeys',
-          component: () => import('@/views/tree/base/expandNodeKeys/CodeExample.vue')
-        }
+        { path: 'height', name: 'ComponentTreeBaseHeight', component: () => import('@/views/tree/base/height/CodeExample.vue') },
+        { path: 'loading', name: 'ComponentTreeBaseLoading', component: () => import('@/views/tree/base/loading/CodeExample.vue') },
+        { path: 'field', name: 'ComponentTreeBaseField', component: () => import('@/views/tree/base/field/CodeExample.vue') },
+        { path: 'hierarchy', name: 'ComponentTreeBaseHierarchy', component: () => import('@/views/tree/base/hierarchy/CodeExample.vue') },
+        { path: 'leveling', name: 'ComponentTreeBaseLeveling', component: () => import('@/views/tree/base/leveling/CodeExample.vue') },
+        { path: 'trigger', name: 'ComponentTreeBaseTrigger', component: () => import('@/views/tree/base/trigger/CodeExample.vue') },
+        { path: 'showIcon', name: 'ComponentTreeBaseShowIcon', component: () => import('@/views/tree/base/showIcon/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentTreeBaseIcon', component: () => import('@/views/tree/base/icon/CodeExample.vue') },
+        { path: 'accordion', name: 'ComponentTreeBaseAccordion', component: () => import('@/views/tree/base/accordion/CodeExample.vue') },
+        { path: 'expandAll', name: 'ComponentTreeBaseExpandAll', component: () => import('@/views/tree/base/expandAll/CodeExample.vue') },
+        { path: 'expandNodeKeys', name: 'ComponentTreeBaseExpandNodeKeys', component: () => import('@/views/tree/base/expandNodeKeys/CodeExample.vue') }
       ]
     },
     {
@@ -100,101 +48,37 @@ export const treeRouteConfig: RouteRecordConfig = {
       path: 'current',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentTreeCurrentBase',
-          component: () => import('@/views/tree/current/base/CodeExample.vue')
-        },
-        {
-          path: 'trigger',
-          name: 'ComponentTreeCurrentTrigger',
-          component: () => import('@/views/tree/current/trigger/CodeExample.vue')
-        },
-        {
-          path: 'currentMethod',
-          name: 'ComponentTreeCurrentCurrentMethod',
-          component: () => import('@/views/tree/current/currentMethod/CodeExample.vue')
-        }
+        { path: 'base', name: 'ComponentTreeCurrentBase', component: () => import('@/views/tree/current/base/CodeExample.vue') },
+        { path: 'trigger', name: 'ComponentTreeCurrentTrigger', component: () => import('@/views/tree/current/trigger/CodeExample.vue') },
+        { path: 'currentMethod', name: 'ComponentTreeCurrentCurrentMethod', component: () => import('@/views/tree/current/currentMethod/CodeExample.vue') }
       ]
     },
     {
       path: 'checkbox',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentTreeCheckboxBase',
-          component: () => import('@/views/tree/checkbox/base/CodeExample.vue')
-        },
-        {
-          path: 'handleManual',
-          name: 'ComponentTreeCheckboxHandleManual',
-          component: () => import('@/views/tree/checkbox/handleManual/CodeExample.vue')
-        },
-        {
-          path: 'highlight',
-          name: 'ComponentTreeCheckboxHighlight',
-          component: () => import('@/views/tree/checkbox/highlight/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentTreeCheckboxBase', component: () => import('@/views/tree/checkbox/base/CodeExample.vue') },
+        { path: 'handleManual', name: 'ComponentTreeCheckboxHandleManual', component: () => import('@/views/tree/checkbox/handleManual/CodeExample.vue') },
+        { path: 'highlight', name: 'ComponentTreeCheckboxHighlight', component: () => import('@/views/tree/checkbox/highlight/CodeExample.vue') },
         { path: 'defaultSelect', name: 'ComponentTreeCheckboxDefaultSelect', component: () => import('@/views/tree/checkbox/defaultSelect/CodeExample.vue') },
-        {
-          path: 'checkStrictly',
-          name: 'ComponentTreeCheckboxCheckStrictly',
-          component: () => import('@/views/tree/checkbox/checkStrictly/CodeExample.vue')
-        },
-        {
-          path: 'checkMethod',
-          name: 'ComponentTreeCheckboxCheckMethod',
-          component: () => import('@/views/tree/checkbox/checkMethod/CodeExample.vue')
-        },
-        {
-          path: 'visibleMethod',
-          name: 'ComponentTreeCheckboxVisibleMethod',
-          component: () => import('@/views/tree/checkbox/visibleMethod/CodeExample.vue')
-        },
+        { path: 'checkStrictly', name: 'ComponentTreeCheckboxCheckStrictly', component: () => import('@/views/tree/checkbox/checkStrictly/CodeExample.vue') },
+        { path: 'checkMethod', name: 'ComponentTreeCheckboxCheckMethod', component: () => import('@/views/tree/checkbox/checkMethod/CodeExample.vue') },
+        { path: 'visibleMethod', name: 'ComponentTreeCheckboxVisibleMethod', component: () => import('@/views/tree/checkbox/visibleMethod/CodeExample.vue') },
         { path: 'color', name: 'ComponentTreeCheckboxColor', component: () => import('@/views/tree/checkbox/color/CodeExample.vue') },
-        {
-          path: 'template',
-          name: 'ComponentTreeCheckboxTemplate',
-          component: () => import('@/views/tree/checkbox/template/CodeExample.vue')
-        }
+        { path: 'template', name: 'ComponentTreeCheckboxTemplate', component: () => import('@/views/tree/checkbox/template/CodeExample.vue') }
       ]
     },
     {
       path: 'radio',
       component: RouteLayout,
       children: [
-        {
-          path: 'base',
-          name: 'ComponentTreeRadioBase',
-          component: () => import('@/views/tree/radio/base/CodeExample.vue')
-        },
-        {
-          path: 'handleManual',
-          name: 'ComponentTreeRadioHandleManual',
-          component: () => import('@/views/tree/radio/handleManual/CodeExample.vue')
-        },
-        {
-          path: 'highlight',
-          name: 'ComponentTreeRadioHighlight',
-          component: () => import('@/views/tree/radio/highlight/CodeExample.vue')
-        },
+        { path: 'base', name: 'ComponentTreeRadioBase', component: () => import('@/views/tree/radio/base/CodeExample.vue') },
+        { path: 'handleManual', name: 'ComponentTreeRadioHandleManual', component: () => import('@/views/tree/radio/handleManual/CodeExample.vue') },
+        { path: 'highlight', name: 'ComponentTreeRadioHighlight', component: () => import('@/views/tree/radio/highlight/CodeExample.vue') },
         { path: 'defaultSelect', name: 'ComponentTreeRadioDefaultSelect', component: () => import('@/views/tree/radio/defaultSelect/CodeExample.vue') },
-        {
-          path: 'checkMethod',
-          name: 'ComponentTreeRadioCheckMethod',
-          component: () => import('@/views/tree/radio/checkMethod/CodeExample.vue')
-        },
-        {
-          path: 'visibleMethod',
-          name: 'ComponentTreeRadioVisibleMethod',
-          component: () => import('@/views/tree/radio/visibleMethod/CodeExample.vue')
-        },
-        {
-          path: 'template',
-          name: 'ComponentTreeRadioTemplate',
-          component: () => import('@/views/tree/radio/template/CodeExample.vue')
-        }
+        { path: 'checkMethod', name: 'ComponentTreeRadioCheckMethod', component: () => import('@/views/tree/radio/checkMethod/CodeExample.vue') },
+        { path: 'visibleMethod', name: 'ComponentTreeRadioVisibleMethod', component: () => import('@/views/tree/radio/visibleMethod/CodeExample.vue') },
+        { path: 'template', name: 'ComponentTreeRadioTemplate', component: () => import('@/views/tree/radio/template/CodeExample.vue') }
       ]
     },
     {
@@ -263,21 +147,9 @@ export const treeRouteConfig: RouteRecordConfig = {
       path: 'lazy',
       component: RouteLayout,
       children: [
-        {
-          path: 'loadMethod',
-          name: 'ComponentTreeLazyLoadMethod',
-          component: () => import('@/views/tree/lazy/loadMethod/CodeExample.vue')
-        },
-        {
-          path: 'error',
-          name: 'ComponentTreeLazyError',
-          component: () => import('@/views/tree/lazy/error/CodeExample.vue')
-        },
-        {
-          path: 'showLine',
-          name: 'ComponentTreeLazyShowLine',
-          component: () => import('@/views/tree/lazy/showLine/CodeExample.vue')
-        }
+        { path: 'loadMethod', name: 'ComponentTreeLazyLoadMethod', component: () => import('@/views/tree/lazy/loadMethod/CodeExample.vue') },
+        { path: 'error', name: 'ComponentTreeLazyError', component: () => import('@/views/tree/lazy/error/CodeExample.vue') },
+        { path: 'showLine', name: 'ComponentTreeLazyShowLine', component: () => import('@/views/tree/lazy/showLine/CodeExample.vue') }
       ]
     },
     {
@@ -328,31 +200,11 @@ export const treeRouteConfig: RouteRecordConfig = {
       path: 'template',
       component: RouteLayout,
       children: [
-        {
-          path: 'title',
-          name: 'ComponentTreeTemplateTitle',
-          component: () => import('@/views/tree/template/title/CodeExample.vue')
-        },
-        {
-          path: 'icon',
-          name: 'ComponentTreeTemplateIcon',
-          component: () => import('@/views/tree/template/icon/CodeExample.vue')
-        },
-        {
-          path: 'extra',
-          name: 'ComponentTreeTemplateExtra',
-          component: () => import('@/views/tree/template/extra/CodeExample.vue')
-        },
-        {
-          path: 'header',
-          name: 'ComponentTreeTemplateHeader',
-          component: () => import('@/views/tree/template/header/CodeExample.vue')
-        },
-        {
-          path: 'footer',
-          name: 'ComponentTreeTemplateFooter',
-          component: () => import('@/views/tree/template/footer/CodeExample.vue')
-        },
+        { path: 'title', name: 'ComponentTreeTemplateTitle', component: () => import('@/views/tree/template/title/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentTreeTemplateIcon', component: () => import('@/views/tree/template/icon/CodeExample.vue') },
+        { path: 'extra', name: 'ComponentTreeTemplateExtra', component: () => import('@/views/tree/template/extra/CodeExample.vue') },
+        { path: 'header', name: 'ComponentTreeTemplateHeader', component: () => import('@/views/tree/template/header/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentTreeTemplateFooter', component: () => import('@/views/tree/template/footer/CodeExample.vue') },
         { path: 'empty', name: 'ComponentTreeTemplateEmpty', component: () => import('@/views/tree/template/empty/CodeExample.vue') },
         { path: 'dragTip', name: 'ComponentTreeTemplateDragTip', component: () => import('@/views/tree/template/dragTip/CodeExample.vue') }
       ]

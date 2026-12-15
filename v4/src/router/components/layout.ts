@@ -6,30 +6,10 @@ export const layoutRouteConfig: RouteRecordConfig = {
   path: 'layout',
   component: RouteLayout,
   children: [
-    {
-      path: 'base',
-      name: 'ComponentLayoutBase',
-      component: () => import('@/views/layout/base/CodeExample.vue')
-    },
-    {
-      path: 'fixed',
-      name: 'ComponentLayoutFixed',
-      component: () => import('@/views/layout/fixed/CodeExample.vue')
-    },
-    {
-      path: 'aside',
-      name: 'ComponentLayoutAside',
-      component: () => import('@/views/layout/aside/CodeExample.vue')
-    },
-    {
-      path: 'header',
-      name: 'ComponentLayoutHeader',
-      component: () => import('@/views/layout/header/CodeExample.vue')
-    },
-    {
-      path: 'body',
-      name: 'ComponentLayoutBody',
-      component: () => import('@/views/layout/body/CodeExample.vue')
-    }
+    { path: 'base', name: 'ComponentLayoutBase', component: () => import('@/views/layout/base/CodeExample.vue') },
+    { path: 'fixed', name: 'ComponentLayoutFixed', component: () => import('@/views/layout/fixed/CodeExample.vue') },
+    { path: 'aside', name: 'ComponentLayoutAside', component: () => import('@/views/layout/aside/CodeExample.vue') },
+    { path: 'header', name: 'ComponentLayoutHeader', component: () => import('@/views/layout/header/CodeExample.vue') },
+    { path: 'body', name: 'ComponentLayoutBody', component: () => import('@/views/layout/body/CodeExample.vue') }
   ]
 }

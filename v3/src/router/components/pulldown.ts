@@ -6,16 +6,8 @@ export const pulldownRouteConfig: RouteRecordConfig = {
   path: 'pulldown',
   component: RouteLayout,
   children: [
-    {
-      path: 'base',
-      name: 'ComponentPulldownBase',
-      component: () => import('@/views/pulldown/base/CodeExample.vue')
-    },
-    {
-      path: 'options',
-      name: 'ComponentPulldownOptions',
-      component: () => import('@/views/pulldown/options/CodeExample.vue')
-    },
+    { path: 'base', name: 'ComponentPulldownBase', component: () => import('@/views/pulldown/base/CodeExample.vue') },
+    { path: 'options', name: 'ComponentPulldownOptions', component: () => import('@/views/pulldown/options/CodeExample.vue') },
     {
       path: 'template',
       children: [
