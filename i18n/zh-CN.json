@@ -271,9 +271,10 @@
       "timeline": "Timeline 时间轴"
     },
     "compMenu": {
-      "alertBase": "状态",
+      "alertBase": "基础",
+      "alertStatus": "状态颜色",
       "alertIcon": "图标",
-      "alertTitle": "带标题",
+      "alertTitle": "标题",
       "alertClose": "可关闭",
       "watermarkGlobal": "全局调用",
       "watermarkBase": "基础",

@@ -271,9 +271,10 @@
       "timeline": "Хронологія Хронологія"
     },
     "compMenu": {
-      "alertBase": "Статус",
+      "alertBase": "основи",
+      "alertStatus": "колір стану",
       "alertIcon": "значок",
-      "alertTitle": "з назвою",
+      "alertTitle": "Заголовок",
       "alertClose": "Можна закрити",
       "watermarkGlobal": "глобальний виклик",
       "watermarkBase": "основи",

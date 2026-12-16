@@ -271,9 +271,10 @@
       "timeline": "Timeline タイムライン"
     },
     "compMenu": {
-      "alertBase": "ステータス",
+      "alertBase": "基本",
+      "alertStatus": "ステータス色",
       "alertIcon": "アイコン",
-      "alertTitle": "タイトル付き",
+      "alertTitle": "タイトル",
       "alertClose": "閉じる可能",
       "watermarkGlobal": "グローバル呼び出し",
       "watermarkBase": "基本",

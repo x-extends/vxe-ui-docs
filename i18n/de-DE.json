@@ -271,9 +271,10 @@
       "timeline": "Timeline Zeitleiste"
     },
     "compMenu": {
-      "alertBase": "Status",
+      "alertBase": "Basis",
+      "alertStatus": "Statusfarbe",
       "alertIcon": "Icon",
-      "alertTitle": "Mit Titel",
+      "alertTitle": "Titel",
       "alertClose": "Schließbar",
       "watermarkGlobal": "Globale Aufrufung",
       "watermarkBase": "Basis",

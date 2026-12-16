@@ -271,9 +271,10 @@
       "timeline": "Timeline Línea de tiempo"
     },
     "compMenu": {
-      "alertBase": "Estado",
+      "alertBase": "Básico",
+      "alertStatus": "Color de estado",
       "alertIcon": "Icono",
-      "alertTitle": "Con título",
+      "alertTitle": "Título",
       "alertClose": "Cerrable",
       "watermarkGlobal": "Invocación global",
       "watermarkBase": "Básico",

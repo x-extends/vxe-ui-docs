@@ -271,9 +271,10 @@
       "timeline": "Временная шкала"
     },
     "compMenu": {
-      "alertBase": "Статус",
+      "alertBase": "Основы",
+      "alertStatus": "цвет статуса",
       "alertIcon": "значок",
-      "alertTitle": "с титулом",
+      "alertTitle": "Заголовок",
       "alertClose": "Можно закрыть",
       "watermarkGlobal": "глобальный вызов",
       "watermarkBase": "Основы",

@@ -271,9 +271,10 @@
       "timeline": "타임라인 타임라인"
     },
     "compMenu": {
-      "alertBase": "상태",
+      "alertBase": "기본사항",
+      "alertStatus": "상태 색상",
       "alertIcon": "아이콘",
-      "alertTitle": "제목 포함",
+      "alertTitle": "제목",
       "alertClose": "닫을 수 있음",
       "watermarkGlobal": "글로벌 통화",
       "watermarkBase": "기본사항",

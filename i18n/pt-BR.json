@@ -271,9 +271,10 @@
       "timeline": "Linha do tempo"
     },
     "compMenu": {
-      "alertBase": "Estado",
+      "alertBase": "Noções básicas",
+      "alertStatus": "cor do status",
       "alertIcon": "ícone",
-      "alertTitle": "com título",
+      "alertTitle": "Título",
       "alertClose": "Pode ser fechado",
       "watermarkGlobal": "chamada global",
       "watermarkBase": "Noções básicas",

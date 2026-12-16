@@ -271,9 +271,10 @@
       "timeline": "Timeline 時間軸"
     },
     "compMenu": {
-      "alertBase": "狀態",
+      "alertBase": "基礎",
+      "alertStatus": "狀態顏色",
       "alertIcon": "圖標",
-      "alertTitle": "帶標題",
+      "alertTitle": "標題",
       "alertClose": "可關閉",
       "watermarkGlobal": "全局調用",
       "watermarkBase": "基礎",

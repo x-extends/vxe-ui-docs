@@ -271,9 +271,10 @@
       "timeline": "Timeline الجدول الزمني"
     },
     "compMenu": {
-      "alertBase": "الحالة",
+      "alertBase": "أساسي",
+      "alertStatus": "لون الحالة",
       "alertIcon": "أيقونة",
-      "alertTitle": "مع عنوان",
+      "alertTitle": "العنوان",
       "alertClose": "قابل للإغلاق",
       "watermarkGlobal": "استدعاء عام",
       "watermarkBase": "أساسي",

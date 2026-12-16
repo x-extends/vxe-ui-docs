@@ -271,9 +271,10 @@
       "timeline": "Chronologie"
     },
     "compMenu": {
-      "alertBase": "Statut",
+      "alertBase": "Les bases",
+      "alertStatus": "couleur d'état",
       "alertIcon": "icône",
-      "alertTitle": "avec titre",
+      "alertTitle": "Titre",
       "alertClose": "Peut être fermé",
       "watermarkGlobal": "appel mondial",
       "watermarkBase": "Les bases",
