@@ -14,7 +14,7 @@
 
     <CodeLight path="button/group/Demo3">
       <template #tip>
-        <vxe-tip status="primary">配置式</vxe-tip>
+        <vxe-tip status="primary">通过 options 配置按钮组</vxe-tip>
       </template>
     </CodeLight>
   </div>

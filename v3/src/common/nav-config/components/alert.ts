@@ -14,6 +14,16 @@ export const alertNavConfig: NavVO = {
     // 标题
     { i18nKey: 'app.compMenu.alertTitle', routerLink: { name: 'ComponentAlertTitle' } },
     // 可关闭
-    { i18nKey: 'app.compMenu.alertClose', routerLink: { name: 'ComponentAlertClose' } }
+    { i18nKey: 'app.compMenu.alertClose', routerLink: { name: 'ComponentAlertClose' } },
+    {
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.alertCustomSlotTemplate',
+      children: [
+        // 标题插槽模板
+        { i18nKey: 'app.compMenu.alertTemplateTitle', routerLink: { name: 'ComponentAlertTemplateTitle' } },
+        // 内容插槽模板
+        { i18nKey: 'app.compMenu.alertTemplateDefault', routerLink: { name: 'ComponentAlertTemplateDefault' } }
+      ]
+    }
   ]
 }

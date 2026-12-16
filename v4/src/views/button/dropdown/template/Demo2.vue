@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-button @dropdown-click="dropdownClickEvent">
+    <vxe-button mode="text" @dropdown-click="dropdownClickEvent">
       <template #default>下拉按钮</template>
       <template #dropdowns>
         <vxe-button name="1" mode="text" content="下拉按钮1"></vxe-button>

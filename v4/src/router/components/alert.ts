@@ -10,6 +10,14 @@ export const alertRouteConfig: RouteRecordConfig = {
     { path: 'status', name: 'ComponentAlertStatus', component: () => import('@/views/alert/status/CodeExample.vue') },
     { path: 'icon', name: 'ComponentAlertIcon', component: () => import('@/views/alert/icon/CodeExample.vue') },
     { path: 'title', name: 'ComponentAlertTitle', component: () => import('@/views/alert/title/CodeExample.vue') },
-    { path: 'close', name: 'ComponentAlertClose', component: () => import('@/views/alert/close/CodeExample.vue') }
+    { path: 'close', name: 'ComponentAlertClose', component: () => import('@/views/alert/close/CodeExample.vue') },
+    {
+      path: 'template',
+      component: RouteLayout,
+      children: [
+        { path: 'title', name: 'ComponentAlertTemplateTitle', component: () => import('@/views/alert/template/title/CodeExample.vue') },
+        { path: 'default', name: 'ComponentAlertTemplateDefault', component: () => import('@/views/alert/template/default/CodeExample.vue') }
+      ]
+    }
   ]
 }

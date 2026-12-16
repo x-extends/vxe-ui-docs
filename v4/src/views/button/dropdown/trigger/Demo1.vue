@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-button trigger="hover" :options="downBtns">鼠标移触发</vxe-button>
+    <vxe-button trigger="hover" :options="downBtns">Hover 触发</vxe-button>
   </div>
 </template>
 

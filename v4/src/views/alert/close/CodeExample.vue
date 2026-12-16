@@ -13,5 +13,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="alert/close/Demo3">
+      <template #tip>
+        <vxe-tip status="primary">
+          关闭事件
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>
