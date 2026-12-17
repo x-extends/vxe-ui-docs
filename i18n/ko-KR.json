@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "맞춤 슬롯 템플릿",
       "alertTemplateTitle": "제목 슬롯 템플릿",
       "alertTemplateDefault": "콘텐츠 슬롯 템플릿",
+      "alertTemplateIcon": "아이콘 슬롯 템플릿",
       "watermarkGlobal": "글로벌 통화",
       "watermarkBase": "기본사항",
       "watermarkColor": "글꼴 색상",

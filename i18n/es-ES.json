@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Plantilla de slot personalizada",
       "alertTemplateTitle": "Plantilla de slot de título",
       "alertTemplateDefault": "Plantilla de slot de contenido",
+      "alertTemplateIcon": "Plantilla de slot de icono",
       "watermarkGlobal": "Invocación global",
       "watermarkBase": "Básico",
       "watermarkColor": "Color de fuente",

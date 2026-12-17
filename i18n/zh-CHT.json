@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "自定義插槽模板",
       "alertTemplateTitle": "標題插槽模板",
       "alertTemplateDefault": "內容插槽模板",
+      "alertTemplateIcon": "圖標插槽模板",
       "watermarkGlobal": "全局調用",
       "watermarkBase": "基礎",
       "watermarkColor": "字體顏色",

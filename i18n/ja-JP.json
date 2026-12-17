@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "カスタムスロットテンプレート",
       "alertTemplateTitle": "タイトルスロットテンプレート",
       "alertTemplateDefault": "内容スロットテンプレート",
+      "alertTemplateIcon": "アイコンスロットテンプレート",
       "watermarkGlobal": "グローバル呼び出し",
       "watermarkBase": "基本",
       "watermarkColor": "フォント色",

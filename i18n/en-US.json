@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Custom Slot Template",
       "alertTemplateTitle": "Title Slot Template",
       "alertTemplateDefault": "Content Slot Template",
+      "alertTemplateIcon": "Icon Slot Template",
       "watermarkGlobal": "Global Invocation",
       "watermarkBase": "Basic",
       "watermarkColor": "Font Color",

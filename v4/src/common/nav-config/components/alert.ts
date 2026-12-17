@@ -22,7 +22,9 @@ export const alertNavConfig: NavVO = {
         // 标题插槽模板
         { i18nKey: 'app.compMenu.alertTemplateTitle', routerLink: { name: 'ComponentAlertTemplateTitle' } },
         // 内容插槽模板
-        { i18nKey: 'app.compMenu.alertTemplateDefault', routerLink: { name: 'ComponentAlertTemplateDefault' } }
+        { i18nKey: 'app.compMenu.alertTemplateDefault', routerLink: { name: 'ComponentAlertTemplateDefault' } },
+        // 图标插槽模板
+        { i18nKey: 'app.compMenu.alertTemplateIcon', routerLink: { name: 'ComponentAlertTemplateIcon' } }
       ]
     }
   ]

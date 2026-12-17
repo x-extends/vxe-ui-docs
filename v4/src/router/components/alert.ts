@@ -16,7 +16,8 @@ export const alertRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'title', name: 'ComponentAlertTemplateTitle', component: () => import('@/views/alert/template/title/CodeExample.vue') },
-        { path: 'default', name: 'ComponentAlertTemplateDefault', component: () => import('@/views/alert/template/default/CodeExample.vue') }
+        { path: 'default', name: 'ComponentAlertTemplateDefault', component: () => import('@/views/alert/template/default/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentAlertTemplateIcon', component: () => import('@/views/alert/template/icon/CodeExample.vue') }
       ]
     }
   ]

@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "قالب فتحة مخصص",
       "alertTemplateTitle": "قالب فتحة العنوان",
       "alertTemplateDefault": "قالب فتحة المحتوى",
+      "alertTemplateIcon": "قالب فتحة الأيقونة",
       "watermarkGlobal": "استدعاء عام",
       "watermarkBase": "أساسي",
       "watermarkColor": "لون الخط",

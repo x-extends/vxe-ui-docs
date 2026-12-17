@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Modelo de slot personalizado",
       "alertTemplateTitle": "Modelo de slot de título",
       "alertTemplateDefault": "Modelo de slot de conteúdo",
+      "alertTemplateIcon": "Modelo de slot de ícone",
       "watermarkGlobal": "chamada global",
       "watermarkBase": "Noções básicas",
       "watermarkColor": "Cor da fonte",

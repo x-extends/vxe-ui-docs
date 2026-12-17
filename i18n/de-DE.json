@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Benutzerdefinierte Slot-Vorlage",
       "alertTemplateTitle": "Titel-Slot-Vorlage",
       "alertTemplateDefault": "Inhalts-Slot-Vorlage",
+      "alertTemplateIcon": "Icon-Slot-Vorlage",
       "watermarkGlobal": "Globale Aufrufung",
       "watermarkBase": "Basis",
       "watermarkColor": "Schriftfarbe",

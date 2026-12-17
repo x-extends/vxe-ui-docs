@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Спеціальний шаблон слота",
       "alertTemplateTitle": "Шаблон слота заголовка",
       "alertTemplateDefault": "Шаблон слота вмісту",
+      "alertTemplateIcon": "Шаблон слота значка",
       "watermarkGlobal": "глобальний виклик",
       "watermarkBase": "основи",
       "watermarkColor": "Колір шрифту",

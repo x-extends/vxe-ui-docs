@@ -279,6 +279,7 @@
       "alertCustomSlotTemplate": "Modèle d'emplacement personnalisé",
       "alertTemplateTitle": "Modèle d'emplacement de titre",
       "alertTemplateDefault": "Modèle d'emplacement de contenu",
+      "alertTemplateIcon": "Modèle d'emplacement d'icône",
       "watermarkGlobal": "appel mondial",
       "watermarkBase": "Les bases",
       "watermarkColor": "Couleur de police",
