@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "맞춤형 하단 슬롯 템플릿",
       "listTemplateContent": "맞춤 콘텐츠 슬롯 템플릿",
       "listTemplateDefault": "사용자 정의 목록 슬롯 템플릿",
+      "listTemplateExtra": "맞춤 오른쪽 슬롯 템플릿",
+      "listTemplateDragTip": "사용자 정의된 드래그 앤 드롭 프롬프트 템플릿",
       "listFeatureExamples": "기능예",
       "listOtherVn": "수직 가상 목록",
       "listOtherTable": "경량 가상 데이터 테이블 구현",

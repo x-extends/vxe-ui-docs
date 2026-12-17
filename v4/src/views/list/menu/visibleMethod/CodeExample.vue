@@ -3,7 +3,7 @@
     <CodeLight path="list/menu/visibleMethod/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="权限控制">
-          通过 <ApiLink name="list" prop="menu-config" />.<ApiLink name="list" prop="visibleMethod" /> | <ApiLink name="list" prop="visible" /> | <ApiLink name="list" prop="disabled" /> 属性来控制菜单选项的操作权限，可以精确到每一个行的显示隐藏与禁用控制
+          通过 <ApiLink name="list" prop="menu-config" />.<ApiLink name="list" prop="visibleMethod" /> 根据当前行动态调整菜单项的 disabled 与 visible，可以精确控制每一行的菜单显示隐藏与禁用，示例中根据行数据判断是否禁用「新增」「审批」以及是否显示「通过」「更多操作」
         </vxe-tip>
       </template>
     </CodeLight>

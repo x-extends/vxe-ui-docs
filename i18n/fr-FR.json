@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "Modèle de fente inférieure personnalisé",
       "listTemplateContent": "Modèle d'emplacement de contenu personnalisé",
       "listTemplateDefault": "Modèle d'emplacement de liste personnalisé",
+      "listTemplateExtra": "Modèle de fente droite personnalisé",
+      "listTemplateDragTip": "Modèle d'invite de glisser-déposer personnalisé",
       "listFeatureExamples": "Exemple de fonction",
       "listOtherVn": "liste virtuelle verticale",
       "listOtherTable": "Implémenter des tables de données virtuelles légères",

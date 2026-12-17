@@ -3,7 +3,7 @@
     <CodeLight path="list/scrollbar/useScrollbar/barWidth/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="滚动条宽度">
-          通过 <ApiLink name="list" prop="scrollbar-config" />.<ApiLink name="list" prop="width" /> 或者 <ApiLink name="list" prop="scrollbar-config" />.<ApiLink name="list" prop="height" /> 设置任意一个都会同步滚动条宽度和高度
+          通过 <ApiLink name="list" prop="scrollbar-config"/>.<ApiLink name="list" prop="width"/> 设置纵向滚动条的厚度，通过 height 设置横向滚动条的厚度，示例中通过滑块动态调整滚动条厚度
         </vxe-tip>
       </template>
     </CodeLight>

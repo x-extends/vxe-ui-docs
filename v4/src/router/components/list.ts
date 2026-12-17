@@ -125,7 +125,9 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'header', name: 'ComponentListTemplateHeader', component: () => import('@/views/list/template/header/CodeExample.vue') },
         { path: 'footer', name: 'ComponentListTemplateFooter', component: () => import('@/views/list/template/footer/CodeExample.vue') },
         { path: 'content', name: 'ComponentListTemplateContent', component: () => import('@/views/list/template/content/CodeExample.vue') },
-        { path: 'default', name: 'ComponentListTemplateDefault', component: () => import('@/views/list/template/default/CodeExample.vue') }
+        { path: 'default', name: 'ComponentListTemplateDefault', component: () => import('@/views/list/template/default/CodeExample.vue') },
+        { path: 'extra', name: 'ComponentListTemplateExtra', component: () => import('@/views/list/template/extra/CodeExample.vue') },
+        { path: 'dragTip', name: 'ComponentListTemplateDragTip', component: () => import('@/views/list/template/dragTip/CodeExample.vue') }
       ]
     },
     {

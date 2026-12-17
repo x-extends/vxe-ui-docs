@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "قالب فتحة تذييل مخصص",
       "listTemplateContent": "قالب فتحة محتوى مخصص",
       "listTemplateDefault": "قالب فتحة قائمة مخصص",
+      "listTemplateExtra": "قالب فتحة يمين مخصص",
+      "listTemplateDragTip": "قالب السحب والإفلات المخصص",
       "listFeatureExamples": "أمثلة الميزات",
       "listOtherVn": "قائمة افتراضية رأسية",
       "listOtherTable": "تنفيذ جدول افتراضي خفيف",

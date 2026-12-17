@@ -3,7 +3,7 @@
     <CodeLight path="list/scrollbar/useScrollbar/autoHide/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自动隐藏">
-          通过 <ApiLink name="list" prop="scrollbar-config" />.<ApiLink name="list" prop="autoHide" /> 设置滚动条自动隐藏
+          开启 <ApiLink name="list" prop="scrollbar-config" />.<ApiLink name="list" prop="autoHide" /> 后，滚动条会在不悬浮时自动隐藏，鼠标悬浮到列表上时再显示，示例中通过开关动态切换
         </vxe-tip>
       </template>
     </CodeLight>

@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="list/base/basics/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示指定字段">
-          <div>通过 <ApiLink name="list" prop="row-config" />.<ApiLink name="list" prop="contentField" /> 设置列表中需要展开的字段</div>
+        <vxe-tip status="primary" title="基础用法">
+          <div>通过 <ApiLink name="list" prop="data" /> 设置列表数据，通过 <ApiLink name="list" prop="row-config" />.<ApiLink name="list" prop="contentField" /> 指定每一行内容需要显示的字段</div>
+          <div>通过 <ApiLink name="list" prop="height" /> 设置列表整体高度，通过 <ApiLink name="list" prop="virtual-y-config" />.<ApiLink name="list" prop="enabled" /> 启用纵向虚拟滚动，只渲染可视区域的行，数据量大时也能保持流畅滚动</div>
         </vxe-tip>
       </template>
 

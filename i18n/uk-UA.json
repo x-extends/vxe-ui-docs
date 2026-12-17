@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "Спеціальний шаблон нижнього слота",
       "listTemplateContent": "Шаблон слота для спеціального вмісту",
       "listTemplateDefault": "Користувацький шаблон слота списку",
+      "listTemplateExtra": "Користувацький шаблон правого слота",
+      "listTemplateDragTip": "Настроюваний шаблон запиту перетягування",
       "listFeatureExamples": "Приклад функції",
       "listOtherVn": "вертикальний віртуальний список",
       "listOtherTable": "Реалізуйте легкі віртуальні таблиці даних",

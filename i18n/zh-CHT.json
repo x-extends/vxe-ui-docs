@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "自定義底部插槽模板",
       "listTemplateContent": "自定義內容插槽模板",
       "listTemplateDefault": "自定義列表插槽模板",
+      "listTemplateExtra": "自定義右側插槽模板",
+      "listTemplateDragTip": "自定義拖拽提示模板",
       "listFeatureExamples": "功能示例",
       "listOtherVn": "縱向虛擬列表",
       "listOtherTable": "實現輕量級虛擬表格",

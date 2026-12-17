@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "Benutzerdefinierte Fuß-Slot-Vorlage",
       "listTemplateContent": "Benutzerdefinierte Inhalts-Slot-Vorlage",
       "listTemplateDefault": "Benutzerdefinierte Listen-Slot-Vorlage",
+      "listTemplateExtra": "Benutzerdefinierte rechte Slot-Vorlage",
+      "listTemplateDragTip": "Angepasste Drag-and-Drop-Eingabeaufforderungsvorlage",
       "listFeatureExamples": "Funktionsbeispiele",
       "listOtherVn": "Vertikale virtuelle Liste",
       "listOtherTable": "Leichtgewichtige virtuelle Tabelle implementieren",

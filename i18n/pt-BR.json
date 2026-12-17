@@ -2252,6 +2252,8 @@
       "listTemplateFooter": "Modelo de slot inferior personalizado",
       "listTemplateContent": "Modelo de slot de conteúdo personalizado",
       "listTemplateDefault": "Modelo de slot de lista personalizado",
+      "listTemplateExtra": "Modelo de slot direito personalizado",
+      "listTemplateDragTip": "Modelo de prompt de arrastar e soltar personalizado",
       "listFeatureExamples": "Exemplo de função",
       "listOtherVn": "lista virtual vertical",
       "listOtherTable": "Implementar tabelas de dados virtuais leves",

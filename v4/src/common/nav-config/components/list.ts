@@ -175,7 +175,11 @@ export const listNavConfig: NavVO = {
         // 自定义内容插槽模板
         { i18nKey: 'app.compMenu.listTemplateContent', routerLink: { name: 'ComponentListTemplateContent' } },
         // 自定义列表插槽模板
-        { i18nKey: 'app.compMenu.listTemplateDefault', routerLink: { name: 'ComponentListTemplateDefault' } }
+        { i18nKey: 'app.compMenu.listTemplateDefault', routerLink: { name: 'ComponentListTemplateDefault' } },
+        // 自定义右侧插槽模板
+        { i18nKey: 'app.compMenu.listTemplateExtra', routerLink: { name: 'ComponentListTemplateExtra' } },
+        // 自定义拖拽提示模板
+        { i18nKey: 'app.compMenu.listTemplateDragTip', routerLink: { name: 'ComponentListTemplateDragTip' } }
       ]
     },
     {
