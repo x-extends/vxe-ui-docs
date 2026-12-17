@@ -6,6 +6,8 @@ export const breadcrumbNavConfig: NavVO = {
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'breadcrumb' } } },
     // 基础
-    { i18nKey: 'app.compMenu.breadcrumb', routerLink: { name: 'ComponentBreadcrumb' } }
+    { i18nKey: 'app.compMenu.breadcrumbBase', routerLink: { name: 'ComponentBreadcrumbBase' } },
+    // 配置式
+    { i18nKey: 'app.compMenu.breadcrumbOptions', routerLink: { name: 'ComponentBreadcrumbOptions' } }
   ]
 }
