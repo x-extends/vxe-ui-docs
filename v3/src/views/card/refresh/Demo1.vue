@@ -7,9 +7,9 @@
         </template>
 
         <template #default>
-          <div>内容1</div>
-          <div>内容2</div>
-          <div>内容3</div>
+          <div class="demo-item">内容1</div>
+          <div class="demo-item">内容2</div>
+          <div class="demo-item">内容3</div>
         </template>
       </vxe-card>
     </p>
@@ -25,16 +25,27 @@ export default Vue.extend({
       loading: false
     }
   },
+  created () {
+    this.loadList()
+  },
   methods: {
     loadList () {
       this.loading = true
       setTimeout(() => {
         this.loading = false
-      }, 3000)
+      }, 500)
     }
-  },
-  created () {
-    this.loadList()
   }
 })
 </script>
+
+<style lang="scss" scoped>
+.demo-item {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background-color: #dfedfb;
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+</style>

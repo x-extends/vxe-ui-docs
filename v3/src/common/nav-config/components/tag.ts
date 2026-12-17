@@ -20,6 +20,18 @@ export const tagNavConfig: NavVO = {
     // 颜色
     { i18nKey: 'app.compMenu.tagColor', routerLink: { name: 'ComponentTagColor' } },
     // 可关闭
-    { i18nKey: 'app.compMenu.tagClosable', routerLink: { name: 'ComponentTagClosable' } }
+    { i18nKey: 'app.compMenu.tagClosable', routerLink: { name: 'ComponentTagClosable' } },
+    {
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.tagCustomSlotTemplate',
+      children: [
+        // 自定义内容模板
+        { i18nKey: 'app.compMenu.tagTemplateDefault', routerLink: { name: 'ComponentTagTemplateDefault' } },
+        // 自定义图标模板
+        { i18nKey: 'app.compMenu.tagTemplateIcon', routerLink: { name: 'ComponentTagTemplateIcon' } },
+        // 自定义关闭图标模板
+        { i18nKey: 'app.compMenu.tagTemplateCloseIcon', routerLink: { name: 'ComponentTagTemplateCloseIcon' } }
+      ]
+    }
   ]
 }

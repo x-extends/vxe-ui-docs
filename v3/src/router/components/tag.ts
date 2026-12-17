@@ -13,6 +13,15 @@ export const tagRouteConfig: RouteRecordConfig = {
     { path: 'border', name: 'ComponentTagBorder', component: () => import('@/views/tag/border/CodeExample.vue') },
     { path: 'loading', name: 'ComponentTagLoading', component: () => import('@/views/tag/loading/CodeExample.vue') },
     { path: 'color', name: 'ComponentTagColor', component: () => import('@/views/tag/color/CodeExample.vue') },
-    { path: 'closable', name: 'ComponentTagClosable', component: () => import('@/views/tag/closable/CodeExample.vue') }
+    { path: 'closable', name: 'ComponentTagClosable', component: () => import('@/views/tag/closable/CodeExample.vue') },
+    {
+      path: 'template',
+      component: RouteLayout,
+      children: [
+        { path: 'default', name: 'ComponentTagTemplateDefault', component: () => import('@/views/tag/template/default/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentTagTemplateIcon', component: () => import('@/views/tag/template/icon/CodeExample.vue') },
+        { path: 'closeIcon', name: 'ComponentTagTemplateCloseIcon', component: () => import('@/views/tag/template/closeIcon/CodeExample.vue') }
+      ]
+    }
   ]
 }

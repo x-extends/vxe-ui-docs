@@ -269,11 +269,11 @@ npm run lint:es
 
 ### 9.2 构建与页面检查
 
-出现以下情况时，除基础检查外，还应在受影响应用执行 `npm run build`，并进行对应页面检查（v3/other3 为 `vue-cli-service build --no-module --no-clean`，v4/other4 为 `vue-tsc && vite build`；离线构建另有 `build:offline`，非任务要求不执行）：
+如果只是简单修改页面，不需要频繁执行打包；
+只有出现以下情况时，除基础检查外，还应在受影响应用执行 `npm run build`，并进行对应页面检查（v3/other3 为 `vue-cli-service build --no-module --no-clean`，v4/other4 为 `vue-tsc && vite build`；
 
-- 新增或修改路由、菜单、应用入口、全局注册。
+- 修改组件库或相对包的版本号。
 - 修改复杂交互、TypeScript 类型、构建配置或依赖。
-- 修改可能影响双版本行为或在线源码展示的示例。
 
 页面检查至少关注：
 

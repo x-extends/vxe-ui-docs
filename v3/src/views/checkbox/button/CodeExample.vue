@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="checkbox/button/Demo1">
       <template #tip>
-        <vxe-tip status="primary">多选按钮</vxe-tip>
+        <vxe-tip status="primary">复选按钮</vxe-tip>
       </template>
 
       <template #describe>

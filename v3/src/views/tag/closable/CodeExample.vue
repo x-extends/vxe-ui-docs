@@ -7,5 +7,21 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="tag/closable/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="自定义关闭图标">
+          参数 <ApiLink name="tag" prop="closeIcon"/> 设置关闭图标
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="tag/closable/Demo3">
+      <template #tip>
+        <vxe-tip status="primary" title="关闭事件">
+          监听 <ApiLink name="tag" prop="close"/> 事件，通过开关控制显示隐藏
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>
