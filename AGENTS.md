@@ -19,7 +19,6 @@
 
 - `i18n/`：共享国际化语言包，以 `zh-CN.json` 为基准。
 - `scripts/`：根目录构建、打包、清理和 i18n 同步脚本；各应用另有自己的 `scripts/`，负责清理、示例源码编译等。
-- `ad/`：广告相关脚本，非任务要求不要修改。
 - `framework.md`：组件及依赖关系说明。
 - 各应用的 `.env`/`.env.offline` 提供站点、CDN、API 地址等环境变量，`public/` 存放静态资源。
 - 根目录的 `docs_*.zip`、`i18n.zip` 及各应用的 `dist/` 都是构建或打包产物，已被 .gitignore 忽略。
@@ -133,7 +132,6 @@ src/
 ### 同步转换注意事项
 
 - 转换响应式状态、生命周期、组件引用、事件和插槽时，保持行为一致。
-- 第三方组件库须使用目标应用已有依赖和对应 API，例如 Vue 2 与 Vue 3 的 Element、Ant Design Vue 不能混用。
 - 不为了同步而新增依赖、升级依赖或改变示例功能。
 - TypeScript 类型应与目标版本已有写法一致，避免无必要的 `any` 和类型断言。
 
@@ -258,12 +256,20 @@ v3 与 v4 一样保留以下顶层引用和注册，不得删除或注释：
 
 代码改动后，在受影响应用目录按需执行：
 
+当前目录检查，例如v4目录的tree：
+
+```bash
+./node_modules/.bin/eslint ./src/views/table/base/align/**
+```
+
+全量检查
+
 ```bash
 npm run lint:es
 ```
 
-- 代码改动后的检查只使用 `npm run lint:es`（eslint），不执行其他格式检查命令，也不运行 `esfix` 等写回命令处理整个应用。
-- v3/other3 的 `lint:es` 为 `eslint src --ext .js,.ts,.jsx,.tsx,.vue`（`.eslintrc.js`），v4/other4 为 `eslint src`（`eslint.config.js` flat config），按应用现有命令执行。
+- 编码规范严格以 eslint 为准，不执行其他格式检查命令。
+- `npm run esfix` 会批量改写文件，仅在确认影响范围后按需执行。
 - 只修正本次引入的问题，不为了通过检查而批量修改无关代码。
 - 如果存在历史遗留错误，应区分本次错误与原有错误并如实说明。
 
