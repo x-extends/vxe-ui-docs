@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "基本",
+      "alertSize": "サイズ",
       "alertStatus": "ステータス色",
       "alertIcon": "アイコン",
       "alertTitle": "タイトル",
@@ -792,7 +793,8 @@
       "tooltipManual": "手動モード",
       "tooltipSingle": "シングルトンモード",
       "tooltipTable": "テーブル内で使用",
-      "anchor": "カスタムコンテナ",
+      "anchorBase": "基本",
+      "anchorOptions": "設定駆動型",
       "avatarBase": "基本",
       "avatarSize": "サイズ",
       "avatarIcon": "アイコン",

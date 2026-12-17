@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "Основы",
+      "alertSize": "Размер",
       "alertStatus": "цвет статуса",
       "alertIcon": "значок",
       "alertTitle": "Заголовок",
@@ -792,7 +793,8 @@
       "tooltipManual": "ручной режим",
       "tooltipSingle": "Шаблон синглтон",
       "tooltipTable": "Использование в таблицах данных",
-      "anchor": "индивидуальный контейнер",
+      "anchorBase": "Основы",
+      "anchorOptions": "конфигурация",
       "avatarBase": "Основы",
       "avatarSize": "Размер",
       "avatarIcon": "значок",

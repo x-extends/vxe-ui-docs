@@ -7,6 +7,8 @@ export const alertNavConfig: NavVO = {
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'alert' } } },
     // 基础
     { i18nKey: 'app.compMenu.alertBase', routerLink: { name: 'ComponentAlertBase' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.alertSize', routerLink: { name: 'ComponentAlertSize' } },
     // 状态颜色
     { i18nKey: 'app.compMenu.alertStatus', routerLink: { name: 'ComponentAlertStatus' } },
     // 图标

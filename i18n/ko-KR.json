@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "기본사항",
+      "alertSize": "크기",
       "alertStatus": "상태 색상",
       "alertIcon": "아이콘",
       "alertTitle": "제목",
@@ -792,7 +793,8 @@
       "tooltipManual": "수동 모드",
       "tooltipSingle": "싱글톤 패턴",
       "tooltipTable": "데이터 테이블에 사용",
-      "anchor": "맞춤 컨테이너",
+      "anchorBase": "기본사항",
+      "anchorOptions": "구성",
       "avatarBase": "기본사항",
       "avatarSize": "크기",
       "avatarIcon": "아이콘",

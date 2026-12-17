@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "основи",
+      "alertSize": "Розмір",
       "alertStatus": "колір стану",
       "alertIcon": "значок",
       "alertTitle": "Заголовок",
@@ -792,7 +793,8 @@
       "tooltipManual": "ручний режим",
       "tooltipSingle": "Шаблон Singleton",
       "tooltipTable": "Використання в таблицях даних",
-      "anchor": "спеціальний контейнер",
+      "anchorBase": "основи",
+      "anchorOptions": "конфігурація",
       "avatarBase": "основи",
       "avatarSize": "Розмір",
       "avatarIcon": "значок",

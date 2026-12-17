@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "Noções básicas",
+      "alertSize": "Tamanho",
       "alertStatus": "cor do status",
       "alertIcon": "ícone",
       "alertTitle": "Título",
@@ -792,7 +793,8 @@
       "tooltipManual": "modo manual",
       "tooltipSingle": "Padrão singleton",
       "tooltipTable": "Use em tabelas de dados",
-      "anchor": "contêiner personalizado",
+      "anchorBase": "Noções básicas",
+      "anchorOptions": "configuração",
       "avatarBase": "Noções básicas",
       "avatarSize": "Tamanho",
       "avatarIcon": "ícone",

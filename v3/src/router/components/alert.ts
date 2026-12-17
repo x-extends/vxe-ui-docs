@@ -7,6 +7,7 @@ export const alertRouteConfig: RouteRecordConfig = {
   component: RouteLayout,
   children: [
     { path: 'base', name: 'ComponentAlertBase', component: () => import('@/views/alert/base/CodeExample.vue') },
+    { path: 'size', name: 'ComponentAlertSize', component: () => import('@/views/alert/size/CodeExample.vue') },
     { path: 'status', name: 'ComponentAlertStatus', component: () => import('@/views/alert/status/CodeExample.vue') },
     { path: 'icon', name: 'ComponentAlertIcon', component: () => import('@/views/alert/icon/CodeExample.vue') },
     { path: 'title', name: 'ComponentAlertTitle', component: () => import('@/views/alert/title/CodeExample.vue') },

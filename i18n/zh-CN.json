@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "基础",
+      "alertSize": "尺寸大小",
       "alertStatus": "状态颜色",
       "alertIcon": "图标",
       "alertTitle": "标题",
@@ -792,7 +793,8 @@
       "tooltipManual": "手动模式",
       "tooltipSingle": "单例模式",
       "tooltipTable": "在表格中使用",
-      "anchor": "自定义容器",
+      "anchorBase": "基础",
+      "anchorOptions": "配置式",
       "avatarBase": "基础",
       "avatarSize": "尺寸大小",
       "avatarIcon": "图标",

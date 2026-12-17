@@ -272,6 +272,7 @@
     },
     "compMenu": {
       "alertBase": "أساسي",
+      "alertSize": "الحجم",
       "alertStatus": "لون الحالة",
       "alertIcon": "أيقونة",
       "alertTitle": "العنوان",
@@ -792,7 +793,8 @@
       "tooltipManual": "وضع يدوي",
       "tooltipSingle": "وضع Singleton",
       "tooltipTable": "استخدام في الجدول",
-      "anchor": "حاوية مخصصة",
+      "anchorBase": "أساسي",
+      "anchorOptions": "تكويني",
       "avatarBase": "أساسي",
       "avatarSize": "الحجم",
       "avatarIcon": "أيقونة",
