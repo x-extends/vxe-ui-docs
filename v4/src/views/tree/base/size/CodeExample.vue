@@ -8,19 +8,25 @@
 
     <CodeLight path="tree/base/size/Demo2">
       <template #tip>
-        <vxe-tip status="primary">设置 medium</vxe-tip>
+        <vxe-tip status="primary" title="尺寸大小">
+          设置 <ApiLink name="tree" prop="size" /> 为 medium
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="tree/base/size/Demo3">
       <template #tip>
-        <vxe-tip status="primary">设置 small</vxe-tip>
+        <vxe-tip status="primary" title="尺寸大小">
+          设置 <ApiLink name="tree" prop="size" /> 为 small
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="tree/base/size/Demo4">
       <template #tip>
-        <vxe-tip status="primary">设置 mini</vxe-tip>
+        <vxe-tip status="primary" title="尺寸大小">
+          设置 <ApiLink name="tree" prop="size" /> 为 mini
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -10,8 +10,8 @@
 
     <CodeLight path="tree/checkbox/visibleMethod/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          通过 <ApiLink name="tree" prop="checkbox-config"/>.<ApiLink name="tree" prop="visibleMethod"/> 自定义复选框是否显示，当需要进行判断逻辑是就非常有用了
+        <vxe-tip status="primary" title="自定义方法">
+          通过 <ApiLink name="tree" prop="checkbox-config"/>.<ApiLink name="tree" prop="visibleMethod"/> 自定义复选框是否显示，当需要进行判断逻辑时就非常有用了
         </vxe-tip>
       </template>
     </CodeLight>

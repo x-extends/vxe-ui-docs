@@ -10,8 +10,8 @@
 
     <CodeLight path="tree/drag/tooltipMethod/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自定义 <ApiLink name="tree" prop="drag-tip" /> 插槽模板
+        <vxe-tip status="primary" title="自定义提示插槽">
+          自定义 drag-tip 插槽模板，拖拽时显示自定义提示内容
         </vxe-tip>
       </template>
     </CodeLight>

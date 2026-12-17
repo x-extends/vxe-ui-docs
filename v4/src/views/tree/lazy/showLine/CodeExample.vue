@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="tree/lazy/showLine/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示连接线"></vxe-tip>
+        <vxe-tip status="primary" title="显示连接线">
+          通过 <ApiLink name="tree" prop="show-line" /> 开启连接线显示，示例中懒加载树展开子节点后同样会显示连接线
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

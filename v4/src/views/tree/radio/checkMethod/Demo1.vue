@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-radio-group v-model="radioConfig.checkMode">
+    <vxe-radio-group v-model="treeOptions.radioConfig.checkMode">
       <vxe-radio-button checked-value="all" content="全部"></vxe-radio-button>
       <vxe-radio-button checked-value="first" content="第一级"></vxe-radio-button>
       <vxe-radio-button checked-value="last" content="最后一级"></vxe-radio-button>
@@ -16,7 +16,7 @@
 
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
-import { VxeTreeProps, VxeTreePropTypes } from 'vxe-pc-ui'
+import { VxeTreeProps, VxeTreePropTypes, VxeWithRequired } from 'vxe-pc-ui'
 
 interface NodeVO {
   title: string
@@ -25,18 +25,13 @@ interface NodeVO {
 }
 
 const checkNodeKey = ref<VxeTreePropTypes.CheckNodeKey>()
-const radioConfig = reactive<VxeTreePropTypes.RadioConfig<NodeVO>>({
-  checkMode: 'last'
-})
 
-const treeOptions = reactive<VxeTreeProps<NodeVO>>({
+const treeOptions = reactive<VxeWithRequired<VxeTreeProps<NodeVO>, 'radioConfig'>>({
   transform: true,
   showRadio: true,
   keyField: 'id',
   radioConfig: {
-    checkMethod ({ node }) {
-      return node.id !== '3'
-    }
+    checkMode: 'first'
   },
   data: [
     { title: '节点2', id: '2', parentId: null },

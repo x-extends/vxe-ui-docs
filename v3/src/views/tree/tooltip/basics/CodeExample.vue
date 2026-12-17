@@ -3,23 +3,23 @@
     <CodeLight path="tree/tooltip/basics/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="文本超出提示">
-          通过 <ApiLink name="tree" prop="tooltip-config"/>.<ApiLink name="tree" prop="mode"/> 来设置显示工具提示和原生title以及超出截取不显示提示
+          通过 <ApiLink name="tree" prop="tooltip-config"/>.<ApiLink name="tree" prop="mode"/> 设置提示类型，默认 mode 为 tooltip，节点文本超出时显示工具提示
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="tree/tooltip/basics/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          显示原生title
+        <vxe-tip status="primary" title="显示原生 title">
+          通过 <ApiLink name="tree" prop="tooltip-config"/>.<ApiLink name="tree" prop="mode"/> 设置为 title，鼠标悬停时显示浏览器原生 title 提示
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="tree/tooltip/basics/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          超出自动截取不显示提示
+        <vxe-tip status="primary" title="超出截取不显示提示">
+          通过 <ApiLink name="tree" prop="tooltip-config"/>.<ApiLink name="tree" prop="mode"/> 设置为 ellipsis，文本超出时自动截取，不显示提示
         </vxe-tip>
       </template>
     </CodeLight>

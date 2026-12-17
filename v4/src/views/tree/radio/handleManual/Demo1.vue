@@ -1,8 +1,8 @@
 <template>
   <div>
     <div>
-      <vxe-button status="primary" @click="selectRadioEvent">选中节点4</vxe-button>
-      <vxe-button status="primary" @click="clearRadioEvent">取消节点4</vxe-button>
+      <vxe-button status="primary" @click="selectRadioEvent">选中节点3</vxe-button>
+      <vxe-button status="primary" @click="clearRadioEvent">取消节点3</vxe-button>
       <vxe-button status="success" @click="getRadioEvent">获取已选</vxe-button>
     </div>
 

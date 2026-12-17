@@ -18,7 +18,7 @@ const treeOptions = reactive<VxeTreeProps<NodeVO>>({
   transform: true,
   drag: true,
   dragConfig: {
-    icon: 'vxe-icon-sort'
+    showGuidesStatus: false
   },
   data: [
     { title: '节点2', id: '2', parentId: null },

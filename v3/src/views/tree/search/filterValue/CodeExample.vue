@@ -13,8 +13,8 @@
 
     <CodeLight path="tree/search/filterValue/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          通过 <ApiLink name="tree" prop="filter-config"/>.<ApiLink name="tree" prop="autoExpandAll"/> 来设置过滤后自动展开与收起
+        <vxe-tip status="primary" title="过滤后自动展开">
+          通过 <ApiLink name="tree" prop="filter-config"/>.<ApiLink name="tree" prop="autoExpandAll"/> 来设置过滤后自动展开与收起，示例中输入关键字过滤后匹配的节点会自动展开，清除后自动收起
         </vxe-tip>
       </template>
     </CodeLight>

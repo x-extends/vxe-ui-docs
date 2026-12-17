@@ -1,7 +1,7 @@
 <template>
   <div>
     <vxe-button @click="sort1Event">title asc + createTime desc</vxe-button>
-    <vxe-button @click="sort2Event">sort asc + status asc</vxe-button>
+    <vxe-button @click="sort2Event">sort asc + status desc</vxe-button>
 
     <vxe-tree v-bind="treeOptions"></vxe-tree>
   </div>
