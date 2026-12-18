@@ -6,7 +6,7 @@
       <span>这是一段内容这是一段内容这是一段内容</span>
       <vxe-divider title-content="分类3" title-align="center" />
       <span>这是一段内容这是一段内容这是一段内容</span>
-      <vxe-divider title-content="分类3" title-align="right" />
+      <vxe-divider title-content="分类4" title-align="right" />
       <span>这是一段内容这是一段内容这是一段内容</span>
     </div>
   </div>

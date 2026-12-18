@@ -5,6 +5,8 @@ export const switchNavConfig: NavVO = {
   i18nKey: 'app.compNames.switch',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'switch' } } },
+    // 基础
+    { i18nKey: 'app.compMenu.switchBase', routerLink: { name: 'ComponentSwitchBase' } },
     // 尺寸大小
     { i18nKey: 'app.compMenu.switchSize', routerLink: { name: 'ComponentSwitchSize' } },
     // 禁用状态
