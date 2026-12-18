@@ -21,6 +21,10 @@ export const tagNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.tagColor', routerLink: { name: 'ComponentTagColor' } },
     // 可关闭
     { i18nKey: 'app.compMenu.tagClosable', routerLink: { name: 'ComponentTagClosable' } },
+    // 事件监听
+    { i18nKey: 'app.compMenu.tagEvents', routerLink: { name: 'ComponentTagEvents' } },
+    // 其他
+    { i18nKey: 'app.compMenu.tagOther', routerLink: { name: 'ComponentTagOther' } },
     {
       // 自定义插槽模板
       i18nKey: 'app.compMenu.tagCustomSlotTemplate',

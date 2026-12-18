@@ -2,19 +2,21 @@
   <div>
     <CodeLight path="avatar/dot/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="小圆点"></vxe-tip>
+        <vxe-tip status="primary" title="小圆点">
+          通过 <ApiLink name="avatar" prop="dot" /> 在头像上显示小圆点标记
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="avatar/dot/Demo2">
       <template #tip>
-        <vxe-tip status="primary">图片</vxe-tip>
+        <vxe-tip status="primary">通过 <ApiLink name="avatar" prop="dot" /> 在图片头像上显示小圆点标记</vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="avatar/dot/Demo3">
       <template #tip>
-        <vxe-tip status="primary">圆形</vxe-tip>
+        <vxe-tip status="primary">通过 <ApiLink name="avatar" prop="dot" /> 显示小圆点标记，<ApiLink name="avatar" prop="circle" /> 设置为圆形头像</vxe-tip>
       </template>
     </CodeLight>
   </div>

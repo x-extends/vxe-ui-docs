@@ -18,6 +18,10 @@ export const layoutNavConfig: NavVO = {
     // 头部固定，中间内容区滚动
     { i18nKey: 'app.compMenu.layoutHeader', routerLink: { name: 'ComponentLayoutHeader' } },
     // 左侧与内容区滚动
-    { i18nKey: 'app.compMenu.layoutBody', routerLink: { name: 'ComponentLayoutBody' } }
+    { i18nKey: 'app.compMenu.layoutBody', routerLink: { name: 'ComponentLayoutBody' } },
+    // 底部对齐方式
+    { i18nKey: 'app.compMenu.layoutFooter', routerLink: { name: 'ComponentLayoutFooter' } },
+    // 其他
+    { i18nKey: 'app.compMenu.layoutOther', routerLink: { name: 'ComponentLayoutOther' } }
   ]
 }

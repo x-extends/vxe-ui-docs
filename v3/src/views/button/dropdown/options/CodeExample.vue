@@ -19,5 +19,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="button/dropdown/options/Demo4">
+      <template #tip>
+        <vxe-tip status="primary">
+          通过 <ApiLink name="button" prop="dropdown-open-icon"/>、<ApiLink name="button" prop="dropdown-close-icon"/> 自定义下拉图标
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

@@ -7,8 +7,9 @@ export const badgeRouteConfig: RouteRecordConfig = {
   component: RouteLayout,
   children: [
     { path: 'base', name: 'ComponentBadgeBase', component: () => import('@/views/badge/base/CodeExample.vue') },
-    { path: 'size', name: 'ComponentBadgerSize', component: () => import('@/views/badge/size/CodeExample.vue') },
-    { path: 'icon', name: 'ComponentBadgerIcon', component: () => import('@/views/badge/icon/CodeExample.vue') },
-    { path: 'dot', name: 'ComponentBadgerDot', component: () => import('@/views/badge/dot/CodeExample.vue') }
+    { path: 'size', name: 'ComponentBadgeSize', component: () => import('@/views/badge/size/CodeExample.vue') },
+    { path: 'icon', name: 'ComponentBadgeIcon', component: () => import('@/views/badge/icon/CodeExample.vue') },
+    { path: 'dot', name: 'ComponentBadgeDot', component: () => import('@/views/badge/dot/CodeExample.vue') },
+    { path: 'text', name: 'ComponentBadgeText', component: () => import('@/views/badge/text/CodeExample.vue') }
   ]
 }

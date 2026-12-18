@@ -12,6 +12,8 @@ export const avatarRouteConfig: RouteRecordConfig = {
     { path: 'circle', name: 'ComponentAvatarCircle', component: () => import('@/views/avatar/circle/CodeExample.vue') },
     { path: 'status', name: 'ComponentAvatarStatus', component: () => import('@/views/avatar/status/CodeExample.vue') },
     { path: 'dot', name: 'ComponentAvatarDot', component: () => import('@/views/avatar/dot/CodeExample.vue') },
-    { path: 'count', name: 'ComponentAvatarCount', component: () => import('@/views/avatar/count/CodeExample.vue') }
+    { path: 'count', name: 'ComponentAvatarCount', component: () => import('@/views/avatar/count/CodeExample.vue') },
+    { path: 'content', name: 'ComponentAvatarContent', component: () => import('@/views/avatar/content/CodeExample.vue') },
+    { path: 'width-height', name: 'ComponentAvatarWidthHeight', component: () => import('@/views/avatar/width-height/CodeExample.vue') }
   ]
 }

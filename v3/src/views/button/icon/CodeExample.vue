@@ -19,5 +19,13 @@
         <vxe-tip status="primary">普通按钮</vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="button/icon/Demo4">
+      <template #tip>
+        <vxe-tip status="primary">
+          通过 <ApiLink name="button" prop="prefix"/>、<ApiLink name="button" prop="suffix"/> 插槽自定义前后缀内容
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

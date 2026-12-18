@@ -17,7 +17,11 @@ export const avatarNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.avatarStatus', routerLink: { name: 'ComponentAvatarStatus' } },
     // 小圆点
     { i18nKey: 'app.compMenu.avatarDot', routerLink: { name: 'ComponentAvatarDot' } },
-    // 微标数量
-    { i18nKey: 'app.compMenu.avatarCount', routerLink: { name: 'ComponentAvatarCount' } }
+    // 徽标数量
+    { i18nKey: 'app.compMenu.avatarCount', routerLink: { name: 'ComponentAvatarCount' } },
+    // 文字内容
+    { i18nKey: 'app.compMenu.avatarContent', routerLink: { name: 'ComponentAvatarContent' } },
+    // 宽高
+    { i18nKey: 'app.compMenu.avatarWidthHeight', routerLink: { name: 'ComponentAvatarWidthHeight' } }
   ]
 }

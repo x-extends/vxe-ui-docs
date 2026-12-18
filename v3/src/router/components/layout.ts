@@ -10,6 +10,8 @@ export const layoutRouteConfig: RouteRecordConfig = {
     { path: 'fixed', name: 'ComponentLayoutFixed', component: () => import('@/views/layout/fixed/CodeExample.vue') },
     { path: 'aside', name: 'ComponentLayoutAside', component: () => import('@/views/layout/aside/CodeExample.vue') },
     { path: 'header', name: 'ComponentLayoutHeader', component: () => import('@/views/layout/header/CodeExample.vue') },
-    { path: 'body', name: 'ComponentLayoutBody', component: () => import('@/views/layout/body/CodeExample.vue') }
+    { path: 'body', name: 'ComponentLayoutBody', component: () => import('@/views/layout/body/CodeExample.vue') },
+    { path: 'footer', name: 'ComponentLayoutFooter', component: () => import('@/views/layout/footer/CodeExample.vue') },
+    { path: 'other', name: 'ComponentLayoutOther', component: () => import('@/views/layout/other/CodeExample.vue') }
   ]
 }

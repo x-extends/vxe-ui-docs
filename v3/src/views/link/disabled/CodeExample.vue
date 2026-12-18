@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="link/disabled/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="禁用"></vxe-tip>
+        <vxe-tip status="primary" title="禁用">
+          通过 <ApiLink name="link" prop="disabled"/> 禁用链接，禁用后不可点击
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

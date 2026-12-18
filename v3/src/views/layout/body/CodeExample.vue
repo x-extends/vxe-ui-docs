@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="layout/body/Demo1">
       <template #tip>
-        <vxe-tip status="primary">头部和底部固定，中间内容区滚动</vxe-tip>
+        <vxe-tip status="primary" title="左侧与内容区滚动">
+          左侧区与中间内容区滚动，头部和底部位于上下两侧
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

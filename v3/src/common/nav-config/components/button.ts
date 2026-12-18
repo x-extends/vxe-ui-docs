@@ -25,6 +25,10 @@ export const buttonNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.buttonGroup', routerLink: { name: 'ComponentButtonGroup' } },
     // 排版方式
     { i18nKey: 'app.compMenu.buttonVertical', routerLink: { name: 'ComponentButtonVertical' } },
+    // 对齐方式
+    { i18nKey: 'app.compMenu.buttonAlign', routerLink: { name: 'ComponentButtonAlign' } },
+    // 表单按钮
+    { i18nKey: 'app.compMenu.buttonType', routerLink: { name: 'ComponentButtonType' } },
     {
       // 下拉按钮
       i18nKey: 'app.compMenu.buttonDropdownButton',
@@ -53,6 +57,8 @@ export const buttonNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.buttonMenu', routerLink: { name: 'ComponentButtonMenu' } },
     // 权限码
     { i18nKey: 'app.compMenu.buttonPermissionCode', routerLink: { name: 'ComponentButtonPermissionCode' } },
+    // 其他
+    { i18nKey: 'app.compMenu.buttonOther', routerLink: { name: 'ComponentButtonOther' } },
     {
       // 渲染器（高阶复用）
       i18nKey: 'app.compMenu.buttonGlobalRenderer',

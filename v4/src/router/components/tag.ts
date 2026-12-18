@@ -14,6 +14,8 @@ export const tagRouteConfig: RouteRecordConfig = {
     { path: 'loading', name: 'ComponentTagLoading', component: () => import('@/views/tag/loading/CodeExample.vue') },
     { path: 'color', name: 'ComponentTagColor', component: () => import('@/views/tag/color/CodeExample.vue') },
     { path: 'closable', name: 'ComponentTagClosable', component: () => import('@/views/tag/closable/CodeExample.vue') },
+    { path: 'events', name: 'ComponentTagEvents', component: () => import('@/views/tag/events/CodeExample.vue') },
+    { path: 'other', name: 'ComponentTagOther', component: () => import('@/views/tag/other/CodeExample.vue') },
     {
       path: 'template',
       component: RouteLayout,

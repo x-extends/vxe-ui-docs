@@ -20,6 +20,10 @@ export const linkNavConfig: NavVO = {
     // 路由模式
     { i18nKey: 'app.compMenu.linkRouter', routerLink: { name: 'ComponentLinkRouter' } },
     // 权限码
-    { i18nKey: 'app.compMenu.linkPermissionCode', routerLink: { name: 'ComponentLinkPermissionCode' } }
+    { i18nKey: 'app.compMenu.linkPermissionCode', routerLink: { name: 'ComponentLinkPermissionCode' } },
+    // 事件监听
+    { i18nKey: 'app.compMenu.linkEvents', routerLink: { name: 'ComponentLinkEvents' } },
+    // 自定义插槽模板
+    { i18nKey: 'app.compMenu.linkTemplate', routerLink: { name: 'ComponentLinkTemplate' } }
   ]
 }

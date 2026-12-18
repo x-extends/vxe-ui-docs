@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="avatar/icon/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="图标"></vxe-tip>
+        <vxe-tip status="primary" title="图标">
+          通过 <ApiLink name="avatar" prop="icon" /> 设置图标头像
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

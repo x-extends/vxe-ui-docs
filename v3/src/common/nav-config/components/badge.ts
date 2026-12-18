@@ -8,10 +8,12 @@ export const badgeNavConfig: NavVO = {
     // 基础
     { i18nKey: 'app.compMenu.badgeBase', routerLink: { name: 'ComponentBadgeBase' } },
     // 尺寸大小
-    { i18nKey: 'app.compMenu.badgerSize', routerLink: { name: 'ComponentBadgerSize' } },
+    { i18nKey: 'app.compMenu.badgeSize', routerLink: { name: 'ComponentBadgeSize' } },
     // 图标
-    { i18nKey: 'app.compMenu.badgerIcon', routerLink: { name: 'ComponentBadgerIcon' } },
+    { i18nKey: 'app.compMenu.badgeIcon', routerLink: { name: 'ComponentBadgeIcon' } },
     // 小圆点
-    { i18nKey: 'app.compMenu.badgerDot', routerLink: { name: 'ComponentBadgerDot' } }
+    { i18nKey: 'app.compMenu.badgeDot', routerLink: { name: 'ComponentBadgeDot' } },
+    // 自定义文字
+    { i18nKey: 'app.compMenu.badgeText', routerLink: { name: 'ComponentBadgeText' } }
   ]
 }
