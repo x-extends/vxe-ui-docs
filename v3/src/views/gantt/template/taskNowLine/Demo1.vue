@@ -38,9 +38,9 @@ export default Vue.extend({
         { field: 'end', title: '结束时间', width: 100 }
       ],
       data: [
-        { id: 10001, title: '项目启动', start: XEUtils.getWhatDay(new Date(), -6), end: XEUtils.getWhatDay(new Date(), -2), progress: 96 },
-        { id: 10002, title: '需求调研', start: XEUtils.getWhatDay(new Date(), -3), end: XEUtils.getWhatDay(new Date(), 3), progress: 80 },
-        { id: 10003, title: '产品设计', start: XEUtils.getWhatDay(new Date(), 1), end: XEUtils.getWhatDay(new Date(), 9), progress: 100 }
+        { id: 10001, title: '项目立项', start: XEUtils.getWhatDay(new Date(), -6), end: XEUtils.getWhatDay(new Date(), -2), progress: 96 },
+        { id: 10002, title: '需求确认', start: XEUtils.getWhatDay(new Date(), -3), end: XEUtils.getWhatDay(new Date(), 3), progress: 80 },
+        { id: 10003, title: '方案设计', start: XEUtils.getWhatDay(new Date(), 1), end: XEUtils.getWhatDay(new Date(), 9), progress: 100 }
       ]
     }
 

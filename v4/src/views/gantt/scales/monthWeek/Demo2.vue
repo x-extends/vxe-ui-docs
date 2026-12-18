@@ -50,10 +50,10 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     { field: 'end', title: '结束时间', width: 160 }
   ],
   data: [
-    { id: 10001, title: '项目启动', start: '2024-02-26', end: '2024-03-03', progress: 74 },
-    { id: 10002, title: '需求调研', start: '2024-03-03', end: '2024-03-08', progress: 86 },
-    { id: 10003, title: '产品设计', start: '2024-03-06', end: '2024-03-11', progress: 98 },
-    { id: 10004, title: '原型评审', start: '2024-03-11', end: '2024-03-18', progress: 98 }
+    { id: 10001, title: '项目立项', start: '2024-02-26', end: '2024-03-03', progress: 74 },
+    { id: 10002, title: '需求确认', start: '2024-03-03', end: '2024-03-08', progress: 86 },
+    { id: 10003, title: '方案设计', start: '2024-03-06', end: '2024-03-11', progress: 98 },
+    { id: 10004, title: '方案评审', start: '2024-03-11', end: '2024-03-18', progress: 98 }
   ]
 })
 </script>

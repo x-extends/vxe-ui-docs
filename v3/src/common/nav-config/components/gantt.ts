@@ -1,7 +1,7 @@
 import { NavVO } from '@/common/nav'
 
 export const ganttNavConfig: NavVO = {
-  // Gantt 甘特图
+  // 甘特图
   i18nKey: 'app.compNames.gantt',
   icon: 'vxe-icon-chart-gantt',
   children: [

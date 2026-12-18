@@ -43,8 +43,8 @@ export default Vue.extend({
         { field: 'end', title: '结束时间', width: 100 }
       ],
       data: [
-        { id: 10001, title: '项目启动会议', start: '2024-03-01', end: '', progress: 72, type: VxeGanttTaskType.Milestone },
-        { id: 10002, title: '项目启动与计划', start: '2024-03-03', end: '2024-03-08', progress: 77 },
+        { id: 10001, title: '项目立项会议', start: '2024-03-01', end: '', progress: 72, type: VxeGanttTaskType.Milestone },
+        { id: 10002, title: '项目立项与计划', start: '2024-03-03', end: '2024-03-08', progress: 77 },
         { id: 10003, title: '需求评审完成', start: '2024-03-03', end: '', progress: 80, type: VxeGanttTaskType.Milestone },
         { id: 10004, title: '技术及方案设计', start: '2024-03-05', end: '2024-03-11', progress: 98 },
         { id: 10005, title: '功能开发', start: '2024-03-08', end: '2024-03-15', progress: 78 },

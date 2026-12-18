@@ -3,55 +3,55 @@
     <CodeLight path="gantt/scales/weekDayDate/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义周的开始日">
-          自定义周的开始日，默认周一开始，通过设置 <ApiLink name="gantt" prop="startDay" /> 来自定义一周的开始日
+          <div>自定义周的开始日，默认周一开始，通过设置 <ApiLink name="gantt" prop="startDay" /> 来自定义一周的开始日</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          周二开始
+        <vxe-tip status="primary" title="周二开始">
+          <div>周二开始</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          周三开始
+        <vxe-tip status="primary" title="周三开始">
+          <div>周三开始</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
-          周四开始
+        <vxe-tip status="primary" title="周四开始">
+          <div>周四开始</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo5">
       <template #tip>
-        <vxe-tip status="primary">
-          周五开始
+        <vxe-tip status="primary" title="周五开始">
+          <div>周五开始</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo6">
       <template #tip>
-        <vxe-tip status="primary">
-          周六开始
+        <vxe-tip status="primary" title="周六开始">
+          <div>周六开始</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/scales/weekDayDate/Demo7">
       <template #tip>
-        <vxe-tip status="primary">
-          周日开始
+        <vxe-tip status="primary" title="周日开始">
+          <div>周日开始</div>
         </vxe-tip>
       </template>
     </CodeLight>

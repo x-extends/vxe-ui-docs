@@ -52,9 +52,9 @@ const ganttOptions1 = reactive<VxeGanttProps<RowVO>>({
     { field: 'end', title: '结束时间', width: 100 }
   ],
   data: [
-    { id: 10002, title: '需求调研', start: '2024-03-03', end: '2024-03-08', progress: 10 },
-    { id: 10004, title: '原型评审', start: '2024-03-05', end: '2024-03-05', progress: 15 },
-    { id: 10006, title: '前端开发', start: '2024-03-10', end: '2024-03-21', progress: 5 }
+    { id: 10002, title: '需求确认', start: '2024-03-03', end: '2024-03-08', progress: 10 },
+    { id: 10004, title: '方案评审', start: '2024-03-05', end: '2024-03-05', progress: 15 },
+    { id: 10006, title: '前端实现', start: '2024-03-10', end: '2024-03-21', progress: 5 }
   ]
 })
 
@@ -77,21 +77,21 @@ const ganttOptions2 = reactive<VxeGanttProps<RowVO>>({
     { field: 'end', title: '结束时间', width: 100 }
   ],
   data: [
-    { id: 10001, title: '项目启动', start: '2024-03-01', end: '2024-03-04', progress: 3 },
-    { id: 10002, title: '需求调研', start: '2024-03-03', end: '2024-03-08', progress: 10 },
-    { id: 10003, title: '产品设计', start: '2024-03-03', end: '2024-03-11', progress: 90 },
-    { id: 10004, title: '原型评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
-    { id: 10005, title: 'UI 设计', start: '2024-03-08', end: '2024-03-15', progress: 100 },
-    { id: 10006, title: '前端开发', start: '2024-03-10', end: '2024-03-21', progress: 0 },
-    { id: 10007, title: '后端开发', start: '2024-03-15', end: '2024-03-24', progress: 70 },
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-04', progress: 3 },
+    { id: 10002, title: '需求确认', start: '2024-03-03', end: '2024-03-08', progress: 10 },
+    { id: 10003, title: '方案设计', start: '2024-03-03', end: '2024-03-11', progress: 90 },
+    { id: 10004, title: '方案评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
+    { id: 10005, title: '界面设计', start: '2024-03-08', end: '2024-03-15', progress: 100 },
+    { id: 10006, title: '前端实现', start: '2024-03-10', end: '2024-03-21', progress: 0 },
+    { id: 10007, title: '后端实现', start: '2024-03-15', end: '2024-03-24', progress: 70 },
     { id: 10008, title: '接口联调', start: '2024-03-20', end: '2024-03-29', progress: 50 },
-    { id: 10009, title: '测试用例编写', start: '2024-03-19', end: '2024-03-20', progress: 5 },
+    { id: 10009, title: '测试用例编制', start: '2024-03-19', end: '2024-03-20', progress: 5 },
     { id: 10010, title: '上线部署', start: '2024-03-12', end: '2024-03-20', progress: 30 },
     { id: 10011, title: '用户验收', start: '2024-03-01', end: '2024-03-04', progress: 20 },
     { id: 10012, title: '性能优化', start: '2024-03-02', end: '2024-03-08', progress: 50 },
     { id: 10013, title: '安全审查', start: '2024-03-08', end: '2024-03-11', progress: 10 },
     { id: 10014, title: '版本复盘', start: '2024-03-12', end: '2024-03-16', progress: 100 },
-    { id: 10015, title: '功能测试', start: '2024-03-05', end: '2024-03-06', progress: 0 },
+    { id: 10015, title: '功能验收', start: '2024-03-05', end: '2024-03-06', progress: 0 },
     { id: 10016, title: '灰度发布', start: '2024-03-06', end: '2024-03-11', progress: 10 },
     { id: 10017, title: '需求变更确认', start: '2024-03-08', end: '2024-03-09', progress: 0 },
     { id: 10018, title: '项目总结', start: '2024-03-24', end: '2024-03-26', progress: 80 },
@@ -123,21 +123,21 @@ const ganttOptions3 = reactive<VxeGanttProps<RowVO>>({
     { field: 'progress', title: '进度(%)', width: 100 }
   ],
   data: [
-    { id: 10001, title: '项目启动', start: '2024-03-01', end: '2024-03-04', progress: 3 },
-    { id: 10002, title: '需求调研', start: '2024-03-03', end: '2024-03-08', progress: 10 },
-    { id: 10003, title: '产品设计', start: '2024-03-03', end: '2024-03-11', progress: 90 },
-    { id: 10004, title: '原型评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
-    { id: 10005, title: 'UI 设计', start: '2024-03-08', end: '2024-03-15', progress: 100 },
-    { id: 10006, title: '前端开发', start: '2024-03-10', end: '2024-03-21', progress: 0 },
-    { id: 10007, title: '后端开发', start: '2024-03-15', end: '2024-03-24', progress: 70 },
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-04', progress: 3 },
+    { id: 10002, title: '需求确认', start: '2024-03-03', end: '2024-03-08', progress: 10 },
+    { id: 10003, title: '方案设计', start: '2024-03-03', end: '2024-03-11', progress: 90 },
+    { id: 10004, title: '方案评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
+    { id: 10005, title: '界面设计', start: '2024-03-08', end: '2024-03-15', progress: 100 },
+    { id: 10006, title: '前端实现', start: '2024-03-10', end: '2024-03-21', progress: 0 },
+    { id: 10007, title: '后端实现', start: '2024-03-15', end: '2024-03-24', progress: 70 },
     { id: 10008, title: '接口联调', start: '2024-03-20', end: '2024-03-29', progress: 50 },
-    { id: 10009, title: '测试用例编写', start: '2024-03-19', end: '2024-03-20', progress: 5 },
+    { id: 10009, title: '测试用例编制', start: '2024-03-19', end: '2024-03-20', progress: 5 },
     { id: 10010, title: '上线部署', start: '2024-03-12', end: '2024-03-20', progress: 30 },
     { id: 10011, title: '用户验收', start: '2024-03-01', end: '2024-03-04', progress: 20 },
     { id: 10012, title: '性能优化', start: '2024-03-02', end: '2024-03-08', progress: 50 },
     { id: 10013, title: '安全审查', start: '2024-03-08', end: '2024-03-11', progress: 10 },
     { id: 10014, title: '版本复盘', start: '2024-03-12', end: '2024-03-16', progress: 100 },
-    { id: 10015, title: '功能测试', start: '2024-03-05', end: '2024-03-06', progress: 0 }
+    { id: 10015, title: '功能验收', start: '2024-03-05', end: '2024-03-06', progress: 0 }
   ]
 })
 </script>

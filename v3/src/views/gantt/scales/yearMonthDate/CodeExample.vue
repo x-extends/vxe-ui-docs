@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="gantt/scales/yearMonthDate/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="年-月-日"></vxe-tip>
+        <vxe-tip status="primary" title="年-月-日">
+          <div>精度解析到年-月-日，按年份、月份与日期分层展示时间轴</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

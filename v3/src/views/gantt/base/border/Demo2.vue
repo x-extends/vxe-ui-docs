@@ -33,10 +33,10 @@ export default Vue.extend({
         { field: 'end', title: '结束时间', width: 100 }
       ],
       data: [
-        { id: 10002, name: '需求调研', start: '2024-03-03', end: '2024-03-03', progress: 10 },
-        { id: 10004, name: '原型评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
-        { id: 10006, name: '前端开发', start: '2024-03-10', end: '2024-03-21', progress: 5 },
-        { id: 10007, name: '后端开发', start: '2024-03-15', end: '2024-03-24', progress: 70 },
+        { id: 10002, name: '需求确认', start: '2024-03-03', end: '2024-03-03', progress: 10 },
+        { id: 10004, name: '方案评审', start: '2024-03-05', end: '2024-03-11', progress: 15 },
+        { id: 10006, name: '前端实现', start: '2024-03-10', end: '2024-03-21', progress: 5 },
+        { id: 10007, name: '后端实现', start: '2024-03-15', end: '2024-03-24', progress: 70 },
         { id: 10008, name: '接口联调', start: '2024-03-20', end: '2024-03-29', progress: 50 }
       ]
     }

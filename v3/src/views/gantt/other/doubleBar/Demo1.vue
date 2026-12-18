@@ -152,13 +152,13 @@ export default Vue.extend({
   methods: {
     loadList () {
       const list: RowVO[] = [
-        { id: 10013, title: '任务13', planStartDate: '2024-03-02', planEndDate: '2024-03-06', actualStartDate: '2024-03-06', actualEndDate: '2024-03-10', planProgress: 90, actualProgress: 80 },
-        { id: 10014, title: '任务14', planStartDate: '2024-03-04', planEndDate: '2024-03-07', actualStartDate: '2024-03-05', actualEndDate: '2024-03-10', planProgress: 90, actualProgress: 80 },
-        { id: 10015, title: '任务15', planStartDate: '2024-03-09', planEndDate: '2024-03-12', actualStartDate: '2024-03-10', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
-        { id: 10016, title: '任务16', planStartDate: '2024-03-05', planEndDate: '2024-03-15', actualStartDate: '2024-03-14', actualEndDate: '2024-03-16', planProgress: 90, actualProgress: 80 },
-        { id: 10017, title: '任务17', planStartDate: '2024-03-09', planEndDate: '2024-03-21', actualStartDate: '2024-03-11', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
-        { id: 10018, title: '任务18', planStartDate: '2024-03-11', planEndDate: '2024-03-14', actualStartDate: '2024-03-12', actualEndDate: '2024-03-17', planProgress: 90, actualProgress: 80 },
-        { id: 10019, title: '任务19', planStartDate: '2024-03-07', planEndDate: '2024-03-17', actualStartDate: '2024-03-09', actualEndDate: '2024-03-20', planProgress: 90, actualProgress: 80 }
+        { id: 10013, title: '采购入库', planStartDate: '2024-03-02', planEndDate: '2024-03-06', actualStartDate: '2024-03-06', actualEndDate: '2024-03-10', planProgress: 90, actualProgress: 80 },
+        { id: 10014, title: '销售发货', planStartDate: '2024-03-04', planEndDate: '2024-03-07', actualStartDate: '2024-03-05', actualEndDate: '2024-03-10', planProgress: 90, actualProgress: 80 },
+        { id: 10015, title: '成本归集', planStartDate: '2024-03-09', planEndDate: '2024-03-12', actualStartDate: '2024-03-10', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
+        { id: 10016, title: '预算编制', planStartDate: '2024-03-05', planEndDate: '2024-03-15', actualStartDate: '2024-03-14', actualEndDate: '2024-03-16', planProgress: 90, actualProgress: 80 },
+        { id: 10017, title: '供应商评估', planStartDate: '2024-03-09', planEndDate: '2024-03-21', actualStartDate: '2024-03-11', actualEndDate: '2024-03-18', planProgress: 90, actualProgress: 80 },
+        { id: 10018, title: '订单变更', planStartDate: '2024-03-11', planEndDate: '2024-03-14', actualStartDate: '2024-03-12', actualEndDate: '2024-03-17', planProgress: 90, actualProgress: 80 },
+        { id: 10019, title: '盘点差异处理', planStartDate: '2024-03-07', planEndDate: '2024-03-17', actualStartDate: '2024-03-09', actualEndDate: '2024-03-20', planProgress: 90, actualProgress: 80 }
       ]
       const multiRest = handleMultiTask(list)
       this.ganttOptions.data = multiRest

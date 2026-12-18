@@ -51,7 +51,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
 
 // 模拟行数据
 const loadList = (size = 200) => {
-  const nameList = ['需求分析', '方案设计', '前端开发', '后端开发', '联调测试', '上线验收']
+  const nameList = ['需求分析', '方案设计', '前端实现', '后端实现', '联调测试', '上线验收']
   const dataList: RowVO[] = []
   for (let i = 0; i < size; i++) {
     dataList.push({

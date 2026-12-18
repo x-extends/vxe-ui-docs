@@ -30,11 +30,11 @@ export default Vue.extend({
         { field: 'endDate', title: '结束时间', width: 100 }
       ],
       data: [
-        { id: 10001, name: '项目启动', startDate: new Date(2024, 2, 3).getTime(), endDate: new Date(2024, 2, 5).getTime(), progress: 3 },
-        { id: 10002, name: '需求调研', startDate: new Date(2024, 2, 1).getTime(), endDate: new Date(2024, 2, 15).getTime(), progress: 10 },
-        { id: 10003, name: '产品设计', startDate: new Date(2024, 2, 5).getTime(), endDate: new Date(2024, 2, 11).getTime(), progress: 90 },
-        { id: 10004, name: '原型评审', startDate: new Date(2024, 2, 1).getTime(), endDate: new Date(2024, 2, 6).getTime(), progress: 15 },
-        { id: 10005, name: 'UI 设计', startDate: new Date(2024, 2, 4).getTime(), endDate: new Date(2024, 2, 6).getTime(), progress: 100 }
+        { id: 10001, name: '项目立项', startDate: new Date(2024, 2, 3).getTime(), endDate: new Date(2024, 2, 5).getTime(), progress: 3 },
+        { id: 10002, name: '需求确认', startDate: new Date(2024, 2, 1).getTime(), endDate: new Date(2024, 2, 15).getTime(), progress: 10 },
+        { id: 10003, name: '方案设计', startDate: new Date(2024, 2, 5).getTime(), endDate: new Date(2024, 2, 11).getTime(), progress: 90 },
+        { id: 10004, name: '方案评审', startDate: new Date(2024, 2, 1).getTime(), endDate: new Date(2024, 2, 6).getTime(), progress: 15 },
+        { id: 10005, name: '界面设计', startDate: new Date(2024, 2, 4).getTime(), endDate: new Date(2024, 2, 6).getTime(), progress: 100 }
       ]
     }
 
