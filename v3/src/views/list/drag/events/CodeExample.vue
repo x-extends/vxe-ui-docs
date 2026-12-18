@@ -7,5 +7,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="list/drag/events/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="跨列表拖拽事件">
+          跨列表拖拽时会触发 <ApiLink name="list" prop="row-dragover"/>、<ApiLink name="list" prop="row-remove-dragend"/> 与 <ApiLink name="list" prop="row-insert-dragend"/> 事件，示例中从左侧列表拖拽行到右侧列表后弹出提示信息
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

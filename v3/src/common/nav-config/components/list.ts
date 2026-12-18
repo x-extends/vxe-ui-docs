@@ -1,7 +1,7 @@
 import { NavVO } from '@/common/nav'
 
 export const listNavConfig: NavVO = {
-  // List 列表
+  // 列表
   i18nKey: 'app.compNames.list',
   icon: 'vxe-icon-num-list',
   children: [
@@ -12,14 +12,26 @@ export const listNavConfig: NavVO = {
       children: [
         // 基础
         { i18nKey: 'app.compMenu.listBaseBasics', routerLink: { name: 'ComponentListBaseBasics' } },
+        // 尺寸大小
+        { i18nKey: 'app.compMenu.listBaseSize', routerLink: { name: 'ComponentListBaseSize' } },
         // 高度
         { i18nKey: 'app.compMenu.listBaseAutoResize', routerLink: { name: 'ComponentListBaseAutoResize' } },
         // 行高度
         { i18nKey: 'app.compMenu.listBaseItemHeight', routerLink: { name: 'ComponentListBaseItemHeight' } },
+        // 最大高度
+        { i18nKey: 'app.compMenu.listBaseMaxHeight', routerLink: { name: 'ComponentListBaseMaxHeight' } },
         // 内边距
         { i18nKey: 'app.compMenu.listBasePadding', routerLink: { name: 'ComponentListBasePadding' } },
         // 高亮行
-        { i18nKey: 'app.compMenu.listBaseHover', routerLink: { name: 'ComponentListBaseHover' } }
+        { i18nKey: 'app.compMenu.listBaseHover', routerLink: { name: 'ComponentListBaseHover' } },
+        // 显示序号
+        { i18nKey: 'app.compMenu.listBaseShowSeq', routerLink: { name: 'ComponentListBaseShowSeq' } },
+        // 加载中
+        { i18nKey: 'app.compMenu.listBaseLoading', routerLink: { name: 'ComponentListBaseLoading' } },
+        // 自定义类名
+        { i18nKey: 'app.compMenu.listBaseClassName', routerLink: { name: 'ComponentListBaseClassName' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listBaseEvents', routerLink: { name: 'ComponentListBaseEvents' } }
       ]
     },
     {
@@ -29,7 +41,9 @@ export const listNavConfig: NavVO = {
         // 高亮当前行
         { i18nKey: 'app.compMenu.listCurrentBase', routerLink: { name: 'ComponentListCurrentBase' } },
         // 禁用
-        { i18nKey: 'app.compMenu.listCurrentCurrentMethod', routerLink: { name: 'ComponentListCurrentCurrentMethod' } }
+        { i18nKey: 'app.compMenu.listCurrentCurrentMethod', routerLink: { name: 'ComponentListCurrentCurrentMethod' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listCurrentEvents', routerLink: { name: 'ComponentListCurrentEvents' } }
       ]
     },
     {
@@ -47,7 +61,9 @@ export const listNavConfig: NavVO = {
         // 是否禁用
         { i18nKey: 'app.compMenu.listRadioCheckMethod', routerLink: { name: 'ComponentListRadioCheckMethod' } },
         // 是否隐藏
-        { i18nKey: 'app.compMenu.listRadioVisibleMethod', routerLink: { name: 'ComponentListRadioVisibleMethod' } }
+        { i18nKey: 'app.compMenu.listRadioVisibleMethod', routerLink: { name: 'ComponentListRadioVisibleMethod' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listRadioEvents', routerLink: { name: 'ComponentListRadioEvents' } }
       ]
     },
     {
@@ -65,7 +81,9 @@ export const listNavConfig: NavVO = {
         // 是否禁用
         { i18nKey: 'app.compMenu.listCheckboxCheckMethod', routerLink: { name: 'ComponentListCheckboxCheckMethod' } },
         // 是否隐藏
-        { i18nKey: 'app.compMenu.listCheckboxVisibleMethod', routerLink: { name: 'ComponentListCheckboxVisibleMethod' } }
+        { i18nKey: 'app.compMenu.listCheckboxVisibleMethod', routerLink: { name: 'ComponentListCheckboxVisibleMethod' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listCheckboxEvents', routerLink: { name: 'ComponentListCheckboxEvents' } }
       ]
     },
     {
@@ -83,7 +101,9 @@ export const listNavConfig: NavVO = {
         // 异步加载中
         { i18nKey: 'app.compMenu.listMenuLoading', routerLink: { name: 'ComponentListMenuLoading' } },
         // 权限控制
-        { i18nKey: 'app.compMenu.listMenuVisibleMethod', routerLink: { name: 'ComponentListMenuVisibleMethod' } }
+        { i18nKey: 'app.compMenu.listMenuVisibleMethod', routerLink: { name: 'ComponentListMenuVisibleMethod' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listMenuEvents', routerLink: { name: 'ComponentListMenuEvents' } }
       ]
     },
     {
@@ -161,7 +181,9 @@ export const listNavConfig: NavVO = {
       i18nKey: 'app.compMenu.listVirtualScrollLargeData',
       children: [
         // 纵向虚拟滚动
-        { i18nKey: 'app.compMenu.listScrollBasics', routerLink: { name: 'ComponentListScrollBasics' } }
+        { i18nKey: 'app.compMenu.listScrollBasics', routerLink: { name: 'ComponentListScrollBasics' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.listScrollEvents', routerLink: { name: 'ComponentListScrollEvents' } }
       ]
     },
     {

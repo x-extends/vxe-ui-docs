@@ -2,7 +2,7 @@
   <div>
     <vxe-list v-bind="listOptions">
       <template #extra="{ row }">
-        <vxe-link href="https://vxeui.com/" status="primary">查看 {{ row.label }}</vxe-link>
+        <vxe-link href="https://vxeui.com/" status="primary">查看（{{ row.label }}）</vxe-link>
         <vxe-button mode="text" status="error" icon="vxe-icon-delete-fill">删除</vxe-button>
       </template>
     </vxe-list>

@@ -11,10 +11,16 @@ export const listRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'basics', name: 'ComponentListBaseBasics', component: () => import('@/views/list/base/basics/CodeExample.vue') },
+        { path: 'size', name: 'ComponentListBaseSize', component: () => import('@/views/list/base/size/CodeExample.vue') },
         { path: 'autoResize', name: 'ComponentListBaseAutoResize', component: () => import('@/views/list/base/autoResize/CodeExample.vue') },
         { path: 'itemHeight', name: 'ComponentListBaseItemHeight', component: () => import('@/views/list/base/itemHeight/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentListBaseMaxHeight', component: () => import('@/views/list/base/maxHeight/CodeExample.vue') },
         { path: 'padding', name: 'ComponentListBasePadding', component: () => import('@/views/list/base/padding/CodeExample.vue') },
-        { path: 'hover', name: 'ComponentListBaseHover', component: () => import('@/views/list/base/hover/CodeExample.vue') }
+        { path: 'hover', name: 'ComponentListBaseHover', component: () => import('@/views/list/base/hover/CodeExample.vue') },
+        { path: 'showSeq', name: 'ComponentListBaseShowSeq', component: () => import('@/views/list/base/showSeq/CodeExample.vue') },
+        { path: 'loading', name: 'ComponentListBaseLoading', component: () => import('@/views/list/base/loading/CodeExample.vue') },
+        { path: 'className', name: 'ComponentListBaseClassName', component: () => import('@/views/list/base/className/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListBaseEvents', component: () => import('@/views/list/base/events/CodeExample.vue') }
       ]
     },
     {
@@ -22,7 +28,8 @@ export const listRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'base', name: 'ComponentListCurrentBase', component: () => import('@/views/list/current/base/CodeExample.vue') },
-        { path: 'currentMethod', name: 'ComponentListCurrentCurrentMethod', component: () => import('@/views/list/current/currentMethod/CodeExample.vue') }
+        { path: 'currentMethod', name: 'ComponentListCurrentCurrentMethod', component: () => import('@/views/list/current/currentMethod/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListCurrentEvents', component: () => import('@/views/list/current/events/CodeExample.vue') }
       ]
     },
     {
@@ -34,7 +41,8 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'highlight', name: 'ComponentListRadioHighlight', component: () => import('@/views/list/radio/highlight/CodeExample.vue') },
         { path: 'trigger', name: 'ComponentListRadioTrigger', component: () => import('@/views/list/radio/trigger/CodeExample.vue') },
         { path: 'checkMethod', name: 'ComponentListRadioCheckMethod', component: () => import('@/views/list/radio/checkMethod/CodeExample.vue') },
-        { path: 'visibleMethod', name: 'ComponentListRadioVisibleMethod', component: () => import('@/views/list/radio/visibleMethod/CodeExample.vue') }
+        { path: 'visibleMethod', name: 'ComponentListRadioVisibleMethod', component: () => import('@/views/list/radio/visibleMethod/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListRadioEvents', component: () => import('@/views/list/radio/events/CodeExample.vue') }
       ]
     },
     {
@@ -46,7 +54,8 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'highlight', name: 'ComponentListCheckboxHighlight', component: () => import('@/views/list/checkbox/highlight/CodeExample.vue') },
         { path: 'trigger', name: 'ComponentListCheckboxTrigger', component: () => import('@/views/list/checkbox/trigger/CodeExample.vue') },
         { path: 'checkMethod', name: 'ComponentListCheckboxCheckMethod', component: () => import('@/views/list/checkbox/checkMethod/CodeExample.vue') },
-        { path: 'visibleMethod', name: 'ComponentListCheckboxVisibleMethod', component: () => import('@/views/list/checkbox/visibleMethod/CodeExample.vue') }
+        { path: 'visibleMethod', name: 'ComponentListCheckboxVisibleMethod', component: () => import('@/views/list/checkbox/visibleMethod/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListCheckboxEvents', component: () => import('@/views/list/checkbox/events/CodeExample.vue') }
       ]
     },
     {
@@ -58,7 +67,8 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'disabled', name: 'ComponentListMenuDisabled', component: () => import('@/views/list/menu/disabled/CodeExample.vue') },
         { path: 'visible', name: 'ComponentListMenuVisible', component: () => import('@/views/list/menu/visible/CodeExample.vue') },
         { path: 'loading', name: 'ComponentListMenuLoading', component: () => import('@/views/list/menu/loading/CodeExample.vue') },
-        { path: 'visibleMethod', name: 'ComponentListMenuVisibleMethod', component: () => import('@/views/list/menu/visibleMethod/CodeExample.vue') }
+        { path: 'visibleMethod', name: 'ComponentListMenuVisibleMethod', component: () => import('@/views/list/menu/visibleMethod/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListMenuEvents', component: () => import('@/views/list/menu/events/CodeExample.vue') }
       ]
     },
     {
@@ -115,7 +125,8 @@ export const listRouteConfig: RouteRecordConfig = {
       path: 'scroll',
       component: RouteLayout,
       children: [
-        { path: 'basics', name: 'ComponentListScrollBasics', component: () => import('@/views/list/scroll/basics/CodeExample.vue') }
+        { path: 'basics', name: 'ComponentListScrollBasics', component: () => import('@/views/list/scroll/basics/CodeExample.vue') },
+        { path: 'events', name: 'ComponentListScrollEvents', component: () => import('@/views/list/scroll/events/CodeExample.vue') }
       ]
     },
     {

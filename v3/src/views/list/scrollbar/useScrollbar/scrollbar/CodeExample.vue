@@ -3,7 +3,7 @@
     <CodeLight path="list/scrollbar/useScrollbar/scrollbar/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="虚拟滚动条">
-          默认使用原生滚动条，开启 <ApiLink name="list" prop="use-scrollbar"/> 后会使用虚拟滚动条，滚动条的样式与行为可以通过 <ApiLink name="list" prop="scrollbar-config"/> 进一步调整
+          默认使用原生滚动条，开启 <ApiLink name="list" prop="use-scrollbar"/> 后会使用虚拟滚动条，滚动条的样式与行为可以通过 scrollbar-config 进一步调整
         </vxe-tip>
       </template>
     </CodeLight>

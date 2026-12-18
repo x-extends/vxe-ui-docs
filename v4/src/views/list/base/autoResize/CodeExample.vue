@@ -7,5 +7,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="list/base/autoResize/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="自动调整高度">
+          开启 <ApiLink name="list" prop="auto-resize" /> 后，列表会跟随父容器尺寸变化重新计算可视区域，示例中通过单选按钮动态切换父容器高度
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>
