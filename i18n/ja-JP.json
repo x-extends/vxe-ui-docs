@@ -798,6 +798,8 @@
       "tooltipSingle": "シングルトンモード",
       "tooltipTable": "テーブル内で使用",
       "anchorBase": "基本",
+      "anchorShowMarker": "マーカーを表示",
+      "anchorEvents": "イベント監視",
       "anchorOptions": "設定駆動型",
       "avatarBase": "基本",
       "avatarSize": "サイズ",

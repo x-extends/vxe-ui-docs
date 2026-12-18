@@ -798,6 +798,8 @@
       "tooltipSingle": "Шаблон синглтон",
       "tooltipTable": "Использование в таблицах данных",
       "anchorBase": "Основы",
+      "anchorShowMarker": "показать маркер",
+      "anchorEvents": "прослушивание событий",
       "anchorOptions": "конфигурация",
       "avatarBase": "Основы",
       "avatarSize": "Размер",

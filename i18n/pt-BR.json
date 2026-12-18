@@ -798,6 +798,8 @@
       "tooltipSingle": "Padrão singleton",
       "tooltipTable": "Use em tabelas de dados",
       "anchorBase": "Noções básicas",
+      "anchorShowMarker": "mostrar marcador",
+      "anchorEvents": "escuta de eventos",
       "anchorOptions": "configuração",
       "avatarBase": "Noções básicas",
       "avatarSize": "Tamanho",

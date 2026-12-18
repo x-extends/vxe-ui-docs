@@ -798,6 +798,8 @@
       "tooltipSingle": "Modèle singleton",
       "tooltipTable": "Utilisation dans les tableaux de données",
       "anchorBase": "Les bases",
+      "anchorShowMarker": "afficher le marqueur",
+      "anchorEvents": "écoute d'événements",
       "anchorOptions": "configuration",
       "avatarBase": "Les bases",
       "avatarSize": "Taille",

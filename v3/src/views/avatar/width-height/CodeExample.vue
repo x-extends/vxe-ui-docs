@@ -10,7 +10,7 @@
 
     <CodeLight path="avatar/width-height/Demo2">
       <template #tip>
-        <vxe-tip status="primary">通过 <ApiLink name="avatar" prop="height"/> 设置头像高度</vxe-tip>
+        <vxe-tip status="primary" title="高度">通过 <ApiLink name="avatar" prop="height"/> 设置头像高度</vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -10,7 +10,7 @@
 
     <CodeLight path="alert/close/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="状态颜色">
           同时显示状态，通过 <ApiLink name="alert" prop="status" /> 设置状态颜色
         </vxe-tip>
       </template>

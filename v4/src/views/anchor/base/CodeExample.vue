@@ -10,8 +10,8 @@
 
     <CodeLight path="anchor/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="点击事件">
-          点击链接会触发 <ApiLink name="anchor" prop="click" /> 事件，示例中点击链接后弹出提示信息
+        <vxe-tip status="primary" title="双向绑定">
+          通过 v-model 绑定当前激活项，点击链接后会同步更新绑定值
         </vxe-tip>
       </template>
     </CodeLight>

@@ -798,6 +798,8 @@
       "tooltipSingle": "싱글톤 패턴",
       "tooltipTable": "데이터 테이블에 사용",
       "anchorBase": "기본사항",
+      "anchorShowMarker": "마커 표시",
+      "anchorEvents": "이벤트 청취",
       "anchorOptions": "구성",
       "avatarBase": "기본사항",
       "avatarSize": "크기",

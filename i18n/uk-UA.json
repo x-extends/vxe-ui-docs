@@ -798,6 +798,8 @@
       "tooltipSingle": "Шаблон Singleton",
       "tooltipTable": "Використання в таблицях даних",
       "anchorBase": "основи",
+      "anchorShowMarker": "показати маркер",
+      "anchorEvents": "прослуховування подій",
       "anchorOptions": "конфігурація",
       "avatarBase": "основи",
       "avatarSize": "Розмір",

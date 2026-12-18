@@ -798,6 +798,8 @@
       "tooltipSingle": "وضع Singleton",
       "tooltipTable": "استخدام في الجدول",
       "anchorBase": "أساسي",
+      "anchorShowMarker": "إظهار العلامة",
+      "anchorEvents": "استماع الأحداث",
       "anchorOptions": "تكويني",
       "avatarBase": "أساسي",
       "avatarSize": "الحجم",

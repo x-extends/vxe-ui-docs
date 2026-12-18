@@ -1,7 +1,7 @@
 import { NavVO } from '@/common/nav'
 
 export const avatarNavConfig: NavVO = {
-  // Avatar 头像
+  // 头像
   i18nKey: 'app.compNames.avatar',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'avatar' } } },

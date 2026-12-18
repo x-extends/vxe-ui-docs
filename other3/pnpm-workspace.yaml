@@ -5,3 +5,5 @@ allowBuilds:
   "yorkie": true
   esbuild: true
   ant-design-vue: false
+minimumReleaseAgeExclude:
+  - vxe-pc-ui@3.21.30

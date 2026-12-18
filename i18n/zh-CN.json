@@ -798,6 +798,8 @@
       "tooltipSingle": "单例模式",
       "tooltipTable": "在表格中使用",
       "anchorBase": "基础",
+      "anchorShowMarker": "显示标记",
+      "anchorEvents": "事件监听",
       "anchorOptions": "配置式",
       "avatarBase": "基础",
       "avatarSize": "尺寸大小",

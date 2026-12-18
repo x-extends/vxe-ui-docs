@@ -3,3 +3,5 @@ allowBuilds:
   core-js: true
   esbuild: true
   ant-design-vue: false
+minimumReleaseAgeExclude:
+  - vxe-pc-ui@4.21.30
