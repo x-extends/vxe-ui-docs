@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-pulldown ref="pulldownRef" popup-class-name="dropdown-table" show-popup-shadow transfer>
+    <vxe-pulldown ref="pulldownRef" :popup-config="{ className: 'dropdown-table' }" show-popup-shadow transfer>
       <template #default>
         <vxe-input v-model="searchName" suffix-icon="vxe-icon-table" placeholder="实现下拉分页表格" @keyup="keyupEvent" @focus="focusEvent"></vxe-input>
       </template>

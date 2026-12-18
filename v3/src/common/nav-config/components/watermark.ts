@@ -15,6 +15,14 @@ export const watermarkNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.watermarkFontSize', routerLink: { name: 'ComponentWatermarkFontSize' } },
     // 间距
     { i18nKey: 'app.compMenu.watermarkGap', routerLink: { name: 'ComponentWatermarkGap' } },
+    // 旋转角度
+    { i18nKey: 'app.compMenu.watermarkRotate', routerLink: { name: 'ComponentWatermarkRotate' } },
+    // 偏移
+    { i18nKey: 'app.compMenu.watermarkOffset', routerLink: { name: 'ComponentWatermarkOffset' } },
+    // 宽高
+    { i18nKey: 'app.compMenu.watermarkWidthHeight', routerLink: { name: 'ComponentWatermarkWidthHeight' } },
+    // 多行文字
+    { i18nKey: 'app.compMenu.watermarkContentArray', routerLink: { name: 'ComponentWatermarkContentArray' } },
     // 表格水印
     { i18nKey: 'app.compMenu.watermarkTable', routerLink: { name: 'ComponentWatermarkTable' } },
     // 表单水印

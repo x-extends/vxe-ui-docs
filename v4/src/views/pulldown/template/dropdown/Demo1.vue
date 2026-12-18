@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-pulldown v-model="showPull" trigger="click" :options="pullOptions" show-popup-shadow>
+    <vxe-pulldown v-model="showPull" :popup-config="{ trigger: 'click' }" :options="pullOptions" show-popup-shadow>
       <template #default>
         <vxe-button mode="text">选择人员</vxe-button>
         <vxe-icon name="arrow-down"></vxe-icon>

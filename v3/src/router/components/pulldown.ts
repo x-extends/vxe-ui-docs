@@ -8,6 +8,11 @@ export const pulldownRouteConfig: RouteRecordConfig = {
   children: [
     { path: 'base', name: 'ComponentPulldownBase', component: () => import('@/views/pulldown/base/CodeExample.vue') },
     { path: 'options', name: 'ComponentPulldownOptions', component: () => import('@/views/pulldown/options/CodeExample.vue') },
+    { path: 'size', name: 'ComponentPulldownSize', component: () => import('@/views/pulldown/size/CodeExample.vue') },
+    { path: 'disabled', name: 'ComponentPulldownDisabled', component: () => import('@/views/pulldown/disabled/CodeExample.vue') },
+    { path: 'placement', name: 'ComponentPulldownPlacement', component: () => import('@/views/pulldown/placement/CodeExample.vue') },
+    { path: 'popup-config', name: 'ComponentPulldownPopupConfig', component: () => import('@/views/pulldown/popup-config/CodeExample.vue') },
+    { path: 'transfer', name: 'ComponentPulldownTransfer', component: () => import('@/views/pulldown/transfer/CodeExample.vue') },
     {
       path: 'template',
       children: [
@@ -18,6 +23,7 @@ export const pulldownRouteConfig: RouteRecordConfig = {
     },
     { path: 'select', name: 'ComponentPulldownSelect', component: () => import('@/views/pulldown/select/CodeExample.vue') },
     { path: 'selectUser', name: 'ComponentPulldownSelectUser', component: () => import('@/views/pulldown/selectUser/CodeExample.vue') },
-    { path: 'table', name: 'ComponentPulldownTable', component: () => import('@/views/pulldown/table/CodeExample.vue') }
+    { path: 'table', name: 'ComponentPulldownTable', component: () => import('@/views/pulldown/table/CodeExample.vue') },
+    { path: 'events', name: 'ComponentPulldownEvents', component: () => import('@/views/pulldown/events/CodeExample.vue') }
   ]
 }

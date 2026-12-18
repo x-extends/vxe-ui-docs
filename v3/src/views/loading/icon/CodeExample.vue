@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="loading/icon/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义图标"></vxe-tip>
+        <vxe-tip status="primary" title="自定义图标">
+          通过 <ApiLink name="loading" prop="icon"/> 设置加载图标，未设置时使用默认图标
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

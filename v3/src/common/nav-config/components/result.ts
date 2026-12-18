@@ -9,6 +9,8 @@ export const resultNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.resultBase', routerLink: { name: 'ComponentResultBase' } },
     // 自定义图标
     { i18nKey: 'app.compMenu.resultIcon', routerLink: { name: 'ComponentResultIcon' } },
+    // 内置类型
+    { i18nKey: 'app.compMenu.resultType', routerLink: { name: 'ComponentResultType' } },
     // 状态颜色
     { i18nKey: 'app.compMenu.resultStatus', routerLink: { name: 'ComponentResultStatus' } },
     // 自定义图片

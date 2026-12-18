@@ -1,8 +1,8 @@
 <template>
   <div>
-    <vxe-pulldown v-model="showPull" @visible-change="visibleChangeEvent">
+    <vxe-pulldown v-model="showPull" :popup-config="{ trigger: 'click' }" @visible-change="visibleChangeEvent">
       <template #default>
-        <vxe-button mode="text" icon="vxe-icon-arrow-down" @click="toggleEvent">下拉菜单</vxe-button>
+        <vxe-button mode="text" icon="vxe-icon-arrow-down">下拉菜单</vxe-button>
       </template>
       <template #dropdown>
         <div>
@@ -22,10 +22,6 @@ import { ref } from 'vue'
 import { VxePulldownEvents } from 'vxe-pc-ui'
 
 const showPull = ref(false)
-
-const toggleEvent = () => {
-  showPull.value = !showPull.value
-}
 
 const clickEvent = (num: number) => {
   showPull.value = false

@@ -9,6 +9,16 @@ export const pulldownNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.pulldownBase', routerLink: { name: 'ComponentPulldownBase' } },
     // 配置列表
     { i18nKey: 'app.compMenu.pulldownOptions', routerLink: { name: 'ComponentPulldownOptions' } },
+    // 尺寸大小
+    { i18nKey: 'app.compMenu.pulldownSize', routerLink: { name: 'ComponentPulldownSize' } },
+    // 禁用
+    { i18nKey: 'app.compMenu.pulldownDisabled', routerLink: { name: 'ComponentPulldownDisabled' } },
+    // 固定方向
+    { i18nKey: 'app.compMenu.pulldownPlacement', routerLink: { name: 'ComponentPulldownPlacement' } },
+    // 弹出面板配置
+    { i18nKey: 'app.compMenu.pulldownPopupConfig', routerLink: { name: 'ComponentPulldownPopupConfig' } },
+    // 元素挂载
+    { i18nKey: 'app.compMenu.pulldownTransfer', routerLink: { name: 'ComponentPulldownTransfer' } },
     {
       // 自定义插槽模板
       i18nKey: 'app.compMenu.pulldownCustomSlotTemplate',
@@ -26,6 +36,8 @@ export const pulldownNavConfig: NavVO = {
     // 实现人员选择
     { i18nKey: 'app.compMenu.pulldownSelectUser', routerLink: { name: 'ComponentPulldownSelectUser' } },
     // 实现下拉表格
-    { i18nKey: 'app.compMenu.pulldownTable', routerLink: { name: 'ComponentPulldownTable' } }
+    { i18nKey: 'app.compMenu.pulldownTable', routerLink: { name: 'ComponentPulldownTable' } },
+    // 事件监听
+    { i18nKey: 'app.compMenu.pulldownEvents', routerLink: { name: 'ComponentPulldownEvents' } }
   ]
 }

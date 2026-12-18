@@ -12,7 +12,7 @@
     <vxe-tabs v-model="selectTab" :options="tabList" :position="tabPosition" type="border-card">
       <template #tab-suffix>
         <vxe-pulldown
-          :options="tabOptions" trigger="click" show-popup-shadow transfer
+          :options="tabOptions" :popup-config="{ trigger: 'click' }" show-popup-shadow transfer
           @option-click="tabOptionClickEvent"
         >
           <template #default>
