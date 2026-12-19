@@ -26,6 +26,7 @@ pnpm-debug.log*
 .cursor/
 .gemini/
 .qwen/
+.agents/
 
 # Editor directories and files
 .idea
