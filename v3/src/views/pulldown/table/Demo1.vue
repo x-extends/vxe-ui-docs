@@ -21,7 +21,7 @@
 <script lang="ts">
 import Vue from 'vue'
 import type { VxeGridProps } from 'vxe-table'
-import { VxePulldownInstance } from 'vxe-pc-ui'
+import { VxePulldownInstance, VxeWithRequired } from 'vxe-pc-ui'
 
 interface RowVO {
   name: string
@@ -52,7 +52,7 @@ export default Vue.extend({
       { name: 'Test3218', role: '测试', sex: '女' }
     ]
 
-    const gridOptions: VxeGridProps<RowVO> = {
+    const gridOptions: VxeWithRequired<VxeGridProps<RowVO>, 'pagerConfig'> = {
       border: true,
       autoResize: true,
       loading: false,
@@ -84,28 +84,26 @@ export default Vue.extend({
     // 模拟后端接口
     findList  (currentPage = 1, pageSize = 5) {
       return new Promise<{
-    list: RowVO[]
-    total: number
-  }>(resolve => {
-    setTimeout(() => {
-      const list = this.mockList.filter((row) => row.name.indexOf(this.searchName) > -1)
-      const limit = (currentPage - 1) * pageSize
-      const result = list.slice(limit, limit + pageSize)
-      resolve({
-        list: result,
-        total: list.length
+        list: RowVO[]
+        total: number
+      }>(resolve => {
+        setTimeout(() => {
+          const list = this.mockList.filter((row) => row.name.indexOf(this.searchName) > -1)
+          const limit = (currentPage - 1) * pageSize
+          const result = list.slice(limit, limit + pageSize)
+          resolve({
+            list: result,
+            total: list.length
+          })
+        }, 200)
       })
-    }, 200)
-  })
     },
     loadList  () {
       this.gridOptions.loading = true
-      this.findList(this.gridOptions.pagerConfig?.currentPage, this.gridOptions.pagerConfig?.pageSize).then(({ list, total }) => {
+      this.findList(this.gridOptions.pagerConfig.currentPage, this.gridOptions.pagerConfig.pageSize).then(({ list, total }) => {
         this.gridOptions.data = list
         this.gridOptions.loading = false
-        if (this.gridOptions.pagerConfig) {
-          this.gridOptions.pagerConfig.total = total
-        }
+        this.gridOptions.pagerConfig.total = total
       })
     },
     focusEvent  () {
@@ -125,10 +123,8 @@ export default Vue.extend({
       }
     },
     pageChangeEvent ({ currentPage, pageSize }) {
-      if (this.gridOptions.pagerConfig) {
-        this.gridOptions.pagerConfig.currentPage = currentPage
-        this.gridOptions.pagerConfig.pageSize = pageSize
-      }
+      this.gridOptions.pagerConfig.currentPage = currentPage
+      this.gridOptions.pagerConfig.pageSize = pageSize
       this.loadList()
     }
   },

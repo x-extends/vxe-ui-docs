@@ -17,7 +17,7 @@
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
 import type { VxeGridProps, VxeGridListeners } from 'vxe-table'
-import { VxePulldownInstance } from 'vxe-pc-ui'
+import { VxePulldownInstance, VxeWithRequired } from 'vxe-pc-ui'
 
 interface RowVO {
   name: string
@@ -48,7 +48,7 @@ const mockList: RowVO[] = [
   { name: 'Test3218', role: '测试', sex: '女' }
 ]
 
-const gridOptions = reactive<VxeGridProps<RowVO>>({
+const gridOptions = reactive<VxeWithRequired<VxeGridProps<RowVO>, 'pagerConfig'>>({
   border: true,
   autoResize: true,
   loading: false,
@@ -81,10 +81,8 @@ const gridEvents: VxeGridListeners<RowVO> = {
     }
   },
   pageChange ({ currentPage, pageSize }) {
-    if (gridOptions.pagerConfig) {
-      gridOptions.pagerConfig.currentPage = currentPage
-      gridOptions.pagerConfig.pageSize = pageSize
-    }
+    gridOptions.pagerConfig.currentPage = currentPage
+    gridOptions.pagerConfig.pageSize = pageSize
     loadList()
   }
 }
@@ -109,12 +107,10 @@ const findList = (currentPage = 1, pageSize = 5) => {
 
 const loadList = () => {
   gridOptions.loading = true
-  findList(gridOptions.pagerConfig?.currentPage, gridOptions.pagerConfig?.pageSize).then(({ list, total }) => {
+  findList(gridOptions.pagerConfig.currentPage, gridOptions.pagerConfig.pageSize).then(({ list, total }) => {
     gridOptions.data = list
     gridOptions.loading = false
-    if (gridOptions.pagerConfig) {
-      gridOptions.pagerConfig.total = total
-    }
+    gridOptions.pagerConfig.total = total
   })
 }
 

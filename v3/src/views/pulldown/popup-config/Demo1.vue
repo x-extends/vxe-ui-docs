@@ -18,7 +18,7 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import { VxePulldownPropTypes } from 'vxe-pc-ui'
+import { VxePulldownPropTypes, VxePulldownInstance } from 'vxe-pc-ui'
 
 export default Vue.extend({
   data () {
@@ -45,7 +45,10 @@ export default Vue.extend({
   },
   methods: {
     toggleEvent () {
-      this.$refs.pulldownRef.togglePanel()
+      const $pulldown = this.$refs.pulldownRef as VxePulldownInstance
+      if ($pulldown) {
+        $pulldown.togglePanel()
+      }
     }
   }
 })
