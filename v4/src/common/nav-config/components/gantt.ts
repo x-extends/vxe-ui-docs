@@ -28,6 +28,8 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttBaseResizable', routerLink: { name: 'ComponentGanttBaseResizable' } },
         // 拖拽调整行高
         { i18nKey: 'app.compMenu.ganttBaseResizableHeight', routerLink: { name: 'ComponentGanttBaseResizableHeight' } },
+        // 拖拽调整视图宽度
+        { i18nKey: 'app.compMenu.ganttBaseResize', routerLink: { name: 'ComponentGanttBaseResize' } },
         // 表格响应式高度
         { i18nKey: 'app.compMenu.ganttBaseAutoHeight', routerLink: { name: 'ComponentGanttBaseAutoHeight' } },
         // 冻结列
@@ -39,9 +41,7 @@ export const ganttNavConfig: NavVO = {
         // 筛选
         { i18nKey: 'app.compMenu.ganttBaseFilter', routerLink: { name: 'ComponentGanttBaseFilter' } },
         // 加载中
-        { i18nKey: 'app.compMenu.ganttBaseLoading', routerLink: { name: 'ComponentGanttBaseLoading' } },
-        // 拖拽调整视图宽度
-        { i18nKey: 'app.compMenu.ganttBaseResize', routerLink: { name: 'ComponentGanttBaseResize' } }
+        { i18nKey: 'app.compMenu.ganttBaseLoading', routerLink: { name: 'ComponentGanttBaseLoading' } }
       ]
     },
     {
@@ -110,10 +110,10 @@ export const ganttNavConfig: NavVO = {
       children: [
         // 允许折叠面板
         { i18nKey: 'app.compMenu.ganttTaskSplitShowCollapse', routerLink: { name: 'ComponentGanttTaskSplitShowCollapse' } },
-        // 拖拽调整宽度
-        { i18nKey: 'app.compMenu.ganttTaskSplitResize', routerLink: { name: 'ComponentGanttTaskSplitResize' } },
         // 显示折叠按钮
         { i18nKey: 'app.compMenu.ganttTaskSplitCollapseBtn', routerLink: { name: 'ComponentGanttTaskSplitCollapseBtn' } },
+        // 拖拽调整宽度
+        { i18nKey: 'app.compMenu.ganttTaskSplitResize', routerLink: { name: 'ComponentGanttTaskSplitResize' } },
         // 显示动画效果
         { i18nKey: 'app.compMenu.ganttTaskSplitAnimation', routerLink: { name: 'ComponentGanttTaskSplitAnimation' } }
       ]
@@ -306,6 +306,10 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttRowDragFixed', routerLink: { name: 'ComponentGanttRowDragFixed' } },
         // 自定义图标
         { i18nKey: 'app.compMenu.ganttRowDragIcon', routerLink: { name: 'ComponentGanttRowDragIcon' } },
+        // 拖拽事件
+        { i18nKey: 'app.compMenu.ganttRowDragEvents', routerLink: { name: 'ComponentGanttRowDragEvents' } },
+        // 拖拽拦截
+        { i18nKey: 'app.compMenu.ganttRowDragDragMethod', routerLink: { name: 'ComponentGanttRowDragDragMethod' } },
         {
           // 子任务
           i18nKey: 'app.compMenu.ganttSubTask',
@@ -324,10 +328,6 @@ export const ganttNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.ganttRowDragTreeCossTable', routerLink: { name: 'ComponentGanttRowDragTreeCossTable' } }
           ]
         },
-        // 拖拽事件
-        { i18nKey: 'app.compMenu.ganttRowDragEvents', routerLink: { name: 'ComponentGanttRowDragEvents' } },
-        // 拖拽拦截
-        { i18nKey: 'app.compMenu.ganttRowDragDragMethod', routerLink: { name: 'ComponentGanttRowDragDragMethod' } },
         // 手动移动
         { i18nKey: 'app.compMenu.ganttRowDragManual', routerLink: { name: 'ComponentGanttRowDragManual' } },
         // 跨表拖拽
@@ -380,10 +380,10 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttToolbarButtons', routerLink: { name: 'ComponentGanttToolbarButtons' } },
         // 右侧按钮
         { i18nKey: 'app.compMenu.ganttToolbarTools', routerLink: { name: 'ComponentGanttToolbarTools' } },
-        // 最大化显示
-        { i18nKey: 'app.compMenu.ganttToolbarZoom', routerLink: { name: 'ComponentGanttToolbarZoom' } },
         // 刷新列表
-        { i18nKey: 'app.compMenu.ganttToolbarRefresh', routerLink: { name: 'ComponentGanttToolbarRefresh' } }
+        { i18nKey: 'app.compMenu.ganttToolbarRefresh', routerLink: { name: 'ComponentGanttToolbarRefresh' } },
+        // 最大化显示
+        { i18nKey: 'app.compMenu.ganttToolbarZoom', routerLink: { name: 'ComponentGanttToolbarZoom' } }
       ]
     },
     {
