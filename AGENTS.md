@@ -45,7 +45,7 @@
 src/
   common/
     nav-config/
-      components/       # 每个组件的导航配置
+      modules/       # 每个组件的导航配置
       index.ts          # 导航入口，统一引入并注册组件导航
     nav.ts              # 导航类型及公共配置
     tmpl.ts             # Vue SFC 解析，供源码展示使用
@@ -53,7 +53,7 @@ src/
     modules.ts          # 仅 v4，import.meta.glob 加载 views 下的 .vue
   router/
     conf.ts             # 路由配置类型
-    components/         # 每个组件的路由配置
+    modules/         # 每个组件的路由配置
     global.ts           # 全局功能、全局渲染器等路由
     css-var.ts          # CSS 变量演示路由
     index.ts            # 路由入口，统一引入并注册
@@ -153,7 +153,7 @@ src/
 ### 5.2 路由
 
 - v3/v4：
-  - 修改对应组件的 `src/router/components/<component>.ts`。
+  - 修改对应组件的 `src/router/modules/<component>.ts`。
   - 新增组件时，还需在 `src/router/index.ts` 引入并注册路由配置。
   - 全局功能和 CSS 变量页面分别维护 `src/router/global.ts`、`src/router/css-var.ts`。
 - other3/other4：按现有结构维护 `src/router/index.ts`。
@@ -162,7 +162,7 @@ src/
 ### 5.3 导航菜单
 
 - v3/v4：
-  - 修改 `src/common/nav-config/components/<component>.ts`。
+  - 修改 `src/common/nav-config/modules/<component>.ts`。
   - 新增组件时，还需在 `src/common/nav-config/index.ts` 引入并注册导航配置。
   - 菜单优先通过 `routerLink: { name: '...' }` 关联路由，并使用已有 `i18nKey` 规则。
 - other3/other4：维护 `src/common/nav-config.ts`，标题写法沿用现有 `title` 风格。
@@ -177,7 +177,7 @@ src/
 
 ### 5.5 菜单配置注释与 `i18nKey` 命名规范
 
-维护 v3/v4 的 `src/common/nav-config/components/<component>.ts` 时遵循以下规则。
+维护 v3/v4 的 `src/common/nav-config/modules/<component>.ts` 时遵循以下规则。
 
 #### 中文注释
 
@@ -214,7 +214,7 @@ v3 与 v4 一样保留以下顶层引用和注册，不得删除或注释：
 
 - `v3/src/router/index.ts` 中的 `formDesignRouteConfig`、`listDesignRouteConfig`。
 - `v3/src/common/nav-config/index.ts` 中的 `formDesignNavConfig`、`listDesignNavConfig`。
-- 对应的 `src/router/components/`、`src/common/nav-config/components/` 配置文件。
+- 对应的 `src/router/modules/`、`src/common/nav-config/modules/` 配置文件。
 
 由于 v3 当前不支持这两个设计器的对应功能：
 
