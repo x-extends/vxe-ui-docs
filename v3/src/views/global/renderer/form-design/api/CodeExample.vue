@@ -1,7 +1,7 @@
 <template>
   <div>
     <vxe-tip status="primary" title="全局渲染器">
-      通过渲染器你可以实现表单设计器控件的渲染，可以实现任意的控件，从而实现零代码平台。
+      <div>通过渲染器你可以实现表单设计器控件的渲染，可以实现任意的控件，从而实现零代码平台。</div>
     </vxe-tip>
     <vxe-tip status="info" title="渲染器说明">
       <div class="green">渲染器：抽象一切可复用的功能（类似组件的概念），实现非常简单的可配置化；</div>

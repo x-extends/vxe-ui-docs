@@ -3,7 +3,7 @@
     <CodeLight path="tree/drag/lazy/Demo1" preview-path="/resource/docsImg/tree_drag_lazy1.gif">
       <template #tip>
         <vxe-tip status="primary" title="懒加载">
-          配合懒加载实现任意层级拖拽排序
+          <div>配合懒加载实现任意层级拖拽排序</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
           <div>拖拽功能仅支持 <ApiLink name="tree" prop="transform" /> 模式</div>
@@ -18,7 +18,7 @@
     <CodeLight path="tree/drag/lazy/Demo2" preview-path="/resource/docsImg/tree_drag_lazy2.gif">
       <template #tip>
         <vxe-tip status="primary" title="自动展开子级">
-          通过 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isAutoExpandToChild" /> 设置在拖拽到子级时自动展开父级，如果是懒加载行则自动触发加载
+          <div>通过 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isAutoExpandToChild" /> 设置在拖拽到子级时自动展开父级，如果是懒加载行则自动触发加载</div>
         </vxe-tip>
       </template>
     </CodeLight>

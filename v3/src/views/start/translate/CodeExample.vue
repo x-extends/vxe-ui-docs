@@ -3,7 +3,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="支持对组件中特定的字段进行翻译">
-          通过调用 VxeUI.setConfig({ translate }) 方法自定义翻译逻辑，当使用其他国际化插件时，例如 vue-i18n，可以使用自定义国际化
+          <div>通过调用 VxeUI.setConfig({ translate }) 方法自定义翻译逻辑，当使用其他国际化插件时，例如 vue-i18n，可以使用自定义国际化</div>
         </vxe-tip>
       </template>
 

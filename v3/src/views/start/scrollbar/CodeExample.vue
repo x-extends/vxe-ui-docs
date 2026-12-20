@@ -3,7 +3,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="滚动条">
-          默认是使用原生滚动条，支持设置为虚拟滚动条，所有浏览器统一样式
+          <div>默认是使用原生滚动条，支持设置为虚拟滚动条，所有浏览器统一样式</div>
         </vxe-tip>
       </template>
 
@@ -24,7 +24,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="局部切换">
-          虚拟滚动条默认继承上下文，给父组件加上 use-scrollbar 即可作用于所有子孙组件
+          <div>虚拟滚动条默认继承上下文，给父组件加上 use-scrollbar 即可作用于所有子孙组件</div>
         </vxe-tip>
       </template>
 

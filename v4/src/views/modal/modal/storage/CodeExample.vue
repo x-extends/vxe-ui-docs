@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="modal/modal/storage/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="记忆功能">通过配合 <ApiLink name="modal" prop="storage" /> 启用 indexedDB/localStorage 本地储存功能</vxe-tip>
+        <vxe-tip status="primary" title="记忆功能">
+          <div>通过配合 <ApiLink name="modal" prop="storage" /> 启用 indexedDB/localStorage 本地储存功能</div>
+        </vxe-tip>
         <vxe-tip status="error" title="注意事项">
           <div>用户窗口状态的记忆功能是根据窗口 <ApiLink name="modal" prop="id" /> 进行保存的，必须确保 <ApiLink name="modal" prop="id" /> 是整个全局唯一的。</div>
         </vxe-tip>
@@ -16,7 +18,7 @@
     <!-- <CodeLight path="modal/modal/storage/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="全局调用">
-          使用 JSX 方式全局调用
+          <div>使用 JSX 方式全局调用</div>
         </vxe-tip>
       </template>
     </CodeLight> -->

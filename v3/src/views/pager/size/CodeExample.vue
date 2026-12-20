@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="pager/size/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="尺寸"></vxe-tip>
+        <vxe-tip status="primary" title="尺寸">
+          <div>通过 <ApiLink name="pager" prop="size" /> 设置尺寸</div>
+        </vxe-tip>
       </template>
 
       <template #describe>

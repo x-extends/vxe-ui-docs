@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="form/config/itemRender/input/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="input">原生输入框</vxe-tip>
+        <vxe-tip status="primary" title="input">
+          <div>原生输入框</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

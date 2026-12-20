@@ -8,7 +8,7 @@
           <div>也支持通过 <ApiLink name="tree" prop="drag-config" />.<ApiLink name="tree" prop="isCrossTreeDrag" /> 跨树直接拖拽</div>
         </vxe-tip>
         <vxe-tip status="error" title="跨树拖拽">
-          跨树拖拽需要确保数据主键不重复，通过 <ApiLink name="tree" prop="key-field" /> 指定主键字段名
+          <div>跨树拖拽需要确保数据主键不重复，通过 <ApiLink name="tree" prop="key-field" /> 指定主键字段名</div>
         </vxe-tip>
       </template>
     </CodeLight>

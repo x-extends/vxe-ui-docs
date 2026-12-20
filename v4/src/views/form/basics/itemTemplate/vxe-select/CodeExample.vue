@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="form/basics/itemTemplate/vxe-select/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-select">下拉框</vxe-tip>
+        <vxe-tip status="primary" title="vxe-select">
+          <div>下拉框</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="checkbox/button/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="复选按钮"></vxe-tip>
+        <vxe-tip status="primary" title="复选按钮">
+          <div>演示 <ApiLink name="checkbox" /> 的复选按钮</div>
+        </vxe-tip>
       </template>
 
       <template #describe>
@@ -18,7 +20,9 @@
 
     <CodeLight path="checkbox/button/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="使用垂直布局"></vxe-tip>
+        <vxe-tip status="primary" title="使用垂直布局">
+          <div>演示 <ApiLink name="checkbox" /> 的使用垂直布局</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

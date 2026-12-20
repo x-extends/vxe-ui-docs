@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="splitter/config/padding/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="边距"></vxe-tip>
+        <vxe-tip status="primary" title="边距">
+          <div>演示 <ApiLink name="splitter" /> 的边距</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

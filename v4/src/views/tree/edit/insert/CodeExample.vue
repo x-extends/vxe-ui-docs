@@ -7,7 +7,7 @@
           <div>插入子节点后调用 <ApiLink name="tree" prop="setExpandNode" /> 方法展开该节点，调用 <ApiLink name="tree" prop="getInsertRecords" /> 方法获取新增的记录</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
-          插入临时节点只支持 <ApiLink name="tree" prop="transform" /> 模式
+          <div>插入临时节点只支持 <ApiLink name="tree" prop="transform" /> 模式</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -3,7 +3,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="自定义图标">
-          通过调用 VxeUI.setIcon({ ... }) 方法可以全局替换组件内置的图标
+          <div>通过调用 VxeUI.setIcon({ ... }) 方法可以全局替换组件内置的图标</div>
         </vxe-tip>
       </template>
 

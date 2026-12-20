@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="table-select/checkbox/trigger/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="点击行自动选中"></vxe-tip>
+        <vxe-tip status="primary" title="点击行自动选中">
+          <div>演示 <ApiLink name="table-select" /> 的点击行自动选中</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

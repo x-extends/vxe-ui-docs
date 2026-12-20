@@ -12,7 +12,7 @@
     <CodeLight path="tree/other/scrollTo/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="虚拟滚动">
-          启用 <ApiLink name="tree" prop="virtual-y-config" />.<ApiLink name="tree" prop="enabled" /> 虚拟滚动后，同样可以通过调用 <ApiLink name="tree" prop="scrollToNodeId" /> 方法定位到对应的节点
+          <div>启用 <ApiLink name="tree" prop="virtual-y-config" />.<ApiLink name="tree" prop="enabled" /> 虚拟滚动后，同样可以通过调用 <ApiLink name="tree" prop="scrollToNodeId" /> 方法定位到对应的节点</div>
         </vxe-tip>
       </template>
     </CodeLight>

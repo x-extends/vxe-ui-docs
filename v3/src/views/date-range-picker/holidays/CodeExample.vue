@@ -3,7 +3,7 @@
     <CodeLight path="date-range-picker/holidays/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="实现农历及节假日">
-          可以很简单的实现农历节日已经对应时间的节假日信息
+          <div>可以很简单的实现农历节日已经对应时间的节假日信息</div>
         </vxe-tip>
       </template>
     </CodeLight>

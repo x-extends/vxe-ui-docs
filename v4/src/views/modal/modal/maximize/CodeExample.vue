@@ -3,7 +3,7 @@
     <CodeLight path="modal/modal/maximize/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="窗口最大化">
-          通过 <ApiLink name="modal" prop="show-maximize" /> 开启窗口最大化
+          <div>通过 <ApiLink name="modal" prop="show-maximize" /> 开启窗口最大化</div>
         </vxe-tip>
       </template>
 
@@ -18,7 +18,9 @@
 
     <CodeLight path="modal/modal/maximize/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="叠加多窗口"></vxe-tip>
+        <vxe-tip status="primary" title="叠加多窗口">
+          <div>演示 <ApiLink name="modal" /> 的叠加多窗口</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -3,7 +3,7 @@
     <CodeLight path="pager/pageSize/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义每页大小">
-          通过参数 <ApiLink name="pager" prop="page-sizes" /> 自定义下拉列表选项
+          <div>通过参数 <ApiLink name="pager" prop="page-sizes" /> 自定义下拉列表选项</div>
         </vxe-tip>
       </template>
 
@@ -23,7 +23,9 @@
 
     <CodeLight path="pager/pageSize/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="下拉方向">自定义每页大小下拉框的方向，通过参数 <ApiLink name="pager" prop="page-size-placement" /> 设置</vxe-tip>
+        <vxe-tip status="primary" title="下拉方向">
+          <div>自定义每页大小下拉框的方向，通过参数 <ApiLink name="pager" prop="page-size-placement" /> 设置</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

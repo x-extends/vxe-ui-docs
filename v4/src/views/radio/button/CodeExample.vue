@@ -2,9 +2,11 @@
   <div>
     <CodeLight path="radio/button/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="单选按钮"></vxe-tip>
+        <vxe-tip status="primary" title="单选按钮">
+          <div>演示 <ApiLink name="radio" /> 的单选按钮</div>
+        </vxe-tip>
         <vxe-tip status="error" title="重要提示">
-          参数 <ApiLink name="radio-button" prop="label" /> 已不建议使用，最新版本统一 <ApiLink name="radio-button" prop="checked-value" />
+          <div>参数 <ApiLink name="radio-button" prop="label" /> 已不建议使用，最新版本统一 <ApiLink name="radio-button" prop="checked-value" /></div>
         </vxe-tip>
       </template>
 
@@ -25,7 +27,9 @@
 
     <CodeLight path="radio/button/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="使用垂直布局"></vxe-tip>
+        <vxe-tip status="primary" title="使用垂直布局">
+          <div>演示 <ApiLink name="radio" /> 的使用垂直布局</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

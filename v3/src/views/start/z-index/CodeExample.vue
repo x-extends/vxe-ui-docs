@@ -7,7 +7,7 @@
           <div>使用 <vxe-link href="https://www.npmjs.com/package/dom-zindex" target="_blank" status="primary">dom-zindex</vxe-link> 来设置，更加方便快捷。</div>
         </vxe-tip>
         <vxe-tip status="success" title="z-index 规范">
-          Vxe 组件使用 <vxe-link href="https://www.npmjs.com/package/dom-zindex" target="_blank" status="primary">dom-zindex</vxe-link> 规范共享 z-index，对于多个组件库共用的场景将非常有用；例如第三方组件的弹窗和表格，在弹窗显示是动态设置一下 domZIndex.setCurrent(xxx) 就可以达到互相兼容的效果。
+          <div>Vxe 组件使用 <vxe-link href="https://www.npmjs.com/package/dom-zindex" target="_blank" status="primary">dom-zindex</vxe-link> 规范共享 z-index，对于多个组件库共用的场景将非常有用；例如第三方组件的弹窗和表格，在弹窗显示是动态设置一下 domZIndex.setCurrent(xxx) 就可以达到互相兼容的效果。</div>
         </vxe-tip>
       </template>
 

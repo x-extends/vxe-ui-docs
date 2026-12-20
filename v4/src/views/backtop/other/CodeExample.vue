@@ -3,7 +3,7 @@
     <CodeLight path="backtop/other/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="阴影">
-          通过 <ApiLink name="backtop" prop="shadow" /> 控制是否显示按钮阴影，默认为 true，示例中第二个按钮设置为 false 不显示阴影
+          <div>通过 <ApiLink name="backtop" prop="shadow" /> 控制是否显示按钮阴影，默认为 true，示例中第二个按钮设置为 false 不显示阴影</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -11,7 +11,7 @@
     <CodeLight path="backtop/other/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="层级">
-          通过 <ApiLink name="backtop" prop="z-index" /> 设置按钮的层级，数值越大越靠上显示，示例中绿色按钮覆盖了蓝色按钮
+          <div>通过 <ApiLink name="backtop" prop="z-index" /> 设置按钮的层级，数值越大越靠上显示，示例中绿色按钮覆盖了蓝色按钮</div>
         </vxe-tip>
       </template>
     </CodeLight>

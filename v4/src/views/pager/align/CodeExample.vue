@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="pager/align/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="对齐方式"></vxe-tip>
+        <vxe-tip status="primary" title="对齐方式">
+          <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
+        </vxe-tip>
       </template>
 
       <template #describe>
@@ -21,13 +23,17 @@
 
     <CodeLight path="pager/align/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="居左对齐"></vxe-tip>
+        <vxe-tip status="primary" title="居左对齐">
+          <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
+        </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="pager/align/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="右对齐"></vxe-tip>
+        <vxe-tip status="primary" title="右对齐">
+          <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

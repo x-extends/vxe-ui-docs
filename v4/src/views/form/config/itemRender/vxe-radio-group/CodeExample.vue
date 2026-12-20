@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-radio-group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-radio-group">单选组</vxe-tip>
+        <vxe-tip status="primary" title="vxe-radio-group">
+          <div>单选组</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

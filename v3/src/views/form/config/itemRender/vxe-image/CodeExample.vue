@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-image/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-image">查看图片</vxe-tip>
+        <vxe-tip status="primary" title="vxe-image">
+          <div>查看图片</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>

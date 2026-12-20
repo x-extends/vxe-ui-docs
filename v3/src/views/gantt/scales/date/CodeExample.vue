@@ -13,7 +13,7 @@
 
     <CodeLight path="gantt/scales/date/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="指定格式">
+        <vxe-tip status="primary" title="时分秒">
           <div>指定格式，精确到时分秒，自动在单元格内按实际进度显示</div>
         </vxe-tip>
       </template>

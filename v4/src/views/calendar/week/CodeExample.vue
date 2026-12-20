@@ -2,7 +2,9 @@
   <div>
     <CodeLight path="calendar/week/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="周视图"></vxe-tip>
+        <vxe-tip status="primary" title="周视图">
+          <div>演示 <ApiLink name="calendar" /> 的周视图</div>
+        </vxe-tip>
       </template>
     </CodeLight>
   </div>
