@@ -10,9 +10,7 @@
 
     <CodeLight path="splitter/config/actionConfig/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          上下布局
-        </vxe-tip>
+        <vxe-tip status="primary" title="上下布局"></vxe-tip>
       </template>
     </CodeLight>
   </div>

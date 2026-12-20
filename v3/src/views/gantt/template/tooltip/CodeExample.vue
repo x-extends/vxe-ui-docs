@@ -11,7 +11,7 @@
     <CodeLight path="gantt/template/tooltip/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="自定义单元格提示模板">
-          <div>当内容很多时，还可以通过 <ApiLink name="gantt" prop="tooltip-config"/>.<ApiLink name="gantt" prop="width"/>、<ApiLink name="gantt" prop="tooltip-config"/>.<ApiLink name="gantt" prop="height"/>、<ApiLink name="gantt" prop="tooltip-config"/>.<ApiLink name="gantt" prop="maxWidth"/>、<ApiLink name="gantt" prop="tooltip-config"/>.<ApiLink name="gantt" prop="maxHeight"/> 设置容器宽高</div>
+          <div>当内容很多时，还可以通过 <ApiLink name="gantt" prop="tooltip-config" />.<ApiLink name="gantt" prop="width" />、<ApiLink name="gantt" prop="tooltip-config" />.<ApiLink name="gantt" prop="height" />、<ApiLink name="gantt" prop="tooltip-config" />.<ApiLink name="gantt" prop="maxWidth" />、<ApiLink name="gantt" prop="tooltip-config" />.<ApiLink name="gantt" prop="maxHeight" /> 设置容器宽高</div>
         </vxe-tip>
       </template>
     </CodeLight>

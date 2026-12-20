@@ -3,7 +3,7 @@
     <CodeLight path="table/rowDrag/sort/Demo1" previewPath="/resource/docsImg/table_row_drag_sort.gif">
       <template #tip>
         <vxe-tip status="primary" title="行拖拽">
-          通过 <ApiLink name="table" prop="row-config"/>.<ApiLink name="table" prop="drag"/> 和列设置 <ApiLink name="column" prop="drag-sort"/> 启用行拖拽排序功能
+          通过 <ApiLink name="table" prop="row-config" />.<ApiLink name="table" prop="drag" /> 和列设置 <ApiLink name="column" prop="drag-sort" /> 启用行拖拽排序功能
         </vxe-tip>
         <vxe-tip status="error" title="拖拽排序表格数据是不会改变数据源">
           拖拽排序表格数据是不会改变数据源的，如果需要改变数据可以放弃内置拖拽功能自行去实现排序功能

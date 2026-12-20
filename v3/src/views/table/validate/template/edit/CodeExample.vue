@@ -6,7 +6,7 @@
           通过插槽自定义编辑态的模板内容
         </vxe-tip>
         <vxe-tip status="error" title="渲染需要配合">
-          使用自定义渲染需要配合 <ApiLink name="table" prop="updateStatus"/> 方法使用，在对应单元格的值发生改变时调用更新校验状态。
+          使用自定义渲染需要配合 <ApiLink name="table" prop="updateStatus" /> 方法使用，在对应单元格的值发生改变时调用更新校验状态。
         </vxe-tip>
       </template>
     </CodeLight>

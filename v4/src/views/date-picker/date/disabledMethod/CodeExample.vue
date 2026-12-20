@@ -10,7 +10,7 @@
 
     <CodeLight path="date-picker/date/disabledMethod/Demo2">
       <template #tip>
-        <vxe-tip status="primary">限制只能选择周五</vxe-tip>
+        <vxe-tip status="primary" title="限制只能选择周五"></vxe-tip>
       </template>
     </CodeLight>
   </div>

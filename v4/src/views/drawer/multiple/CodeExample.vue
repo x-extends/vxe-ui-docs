@@ -10,7 +10,7 @@
 
     <CodeLight path="drawer/multiple/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="唯一弹框">
           唯一弹框，通过设置 <ApiLink name="drawer" prop="id" /> 来实现唯一，当 <ApiLink name="drawer" prop="id" /> 相同时，同一时刻只会弹出一个。
         </vxe-tip>
       </template>

@@ -3,6 +3,7 @@
 /docs
 /plugins
 /pluginDocs
+/skills
 node_modules
 *.zip
 

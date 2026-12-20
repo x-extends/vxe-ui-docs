@@ -3,7 +3,7 @@
     <CodeLight path="gantt/custom/toolbar/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="个性化设置">
-          <div>通过设置 <ApiLink name="gantt" prop="toolbar-config"/>.<ApiLink name="gantt" prop="custom"/> 启用列个性化设置功能</div>
+          <div>通过设置 <ApiLink name="gantt" prop="toolbar-config" />.<ApiLink name="gantt" prop="custom" /> 启用列个性化设置功能</div>
         </vxe-tip>
       </template>
     </CodeLight>

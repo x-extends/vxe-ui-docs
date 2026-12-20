@@ -8,13 +8,13 @@
 
     <CodeLight path="button/dropdown/trigger/Demo2">
       <template #tip>
-        <vxe-tip status="primary">点击方式触发</vxe-tip>
+        <vxe-tip status="primary" title="点击方式触发"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="button/dropdown/trigger/Demo3">
       <template #tip>
-        <vxe-tip status="primary">手动方式触发</vxe-tip>
+        <vxe-tip status="primary" title="手动方式触发"></vxe-tip>
       </template>
     </CodeLight>
   </div>

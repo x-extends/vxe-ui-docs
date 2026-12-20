@@ -10,9 +10,7 @@
 
     <CodeLight path="date-picker/date/autoClose/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          同时显示清除按钮
-        </vxe-tip>
+        <vxe-tip status="primary" title="同时显示清除按钮"></vxe-tip>
       </template>
     </CodeLight>
   </div>

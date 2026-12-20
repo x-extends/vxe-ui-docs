@@ -3,7 +3,7 @@
     <CodeLight path="gantt/custom/modal/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="弹窗模式">
-          <div>通过设置 <ApiLink name="gantt" prop="custom-config"/>.<ApiLink name="gantt" prop="mode"/>='modal' 启用窗口模式</div>
+          <div>通过设置 <ApiLink name="gantt" prop="custom-config" />.<ApiLink name="gantt" prop="mode" />='modal' 启用窗口模式</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -10,9 +10,7 @@
 
     <CodeLight path="form/basics/children/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          带边框背景
-        </vxe-tip>
+        <vxe-tip status="primary" title="带边框背景"></vxe-tip>
       </template>
     </CodeLight>
   </div>

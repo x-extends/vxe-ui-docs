@@ -8,9 +8,7 @@
 
     <CodeLight path="drawer/template/footer/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自定义 JSX 模板
-        </vxe-tip>
+        <vxe-tip status="primary" title="自定义 JSX 模板"></vxe-tip>
       </template>
     </CodeLight>
   </div>

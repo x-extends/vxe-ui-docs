@@ -8,7 +8,7 @@
 
     <CodeLight path="tabs/card/Demo2">
       <template #tip>
-        <vxe-tip status="primary">带间距</vxe-tip>
+        <vxe-tip status="primary" title="带间距"></vxe-tip>
       </template>
     </CodeLight>
   </div>

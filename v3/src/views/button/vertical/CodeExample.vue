@@ -10,7 +10,7 @@
 
     <CodeLight path="button/vertical/Demo2">
       <template #tip>
-        <vxe-tip status="primary">文本按钮组</vxe-tip>
+        <vxe-tip status="primary" title="文本按钮组"></vxe-tip>
       </template>
     </CodeLight>
   </div>

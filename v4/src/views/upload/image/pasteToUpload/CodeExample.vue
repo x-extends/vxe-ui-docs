@@ -10,9 +10,7 @@
 
     <CodeLight path="upload/image/pasteToUpload/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          显示更多
-        </vxe-tip>
+        <vxe-tip status="primary" title="显示更多"></vxe-tip>
       </template>
     </CodeLight>
   </div>

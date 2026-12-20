@@ -10,9 +10,7 @@
 
     <CodeLight path="space/separator/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          使用插槽模板
-        </vxe-tip>
+        <vxe-tip status="primary" title="使用插槽模板"></vxe-tip>
       </template>
     </CodeLight>
   </div>

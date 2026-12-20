@@ -10,7 +10,7 @@
 
     <CodeLight path="splitter/basics/style/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="修改样式">
           通过 css 变量修改样式
         </vxe-tip>
       </template>

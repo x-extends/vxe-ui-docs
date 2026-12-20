@@ -10,7 +10,7 @@
 
     <CodeLight path="select/config/badge/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="显示文本">
           通过 <ApiLink name="select" prop="badge-config" />.<ApiLink name="select" prop="text" /> 显示文本
         </vxe-tip>
       </template>
@@ -18,7 +18,7 @@
 
     <CodeLight path="select/config/badge/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="显示小圆点">
           通过 <ApiLink name="select" prop="badge-config" />.<ApiLink name="select" prop="dot" /> 显示小圆点
         </vxe-tip>
       </template>

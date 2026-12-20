@@ -10,7 +10,7 @@
 
     <CodeLight path="table-select/base/columns/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="定义列">
           还可以通过 <ApiLink name="table-select" prop="grid-config" />.<ApiLink name="table-select" prop="columns" /> 来定义列
         </vxe-tip>
       </template>

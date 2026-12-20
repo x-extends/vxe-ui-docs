@@ -10,9 +10,7 @@
 
     <CodeLight path="button/router/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          文本模式
-        </vxe-tip>
+        <vxe-tip status="primary" title="文本模式"></vxe-tip>
       </template>
     </CodeLight>
   </div>

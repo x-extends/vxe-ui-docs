@@ -10,17 +10,13 @@
 
     <CodeLight path="form/basics/titleAlign/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          标题居中对齐
-        </vxe-tip>
+        <vxe-tip status="primary" title="标题居中对齐"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="form/basics/titleAlign/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          标题右对齐
-        </vxe-tip>
+        <vxe-tip status="primary" title="标题右对齐"></vxe-tip>
       </template>
     </CodeLight>
   </div>

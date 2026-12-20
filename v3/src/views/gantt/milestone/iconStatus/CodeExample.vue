@@ -3,7 +3,7 @@
     <CodeLight path="gantt/milestone/iconStatus/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="图标状态颜色">
-          <div>通过 <ApiLink name="gantt" prop="task-bar-milestone-config"/>.iconStatus 图标状态颜色</div>
+          <div>通过 <ApiLink name="gantt" prop="task-bar-milestone-config" />.iconStatus 图标状态颜色</div>
         </vxe-tip>
       </template>
     </CodeLight>

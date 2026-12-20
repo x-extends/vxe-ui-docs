@@ -10,7 +10,7 @@
 
     <CodeLight path="notice-bar/duration/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="滚动速度">
           设置越长时间，滚动速度就越慢
         </vxe-tip>
       </template>

@@ -10,17 +10,13 @@
 
     <CodeLight path="upload/image/moreBtn/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          只读模式
-        </vxe-tip>
+        <vxe-tip status="primary" title="只读模式"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="upload/image/moreBtn/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          精简模式
-        </vxe-tip>
+        <vxe-tip status="primary" title="精简模式"></vxe-tip>
       </template>
     </CodeLight>
   </div>

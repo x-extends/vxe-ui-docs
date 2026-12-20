@@ -10,9 +10,7 @@
 
     <CodeLight path="tree-select/checkbox/color/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          同时显示复选框
-        </vxe-tip>
+        <vxe-tip status="primary" title="同时显示复选框"></vxe-tip>
       </template>
     </CodeLight>
   </div>

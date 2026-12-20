@@ -10,25 +10,19 @@
 
     <CodeLight path="splitter/config/layout/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          布局二
-        </vxe-tip>
+        <vxe-tip status="primary" title="布局二"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="splitter/config/layout/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          布局三
-        </vxe-tip>
+        <vxe-tip status="primary" title="布局三"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="splitter/config/layout/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
-          布局四
-        </vxe-tip>
+        <vxe-tip status="primary" title="布局四"></vxe-tip>
       </template>
     </CodeLight>
   </div>

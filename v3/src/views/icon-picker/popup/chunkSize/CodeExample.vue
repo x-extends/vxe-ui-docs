@@ -3,15 +3,15 @@
     <CodeLight path="icon-picker/popup/chunkSize/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="每行显示数量">
-          通过 <ApiLink name="icon-picker" prop="popup-config"/>.<ApiLink name="icon-picker" prop="chunkSize"/> 来设置每行显示数量
+          通过 <ApiLink name="icon-picker" prop="popup-config" />.<ApiLink name="icon-picker" prop="chunkSize" /> 来设置每行显示数量
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="icon-picker/popup/chunkSize/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          通过 <ApiLink name="icon-picker" prop="popup-config"/>.<ApiLink name="icon-picker" prop="chunkWidth"/> 图标宽度来显示数量
+        <vxe-tip status="primary" title="图标宽度">
+          通过 <ApiLink name="icon-picker" prop="popup-config" />.<ApiLink name="icon-picker" prop="chunkWidth" /> 图标宽度来显示数量
         </vxe-tip>
       </template>
     </CodeLight>

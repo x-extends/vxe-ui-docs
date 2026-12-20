@@ -10,7 +10,7 @@
 
     <CodeLight path="form/config/reset/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义重置值">
           可以通过 <ApiLink name="form-item" prop="reset-value" /> 来自定义字段重置值
         </vxe-tip>
       </template>

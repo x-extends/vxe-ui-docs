@@ -16,9 +16,7 @@
 
     <CodeLight path="drawer/within/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          完整功能操作
-        </vxe-tip>
+        <vxe-tip status="primary" title="完整功能操作"></vxe-tip>
       </template>
     </CodeLight>
 

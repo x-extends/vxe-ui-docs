@@ -10,9 +10,7 @@
 
     <CodeLight path="space/align/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          垂直布局
-        </vxe-tip>
+        <vxe-tip status="primary" title="垂直布局"></vxe-tip>
       </template>
     </CodeLight>
   </div>

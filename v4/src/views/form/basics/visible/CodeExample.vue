@@ -10,7 +10,7 @@
 
     <CodeLight path="form/basics/visible/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="显示与隐藏项">
           通过调用 <ApiLink name="form" prop="showItem" />, <ApiLink name="form" prop="hideItem" /> 方法来设置是否显示
         </vxe-tip>
       </template>

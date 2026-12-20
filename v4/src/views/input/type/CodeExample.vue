@@ -8,7 +8,7 @@
 
     <CodeLight path="input/type/Demo2">
       <template #tip>
-        <vxe-tip status="primary">搜索类型，设置 type=search</vxe-tip>
+        <vxe-tip status="primary" title="搜索类型">搜索类型，设置 type=search</vxe-tip>
       </template>
     </CodeLight>
   </div>

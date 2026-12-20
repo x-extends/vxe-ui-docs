@@ -10,7 +10,7 @@
 
     <CodeLight path="color-picker/global/type/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="RGB 字符串">
           调用 VxeUI.color.toRgbString(color) 方法 HEX 转换 RGB 值
         </vxe-tip>
       </template>

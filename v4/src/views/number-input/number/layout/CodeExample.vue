@@ -10,16 +10,13 @@
 
     <CodeLight path="number-input/number/layout/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-        </vxe-tip>
+        <vxe-tip status="primary" title="显示到左侧"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="number-input/number/layout/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          显示到右侧
-        </vxe-tip>
+        <vxe-tip status="primary" title="显示到右侧"></vxe-tip>
       </template>
     </CodeLight>
   </div>

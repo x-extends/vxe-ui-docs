@@ -10,7 +10,7 @@
 
     <CodeLight path="upload/image/manualSubmit/Demo2" preview-path="/resource/docsImg/upload_image_manual_submit_button.gif">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="上传按钮">
           还可以通过 <ApiLink name="upload" prop="show-submit-button" /> 显示上传按钮，单个提交或者手动提交单个。如果上传失败也可以通过 <ApiLink name="upload" prop="show-error-status" /> 显示重新上传按钮
         </vxe-tip>
       </template>

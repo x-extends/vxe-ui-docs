@@ -3,7 +3,7 @@
     <CodeLight path="watermark/width-height/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="宽高">
-          通过 <ApiLink name="watermark" prop="width"/> 与 <ApiLink name="watermark" prop="height"/> 设置水印宽高，不设置时默认铺满父容器，示例中水印区域为 300px × 200px
+          通过 <ApiLink name="watermark" prop="width" /> 与 <ApiLink name="watermark" prop="height" /> 设置水印宽高，不设置时默认铺满父容器，示例中水印区域为 300px × 200px
         </vxe-tip>
       </template>
     </CodeLight>

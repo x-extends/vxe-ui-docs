@@ -10,9 +10,7 @@
 
     <CodeLight path="icon-picker/base/title/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自定义图标配置
-        </vxe-tip>
+        <vxe-tip status="primary" title="自定义图标配置"></vxe-tip>
       </template>
     </CodeLight>
   </div>

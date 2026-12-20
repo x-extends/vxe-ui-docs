@@ -8,7 +8,7 @@
 
     <CodeLight path="slider/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary">最小值与最大值</vxe-tip>
+        <vxe-tip status="primary" title="最小值与最大值"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -10,13 +10,13 @@
 
     <CodeLight path="button/size/Demo2">
       <template #tip>
-        <vxe-tip status="primary">普通按钮尺寸</vxe-tip>
+        <vxe-tip status="primary" title="普通按钮尺寸"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="button/size/Demo3">
       <template #tip>
-        <vxe-tip status="primary">下拉按钮尺寸</vxe-tip>
+        <vxe-tip status="primary" title="下拉按钮尺寸"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -10,9 +10,7 @@
 
     <CodeLight path="print/page/table/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          只在第一页显示表头
-        </vxe-tip>
+        <vxe-tip status="primary" title="只在第一页显示表头"></vxe-tip>
       </template>
     </CodeLight>
   </div>

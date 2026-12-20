@@ -10,7 +10,7 @@
 
     <CodeLight path="button/align/Demo2">
       <template #tip>
-        <vxe-tip status="primary">按钮自身的对齐方式，配合固定宽度展示效果</vxe-tip>
+        <vxe-tip status="primary" title="对齐方式">按钮自身的对齐方式，配合固定宽度展示效果</vxe-tip>
       </template>
     </CodeLight>
   </div>

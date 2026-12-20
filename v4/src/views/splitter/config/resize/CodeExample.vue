@@ -10,10 +10,10 @@
 
     <CodeLight path="splitter/config/resize/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="实时更新">
           通过 <ApiLink name="splitter" prop="resize-config" />.<ApiLink name="splitter" prop="immediate" /> 设置是否实时更新
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="注意事项">
           当渲染内容比较复杂时，实时更新可能会导致卡顿
         </vxe-tip>
       </template>

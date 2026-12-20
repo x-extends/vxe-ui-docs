@@ -10,7 +10,7 @@
 
     <CodeLight path="modal/modal/mask/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="关闭遮罩层">
           可以通过 mask 参数关闭遮罩层，但是视图被锁了，不可以操作页面
         </vxe-tip>
       </template>

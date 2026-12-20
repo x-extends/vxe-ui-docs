@@ -10,9 +10,7 @@
 
     <CodeLight path="upload/image/singleMode/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自动隐藏按钮
-        </vxe-tip>
+        <vxe-tip status="primary" title="自动隐藏按钮"></vxe-tip>
       </template>
     </CodeLight>
   </div>

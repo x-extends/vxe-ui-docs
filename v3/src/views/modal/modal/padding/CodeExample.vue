@@ -10,7 +10,7 @@
 
     <CodeLight path="modal/modal/padding/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="全局调用">
           使用 JSX 方式全局调用
         </vxe-tip>
       </template>

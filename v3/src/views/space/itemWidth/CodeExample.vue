@@ -10,7 +10,7 @@
 
     <CodeLight path="space/itemWidth/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="铺满容器">
           还可以通过 <ApiLink name="space" prop="fill" /> 设置是否铺满容器
         </vxe-tip>
       </template>

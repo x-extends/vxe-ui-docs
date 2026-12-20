@@ -10,9 +10,7 @@
 
     <CodeLight path="context-menu/icon/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          配置后缀
-        </vxe-tip>
+        <vxe-tip status="primary" title="配置后缀"></vxe-tip>
       </template>
     </CodeLight>
   </div>

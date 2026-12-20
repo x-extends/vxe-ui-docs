@@ -3,11 +3,11 @@
     <CodeLight path="gantt/base/fixed/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="冻结列">
-          <div>冻结列，通过设置 <ApiLink name="gantt" prop="fixed"/>=left|right 来启用冻结列<br></div>
+          <div>冻结列，通过设置 <ApiLink name="gantt" prop="fixed" />=left|right 来启用冻结列<br></div>
           <div>当横向内容过多时，将列冻结在左右两侧<br></div>
         </vxe-tip>
         <vxe-tip status="error" title="冻结列注意事项">
-          <div>冻结列建议设置 <ApiLink name="gantt" prop="show-overflow"/> 该值，启用优化模式大幅提升渲染速度，亦可防止冻结列里面的组件重复渲染等问题</div>
+          <div>冻结列建议设置 <ApiLink name="gantt" prop="show-overflow" /> 该值，启用优化模式大幅提升渲染速度，亦可防止冻结列里面的组件重复渲染等问题</div>
         </vxe-tip>
       </template>
     </CodeLight>

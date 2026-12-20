@@ -10,7 +10,7 @@
 
     <CodeLight path="cascader/checkbox/trigger/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义复选框">
           通过 <ApiLink name="cascader" prop="tree-config" />.<ApiLink name="cascader" prop="checkbox-config" />.<ApiLink name="cascader" prop="visibleMethod" /> 自定义复选框是否显示，当需要进行判断逻辑时就非常有用了
         </vxe-tip>
       </template>

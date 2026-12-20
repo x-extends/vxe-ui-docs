@@ -10,7 +10,7 @@
 
     <CodeLight path="input/suffix/Demo2">
       <template #tip>
-        <vxe-tip status="primary">通过 <ApiLink name="input" prop="suffix-config" />.<ApiLink name="input" prop="content" /> 自定义后缀文本</vxe-tip>
+        <vxe-tip status="primary" title="自定义后缀文本">通过 <ApiLink name="input" prop="suffix-config" />.<ApiLink name="input" prop="content" /> 自定义后缀文本</vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -3,7 +3,7 @@
     <CodeLight path="empty/status/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="状态颜色">
-          通过 <ApiLink name="empty" prop="status"/> 设置状态颜色，示例中演示了默认、primary、success、info、warning、error 六种状态
+          通过 <ApiLink name="empty" prop="status" /> 设置状态颜色，示例中演示了默认、primary、success、info、warning、error 六种状态
         </vxe-tip>
       </template>
     </CodeLight>

@@ -10,9 +10,7 @@
 
     <CodeLight path="form/config/group/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          实现分行/分列
-        </vxe-tip>
+        <vxe-tip status="primary" title="实现分行/分列"></vxe-tip>
       </template>
     </CodeLight>
   </div>

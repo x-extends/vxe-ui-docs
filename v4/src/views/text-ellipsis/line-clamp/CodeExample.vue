@@ -10,7 +10,7 @@
 
     <CodeLight path="text-ellipsis/line-clamp/Demo2">
       <template #tip>
-        <vxe-tip status="primary">如果没有超出指定行数，则显示全部</vxe-tip>
+        <vxe-tip status="primary" title="超出隐藏">如果没有超出指定行数，则显示全部</vxe-tip>
       </template>
     </CodeLight>
   </div>

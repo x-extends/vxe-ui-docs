@@ -26,7 +26,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="（推荐）方式一：内置主题样式修改">
-          通过修内置主题 css 变量（<vxe-link href="https://github.com/x-extends/vxe-pc-ui/blob/v3/styles/theme/base.scss" status="primary" target="_blank">查看全部变量</vxe-link>）方式修改内置主题的样式：
+          通过修改内置主题 css 变量（<vxe-link href="https://github.com/x-extends/vxe-pc-ui/blob/v3/styles/theme/base.scss" status="primary" target="_blank">查看全部变量</vxe-link>）方式修改内置主题的样式：
         </vxe-tip>
       </template>
 

@@ -10,7 +10,7 @@
 
     <CodeLight path="number-input/number/controls/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="鼠标滚轮操作">
           鼠标滚轮操作，可以通过 <ApiLink name="number-input" prop="control-config" />.<ApiLink name="number-input" prop="isWheel" /> 关闭
         </vxe-tip>
       </template>
@@ -18,7 +18,7 @@
 
     <CodeLight path="number-input/number/controls/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="方向键操作">
           方向键操作，可以通过 <ApiLink name="number-input" prop="control-config" />.<ApiLink name="number-input" prop="isArrow" /> 关闭
         </vxe-tip>
       </template>
@@ -26,7 +26,7 @@
 
     <CodeLight path="number-input/number/controls/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="全部关闭">
           全部关闭，可以通过 <ApiLink name="number-input" prop="control-config" />.<ApiLink name="number-input" prop="enabled" /> 关闭
         </vxe-tip>
       </template>

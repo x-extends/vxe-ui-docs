@@ -10,7 +10,7 @@
 
     <CodeLight path="segmented/width/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="平均宽度">
           通过设置 <ApiLink name="segmented" prop="width" />=100% 占满一行，每一项平均宽度
         </vxe-tip>
       </template>
@@ -18,7 +18,7 @@
 
     <CodeLight path="segmented/width/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义宽度">
           占满一行，每一项自定义宽度
         </vxe-tip>
       </template>

@@ -8,7 +8,7 @@
 
     <CodeLight path="button/dropdown/template/Demo2">
       <template #tip>
-        <vxe-tip status="primary">文本按钮</vxe-tip>
+        <vxe-tip status="primary" title="文本按钮"></vxe-tip>
       </template>
     </CodeLight>
   </div>

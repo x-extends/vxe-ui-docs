@@ -10,7 +10,7 @@
 
     <CodeLight path="date-range-picker/time/opts/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义分钟选项">
           通过 <ApiLink name="date-range-picker" prop="time-config" />.<ApiLink name="date-range-picker" prop="minutes" /> 自定义分钟选项列表
         </vxe-tip>
       </template>
@@ -18,7 +18,7 @@
 
     <CodeLight path="date-range-picker/time/opts/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义秒选项">
           通过 <ApiLink name="date-range-picker" prop="time-config" />.<ApiLink name="date-range-picker" prop="seconds" /> 自定义秒选项列表
         </vxe-tip>
       </template>
@@ -26,9 +26,7 @@
 
     <CodeLight path="date-range-picker/time/opts/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
-          完整示例
-        </vxe-tip>
+        <vxe-tip status="primary" title="完整示例"></vxe-tip>
       </template>
     </CodeLight>
   </div>

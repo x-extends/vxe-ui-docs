@@ -21,13 +21,13 @@
 
     <CodeLight path="pager/align/Demo2">
       <template #tip>
-        <vxe-tip status="primary">居左对齐</vxe-tip>
+        <vxe-tip status="primary" title="居左对齐"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="pager/align/Demo3">
       <template #tip>
-        <vxe-tip status="primary">右对齐</vxe-tip>
+        <vxe-tip status="primary" title="右对齐"></vxe-tip>
       </template>
     </CodeLight>
   </div>

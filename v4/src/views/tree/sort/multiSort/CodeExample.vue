@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="多字段排序">
           通过 <ApiLink name="tree" prop="sort-config" />.<ApiLink name="tree" prop="defaultSort" /> 支持配置多个字段进行组合排序，示例中通过按钮切换两组排序配置
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="注意事项">
           排序功能仅支持 <ApiLink name="tree" prop="transform" /> 模式
         </vxe-tip>
       </template>

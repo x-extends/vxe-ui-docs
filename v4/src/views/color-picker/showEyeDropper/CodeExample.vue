@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="显示取色器">
           通过 <ApiLink name="color-picker" prop="show-eye-dropper" /> 启用取色器功能
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="注意事项">
           需要注意取色器功能仅支持部分浏览器，对于不支持的浏览器该功能将自动关闭
         </vxe-tip>
       </template>

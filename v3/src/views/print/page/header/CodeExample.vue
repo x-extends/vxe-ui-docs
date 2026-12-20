@@ -10,17 +10,13 @@
 
     <CodeLight path="print/page/header/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自定义页眉
-        </vxe-tip>
+        <vxe-tip status="primary" title="自定义页眉"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="print/page/header/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          将页码显示在页眉上方
-        </vxe-tip>
+        <vxe-tip status="primary" title="将页码显示在页眉上方"></vxe-tip>
       </template>
     </CodeLight>
   </div>

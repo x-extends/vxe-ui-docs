@@ -5,7 +5,7 @@
       :extraImports="['./DemoUserSelectPulldown.vue', './DemoRoleSelectPulldown.vue']">
       <template #tip>
         <vxe-tip status="primary" title="下拉容器">
-          查看 <ApiLink name="pulldown" redirect/> 文档 API
+          查看 <ApiLink name="pulldown" redirect /> 文档 API
         </vxe-tip>
         <vxe-tip status="error" title="组件导入说明">
           需要注意，示例中的组件是全局安装的，非全局需自行导入对应的组件

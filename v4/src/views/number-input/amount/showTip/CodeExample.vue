@@ -10,7 +10,7 @@
 
     <CodeLight path="number-input/amount/showTip/Demo2" :extra-imports="['./demo2.util.ts']">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="中文金额">
           使用 <ApiLink name="number-input" prop="tooltip-config" />.<ApiLink name="number-input" prop="contentMethod" /> 来实现实时显示中文金额
         </vxe-tip>
       </template>

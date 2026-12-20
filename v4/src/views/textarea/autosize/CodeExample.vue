@@ -10,7 +10,7 @@
 
     <CodeLight path="textarea/autosize/Demo2">
       <template #tip>
-        <vxe-tip status="primary">最小2行最大6行高度</vxe-tip>
+        <vxe-tip status="primary" title="最小2行最大6行高度"></vxe-tip>
       </template>
     </CodeLight>
   </div>

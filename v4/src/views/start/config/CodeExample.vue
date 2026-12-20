@@ -2,7 +2,7 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="全局默认参数">
           通过调用 setConfig({ ... }) 方法可以给组件设置全局默认参数
         </vxe-tip>
       </template>

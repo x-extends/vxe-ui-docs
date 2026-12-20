@@ -5,7 +5,7 @@
         <vxe-tip status="primary" title="过滤节点">
           通过 <ApiLink name="tree" prop="filter-value" /> 就可以设置过滤功能
         </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="注意事项">
           过滤功能只支持 <ApiLink name="tree" prop="transform" /> 模式，其他模式仅支持一级节点的过滤
         </vxe-tip>
       </template>

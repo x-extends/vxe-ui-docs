@@ -10,9 +10,7 @@
 
     <CodeLight path="modal/modal/minimizeLayout/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          横向排列方式
-        </vxe-tip>
+        <vxe-tip status="primary" title="横向排列方式"></vxe-tip>
       </template>
     </CodeLight>
   </div>

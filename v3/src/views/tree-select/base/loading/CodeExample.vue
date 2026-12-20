@@ -10,9 +10,7 @@
 
     <CodeLight path="tree-select/base/loading/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          树加载中
-        </vxe-tip>
+        <vxe-tip status="primary" title="树加载中"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -8,9 +8,7 @@
 
     <CodeLight path="form/basics/border/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          带边框样式
-        </vxe-tip>
+        <vxe-tip status="primary" title="带边框样式"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -10,9 +10,7 @@
 
     <CodeLight path="upload/image/customReview/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自定义预览弹窗
-        </vxe-tip>
+        <vxe-tip status="primary" title="自定义预览弹窗"></vxe-tip>
       </template>
     </CodeLight>
   </div>

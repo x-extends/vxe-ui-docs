@@ -8,17 +8,13 @@
 
     <CodeLight path="tree-select/other/region/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          只能选择到最后一级
-        </vxe-tip>
+        <vxe-tip status="primary" title="只能选择到最后一级"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="tree-select/other/region/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          多选
-        </vxe-tip>
+        <vxe-tip status="primary" title="多选"></vxe-tip>
       </template>
     </CodeLight>
   </div>

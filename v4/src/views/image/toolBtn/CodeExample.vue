@@ -10,10 +10,8 @@
 
     <CodeLight path="image/toolBtn/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          下载按钮
-        </vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="primary" title="下载按钮"></vxe-tip>
+        <vxe-tip status="error" title="注意事项">
           如果启用下载功能，则需要注意图片路径是否允许跨域请求，如果不支持跨域则无法下载
         </vxe-tip>
       </template>

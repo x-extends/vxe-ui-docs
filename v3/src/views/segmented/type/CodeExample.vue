@@ -8,17 +8,13 @@
 
     <CodeLight path="segmented/type/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          圆角样式
-        </vxe-tip>
+        <vxe-tip status="primary" title="圆角样式"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="segmented/type/Demo3">
       <template #tip>
-        <vxe-tip status="primary">
-          内边距样式
-        </vxe-tip>
+        <vxe-tip status="primary" title="内边距样式"></vxe-tip>
       </template>
     </CodeLight>
   </div>

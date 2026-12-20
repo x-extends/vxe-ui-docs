@@ -8,9 +8,7 @@
 
     <CodeLight path="tabs/height/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          自适应父容器高度
-        </vxe-tip>
+        <vxe-tip status="primary" title="自适应父容器高度"></vxe-tip>
       </template>
     </CodeLight>
   </div>

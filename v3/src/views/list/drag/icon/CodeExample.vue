@@ -3,7 +3,7 @@
     <CodeLight path="list/drag/icon/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义图标">
-          通过 <ApiLink name="list" prop="drag-config"/>.<ApiLink name="list" prop="icon"/> 设置自定义的拖拽按钮图标，示例中使用了 vxe-icon-sort
+          通过 <ApiLink name="list" prop="drag-config" />.<ApiLink name="list" prop="icon" /> 设置自定义的拖拽按钮图标，示例中使用了 vxe-icon-sort
         </vxe-tip>
       </template>
     </CodeLight>

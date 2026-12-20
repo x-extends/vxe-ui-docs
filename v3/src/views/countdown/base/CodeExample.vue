@@ -3,7 +3,7 @@
     <CodeLight path="countdown/base/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="倒计时">
-          通过 <ApiLink name="countdown" prop="value"/> 指定毫秒数来启动倒计时
+          通过 <ApiLink name="countdown" prop="value" /> 指定毫秒数来启动倒计时
         </vxe-tip>
       </template>
     </CodeLight>

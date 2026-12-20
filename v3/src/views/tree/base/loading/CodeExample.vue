@@ -3,7 +3,7 @@
     <CodeLight path="tree/base/loading/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="加载中">
-          通过 <ApiLink name="tree" prop="loading"/> 设置树的加载中状态，数据加载完成前会显示加载效果，示例中 3 秒后加载完成
+          通过 <ApiLink name="tree" prop="loading" /> 设置树的加载中状态，数据加载完成前会显示加载效果，示例中 3 秒后加载完成
         </vxe-tip>
       </template>
     </CodeLight>
@@ -11,7 +11,7 @@
     <CodeLight path="tree/base/loading/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="加载配置">
-          通过 <ApiLink name="tree" prop="loading-config"/>.<ApiLink name="tree" prop="icon"/> 修改加载中图标，通过 <ApiLink name="tree" prop="loading-config"/>.<ApiLink name="tree" prop="text"/> 修改加载中文字，示例中 7 秒后加载完成
+          通过 <ApiLink name="tree" prop="loading-config" />.<ApiLink name="tree" prop="icon" /> 修改加载中图标，通过 <ApiLink name="tree" prop="loading-config" />.<ApiLink name="tree" prop="text" /> 修改加载中文字，示例中 7 秒后加载完成
         </vxe-tip>
       </template>
     </CodeLight>

@@ -10,9 +10,7 @@
 
     <CodeLight path="modal/modal/zoom/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          叠加多窗口
-        </vxe-tip>
+        <vxe-tip status="primary" title="叠加多窗口"></vxe-tip>
       </template>
     </CodeLight>
   </div>

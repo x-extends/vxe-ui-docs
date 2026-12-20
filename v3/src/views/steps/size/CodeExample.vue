@@ -8,9 +8,7 @@
 
     <CodeLight path="steps/size/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          横向布局
-        </vxe-tip>
+        <vxe-tip status="primary" title="横向布局"></vxe-tip>
       </template>
     </CodeLight>
   </div>

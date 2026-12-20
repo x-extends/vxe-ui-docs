@@ -10,7 +10,7 @@
 
     <CodeLight path="textarea/readonly/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="指定行高">
           通过 <ApiLink name="textarea" prop="auto-size" /> 设置指定行高
         </vxe-tip>
       </template>

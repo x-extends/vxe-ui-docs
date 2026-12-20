@@ -9,7 +9,7 @@
 
     <CodeLight path="carousel/model/Demo2">
       <template #tip>
-        <vxe-tip status="primary">纵向排版</vxe-tip>
+        <vxe-tip status="primary" title="纵向排版"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -2,7 +2,7 @@
   <div>
     <CodeLight path="radio/disabled/Demo1">
       <template #tip>
-        <vxe-tip status="primary">禁用状态</vxe-tip>
+        <vxe-tip status="primary" title="禁用状态"></vxe-tip>
       </template>
     </CodeLight>
   </div>

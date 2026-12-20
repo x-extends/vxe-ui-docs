@@ -10,7 +10,7 @@
 
     <CodeLight path="splitter/config/style/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="修改样式">
           通过 css 变量修改样式，子孙面板的样式会默认继承
         </vxe-tip>
       </template>

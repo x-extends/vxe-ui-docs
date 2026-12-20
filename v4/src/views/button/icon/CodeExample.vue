@@ -10,19 +10,19 @@
 
     <CodeLight path="button/icon/Demo2">
       <template #tip>
-        <vxe-tip status="primary">文本按钮</vxe-tip>
+        <vxe-tip status="primary" title="文本按钮"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="button/icon/Demo3">
       <template #tip>
-        <vxe-tip status="primary">普通按钮</vxe-tip>
+        <vxe-tip status="primary" title="普通按钮"></vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="button/icon/Demo4">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="前后缀插槽">
           通过 <ApiLink name="button" prop="prefix" />、<ApiLink name="button" prop="suffix" /> 插槽自定义前后缀内容
         </vxe-tip>
       </template>

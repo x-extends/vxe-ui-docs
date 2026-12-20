@@ -10,9 +10,7 @@
 
     <CodeLight path="table-select/base/loading/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          表格加载中
-        </vxe-tip>
+        <vxe-tip status="primary" title="表格加载中"></vxe-tip>
       </template>
     </CodeLight>
   </div>

@@ -3,7 +3,7 @@
     <CodeLight path="splitter/basics/base/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="分割面板"></vxe-tip>
-        <vxe-tip status="error">
+        <vxe-tip status="error" title="注意事项">
           建议使用2个面板支持响应式布局，多个面板应该通过嵌套布局实现
         </vxe-tip>
       </template>
@@ -11,10 +11,8 @@
 
     <CodeLight path="splitter/basics/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          支持多个面板
-        </vxe-tip>
-        <vxe-tip status="error">只支持存在一个未设置 width 的面板</vxe-tip>
+        <vxe-tip status="primary" title="支持多个面板"></vxe-tip>
+        <vxe-tip status="error" title="注意事项">仅支持部分功能，不建议使用，必须存在一个未设置 width 的面板</vxe-tip>
       </template>
     </CodeLight>
   </div>

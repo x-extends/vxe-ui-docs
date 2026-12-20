@@ -10,7 +10,7 @@
 
     <CodeLight path="color-picker/global/effect/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="颜色加深">
           调用 VxeUI.color.darken(color, ratio) 方法给颜色加深
         </vxe-tip>
       </template>

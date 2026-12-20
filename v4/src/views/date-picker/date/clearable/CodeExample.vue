@@ -8,7 +8,7 @@
 
     <CodeLight path="date-picker/date/clearable/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="清除按钮">
           清除按钮，通过 show-clear-button 启用或关闭
         </vxe-tip>
       </template>

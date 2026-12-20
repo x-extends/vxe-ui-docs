@@ -10,7 +10,7 @@
 
     <CodeLight path="select/config/filterable/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="自定义搜索">
           通过 <ApiLink name="select" prop="filter-config" />.<ApiLink name="select" prop="filterMethod" /> 自定义搜索方法的处理逻辑
         </vxe-tip>
       </template>

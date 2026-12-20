@@ -10,7 +10,7 @@
 
     <CodeLight path="drawer/escClosable/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
+        <vxe-tip status="primary" title="Esc 键关闭">
           当同时存在多个抽屉时，按 Esc 键后会按照层级的先后顺序逐个关闭，最顶级先关闭。
         </vxe-tip>
       </template>
