@@ -51,6 +51,7 @@
         "globalIcon": "Icône globale",
         "globalZIndex": "Définir dynamiquement z-index",
         "globalPermission": "Contrôle global des permissions",
+        "globalSkill": "AI Skill",
         "globalScrollbar": "Style global de barre de défilement",
         "useThirdUI": "Utilisation de la bibliothèque tierce UI",
         "i18n": "Internationalisation",

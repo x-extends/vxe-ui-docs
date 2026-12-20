@@ -51,6 +51,7 @@
         "globalIcon": "グローバルアイコン",
         "globalZIndex": "z-index を動的に設定",
         "globalPermission": "グローバル権限制御",
+        "globalSkill": "AI Skill",
         "globalScrollbar": "グローバルスクロールバースタイル",
         "useThirdUI": "サードパーティ UI ライブラリを使用",
         "i18n": "国際化",

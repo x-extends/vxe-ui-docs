@@ -131,6 +131,7 @@ export const navConfigList: NavVO[] = [
         ]
       },
       { i18nKey: 'app.aside.menu.globalPermission', routerLink: { name: 'StartPermission' } },
+      { i18nKey: 'app.aside.menu.globalSkill', routerLink: { name: 'StartSkill' } },
       { i18nKey: 'app.aside.menu.globalScrollbar', routerLink: { name: 'StartScrollbar' } }
     ]
   },

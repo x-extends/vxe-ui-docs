@@ -51,6 +51,7 @@
         "globalIcon": "Глобальная иконка",
         "globalZIndex": "Глобальный z-index",
         "globalPermission": "Глобальный контроль доступа",
+        "globalSkill": "AI Skill",
         "globalScrollbar": "Глобальный стиль полосы прокрутки",
         "useThirdUI": "Использование сторонней библиотеки UI",
         "i18n": "Интернационализация",

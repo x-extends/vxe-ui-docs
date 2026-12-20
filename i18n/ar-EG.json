@@ -51,6 +51,7 @@
         "globalIcon": "الأيقونات العامة",
         "globalZIndex": "ضبط z-index ديناميكياً",
         "globalPermission": "التحكم العام في الصلاحيات",
+        "globalSkill": "AI Skill",
         "globalScrollbar": "نمط شريط التمرير العام",
         "useThirdUI": "استخدام مكتبة UI خارجية",
         "i18n": "التدويل",

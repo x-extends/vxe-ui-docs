@@ -51,6 +51,7 @@
         "globalIcon": "全局圖標",
         "globalZIndex": "動態設置 z-index",
         "globalPermission": "全局權限控制",
+        "globalSkill": "AI Skill",
         "globalScrollbar": "全局滾動條樣式",
         "useThirdUI": "使用第三方 UI 庫",
         "i18n": "國際化",

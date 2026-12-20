@@ -144,6 +144,7 @@ const routes: Array<RouteConfig> = [
       { path: 'i18nCDN', name: 'StartI18nCDN', component: () => import('@/views/start/i18nCDN/CodeExample.vue') },
       { path: 'z-index', name: 'StartUseZIndex', component: () => import('@/views/start/z-index/CodeExample.vue') },
       { path: 'permission', name: 'StartPermission', component: () => import('@/views/start/permission/CodeExample.vue') },
+      { path: 'skill', name: 'StartSkill', component: () => import('@/views/start/skill/CodeExample.vue') },
       { path: 'scrollbar', name: 'StartScrollbar', component: () => import('@/views/start/scrollbar/CodeExample.vue') },
       { path: 'freeDonation', name: 'FreeDonation', component: FreeDonation },
       { path: 'joinSponsor', name: 'JoinSponsor', component: JoinSponsor }
