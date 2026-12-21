@@ -266,6 +266,8 @@ export const ganttNavConfig: NavVO = {
       // 子任务
       i18nKey: 'app.compMenu.ganttSubTask',
       children: [
+        // 基础使用
+        { i18nKey: 'app.compMenu.ganttTreeBasic', routerLink: { name: 'ComponentGanttTreeBasic' } },
         // 平级结构
         { i18nKey: 'app.compMenu.ganttTreeLeveling', routerLink: { name: 'ComponentGanttTreeLeveling' } },
         // 层级结构
@@ -291,7 +293,55 @@ export const ganttNavConfig: NavVO = {
             // 线颜色
             { i18nKey: 'app.compMenu.ganttTreeLineColor', routerLink: { name: 'ComponentGanttTreeLineColor' } }
           ]
-        }
+        },
+        // 表格最大高度
+        { i18nKey: 'app.compMenu.ganttTreeMaxHeight', routerLink: { name: 'ComponentGanttTreeMaxHeight' } },
+        // 手风琴效果
+        { i18nKey: 'app.compMenu.ganttTreeAccordion', routerLink: { name: 'ComponentGanttTreeAccordion' } },
+        // 高亮行
+        { i18nKey: 'app.compMenu.ganttTreeCurrentRow', routerLink: { name: 'ComponentGanttTreeCurrentRow' } },
+        // 高亮列
+        { i18nKey: 'app.compMenu.ganttTreeCurrentColumn', routerLink: { name: 'ComponentGanttTreeCurrentColumn' } },
+        // 单选框
+        { i18nKey: 'app.compMenu.ganttTreeRadio', routerLink: { name: 'ComponentGanttTreeRadio' } },
+        {
+          // 复选框
+          i18nKey: 'app.compMenu.ganttCheckbox',
+          children: [
+            // 基础
+            { i18nKey: 'app.compMenu.ganttTreeCheckboxBase', routerLink: { name: 'ComponentGanttTreeCheckboxBase' } },
+            // 默认选中
+            { i18nKey: 'app.compMenu.ganttTreeCheckboxDefaultCheck', routerLink: { name: 'ComponentGanttTreeCheckboxDefaultCheck' } },
+            // 显示字段内容
+            { i18nKey: 'app.compMenu.ganttTreeCheckboxLabelField', routerLink: { name: 'ComponentGanttTreeCheckboxLabelField' } },
+            // 父子不关联
+            { i18nKey: 'app.compMenu.ganttTreeCheckboxCheckStrictly', routerLink: { name: 'ComponentGanttTreeCheckboxCheckStrictly' } },
+            // 父子不关联与全选
+            { i18nKey: 'app.compMenu.ganttTreeCheckboxStrictlyHeader', routerLink: { name: 'ComponentGanttTreeCheckboxStrictlyHeader' } }
+          ]
+        },
+        // 排序
+        { i18nKey: 'app.compMenu.ganttTreeSort', routerLink: { name: 'ComponentGanttTreeSort' } },
+        // 筛选
+        { i18nKey: 'app.compMenu.ganttTreeFilter', routerLink: { name: 'ComponentGanttTreeFilter' } },
+        // 冻结列
+        { i18nKey: 'app.compMenu.ganttTreeFixed', routerLink: { name: 'ComponentGanttTreeFixed' } },
+        // 默认展开
+        { i18nKey: 'app.compMenu.ganttTreeExpandRowKeys', routerLink: { name: 'ComponentGanttTreeExpandRowKeys' } },
+        // 同时使用展开行
+        { i18nKey: 'app.compMenu.ganttTreeExpandRow', routerLink: { name: 'ComponentGanttTreeExpandRow' } },
+        // 同时使用展开行
+        { i18nKey: 'app.compMenu.ganttTreeExpand', routerLink: { name: 'ComponentGanttTreeExpand' } },
+        // 数据分组
+        { i18nKey: 'app.compMenu.ganttTreeGroup', routerLink: { name: 'ComponentGanttTreeGroup' } },
+        // 多字段分组
+        { i18nKey: 'app.compMenu.ganttTreeGroupFields', routerLink: { name: 'ComponentGanttTreeGroupFields' } },
+        // 自定义合并
+        { i18nKey: 'app.compMenu.ganttTreeSpanMethod', routerLink: { name: 'ComponentGanttTreeSpanMethod' } },
+        // 右键菜单
+        { i18nKey: 'app.compMenu.ganttTreeMenu', routerLink: { name: 'ComponentGanttTreeMenu' } },
+        // 实现产品列表带明细
+        { i18nKey: 'app.compMenu.ganttTreeProduct1', routerLink: { name: 'ComponentGanttTreeProduct1' } }
       ]
     },
     {

@@ -1,0 +1,121 @@
+<template>
+  <div>
+    <p>
+      <vxe-button @click="getTreeExpansionEvent">获取已展开</vxe-button>
+      <vxe-button @click="expandAllEvent">展开所有</vxe-button>
+      <vxe-button @click="clearExpandEvent">关闭所有</vxe-button>
+    </p>
+
+    <vxe-gantt ref="ganttRef" v-bind="ganttOptions" v-on="ganttEvents"></vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { ref, reactive } from 'vue'
+import { VxeGanttInstance, VxeGanttListeners, VxeGanttProps } from 'vxe-gantt'
+import { VxeUI } from 'vxe-pc-ui'
+
+interface RowVO {
+  id: number
+  name: string
+  type: string
+  size: number
+  date: string,
+  start: string
+  end: string
+  progress: number
+  children?: RowVO[]
+}
+
+const ganttRef = ref<VxeGanttInstance<RowVO>>()
+
+const getTreeExpansionEvent = () => {
+  const $gantt = ganttRef.value
+  if ($gantt) {
+    const treeExpandRecords = $gantt.getTreeExpandRecords()
+    VxeUI.modal.alert(treeExpandRecords.length)
+  }
+}
+
+const expandAllEvent = () => {
+  const $gantt = ganttRef.value
+  if ($gantt) {
+    $gantt.setAllTreeExpand(true)
+  }
+}
+
+const clearExpandEvent = () => {
+  const $gantt = ganttRef.value
+  if ($gantt) {
+    $gantt.clearTreeExpand()
+  }
+}
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  border: true,
+  columnConfig: {
+    resizable: true
+  },
+  treeConfig: {},
+  taskBarConfig: {
+    showProgress: true,
+    showContent: true
+  },
+  taskViewConfig: {
+    tableStyle: {
+      width: 480
+    }
+  },
+
+  columns: [
+    { field: 'name', title: '姓名', treeNode: true },
+    { field: 'size', title: '尺寸' },
+    { field: 'type', title: '类型' },
+    { field: 'date', title: '日期' }
+  ],
+  data: [
+    { id: 1000, name: 'test abc1', type: 'mp3', size: 1024, date: '2020-08-01', start: '2020-08-01', end: '2020-08-08', progress: 71 },
+    {
+      id: 1005,
+      name: '李四2',
+      type: 'mp4',
+      size: 0,
+      date: '2021-04-01',
+      start: '2021-04-01',
+      end: '2021-04-08',
+      progress: 71,
+      children: [
+        { id: 24300, name: '王五3', type: 'avi', size: 1024, date: '2020-03-01', start: '2020-03-01', end: '2020-03-08', progress: 71 },
+        { id: 20045, name: 'test abc4', type: 'html', size: 600, date: '2021-04-01', start: '2021-04-01', end: '2021-04-08', progress: 71 },
+        {
+          id: 10053,
+          name: 'test abc96',
+          type: 'avi',
+          size: 0,
+          date: '2021-04-01',
+          start: '2021-04-01',
+          end: '2021-04-08',
+          progress: 71,
+          children: [
+            { id: 24330, name: 'test abc5', type: 'txt', size: 25, date: '2021-10-01', start: '2021-10-01', end: '2021-10-08', progress: 71 },
+            { id: 21011, name: '李四6', type: 'pdf', size: 512, date: '2020-01-01', start: '2020-01-01', end: '2020-01-08', progress: 71 },
+            { id: 22200, name: '王五7', type: 'js', size: 1024, date: '2021-06-01', start: '2021-06-01', end: '2021-06-08', progress: 71 }
+          ]
+        }
+      ]
+    },
+    { id: 23666, name: '赵六8', type: 'xlsx', size: 2048, date: '2020-11-01', start: '2020-11-01', end: '2020-11-08', progress: 71 },
+    { id: 24555, name: 'test abc9', type: 'avi', size: 224, date: '2020-10-01', start: '2020-10-01', end: '2020-10-08', progress: 71 }
+  ]
+})
+
+const ganttEvents: VxeGanttListeners<RowVO> = {
+  toggleTreeExpand (params) {
+    const $gantt = ganttRef.value
+    if ($gantt) {
+      const { row, expanded } = params
+      console.log('节点展开事件', expanded, '获取父节点：', $gantt.getParentRow(row))
+    }
+  }
+}
+</script>

@@ -174,6 +174,7 @@ export const ganttRouteConfig: RouteRecordConfig = {
       path: 'tree',
       component: RouteLayout,
       children: [
+        { path: 'basic', name: 'ComponentGanttTreeBasic', component: () => import('@/views/gantt/tree/basic/CodeExample.vue') },
         { path: 'leveling', name: 'ComponentGanttTreeLeveling', component: () => import('@/views/gantt/tree/leveling/CodeExample.vue') },
         { path: 'hierarchy', name: 'ComponentGanttTreeHierarchy', component: () => import('@/views/gantt/tree/hierarchy/CodeExample.vue') },
         { path: 'stripe', name: 'ComponentGanttTreeStripe', component: () => import('@/views/gantt/tree/stripe/CodeExample.vue') },
@@ -189,7 +190,34 @@ export const ganttRouteConfig: RouteRecordConfig = {
             { path: 'type', name: 'ComponentGanttTreeLineType', component: () => import('@/views/gantt/tree/line/type/CodeExample.vue') },
             { path: 'color', name: 'ComponentGanttTreeLineColor', component: () => import('@/views/gantt/tree/line/color/CodeExample.vue') }
           ]
-        }
+        },
+        { path: 'maxHeight', name: 'ComponentGanttTreeMaxHeight', component: () => import('@/views/gantt/tree/maxHeight/CodeExample.vue') },
+        { path: 'accordion', name: 'ComponentGanttTreeAccordion', component: () => import('@/views/gantt/tree/accordion/CodeExample.vue') },
+        { path: 'currentRow', name: 'ComponentGanttTreeCurrentRow', component: () => import('@/views/gantt/tree/currentRow/CodeExample.vue') },
+        { path: 'currentColumn', name: 'ComponentGanttTreeCurrentColumn', component: () => import('@/views/gantt/tree/currentColumn/CodeExample.vue') },
+        { path: 'radio', name: 'ComponentGanttTreeRadio', component: () => import('@/views/gantt/tree/radio/CodeExample.vue') },
+        {
+          path: 'checkbox',
+          component: RouteLayout,
+          children: [
+            { path: 'base', name: 'ComponentGanttTreeCheckboxBase', component: () => import('@/views/gantt/tree/checkbox/base/CodeExample.vue') },
+            { path: 'defaultCheck', name: 'ComponentGanttTreeCheckboxDefaultCheck', component: () => import('@/views/gantt/tree/checkbox/defaultCheck/CodeExample.vue') },
+            { path: 'labelField', name: 'ComponentGanttTreeCheckboxLabelField', component: () => import('@/views/gantt/tree/checkbox/labelField/CodeExample.vue') },
+            { path: 'checkStrictly', name: 'ComponentGanttTreeCheckboxCheckStrictly', component: () => import('@/views/gantt/tree/checkbox/checkStrictly/CodeExample.vue') },
+            { path: 'strictlyHeader', name: 'ComponentGanttTreeCheckboxStrictlyHeader', component: () => import('@/views/gantt/tree/checkbox/strictlyHeader/CodeExample.vue') }
+          ]
+        },
+        { path: 'sort', name: 'ComponentGanttTreeSort', component: () => import('@/views/gantt/tree/sort/CodeExample.vue') },
+        { path: 'filter', name: 'ComponentGanttTreeFilter', component: () => import('@/views/gantt/tree/filter/CodeExample.vue') },
+        { path: 'fixed', name: 'ComponentGanttTreeFixed', component: () => import('@/views/gantt/tree/fixed/CodeExample.vue') },
+        { path: 'expandRowKeys', name: 'ComponentGanttTreeExpandRowKeys', component: () => import('@/views/gantt/tree/expandRowKeys/CodeExample.vue') },
+        { path: 'expandRow', name: 'ComponentGanttTreeExpandRow', component: () => import('@/views/gantt/tree/expandRow/CodeExample.vue') },
+        { path: 'expand', name: 'ComponentGanttTreeExpand', component: () => import('@/views/gantt/tree/expand/CodeExample.vue') },
+        { path: 'group', name: 'ComponentGanttTreeGroup', component: () => import('@/views/gantt/tree/group/CodeExample.vue') },
+        { path: 'groupFields', name: 'ComponentGanttTreeGroupFields', component: () => import('@/views/gantt/tree/groupFields/CodeExample.vue') },
+        { path: 'spanMethod', name: 'ComponentGanttTreeSpanMethod', component: () => import('@/views/gantt/tree/spanMethod/CodeExample.vue') },
+        { path: 'menu', name: 'ComponentGanttTreeMenu', component: () => import('@/views/gantt/tree/menu/CodeExample.vue') },
+        { path: 'product1', name: 'ComponentGanttTreeProduct1', component: () => import('@/views/gantt/tree/product1/CodeExample.vue') }
       ]
     },
     {
