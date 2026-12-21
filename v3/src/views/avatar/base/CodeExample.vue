@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="avatar/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="基础">
+        <!--基础-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.avatarBase')">
           <div>通过 <ApiLink name="avatar" prop="src" /> 设置头像图片</div>
         </vxe-tip>
       </template>

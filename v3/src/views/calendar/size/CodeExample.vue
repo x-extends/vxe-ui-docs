@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="calendar/size/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="尺寸大小">
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.calendarSize')">
           <div>通过 <ApiLink name="calendar" prop="size" /> 设置尺寸</div>
         </vxe-tip>
       </template>

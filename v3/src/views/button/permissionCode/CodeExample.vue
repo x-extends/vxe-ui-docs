@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="button/permissionCode/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="权限码">
+        <!--权限码-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.buttonPermissionCode')">
           <div>会根据权限自动隐藏</div>
         </vxe-tip>
         <vxe-tip status="success" title="权限控制">

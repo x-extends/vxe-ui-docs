@@ -1,4 +1,5 @@
 <template>
+  <!-- eslint-disable vue/no-v-html -->
   <div>
     <div>
       <vxe-input v-model="filterName" type="search" clearable @change="searchEvent"></vxe-input>

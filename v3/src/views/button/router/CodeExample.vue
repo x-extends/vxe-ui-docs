@@ -2,15 +2,17 @@
   <div>
     <CodeLight path="button/router/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="路由模式">
-          <div>通过设置 routerLink={name,query,params} 参数跳转路由</div>
+        <!--路由模式-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.buttonRouter')">
+          <div>通过 <ApiLink name="button" prop="router-link" /> 设置路由参数进行跳转</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="button/router/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="文本模式">
+        <!--文本模式-->
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonRouterD2')">
           <div>演示 <ApiLink name="button" /> 的文本模式</div>
         </vxe-tip>
       </template>

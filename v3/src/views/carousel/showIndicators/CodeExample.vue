@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="carousel/showIndicators/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="指示器">
+        <!--指示器-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.carouselShowIndicators')">
           <div>可以通过 <ApiLink name="carousel" prop="show-indicators" /> 来显示指示器</div>
         </vxe-tip>
       </template>
@@ -10,8 +11,9 @@
 
     <CodeLight path="carousel/showIndicators/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="纵向排版">
-          <div>演示 <ApiLink name="carousel" /> 的纵向排版</div>
+        <!--纵向排版-->
+        <vxe-tip status="primary" :title="$t('app.compTips.carouselShowIndicatorsD2')">
+          <div>通过 <ApiLink name="carousel" prop="vertical" /> 设置纵向排版</div>
         </vxe-tip>
       </template>
     </CodeLight>

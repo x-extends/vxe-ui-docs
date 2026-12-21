@@ -5,7 +5,7 @@
 </template>
 
 <script lang="ts" setup>
-import { ref, reactive } from 'vue'
+import { ref } from 'vue'
 import { VxeTableSelectPropTypes } from 'vxe-pc-ui'
 
 interface RowVO {

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="button/dropdown/status/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="状态颜色">
+        <!--状态颜色-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.buttonDropdownStatus')">
           <div>演示 <ApiLink name="button" /> 的状态颜色</div>
         </vxe-tip>
       </template>
@@ -10,8 +11,9 @@
 
     <CodeLight path="button/dropdown/status/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="文本按钮">
-          <div>通过 <ApiLink name="button" prop="mode" /> 设置显示模式，通过 <ApiLink name="button" prop="options" /> 设置选项配置</div>
+        <!--文本按钮的状态颜色-->
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonDropdownStatusD2')">
+          <div>通过 <ApiLink name="button" prop="mode" /> 设置显示模式，通过 <ApiLink name="button" prop="status" /> 设置状态颜色</div>
         </vxe-tip>
       </template>
     </CodeLight>

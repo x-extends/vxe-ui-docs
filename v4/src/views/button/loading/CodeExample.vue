@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="button/loading/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="加载中">
+        <!--加载中-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.buttonLoading')">
           <div>通过 <ApiLink name="button" prop="loading" /> 开启加载状态</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="button/loading/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="普通按钮">
+        <!--普通按钮的加载状态-->
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonLoadingD2')">
           <div>通过 <ApiLink name="button" prop="loading" /> 开启加载状态</div>
         </vxe-tip>
       </template>

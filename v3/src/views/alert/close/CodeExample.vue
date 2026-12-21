@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="alert/close/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示关闭按钮">
+        <!--可关闭-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.alertClose')">
           <div>通过 <ApiLink name="alert" prop="show-close" /> 显示关闭按钮，通过开关控制显示隐藏</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="alert/close/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="状态颜色">
+        <!--状态颜色-->
+        <vxe-tip status="primary" :title="$t('app.compTips.alertCloseD2')">
           <div>同时显示状态，通过 <ApiLink name="alert" prop="status" /> 设置状态颜色</div>
         </vxe-tip>
       </template>
@@ -18,7 +20,8 @@
 
     <CodeLight path="alert/close/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="关闭事件">
+        <!--关闭事件-->
+        <vxe-tip status="primary" :title="$t('app.compTips.alertCloseD3')">
           <div>监听 <ApiLink name="alert" prop="close" /> 事件，通过开关控制显示隐藏</div>
         </vxe-tip>
       </template>

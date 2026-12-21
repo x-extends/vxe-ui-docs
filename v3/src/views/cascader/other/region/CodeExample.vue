@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="cascader/other/region/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="省市区">
+        <!--省市区-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.cascaderOtherRegion')">
           <div>演示 <ApiLink name="cascader" /> 的省市区</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="cascader/other/region/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="多选">
+        <!--多选-->
+        <vxe-tip status="primary" :title="$t('app.compTips.cascaderOtherRegionD2')">
           <div>通过 <ApiLink name="cascader" prop="multiple" /> 开启多选模式</div>
         </vxe-tip>
       </template>

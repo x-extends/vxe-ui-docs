@@ -88,10 +88,10 @@ import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()
 const packName = computed(() => appStore.packName)
-const utilCDNLib = computed(() => appStore.utilCDNLib)
+// const utilCDNLib = computed(() => appStore.utilCDNLib)
 const uiCDNLib = computed(() => appStore.uiCDNLib)
 const tableCDNLib = computed(() => appStore.tableCDNLib)
-const designCDNLib = computed(() => appStore.designCDNLib)
+// const designCDNLib = computed(() => appStore.designCDNLib)
 const uiLibVersion = computed(() => appStore.uiCDNLib ? appStore.uiCDNLib.split('@')[1] : '')
 const tableLibVersion = computed(() => appStore.tableCDNLib ? appStore.tableCDNLib.split('@')[1] : '')
 </script>

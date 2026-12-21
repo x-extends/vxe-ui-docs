@@ -11,7 +11,7 @@ import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()
 const resBaseUrl = computed(() => appStore.resBaseUrl)
-const siteBaseUrl = computed(() => appStore.siteBaseUrl)
+// const siteBaseUrl = computed(() => appStore.siteBaseUrl)
 const pageLoading = computed(() => appStore.pageLoading)
 const componentsSize = computed(() => appStore.componentsSize)
 const componentsVScrollbar = computed(() => appStore.componentsVScrollbar)

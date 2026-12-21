@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="calendar/festivalMethod/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示节假日">
+        <!--显示节假日-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.calendarFestivalMethod')">
           <div>通过 <ApiLink name="calendar" prop="festival-method" /> 设置显示节假日</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="calendar/festivalMethod/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="显示小圆点">
+        <!--显示小圆点-->
+        <vxe-tip status="primary" :title="$t('app.compTips.calendarFestivalMethodD2')">
           <div>通过 <ApiLink name="calendar" prop="festival-method" /> 设置显示小圆点</div>
         </vxe-tip>
       </template>

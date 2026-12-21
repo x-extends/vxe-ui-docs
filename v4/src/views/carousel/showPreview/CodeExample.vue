@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="carousel/showPreview/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="预览图片">
+        <!--预览图片-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.carouselShowPreview')">
           <div>可以通过 <ApiLink name="carousel" prop="show-preview" /> 启用点击图片预览功能</div>
         </vxe-tip>
       </template>
@@ -10,8 +11,9 @@
 
     <CodeLight path="carousel/showPreview/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="纵向排版">
-          <div>通过 <ApiLink name="carousel" prop="show-preview" /> 开启纵向排版</div>
+        <!--纵向排版-->
+        <vxe-tip status="primary" :title="$t('app.compTips.carouselShowPreviewD2')">
+          <div>通过 <ApiLink name="carousel" prop="vertical" /> 设置纵向排版</div>
         </vxe-tip>
       </template>
     </CodeLight>

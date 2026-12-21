@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="card/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="卡片">
-          <div>演示 <ApiLink name="card" /> 的卡片</div>
+        <!--基础-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.cardBase')">
+          <div>演示 <ApiLink name="card" /> 的基础用法</div>
         </vxe-tip>
       </template>
     </CodeLight>
