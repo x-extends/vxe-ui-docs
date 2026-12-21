@@ -12,7 +12,7 @@
     <CodeLight path="button/status/Demo2">
       <template #tip>
         <!--普通按钮的状态颜色-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonStatusD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonStatusD21')">
           <div>演示 <ApiLink name="button" /> 的普通按钮</div>
         </vxe-tip>
       </template>

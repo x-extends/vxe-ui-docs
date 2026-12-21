@@ -22,7 +22,7 @@
     <CodeLight path="checkbox/button/Demo2">
       <template #tip>
         <!--使用垂直布局-->
-        <vxe-tip status="primary" :title="$t('app.compTips.checkboxButtonD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.checkboxButtonD21')">
           <div>通过 <ApiLink name="checkbox-group" prop="vertical" /> 开启垂直布局</div>
         </vxe-tip>
       </template>

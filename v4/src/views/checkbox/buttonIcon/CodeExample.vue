@@ -12,7 +12,7 @@
     <CodeLight path="checkbox/buttonIcon/Demo2">
       <template #tip>
         <!--图标和文字-->
-        <vxe-tip status="primary" :title="$t('app.compTips.checkboxButtonIconD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.checkboxButtonIconD21')">
           <div>演示 <ApiLink name="checkbox-button" /> 的图标和文字</div>
         </vxe-tip>
       </template>

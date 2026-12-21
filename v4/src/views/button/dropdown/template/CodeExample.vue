@@ -12,7 +12,7 @@
     <CodeLight path="button/dropdown/template/Demo2">
       <template #tip>
         <!--文本模式的插槽模板-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonDropdownTemplateD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonDropdownTemplateD21')">
           <div>通过 <ApiLink name="button" prop="mode" /> 设置显示模式</div>
         </vxe-tip>
       </template>

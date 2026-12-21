@@ -12,7 +12,7 @@
     <CodeLight path="button/group/Demo2">
       <template #tip>
         <!--圆角按钮组-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonGroupD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonGroupD21')">
           <div>通过 <ApiLink name="button-group" prop="round" /> 开启圆角样式</div>
         </vxe-tip>
       </template>
@@ -21,7 +21,7 @@
     <CodeLight path="button/group/Demo3">
       <template #tip>
         <!--配置式按钮组-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonGroupD3')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonGroupD31')">
           <div>通过 <ApiLink name="button-group" prop="options" /> 配置按钮组</div>
         </vxe-tip>
       </template>

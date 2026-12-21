@@ -12,7 +12,7 @@
     <CodeLight path="cascader/other/region/Demo2">
       <template #tip>
         <!--多选-->
-        <vxe-tip status="primary" :title="$t('app.compTips.cascaderOtherRegionD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.cascaderOtherRegionD21')">
           <div>通过 <ApiLink name="cascader" prop="multiple" /> 开启多选模式</div>
         </vxe-tip>
       </template>

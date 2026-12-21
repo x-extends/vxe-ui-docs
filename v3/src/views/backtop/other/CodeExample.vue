@@ -12,7 +12,7 @@
     <CodeLight path="backtop/other/Demo2">
       <template #tip>
         <!--层级-->
-        <vxe-tip status="primary" :title="$t('app.compTips.backtopOtherD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.backtopOtherD21')">
           <div>通过 <ApiLink name="backtop" prop="z-index" /> 设置按钮的层级，数值越大越靠上显示，示例中绿色按钮覆盖了蓝色按钮</div>
         </vxe-tip>
       </template>

@@ -12,7 +12,7 @@
     <CodeLight path="anchor/base/Demo2">
       <template #tip>
         <!--双向绑定-->
-        <vxe-tip status="primary" :title="$t('app.compTips.anchorBaseD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.anchorBaseD21')">
           <div>通过 v-model 绑定当前激活项，点击链接后会同步更新绑定值</div>
         </vxe-tip>
       </template>

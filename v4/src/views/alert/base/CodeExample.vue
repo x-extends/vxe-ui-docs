@@ -12,7 +12,7 @@
     <CodeLight path="alert/base/Demo2">
       <template #tip>
         <!--设置内容-->
-        <vxe-tip status="primary" :title="$t('app.compTips.alertBaseD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.alertBaseD21')">
           <div>通过 <ApiLink name="alert" prop="content" /> 设置提示内容</div>
         </vxe-tip>
       </template>

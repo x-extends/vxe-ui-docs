@@ -12,7 +12,7 @@
     <CodeLight path="badge/size/Demo2">
       <template #tip>
         <!--按钮-->
-        <vxe-tip status="primary" :title="$t('app.compTips.badgeSizeD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.badgeSizeD21')">
           <div>通过默认插槽在徽章内嵌套按钮，配合 <ApiLink name="badge" prop="size" /> 和 count 演示不同尺寸下的效果</div>
         </vxe-tip>
       </template>

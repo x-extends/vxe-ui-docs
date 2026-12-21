@@ -12,7 +12,7 @@
     <CodeLight path="button/size/Demo2">
       <template #tip>
         <!--普通按钮尺寸-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonSizeD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonSizeD21')">
           <div>通过 <ApiLink name="button" prop="size" /> 设置尺寸</div>
         </vxe-tip>
       </template>
@@ -21,7 +21,7 @@
     <CodeLight path="button/size/Demo3">
       <template #tip>
         <!--下拉按钮尺寸-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonSizeD3')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonSizeD31')">
           <div>通过 <ApiLink name="button" prop="size" /> 设置尺寸</div>
         </vxe-tip>
       </template>

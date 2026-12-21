@@ -12,7 +12,7 @@
     <CodeLight path="alert/icon/Demo2">
       <template #tip>
         <!--自定义图标-->
-        <vxe-tip status="primary" :title="$t('app.compTips.alertIconD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.alertIconD21')">
           <div>通过 <ApiLink name="alert" prop="icon" /> 自定义图标</div>
         </vxe-tip>
       </template>

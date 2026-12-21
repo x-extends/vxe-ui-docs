@@ -15,13 +15,13 @@ export const contextMenuNavConfig: NavVO = {
     },
     // 菜单配置
     { i18nKey: 'app.compMenu.contextMenuBase', routerLink: { name: 'ComponentContextMenuBase' } },
-    // 前缀与后缀
+    // 前缀与后缀图标
     { i18nKey: 'app.compMenu.contextMenuIcon', routerLink: { name: 'ComponentContextMenuIcon' } },
     // 是否禁用
     { i18nKey: 'app.compMenu.contextMenuDisabled', routerLink: { name: 'ComponentContextMenuDisabled' } },
     // 是否显示
     { i18nKey: 'app.compMenu.contextMenuVisible', routerLink: { name: 'ComponentContextMenuVisible' } },
-    // 是否加载中
+    // 加载中
     { i18nKey: 'app.compMenu.contextMenuLoading', routerLink: { name: 'ComponentContextMenuLoading' } },
     // 权限码
     { i18nKey: 'app.compMenu.contextMenuPermissionCode', routerLink: { name: 'ComponentContextMenuPermissionCode' } },

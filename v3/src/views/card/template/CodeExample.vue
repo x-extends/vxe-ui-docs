@@ -12,7 +12,7 @@
     <CodeLight path="card/template/Demo2">
       <template #tip>
         <!--自定义模板不显示边距-->
-        <vxe-tip status="primary" :title="$t('app.compTips.cardTemplateD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.cardTemplateD21')">
           <div>在自定义模板的基础上，通过 <ApiLink name="card" prop="padding" /> 关闭边距</div>
         </vxe-tip>
       </template>
@@ -21,7 +21,7 @@
     <CodeLight path="card/template/Demo3">
       <template #tip>
         <!--自定义头部插槽模板-->
-        <vxe-tip status="primary" :title="$t('app.compTips.cardTemplateD3')">
+        <vxe-tip status="primary" :title="$t('app.compTips.cardTemplateD31')">
           <div>通过 header 插槽自定义头部区域，替代默认的标题与附加内容渲染</div>
         </vxe-tip>
       </template>

@@ -12,7 +12,7 @@
     <CodeLight path="button/vertical/Demo2">
       <template #tip>
         <!--文本按钮组的纵向排版-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonVerticalD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonVerticalD21')">
           <div>通过 <ApiLink name="button-group" prop="vertical" /> 开启纵向排列，通过 <ApiLink name="button-group" prop="mode" /> 设置显示模式</div>
         </vxe-tip>
       </template>

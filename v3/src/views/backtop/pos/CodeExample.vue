@@ -12,7 +12,7 @@
     <CodeLight path="backtop/pos/Demo2">
       <template #tip>
         <!--定位模式-->
-        <vxe-tip status="primary" :title="$t('app.compTips.backtopPosD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.backtopPosD21')">
           <div>通过 <ApiLink name="backtop" prop="position" /> 设置定位模式，fixed 相对浏览器窗口定位，默认为 absolute 相对容器定位</div>
         </vxe-tip>
       </template>

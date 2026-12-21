@@ -12,7 +12,7 @@
     <CodeLight path="cascader/checkbox/trigger/Demo2">
       <template #tip>
         <!--自定义复选框-->
-        <vxe-tip status="primary" :title="$t('app.compTips.cascaderCheckboxTriggerD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.cascaderCheckboxTriggerD21')">
           <div>通过 <ApiLink name="cascader" prop="checkbox-config" />.<ApiLink name="cascader" prop="visibleMethod" /> 自定义复选框是否显示，通过 <ApiLink name="cascader" prop="checkbox-config" />.<ApiLink name="cascader" prop="checkMethod" /> 自定义是否可选中，当需要进行判断逻辑时就非常有用了</div>
         </vxe-tip>
       </template>

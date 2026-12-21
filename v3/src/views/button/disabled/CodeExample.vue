@@ -12,7 +12,7 @@
     <CodeLight path="button/disabled/Demo2">
       <template #tip>
         <!--下拉按钮的禁用状态-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonDisabledD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonDisabledD21')">
           <div>通过 <ApiLink name="button" prop="disabled" /> 开启禁用状态</div>
         </vxe-tip>
       </template>

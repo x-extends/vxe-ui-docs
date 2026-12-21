@@ -9,9 +9,9 @@ export const colorPickerNavConfig: NavVO = {
       // 全局调用
       i18nKey: 'app.compMenu.colorPickerGlobalInvoke',
       children: [
-        // 格式转换
+        // 类型转换
         { i18nKey: 'app.compMenu.uploadGlobalColorType', routerLink: { name: 'ComponentUploadGlobalColorType' } },
-        // 解析为指定格式
+        // 解析格式
         { i18nKey: 'app.compMenu.uploadGlobalColorParse', routerLink: { name: 'ComponentUploadGlobalColorParse' } },
         // 效果处理
         { i18nKey: 'app.compMenu.uploadGlobalColorEffect', routerLink: { name: 'ComponentUploadGlobalColorEffect' } }
@@ -21,15 +21,15 @@ export const colorPickerNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.colorPickerSize', routerLink: { name: 'ComponentColorPickerSize' } },
     // 可清除
     { i18nKey: 'app.compMenu.colorPickerClearable', routerLink: { name: 'ComponentColorPickerClearable' } },
-    // 面板默认颜色
+    // 默认面板颜色
     { i18nKey: 'app.compMenu.colorPickerDefaultColor', routerLink: { name: 'ComponentColorPickerDefaultColor' } },
-    // 快捷颜色
+    // 自定义快捷颜色
     { i18nKey: 'app.compMenu.colorPickerColors', routerLink: { name: 'ComponentColorPickerColors' } },
-    // RGB 格式
+    // RGB 类型
     { i18nKey: 'app.compMenu.colorPickerRgb', routerLink: { name: 'ComponentColorPickerRgb' } },
-    // HEX 格式
+    // HEX 类型
     { i18nKey: 'app.compMenu.colorPickerHex', routerLink: { name: 'ComponentColorPickerHex' } },
-    // 取色器
+    // 显示取色器
     { i18nKey: 'app.compMenu.colorPickerShowEyeDropper', routerLink: { name: 'ComponentColorPickerShowEyeDropper' } }
   ]
 }

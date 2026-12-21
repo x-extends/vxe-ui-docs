@@ -12,7 +12,7 @@
     <CodeLight path="carousel/showIndicators/Demo2">
       <template #tip>
         <!--纵向排版-->
-        <vxe-tip status="primary" :title="$t('app.compTips.carouselShowIndicatorsD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.carouselShowIndicatorsD21')">
           <div>通过 <ApiLink name="carousel" prop="vertical" /> 设置纵向排版</div>
         </vxe-tip>
       </template>

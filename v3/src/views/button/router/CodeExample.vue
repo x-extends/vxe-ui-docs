@@ -12,7 +12,7 @@
     <CodeLight path="button/router/Demo2">
       <template #tip>
         <!--文本模式-->
-        <vxe-tip status="primary" :title="$t('app.compTips.buttonRouterD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.buttonRouterD21')">
           <div>演示 <ApiLink name="button" /> 的文本模式</div>
         </vxe-tip>
       </template>

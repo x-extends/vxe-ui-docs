@@ -12,7 +12,7 @@
     <CodeLight path="checkbox/group/Demo2">
       <template #tip>
         <!--只读状态-->
-        <vxe-tip status="primary" :title="$t('app.compTips.checkboxGroupD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.checkboxGroupD21')">
           <div>通过 <ApiLink name="checkbox-group" prop="readonly" /> 开启只读状态</div>
         </vxe-tip>
       </template>
@@ -21,7 +21,7 @@
     <CodeLight path="checkbox/group/Demo3">
       <template #tip>
         <!--禁用状态-->
-        <vxe-tip status="primary" :title="$t('app.compTips.checkboxGroupD3')">
+        <vxe-tip status="primary" :title="$t('app.compTips.checkboxGroupD31')">
           <div>通过 <ApiLink name="checkbox-group" prop="disabled" /> 开启禁用状态</div>
         </vxe-tip>
       </template>

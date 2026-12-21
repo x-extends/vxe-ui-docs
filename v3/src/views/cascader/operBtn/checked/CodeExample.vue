@@ -12,7 +12,7 @@
     <CodeLight path="cascader/operBtn/checked/Demo2">
       <template #tip>
         <!--自动关闭-->
-        <vxe-tip status="primary" :title="$t('app.compTips.cascaderOperBtnCheckedD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.cascaderOperBtnCheckedD21')">
           <div>通过 <ApiLink name="cascader" prop="checked-closable" /> 设置点击操作按钮后自动关闭</div>
         </vxe-tip>
       </template>

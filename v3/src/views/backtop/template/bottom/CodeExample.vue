@@ -12,7 +12,7 @@
     <CodeLight path="backtop/template/bottom/Demo2">
       <template #tip>
         <!--不渲染底部插槽-->
-        <vxe-tip status="primary" :title="$t('app.compTips.backtopTemplateBottomD2')">
+        <vxe-tip status="primary" :title="$t('app.compTips.backtopTemplateBottomD21')">
           <div>通过 <ApiLink name="backtop" prop="show-bottom" /> 控制底部插槽是否渲染，默认为 true，示例中第二个按钮设置为 false 不渲染底部插槽</div>
         </vxe-tip>
       </template>
