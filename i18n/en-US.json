@@ -669,8 +669,6 @@
       "ganttTreeFilter": "Filter",
       "ganttTreeFixed": "Fixed Column",
       "ganttTreeExpandRowKeys": "Default Expand",
-      "ganttTreeExpandRow": "Use Expand Row Together",
-      "ganttTreeExpand": "Use Expand Row Together",
       "ganttTreeGroup": "Data Grouping",
       "ganttTreeGroupFields": "Multi-field Grouping",
       "ganttTreeSpanMethod": "Custom Merge",

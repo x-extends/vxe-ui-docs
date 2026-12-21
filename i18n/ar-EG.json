@@ -669,8 +669,6 @@
       "ganttTreeFilter": "تصفية",
       "ganttTreeFixed": "عمود ثابت",
       "ganttTreeExpandRowKeys": "توسيع افتراضي",
-      "ganttTreeExpandRow": "استخدام توسيع الصف معاً",
-      "ganttTreeExpand": "استخدام توسيع الصف معاً",
       "ganttTreeGroup": "تجميع البيانات",
       "ganttTreeGroupFields": "تجميع متعدد الحقول",
       "ganttTreeSpanMethod": "دمج مخصص",

@@ -669,8 +669,6 @@
       "ganttTreeFilter": "фільтр",
       "ganttTreeFixed": "Заморозити колонки",
       "ganttTreeExpandRowKeys": "Розгорнути за умовчанням",
-      "ganttTreeExpandRow": "Також використовуйте розширення рядків",
-      "ganttTreeExpand": "Також використовуйте розширення рядків",
       "ganttTreeGroup": "Групування даних",
       "ganttTreeGroupFields": "Групування за кількома полями",
       "ganttTreeSpanMethod": "Спеціальне злиття",

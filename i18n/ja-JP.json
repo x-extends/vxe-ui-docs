@@ -669,8 +669,6 @@
       "ganttTreeFilter": "フィルター",
       "ganttTreeFixed": "固定列",
       "ganttTreeExpandRowKeys": "デフォルト展開",
-      "ganttTreeExpandRow": "行展開を併用",
-      "ganttTreeExpand": "行展開を併用",
       "ganttTreeGroup": "データグループ化",
       "ganttTreeGroupFields": "マルチフィールドグループ化",
       "ganttTreeSpanMethod": "カスタム結合",

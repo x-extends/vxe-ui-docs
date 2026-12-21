@@ -669,8 +669,6 @@
       "ganttTreeFilter": "Filtern",
       "ganttTreeFixed": "Fixierte Spalte",
       "ganttTreeExpandRowKeys": "Standardmäßig erweitern",
-      "ganttTreeExpandRow": "Erweiterte Zeile gleichzeitig verwenden",
-      "ganttTreeExpand": "Erweiterte Zeile gleichzeitig verwenden",
       "ganttTreeGroup": "Datengruppierung",
       "ganttTreeGroupFields": "Mehrfeldgruppierung",
       "ganttTreeSpanMethod": "Benutzerdefinierte Zusammenführung",

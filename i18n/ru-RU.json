@@ -669,8 +669,6 @@
       "ganttTreeFilter": "Фильтр",
       "ganttTreeFixed": "Закрепить столбцы",
       "ganttTreeExpandRowKeys": "Развернуть по умолчанию",
-      "ganttTreeExpandRow": "Также используйте развертывание строк",
-      "ganttTreeExpand": "Также используйте развертывание строк",
       "ganttTreeGroup": "Группировка данных",
       "ganttTreeGroupFields": "Группировка по нескольким полям",
       "ganttTreeSpanMethod": "Пользовательское слияние",

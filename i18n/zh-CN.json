@@ -669,8 +669,6 @@
       "ganttTreeFilter": "筛选",
       "ganttTreeFixed": "冻结列",
       "ganttTreeExpandRowKeys": "默认展开",
-      "ganttTreeExpandRow": "同时使用展开行",
-      "ganttTreeExpand": "同时使用展开行",
       "ganttTreeGroup": "数据分组",
       "ganttTreeGroupFields": "多字段分组",
       "ganttTreeSpanMethod": "自定义合并",

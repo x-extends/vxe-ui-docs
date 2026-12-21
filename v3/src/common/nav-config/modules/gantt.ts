@@ -328,10 +328,6 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttTreeFixed', routerLink: { name: 'ComponentGanttTreeFixed' } },
         // 默认展开
         { i18nKey: 'app.compMenu.ganttTreeExpandRowKeys', routerLink: { name: 'ComponentGanttTreeExpandRowKeys' } },
-        // 同时使用展开行
-        { i18nKey: 'app.compMenu.ganttTreeExpandRow', routerLink: { name: 'ComponentGanttTreeExpandRow' } },
-        // 同时使用展开行
-        { i18nKey: 'app.compMenu.ganttTreeExpand', routerLink: { name: 'ComponentGanttTreeExpand' } },
         // 数据分组
         { i18nKey: 'app.compMenu.ganttTreeGroup', routerLink: { name: 'ComponentGanttTreeGroup' } },
         // 多字段分组

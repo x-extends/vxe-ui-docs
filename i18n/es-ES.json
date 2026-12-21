@@ -669,8 +669,6 @@
       "ganttTreeFilter": "Filtrar",
       "ganttTreeFixed": "Columna fija",
       "ganttTreeExpandRowKeys": "Expandir por defecto",
-      "ganttTreeExpandRow": "Usar expansión de fila simultáneamente",
-      "ganttTreeExpand": "Usar expansión de fila simultáneamente",
       "ganttTreeGroup": "Agrupación de datos",
       "ganttTreeGroupFields": "Agrupación de múltiples campos",
       "ganttTreeSpanMethod": "Combinación personalizada",

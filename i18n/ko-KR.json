@@ -669,8 +669,6 @@
       "ganttTreeFilter": "필터",
       "ganttTreeFixed": "열 고정",
       "ganttTreeExpandRowKeys": "기본적으로 확장",
-      "ganttTreeExpandRow": "행 확장도 사용하세요.",
-      "ganttTreeExpand": "행 확장도 사용하세요.",
       "ganttTreeGroup": "데이터 그룹화",
       "ganttTreeGroupFields": "다중 필드 그룹화",
       "ganttTreeSpanMethod": "맞춤 병합",
