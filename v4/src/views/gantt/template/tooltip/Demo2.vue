@@ -101,9 +101,6 @@ interface RowVO {
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   height: 300,
-  showOverflow: true,
-  showHeaderOverflow: true,
-  showFooterOverflow: true,
   showFooter: true,
   headerTooltipConfig: {
     maxWidth: 200,

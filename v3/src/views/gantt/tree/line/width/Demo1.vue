@@ -36,7 +36,6 @@ export default Vue.extend({
     const lineWidth: string = '3px'
 
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
       border: 'outer',
       rowConfig: {
         useKey: true

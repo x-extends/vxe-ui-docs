@@ -31,7 +31,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     { field: 'name', title: '姓名' },
     { field: 'sex', title: '性别' },
     { field: 'age', title: '年龄' },
-    { field: 'address', title: '地址', showOverflow: true }
+    { field: 'address', title: '地址' }
   ],
   data: [
     { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-04', progress: 10 },

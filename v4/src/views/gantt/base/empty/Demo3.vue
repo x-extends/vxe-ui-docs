@@ -37,7 +37,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     { field: 'sex', title: '性别', width: 300 },
     { field: 'age', title: '年龄', width: 300 },
     { field: 'date12', title: '日期', width: 300 },
-    { field: 'address', title: '地址', width: 300, showOverflow: true }
+    { field: 'address', title: '地址', width: 300 }
   ],
   data: []
 })

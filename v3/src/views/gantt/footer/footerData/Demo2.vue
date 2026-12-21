@@ -23,7 +23,6 @@ export default Vue.extend({
       loading: false,
       height: 400,
       showFooter: true,
-      showOverflow: true,
       taskBarConfig: {
         showProgress: true,
         showContent: true

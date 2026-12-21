@@ -24,7 +24,6 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
       border: true,
       height: 500,
       taskBarConfig: {

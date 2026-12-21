@@ -32,9 +32,6 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
-      showHeaderOverflow: true,
-      showFooterOverflow: true,
       showFooter: true,
       taskViewConfig: {
         tableStyle: {

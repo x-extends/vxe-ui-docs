@@ -53,7 +53,6 @@ export default Vue.extend({
     const ganttOptions: VxeWithRequired<VxeGanttProps<RowVO>, 'treeConfig'> = {
       height: 400,
       border: 'inner',
-      showOverflow: true,
       treeConfig: {
         transform: true,
         rowField: 'id',

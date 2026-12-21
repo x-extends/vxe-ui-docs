@@ -19,7 +19,6 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
       cellConfig: {
         height: 80
       },

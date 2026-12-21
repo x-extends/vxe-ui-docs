@@ -58,7 +58,6 @@ const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<RowVO>, 'treeConfig'
   height: 400,
   border: 'inner',
   loading: false,
-  showOverflow: true,
   treeConfig: {
     transform: true,
     rowField: 'id',

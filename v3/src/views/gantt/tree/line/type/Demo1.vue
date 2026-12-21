@@ -26,7 +26,6 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const ganttOptions: VxeWithRequired<VxeGanttProps<RowVO>, 'treeConfig'> = {
-      showOverflow: true,
       border: 'outer',
       stripe: true,
       rowConfig: {

@@ -52,7 +52,6 @@ export default Vue.extend({
   data () {
     const ganttOptions: VxeWithRequired<VxeGanttProps<RowVO>, 'data'> = {
       border: true,
-      showOverflow: true,
       height: 400,
       taskViewConfig: {
         tableStyle: {

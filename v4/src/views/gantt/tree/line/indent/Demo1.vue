@@ -32,7 +32,6 @@ interface RowVO {
 const nodeIndent = ref('20px')
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: 'outer',
   stripe: true,
   rowConfig: {

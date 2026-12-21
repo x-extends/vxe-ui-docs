@@ -20,9 +20,6 @@ export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
-      showOverflow: true,
-      showHeaderOverflow: true,
-      showFooterOverflow: true,
       height: 600,
       virtualYConfig: {
         enabled: true,

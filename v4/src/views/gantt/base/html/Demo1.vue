@@ -41,7 +41,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
         return row.describeHtml.indexOf(value) > -1
       }
     },
-    { field: 'role', title: '<span class=green>HTML 标签与格式化</span>', type: 'html', showOverflow: true }
+    { field: 'role', title: '<span class=green>HTML 标签与格式化</span>', type: 'html' }
   ],
   data: [
     { name: 'xx1', describe: '字母 aa -1', describeHtml: '<span style="color: red">字母 <span style="color: blue">aa</span> -1</span>', role: 'oo1', start: '2024-03-01', end: '2024-03-04', progress: 10 },

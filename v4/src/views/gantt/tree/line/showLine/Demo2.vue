@@ -18,7 +18,6 @@ interface RowVO {
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: 'outer',
   stripe: true,
   rowConfig: {

@@ -40,7 +40,6 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
       keepSource: true,
       columnConfig: { resizable: true },
       treeConfig: {

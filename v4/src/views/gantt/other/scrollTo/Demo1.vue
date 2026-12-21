@@ -52,7 +52,6 @@ const ganttRef = ref<VxeGanttInstance<RowVO>>()
 
 const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<RowVO>, 'data'>>({
   border: true,
-  showOverflow: true,
   height: 400,
   taskViewConfig: {
     tableStyle: {

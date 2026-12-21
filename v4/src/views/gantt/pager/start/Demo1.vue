@@ -61,7 +61,6 @@ const pagerVO = reactive({
 })
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: true,
   loading: false,
   height: 500,

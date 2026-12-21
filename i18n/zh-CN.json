@@ -575,7 +575,6 @@
       "ganttBaseTitlePrefix": "标题前缀图标",
       "ganttBaseTitleSuffix": "标题后缀图标",
       "ganttBaseTooltip": "文本提示",
-      "ganttBaseOverflow": "溢出隐藏",
       "ganttBaseGetColumn": "数据表格列",
       "ganttBaseGetData": "获取表格数据",
       "ganttBaseCurrentColumn": "高亮列",
@@ -583,7 +582,6 @@
       "ganttBaseBasic": "基础",
       "ganttBaseFull": "完整案例",
       "ganttBaseAutoWidth": "自适应列宽",
-      "ganttBaseAutoBreak": "自适应单元格高度",
       "ganttBaseColumnHeight": "设置列高",
       "ganttBaseRound": "圆角",
       "ganttBaseVisible": "隐藏列",
@@ -3362,6 +3360,9 @@
       "timelineVertical": "布局方式",
       "timelineReverse": "逆序排序",
       "timelineOptions": "配置式"
+    },
+    "compTips": {
+      "alertBase2": ""
     }
   },
   "api": {

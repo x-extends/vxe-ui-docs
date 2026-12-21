@@ -52,7 +52,6 @@ const allList = [
 const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<RowVO>, 'treeConfig'>>({
   height: 400,
   border: 'inner',
-  showOverflow: true,
   treeConfig: {
     transform: true,
     rowField: 'id',

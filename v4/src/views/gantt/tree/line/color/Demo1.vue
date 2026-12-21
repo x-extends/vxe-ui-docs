@@ -37,7 +37,6 @@ const colorList = ref([
 ])
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: 'outer',
   rowConfig: {
     useKey: true

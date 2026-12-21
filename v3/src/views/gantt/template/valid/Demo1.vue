@@ -31,7 +31,6 @@ export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
-      showOverflow: true,
       editConfig: {
         mode: 'cell',
         trigger: 'click'

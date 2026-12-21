@@ -26,7 +26,6 @@ const ganttRef = ref<VxeGanttInstance<RowVO>>()
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   height: 500,
-  showOverflow: true,
   aggregateConfig: {},
   taskBarConfig: {
     showProgress: true,

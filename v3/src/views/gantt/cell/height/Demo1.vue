@@ -21,7 +21,6 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       showFooter: true,
-      showOverflow: true,
       cellConfig: {
         height: 80
       },

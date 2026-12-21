@@ -17,7 +17,6 @@ interface RowVO {
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   cellConfig: {
     height: 80
   },

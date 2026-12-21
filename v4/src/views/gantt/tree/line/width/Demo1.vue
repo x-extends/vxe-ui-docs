@@ -34,7 +34,6 @@ interface RowVO {
 const lineWidth = ref('3px')
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: 'outer',
   rowConfig: {
     useKey: true

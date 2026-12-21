@@ -61,7 +61,6 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       height: 400,
-      showOverflow: true,
       customConfig: {
         mode: 'drawer'
       },

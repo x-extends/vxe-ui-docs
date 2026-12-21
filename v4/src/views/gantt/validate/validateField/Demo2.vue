@@ -40,7 +40,6 @@ const ganttRef = ref<VxeGanttInstance<RowVO>>()
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
-  showOverflow: true,
   keepSource: true,
   height: 300,
   editConfig: {

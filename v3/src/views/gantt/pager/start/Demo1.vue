@@ -78,7 +78,6 @@ export default Vue.extend({
   created () {
     this.ganttOptions = {
 
-      showOverflow: true,
       border: true,
       loading: false,
       height: 500,

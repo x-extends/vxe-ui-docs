@@ -21,7 +21,6 @@ export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
-      showOverflow: true,
       taskBarConfig: {
         showProgress: true,
         showContent: true

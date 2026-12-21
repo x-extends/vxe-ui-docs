@@ -30,9 +30,6 @@ interface RowVO {
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
-  showHeaderOverflow: true,
-  showFooterOverflow: true,
   showFooter: true,
   taskViewConfig: {
     tableStyle: {

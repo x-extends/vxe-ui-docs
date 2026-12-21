@@ -34,7 +34,6 @@ export default Vue.extend({
     const nodeIndent: string = '20px'
 
     const ganttOptions: VxeGanttProps<RowVO> = {
-      showOverflow: true,
       border: 'outer',
       stripe: true,
       rowConfig: {

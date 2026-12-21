@@ -82,8 +82,6 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttBaseTitleSuffix', routerLink: { name: 'ComponentGanttBaseTitleSuffix' } },
         // 文本提示
         { i18nKey: 'app.compMenu.ganttBaseTooltip', routerLink: { name: 'ComponentGanttBaseTooltip' } },
-        // 溢出隐藏
-        { i18nKey: 'app.compMenu.ganttBaseOverflow', routerLink: { name: 'ComponentGanttBaseOverflow' } },
         // 数据表格列
         { i18nKey: 'app.compMenu.ganttBaseGetColumn', routerLink: { name: 'ComponentGanttBaseGetColumn' } },
         // 获取表格数据
@@ -98,8 +96,6 @@ export const ganttNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.ganttBaseFull', routerLink: { name: 'ComponentGanttBaseFull' } },
         // 自适应列宽
         { i18nKey: 'app.compMenu.ganttBaseAutoWidth', routerLink: { name: 'ComponentGanttBaseAutoWidth' } },
-        // 自适应单元格高度
-        { i18nKey: 'app.compMenu.ganttBaseAutoBreak', routerLink: { name: 'ComponentGanttBaseAutoBreak' } },
         // 设置列高
         { i18nKey: 'app.compMenu.ganttBaseColumnHeight', routerLink: { name: 'ComponentGanttBaseColumnHeight' } },
         // 圆角

@@ -54,7 +54,7 @@ export default Vue.extend({
           fixed: 'right',
           children: [
             { field: 'date3', title: '日期', width: 140, fixed: 'right' },
-            { field: 'address', title: '操作', fixed: 'right', width: 200, showOverflow: true }
+            { field: 'address', title: '操作', fixed: 'right', width: 200 }
           ]
         }
       ],

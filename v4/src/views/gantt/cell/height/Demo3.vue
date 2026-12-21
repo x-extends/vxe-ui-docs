@@ -19,7 +19,6 @@ interface RowVO {
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   showFooter: true,
-  showFooterOverflow: false,
   footerCellConfig: {
     height: 80
   },

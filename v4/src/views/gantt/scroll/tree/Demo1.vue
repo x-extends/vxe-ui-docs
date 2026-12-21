@@ -32,9 +32,6 @@ const dataOptions = ref([
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
-  showOverflow: true,
-  showHeaderOverflow: true,
-  showFooterOverflow: true,
   height: 600,
   treeConfig: {
     transform: true,

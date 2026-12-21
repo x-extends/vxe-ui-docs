@@ -18,7 +18,6 @@ interface RowVO {
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
-  showOverflow: true,
   editConfig: {
     mode: 'cell',
     trigger: 'click'

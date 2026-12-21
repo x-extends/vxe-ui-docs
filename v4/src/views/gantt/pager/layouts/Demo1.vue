@@ -62,7 +62,6 @@ const pagerVO = reactive<VxeGanttPropTypes.PagerConfig>({
 })
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   border: true,
   loading: false,
   height: 500,

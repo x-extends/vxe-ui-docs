@@ -41,7 +41,6 @@ const ganttRef = ref<VxeGanttInstance<RowVO>>()
 const toolbarRef = ref<VxeToolbarInstance>()
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   keepSource: true,
   columnConfig: { resizable: true },
   treeConfig: {

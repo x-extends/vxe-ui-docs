@@ -22,7 +22,6 @@ interface RowVO {
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
-  showOverflow: true,
   rowConfig: { keyField: 'id' },
   treeConfig: { transform: true, expandAll: true },
   taskBarConfig: {

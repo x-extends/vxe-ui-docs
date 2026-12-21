@@ -29,7 +29,6 @@ interface RowVO {
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
-  showOverflow: true,
   taskBarConfig: {
     showProgress: true,
     showContent: true

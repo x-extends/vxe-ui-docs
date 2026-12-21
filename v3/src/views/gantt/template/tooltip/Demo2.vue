@@ -103,9 +103,6 @@ export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
       height: 300,
-      showOverflow: true,
-      showHeaderOverflow: true,
-      showFooterOverflow: true,
       showFooter: true,
       headerTooltipConfig: {
         maxWidth: 200,

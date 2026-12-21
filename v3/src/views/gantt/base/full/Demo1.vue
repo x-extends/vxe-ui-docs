@@ -72,7 +72,7 @@ export default Vue.extend({
           },
           sortable: true
         },
-        { field: 'address', title: '地址', showOverflow: true }
+        { field: 'address', title: '地址' }
       ],
       data: []
     }
