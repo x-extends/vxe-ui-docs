@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-picker/time/disabled/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="禁用">
+        <!--禁用-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.datePickerTimeDisabled')">
           <div>演示 <ApiLink name="date-picker" /> 的禁用</div>
         </vxe-tip>
       </template>

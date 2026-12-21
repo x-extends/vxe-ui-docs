@@ -2,48 +2,54 @@
   <div>
     <CodeLight path="countdown/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="倒计时">
-          <div>通过 <ApiLink name="countdown" prop="model-value" /> 指定毫秒数来启动倒计时</div>
+        <!--基础-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.countdownBase')">
+          <div>通过 v-model 指定毫秒数来启动倒计时</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="countdown/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="分秒">
-          <div>剩余毫秒数不足 1 分钟时，只显示分秒</div>
+        <!--分秒-->
+        <vxe-tip status="primary" :title="$t('app.compTips.countdownBaseD21')">
+          <div>设置的毫秒数大于等于 1 分钟且小于 1 小时时，显示分秒</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="countdown/base/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="时分秒">
-          <div>剩余毫秒数不足 1 小时时，只显示时分秒</div>
+        <!--时分秒-->
+        <vxe-tip status="primary" :title="$t('app.compTips.countdownBaseD31')">
+          <div>设置的毫秒数大于等于 1 小时且小于 1 天时，显示时分秒</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="countdown/base/Demo4">
       <template #tip>
-        <vxe-tip status="primary" title="天时分秒">
-          <div>剩余毫秒数不足 1 天时，只显示天时分秒</div>
+        <!--天时分秒-->
+        <vxe-tip status="primary" :title="$t('app.compTips.countdownBaseD41')">
+          <div>设置的毫秒数大于等于 1 天且小于 31 天时，显示天时分秒</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="countdown/base/Demo5">
       <template #tip>
-        <vxe-tip status="primary" title="月天时分秒">
-          <div>剩余毫秒数不足 1 月时，只显示月天时分秒</div>
+        <!--月天时分秒-->
+        <vxe-tip status="primary" :title="$t('app.compTips.countdownBaseD51')">
+          <div>设置的毫秒数大于等于 31 天且小于 366 天时，显示月天时分秒</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="countdown/base/Demo6">
       <template #tip>
-        <vxe-tip status="primary" title="年月天时分秒">
-          <div>剩余毫秒数超过 1 月时，显示年月天时分秒</div>
+        <!--年月天时分秒-->
+        <vxe-tip status="primary" :title="$t('app.compTips.countdownBaseD61')">
+          <div>设置的毫秒数大于等于 366 天时，显示年月天时分秒</div>
         </vxe-tip>
       </template>
     </CodeLight>

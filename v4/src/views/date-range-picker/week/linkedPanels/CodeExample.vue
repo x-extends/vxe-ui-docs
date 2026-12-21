@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-range-picker/week/linkedPanels/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="日期面板联动">
+        <!--日期面板联动-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.dateRangePickerWeekLinkedPanels')">
           <div>通过设置 <ApiLink name="date-range-picker" prop="linked-panels" /> 在两个日期面板之间的联动</div>
         </vxe-tip>
       </template>

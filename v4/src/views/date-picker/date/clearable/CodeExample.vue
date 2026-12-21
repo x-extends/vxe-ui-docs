@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-picker/date/clearable/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="可清除">
+        <!--可清除-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.datePickerDateClearable')">
           <div>通过 <ApiLink name="date-picker" prop="clearable" /> 开启可清除状态</div>
         </vxe-tip>
       </template>
@@ -10,8 +11,9 @@
 
     <CodeLight path="date-picker/date/clearable/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="清除按钮">
-          <div>清除按钮，通过 show-clear-button 启用或关闭</div>
+        <!--清除按钮-->
+        <vxe-tip status="primary" :title="$t('app.compTips.datePickerDateClearableD21')">
+          <div>清除按钮，通过 <ApiLink name="date-picker" prop="show-clear-button" /> 启用或关闭</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-picker/month/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="绑定值">
+        <!--绑定值格式-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.datePickerMonthBase')">
           <div>月类型，设置 <ApiLink name="date-picker" prop="type" />=month，默认是 string 类型</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="date-picker/month/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="Date 类型">
+        <!--Date 类型-->
+        <vxe-tip status="primary" :title="$t('app.compTips.datePickerMonthBaseD21')">
           <div>通过 <ApiLink name="date-picker" prop="value-format" />="date" 设置为 Date 类型</div>
         </vxe-tip>
       </template>
@@ -18,7 +20,8 @@
 
     <CodeLight path="date-picker/month/base/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="时间戳类型">
+        <!--时间戳类型-->
+        <vxe-tip status="primary" :title="$t('app.compTips.datePickerMonthBaseD31')">
           <div>通过 <ApiLink name="date-picker" prop="value-format" />="timestamp" 设置为 number 时间戳</div>
         </vxe-tip>
       </template>

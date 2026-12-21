@@ -33,19 +33,19 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerDateShortcutStatus', routerLink: { name: 'ComponentDateRangePickerDateShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerDateShortcutPosition', routerLink: { name: 'ComponentDateRangePickerDateShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerDateShortcutCustom', routerLink: { name: 'ComponentDateRangePickerDateShortcutCustom' } }
           ]
         },
-        // 限制指定日期
+        // 禁用指定日期
         { i18nKey: 'app.compMenu.dateRangePickerDateDisabledMethod', routerLink: { name: 'ComponentDateRangePickerDateDisabledMethod' } },
-        // 前缀图标
+        // 自定义前缀图标
         { i18nKey: 'app.compMenu.dateRangePickerDatePrefixIcon', routerLink: { name: 'ComponentDateRangePickerDatePrefixIcon' } },
-        // 后缀图标
+        // 自定义后缀图标
         { i18nKey: 'app.compMenu.dateRangePickerDateSuffixIcon', routerLink: { name: 'ComponentDateRangePickerDateSuffixIcon' } },
         // 面板的默认日期
         { i18nKey: 'app.compMenu.dateRangePickerDateDefVal', routerLink: { name: 'ComponentDateRangePickerDateDefVal' } },
-        // 面板的触发方式
+        // 触发方式
         { i18nKey: 'app.compMenu.dateRangePickerDateTrigger', routerLink: { name: 'ComponentDateRangePickerDateTrigger' } },
         // 日期面板联动
         { i18nKey: 'app.compMenu.dateRangePickerDateLinkedPanels', routerLink: { name: 'ComponentDateRangePickerDateLinkedPanels' } },
@@ -86,7 +86,7 @@ export const dateRangePickerNavConfig: NavVO = {
             // { title: '内置 Code', routerLink: { name: 'ComponentDateRangePickerTimeShortcutCode' } },
             // { title: '按钮状态颜色', routerLink: { name: 'ComponentDateRangePickerTimeShortcutStatus' } },
             // { title: '显示位置', routerLink: { name: 'ComponentDateRangePickerTimeShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerTimeShortcutCustom', routerLink: { name: 'ComponentDateRangePickerTimeShortcutCustom' } }
           ]
         },
@@ -134,7 +134,7 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerDatetimeShortcutStatus', routerLink: { name: 'ComponentDateRangePickerDatetimeShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerDatetimeShortcutPosition', routerLink: { name: 'ComponentDateRangePickerDatetimeShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerDatetimeShortcutCustom', routerLink: { name: 'ComponentDateRangePickerDatetimeShortcutCustom' } }
           ]
         },
@@ -186,7 +186,7 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerWeekShortcutStatus', routerLink: { name: 'ComponentDateRangePickerWeekShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerWeekShortcutPosition', routerLink: { name: 'ComponentDateRangePickerWeekShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerWeekShortcutCustom', routerLink: { name: 'ComponentDateRangePickerWeekShortcutCustom' } }
           ]
         },
@@ -226,7 +226,7 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerMonthShortcutStatus', routerLink: { name: 'ComponentDateRangePickerMonthShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerMonthShortcutPosition', routerLink: { name: 'ComponentDateRangePickerMonthShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerMonthShortcutCustom', routerLink: { name: 'ComponentDateRangePickerMonthShortcutCustom' } }
           ]
         }
@@ -250,7 +250,7 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerQuarterShortcutStatus', routerLink: { name: 'ComponentDateRangePickerQuarterShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerQuarterShortcutPosition', routerLink: { name: 'ComponentDateRangePickerQuarterShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerQuarterShortcutCustom', routerLink: { name: 'ComponentDateRangePickerQuarterShortcutCustom' } }
           ]
         }
@@ -274,7 +274,7 @@ export const dateRangePickerNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.dateRangePickerYearShortcutStatus', routerLink: { name: 'ComponentDateRangePickerYearShortcutStatus' } },
             // 显示位置
             { i18nKey: 'app.compMenu.dateRangePickerYearShortcutPosition', routerLink: { name: 'ComponentDateRangePickerYearShortcutPosition' } },
-            // 自定义按钮
+            // 自定义快捷按钮
             { i18nKey: 'app.compMenu.dateRangePickerYearShortcutCustom', routerLink: { name: 'ComponentDateRangePickerYearShortcutCustom' } }
           ]
         }

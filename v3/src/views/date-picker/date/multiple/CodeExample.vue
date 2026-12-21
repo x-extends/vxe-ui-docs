@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-picker/date/multiple/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="多选">
+        <!--多选-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.datePickerDateMultiple')">
           <div>演示 <ApiLink name="date-picker" /> 的多选</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="date-picker/date/multiple/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="限制选择数量">
+        <!--限制选择数量-->
+        <vxe-tip status="primary" :title="$t('app.compTips.datePickerDateMultipleD21')">
           <div>通过 <ApiLink name="date-picker" prop="limit-count" /> 限制选择数量</div>
         </vxe-tip>
       </template>

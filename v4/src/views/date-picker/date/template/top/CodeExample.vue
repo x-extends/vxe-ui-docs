@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="date-picker/date/template/top/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义底部插槽模板">
-          <div>通过自定义插槽实现底部内容，可按需替换默认渲染内容</div>
+        <!--自定义顶部模板-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.datePickerDateTemplateTop')">
+          <div>通过自定义插槽实现顶部内容，可按需替换默认渲染内容</div>
         </vxe-tip>
       </template>
     </CodeLight>

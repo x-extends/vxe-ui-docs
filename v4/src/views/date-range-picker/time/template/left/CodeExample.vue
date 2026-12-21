@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="date-range-picker/time/template/left/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义左侧插槽模板">
+        <!--自定义左侧模板-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.dateRangePickerTimeTemplateLeft')">
           <div>通过自定义插槽实现左侧内容，可按需替换默认渲染内容</div>
         </vxe-tip>
       </template>
