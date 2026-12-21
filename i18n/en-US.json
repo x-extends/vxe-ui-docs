@@ -3360,6 +3360,9 @@
       "timelineVertical": "Layout",
       "timelineReverse": "Reverse Order",
       "timelineOptions": "Config-driven"
+    },
+    "compTips": {
+      "alertBaseD2": "设置内容"
     }
   },
   "api": {

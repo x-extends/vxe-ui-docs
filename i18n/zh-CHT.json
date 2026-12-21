@@ -3360,6 +3360,9 @@
       "timelineVertical": "佈局方式",
       "timelineReverse": "逆序排序",
       "timelineOptions": "配置式"
+    },
+    "compTips": {
+      "alertBaseD2": "设置内容"
     }
   },
   "api": {

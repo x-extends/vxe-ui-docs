@@ -3360,6 +3360,9 @@
       "timelineVertical": "레이아웃",
       "timelineReverse": "역순으로 정렬",
       "timelineOptions": "구성"
+    },
+    "compTips": {
+      "alertBaseD2": "设置内容"
     }
   },
   "api": {
