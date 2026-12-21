@@ -1,0 +1,90 @@
+<template>
+  <div>
+    <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive } from 'vue'
+import type { VxeGanttProps } from 'vxe-gantt'
+
+interface RowVO {
+  name: string
+  role: string
+  date: string
+  rate: number
+  address: string
+  content: string
+  start: string
+  end: string
+  progress: number
+}
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  showFooter: true,
+  rowConfig: {
+    useKey: true
+  },
+  columnConfig: {
+    useKey: true
+  },
+  headerTooltipConfig: {
+    showAll: true,
+    enterable: true,
+    contentMethod: ({ column }) => {
+      const { field, title } = column
+      // 重写默认的提示内容
+      if (field === 'date' || field === 'rate') {
+        return `自定义表头：${title}`
+      }
+      // 其余的单元格使用默认行为
+      return null
+    }
+  },
+  tooltipConfig: {
+    showAll: true,
+    enterable: true,
+    contentMethod: ({ column, row }) => {
+      const { field } = column
+      // 重写默认的提示内容
+      if (field === 'date' || field === 'rate') {
+        return `自定义单元格：${row[field]}`
+      }
+      // 其余的单元格使用默认行为
+      return null
+    }
+  },
+  footerTooltipConfig: {
+    showAll: true,
+    enterable: true,
+    contentMethod: ({ column, row }) => {
+      const { field } = column
+      // 重写默认的提示内容
+      if (field === 'date' || field === 'rate') {
+        return `自定义表尾：${row[field]}`
+      }
+      // 其余的单元格使用默认行为
+      return null
+    }
+  },
+  columns: [
+    { field: 'seq', type: 'seq', width: 70 },
+    { field: 'name', title: '姓名' },
+    { field: 'role', title: '岗位' },
+    { field: 'date', title: '日期' },
+    { field: 'rate', title: '费率' },
+    { field: 'address', title: '地址', width: 160 },
+    { type: 'html', field: 'content', title: '内容', width: 200 }
+  ],
+  data: [
+    { name: '张三1', role: '前端', date: '2020-02-28', rate: 5, address: 'address1', content: 'xxxxx1<br>换行换行11111111111', start: '2024-03-01', end: '2024-03-04', progress: 10 },
+    { name: '李四2', role: '后端', date: '2020-02-22', rate: 2, address: 'address2', content: 'xxxxx1<br>换行换行2', start: '2024-03-03', end: '2024-03-08', progress: 17 },
+    { name: '王五3', role: '前端', date: '2020-01-01', rate: 0, address: 'address3', content: 'xxxxx1<br>换行换行<br>3333', start: '2024-03-05', end: '2024-03-12', progress: 24 },
+    { name: '赵六4', role: '设计师', date: '2020-02-23', rate: 1, address: 'address4', content: 'xxxxx1<br>换行换行4', start: '2024-03-07', end: '2024-03-16', progress: 31 },
+    { name: '张三5', role: '前端', date: '2020-01-20', rate: 3, address: 'address5', content: 'xxxxx1<br>换行换行55', start: '2024-03-09', end: '2024-03-20', progress: 38 }
+  ],
+  footerData: [
+    { seq: '合计', date: '2020-09-05', rate: 999.8 }
+  ]
+})
+</script>

@@ -1,0 +1,22 @@
+<template>
+  <div>
+    <CodeLight path="gantt/base/round/Demo1">
+      <template #tip>
+        <vxe-tip status="primary" title="圆角">
+          <div>圆角边框，通过设置 <ApiLink name="gantt" prop="round" /> 参数</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="gantt/base/round/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="出现滚动条时">
+          <div>出现滚动条时</div>
+        </vxe-tip>
+        <vxe-tip status="error" title="注意事项">
+          <div>原生滚动条的样式受限于浏览器支持情况，可以自行通过样式去修改</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+  </div>
+</template>

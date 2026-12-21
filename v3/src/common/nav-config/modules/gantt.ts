@@ -41,7 +41,71 @@ export const ganttNavConfig: NavVO = {
         // 筛选
         { i18nKey: 'app.compMenu.ganttBaseFilter', routerLink: { name: 'ComponentGanttBaseFilter' } },
         // 加载中
-        { i18nKey: 'app.compMenu.ganttBaseLoading', routerLink: { name: 'ComponentGanttBaseLoading' } }
+        { i18nKey: 'app.compMenu.ganttBaseLoading', routerLink: { name: 'ComponentGanttBaseLoading' } },
+        // 表格高度
+        { i18nKey: 'app.compMenu.ganttBaseHeight', routerLink: { name: 'ComponentGanttBaseHeight' } },
+        // 表格最大高度
+        { i18nKey: 'app.compMenu.ganttBaseMaxHeight', routerLink: { name: 'ComponentGanttBaseMaxHeight' } },
+        // 表格最小高度
+        { i18nKey: 'app.compMenu.ganttBaseMinHeight', routerLink: { name: 'ComponentGanttBaseMinHeight' } },
+        // 设置列宽
+        { i18nKey: 'app.compMenu.ganttBaseWidth', routerLink: { name: 'ComponentGanttBaseWidth' } },
+        // 设置小列列宽
+        { i18nKey: 'app.compMenu.ganttBaseMinWidth', routerLink: { name: 'ComponentGanttBaseMinWidth' } },
+        // 设置最大列宽
+        { i18nKey: 'app.compMenu.ganttBaseMaxWidth', routerLink: { name: 'ComponentGanttBaseMaxWidth' } },
+        // 冻结表头和列
+        { i18nKey: 'app.compMenu.ganttBaseFixedFull', routerLink: { name: 'ComponentGanttBaseFixedFull' } },
+        // 隐藏表头
+        { i18nKey: 'app.compMenu.ganttBaseHeader', routerLink: { name: 'ComponentGanttBaseHeader' } },
+        // 格式化内容
+        { i18nKey: 'app.compMenu.ganttBaseFormat', routerLink: { name: 'ComponentGanttBaseFormat' } },
+        // HTML 类型
+        { i18nKey: 'app.compMenu.ganttBaseHtml', routerLink: { name: 'ComponentGanttBaseHtml' } },
+        // 空数据提示
+        { i18nKey: 'app.compMenu.ganttBaseEmpty', routerLink: { name: 'ComponentGanttBaseEmpty' } },
+        // 加载数据
+        { i18nKey: 'app.compMenu.ganttBaseLoadData', routerLink: { name: 'ComponentGanttBaseLoadData' } },
+        // 列配置
+        { i18nKey: 'app.compMenu.ganttBaseColumns', routerLink: { name: 'ComponentGanttBaseColumns' } },
+        // 行主键
+        { i18nKey: 'app.compMenu.ganttBaseRowKey', routerLink: { name: 'ComponentGanttBaseRowKey' } },
+        // 对齐方式
+        { i18nKey: 'app.compMenu.ganttBaseAlign', routerLink: { name: 'ComponentGanttBaseAlign' } },
+        // 动态样式
+        { i18nKey: 'app.compMenu.ganttBaseDynamicStyle', routerLink: { name: 'ComponentGanttBaseDynamicStyle' } },
+        // 单元格样式
+        { i18nKey: 'app.compMenu.ganttBaseStyle', routerLink: { name: 'ComponentGanttBaseStyle' } },
+        // 标题前缀图标
+        { i18nKey: 'app.compMenu.ganttBaseTitlePrefix', routerLink: { name: 'ComponentGanttBaseTitlePrefix' } },
+        // 标题后缀图标
+        { i18nKey: 'app.compMenu.ganttBaseTitleSuffix', routerLink: { name: 'ComponentGanttBaseTitleSuffix' } },
+        // 文本提示
+        { i18nKey: 'app.compMenu.ganttBaseTooltip', routerLink: { name: 'ComponentGanttBaseTooltip' } },
+        // 溢出隐藏
+        { i18nKey: 'app.compMenu.ganttBaseOverflow', routerLink: { name: 'ComponentGanttBaseOverflow' } },
+        // 数据表格列
+        { i18nKey: 'app.compMenu.ganttBaseGetColumn', routerLink: { name: 'ComponentGanttBaseGetColumn' } },
+        // 获取表格数据
+        { i18nKey: 'app.compMenu.ganttBaseGetData', routerLink: { name: 'ComponentGanttBaseGetData' } },
+        // 高亮列
+        { i18nKey: 'app.compMenu.ganttBaseCurrentColumn', routerLink: { name: 'ComponentGanttBaseCurrentColumn' } },
+        // 序号
+        { i18nKey: 'app.compMenu.ganttBaseSeq', routerLink: { name: 'ComponentGanttBaseSeq' } },
+        // 基础
+        { i18nKey: 'app.compMenu.ganttBaseBasic', routerLink: { name: 'ComponentGanttBaseBasic' } },
+        // 完整案例
+        { i18nKey: 'app.compMenu.ganttBaseFull', routerLink: { name: 'ComponentGanttBaseFull' } },
+        // 自适应列宽
+        { i18nKey: 'app.compMenu.ganttBaseAutoWidth', routerLink: { name: 'ComponentGanttBaseAutoWidth' } },
+        // 自适应单元格高度
+        { i18nKey: 'app.compMenu.ganttBaseAutoBreak', routerLink: { name: 'ComponentGanttBaseAutoBreak' } },
+        // 设置列高
+        { i18nKey: 'app.compMenu.ganttBaseColumnHeight', routerLink: { name: 'ComponentGanttBaseColumnHeight' } },
+        // 圆角
+        { i18nKey: 'app.compMenu.ganttBaseRound', routerLink: { name: 'ComponentGanttBaseRound' } },
+        // 隐藏列
+        { i18nKey: 'app.compMenu.ganttBaseVisible', routerLink: { name: 'ComponentGanttBaseVisible' } }
       ]
     },
     {
