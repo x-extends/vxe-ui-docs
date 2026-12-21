@@ -8,7 +8,7 @@
       </template>
     </CodeLight>
 
-    <CodeLight path="gantt/dimension/date/Demo2" previewPath="/resource/docsImg/gantt_dimension_date.gif">
+    <CodeLight path="gantt/dimension/date/Demo2" preview-path="/resource/docsImg/gantt_dimension_date.gif">
       <template #tip>
         <vxe-tip status="primary" title="指定格式">
           <div>指定格式，精确到天，自动在单元格内按实际进度显示</div>

@@ -1,6 +1,6 @@
 <template>
   <div>
-    <CodeLight path="tree/search/light/Demo1" previewPath="/resource/docsImg/tree_search_light.gif">
+    <CodeLight path="tree/search/light/Demo1" preview-path="/resource/docsImg/tree_search_light.gif">
       <template #tip>
         <vxe-tip status="primary" title="实现关键字高亮">
           <div>示例通过 XEUtils.searchTree 搜索节点，并将匹配的关键字替换为高亮标签，再结合树的 title 插槽渲染</div>

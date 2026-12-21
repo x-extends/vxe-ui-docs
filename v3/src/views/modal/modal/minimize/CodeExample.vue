@@ -11,7 +11,7 @@
       </template>
     </CodeLight>
 
-    <CodeLight path="modal/modal/minimize/Demo2" previewPath="/resource/docsImg/modal_modal_minimize.gif">
+    <CodeLight path="modal/modal/minimize/Demo2" preview-path="/resource/docsImg/modal_modal_minimize.gif">
       <template #tip>
         <vxe-tip status="primary" title="叠加多窗口">
           <div>演示 <ApiLink name="modal" /> 的叠加多窗口</div>

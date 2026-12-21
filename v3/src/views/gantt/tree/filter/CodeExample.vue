@@ -8,7 +8,7 @@
       </template>
     </CodeLight>
 
-    <CodeLight path="gantt/tree/filter/Demo2" previewPath="/resource/docsImg/table_filter_tree.gif">
+    <CodeLight path="gantt/tree/filter/Demo2" preview-path="/resource/docsImg/table_filter_tree.gif">
       <template #tip>
         <vxe-tip status="primary" title="筛选">
           <div>如果需要对每个层级的子节点进行筛选，通过设置 <ApiLink name="gantt" prop="filter-config" />.<ApiLink name="gantt" prop="filterConfig" /> 则会对每一行进行筛选，该模式下如果不存在子级，则父级就转为普通节点，不可展开。</div>
