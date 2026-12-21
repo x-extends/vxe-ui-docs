@@ -31,7 +31,7 @@
     <CodeLight path="gantt/base/autoHeight/Demo4">
       <template #tip>
         <vxe-tip status="primary" title="自适应页签高度">
-          <div>自适应页签高度</div>
+          <div>在页签组件中通过设置 <ApiLink name="gantt" prop="height" />="100%" 让甘特图自动铺满页签容器，页签高度变化时甘特图高度也会随之自适应</div>
         </vxe-tip>
       </template>
     </CodeLight>

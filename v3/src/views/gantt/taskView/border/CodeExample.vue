@@ -11,7 +11,7 @@
     <CodeLight path="gantt/taskView/border/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="仅显示横向边框">
-          <div>仅显示横向边框</div>
+          <div>通过 <ApiLink name="gantt" prop="taskViewConfig" />.<ApiLink name="gantt" prop="viewStyle" />.<ApiLink name="gantt" prop="border" /> 设置任务视图仅显示横向边框</div>
         </vxe-tip>
       </template>
     </CodeLight>

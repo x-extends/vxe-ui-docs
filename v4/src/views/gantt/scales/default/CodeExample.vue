@@ -11,7 +11,7 @@
     <CodeLight path="gantt/scales/default/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="单行日期轴">
-          <div>单行日期轴</div>
+          <div>通过 <ApiLink name="gantt" prop="task-view-config" />.<ApiLink name="gantt" prop="scales" /> 配置单行日期轴，仅显示日期刻度</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -19,7 +19,7 @@
     <CodeLight path="gantt/scales/default/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="多行日期轴">
-          <div>多行日期轴</div>
+          <div>通过 <ApiLink name="gantt" prop="task-view-config" />.<ApiLink name="gantt" prop="scales" /> 配置季度、月、天、日期多行日期轴</div>
         </vxe-tip>
       </template>
     </CodeLight>

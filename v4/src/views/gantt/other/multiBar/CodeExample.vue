@@ -3,10 +3,10 @@
     <CodeLight path="gantt/other/multiBar/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="实现多个任务条">
-          <div>实现计划进度和实际进度多个任务条；以此为例，不管是三层进度、四层进度都能轻松实现们，该方式只能对一级任务进行拆分，无法再拆分子级。</div>
+          <div>实现计划进度和实际进度多个任务条，以此为例，不管是三层进度、四层进度都能轻松实现；该方式只能对一级任务进行拆分，无法再拆分子级</div>
         </vxe-tip>
         <vxe-tip status="error" title="小提示">
-          <div>该方式只能可以实现一级拆分</div>
+          <div>该方式只能实现一级任务拆分，无法继续拆分更细层级的子任务</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="gantt/milestone/icon/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="每个任务单独自定义图标">
-          <div>每个任务单独自定义图标</div>
+          <div>通过 <ApiLink name="gantt" prop="task-bar-milestone-config" />.<code>icon</code> 方法根据任务行数据单独返回每个任务的图标</div>
         </vxe-tip>
       </template>
     </CodeLight>

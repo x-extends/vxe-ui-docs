@@ -11,7 +11,7 @@
     <CodeLight path="gantt/scrollbar/useScrollbar/fluentOverlay/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="配合自动隐藏">
-          <div>配合自动隐藏</div>
+          <div>通过 <ApiLink name="gantt" prop="scrollbar-config" />.<ApiLink name="gantt" prop="fluentOverlay" /> 启用悬浮叠加滚动条，并结合 <ApiLink name="gantt" prop="autoHide" /> 实现自动隐藏</div>
         </vxe-tip>
       </template>
     </CodeLight>

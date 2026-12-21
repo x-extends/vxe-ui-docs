@@ -11,7 +11,7 @@
     <CodeLight path="gantt/other/scrollTo/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="虚拟滚动启用后">
-          <div>虚拟滚动启用后</div>
+          <div>启用虚拟滚动后，可通过 <ApiLink name="gantt" prop="scrollToRow" />、<ApiLink name="gantt" prop="scrollToColumn" />、<ApiLink name="gantt" prop="scrollToTaskView" />、<ApiLink name="gantt" prop="scrollToDateView" /> 定位到指定行、列或任务</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -19,7 +19,7 @@
     <CodeLight path="gantt/base/empty/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="出现滚动条">
-          <div>出现滚动条</div>
+          <div>数据为空且甘特图出现滚动条时，空状态内容依然会在可视区域内正常显示</div>
         </vxe-tip>
       </template>
     </CodeLight>

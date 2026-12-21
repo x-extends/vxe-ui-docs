@@ -3,7 +3,7 @@
     <CodeLight path="gantt/template/layout/Demo1">
       <template #tip>
         <vxe-tip status="primary" title="自定义插槽模板">
-          <div>使用自定义插槽模板</div>
+          <div>通过自定义插槽模板自由组合甘特图各区域的内容，支持 form、toolbar、top、bottom、left、right、asideLeft、asideRight、pager 等插槽</div>
         </vxe-tip>
         <vxe-tip status="success" title="自定义布局模板">
           <div><div></div>
@@ -35,7 +35,7 @@
     <CodeLight path="gantt/template/layout/Demo3">
       <template #tip>
         <vxe-tip status="primary" title="左右两侧">
-          <div>左右两侧，中间内容区</div>
+          <div>通过 <ApiLink name="gantt" prop="layouts" /> 自定义布局，将区域分为左右两侧和中间内容区</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -43,7 +43,7 @@
     <CodeLight path="gantt/template/layout/Demo4">
       <template #tip>
         <vxe-tip status="primary" title="去掉左右两侧">
-          <div>去掉左右两侧</div>
+          <div>通过 <ApiLink name="gantt" prop="layouts" /> 自定义布局，去掉左右两侧区域</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -11,7 +11,7 @@
     <CodeLight path="gantt/menu/suffixConfig/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="自定义后缀">
-          <div>使用 svg 图标</div>
+          <div>通过 <ApiLink name="gantt" prop="suffix-config" />.<ApiLink name="gantt" prop="icon" /> 使用 SVG 渲染自定义图标</div>
         </vxe-tip>
       </template>
     </CodeLight>

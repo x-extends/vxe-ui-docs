@@ -11,7 +11,7 @@
     <CodeLight path="gantt/radio/trigger/Demo2">
       <template #tip>
         <vxe-tip status="primary" title="点击行触发">
-          <div>点击行触发</div>
+          <div>通过 <ApiLink name="gantt" prop="radio-config" />.<ApiLink name="gantt" prop="trigger" />='row' 设置点击行触发勾选</div>
         </vxe-tip>
       </template>
     </CodeLight>
