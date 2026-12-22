@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="drawer/iframe/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="嵌入 iframe">
+        <!--嵌入 iframe-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.drawerIframe')">
           <div>使用插槽模板方式调用</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="drawer/iframe/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="全局调用">
+        <!--全局调用-->
+        <vxe-tip status="primary" :title="$t('app.compTips.drawerIframeD21')">
           <div>使用 JSX 方式全局调用</div>
         </vxe-tip>
       </template>

@@ -9,7 +9,7 @@ export const dividerNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.dividerBase', routerLink: { name: 'ComponentDividerBase' } },
     // 尺寸大小
     { i18nKey: 'app.compMenu.dividerSize', routerLink: { name: 'ComponentDividerSize' } },
-    // 垂直分隔线
+    // 垂直分割线
     { i18nKey: 'app.compMenu.dividerVertical', routerLink: { name: 'ComponentDividerVertical' } },
     // 显示标题
     { i18nKey: 'app.compMenu.dividerTitle', routerLink: { name: 'ComponentDividerTitle' } },

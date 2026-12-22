@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="drawer/within/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示到挂载区域中">
+        <!--显示到挂载区域中-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.drawerWithin')">
           <div>通过设置 <ApiLink name="drawer" prop="append-to" /> 和 <ApiLink name="drawer" prop="is-within-append-to" /> 来将弹窗挂载到指定区域显示</div>
         </vxe-tip>
-        <vxe-tip status="error" title="小提示">
+        <!--小提示-->
+        <vxe-tip status="error" :title="$t('app.compTips.drawerWithinD12')">
           <div> 当使用 append-to 时，必须要保证在该组件渲染之前存在该元素</div>
           <div> 父元素（挂载元素）需要有定位属性，如：position: relative</div>
         </vxe-tip>
@@ -16,7 +18,8 @@
 
     <CodeLight path="drawer/within/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="完整功能操作">
+        <!--完整功能操作-->
+        <vxe-tip status="primary" :title="$t('app.compTips.drawerWithinD21')">
           <div>演示 <ApiLink name="drawer" /> 的完整功能操作</div>
         </vxe-tip>
       </template>

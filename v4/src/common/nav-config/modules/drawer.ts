@@ -17,13 +17,13 @@ export const drawerNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.drawerBorder', routerLink: { name: 'ComponentDrawerBorder' } },
     // 标题背景
     { i18nKey: 'app.compMenu.drawerTitleBg', routerLink: { name: 'ComponentDrawerTitleBg' } },
-    // 内边距
+    // 设置内边距
     { i18nKey: 'app.compMenu.drawerPadding', routerLink: { name: 'ComponentDrawerPadding' } },
     // 加载中
     { i18nKey: 'app.compMenu.drawerLoading', routerLink: { name: 'ComponentDrawerLoading' } },
     // 预加载
-    { i18nKey: 'app.compMenu.drawerDreload', routerLink: { name: 'ComponentDrawerDreload' } },
-    // 点击遮罩层关闭
+    { i18nKey: 'app.compMenu.drawerPreload', routerLink: { name: 'ComponentDrawerPreload' } },
+    // 点击遮罩层自动关闭
     { i18nKey: 'app.compMenu.drawerMaskClosable', routerLink: { name: 'ComponentDrawerMaskClosable' } },
     // 操作按钮
     { i18nKey: 'app.compMenu.drawerButton', routerLink: { name: 'ComponentDrawerButton' } },
@@ -34,10 +34,10 @@ export const drawerNavConfig: NavVO = {
     // 同时弹出多个抽屉
     { i18nKey: 'app.compMenu.drawerMultiple', routerLink: { name: 'ComponentDrawerMultiple' } },
     // 拖拽调整大小
-    { i18nKey: 'app.compMenu.drawerEscResize', routerLink: { name: 'ComponentDrawerEscResize' } },
+    { i18nKey: 'app.compMenu.drawerResize', routerLink: { name: 'ComponentDrawerResize' } },
     // 按 Esc 键可关闭
     { i18nKey: 'app.compMenu.drawerEscClosable', routerLink: { name: 'ComponentDrawerEscClosable' } },
-    // 拦截关闭
+    // 拦截抽屉关闭
     { i18nKey: 'app.compMenu.drawerBeforeHide', routerLink: { name: 'ComponentDrawerBeforeHide' } },
     // 自定义模板
     { i18nKey: 'app.compMenu.drawerTemplateFooter', routerLink: { name: 'ComponentDrawerTemplateFooter' } },
