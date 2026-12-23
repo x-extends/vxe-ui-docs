@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/basics/itemRender/vxe-button-group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-button-group">
+        <!--VxeButtonGroup 按钮组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formBasicsItemRenderVxeButtonGroup')">
           <div>按钮组</div>
         </vxe-tip>
       </template>

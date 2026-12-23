@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemTemplate/vxe-input/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-input">
+        <!--VxeInput 单行输入框-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemTemplateVxeInput')">
           <div>输入框</div>
         </vxe-tip>
       </template>

@@ -8,5 +8,13 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="gantt/proxy/query/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="同时加载表尾数据">
+          <div>列表查询的同时加载表尾数据，接口响应中通过 <code>footerData</code> 字段返回表尾数据</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

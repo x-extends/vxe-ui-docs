@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-switch/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-switch">
+        <!--VxeSwitch 开关-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemRenderVxeSwitch')">
           <div>开关</div>
         </vxe-tip>
       </template>

@@ -312,7 +312,10 @@ export const ganttRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'search', name: 'ComponentGanttFormSearch', component: () => import('@/views/gantt/form/search/CodeExample.vue') },
-        { path: 'collapse', name: 'ComponentGanttFormCollapse', component: () => import('@/views/gantt/form/collapse/CodeExample.vue') }
+        { path: 'formData', name: 'ComponentGanttFormFormData', component: () => import('@/views/gantt/form/formData/CodeExample.vue') },
+        { path: 'collapse', name: 'ComponentGanttFormCollapse', component: () => import('@/views/gantt/form/collapse/CodeExample.vue') },
+        { path: 'itemTemplate', name: 'ComponentGanttFormItemTemplate', component: () => import('@/views/gantt/form/itemTemplate/CodeExample.vue') },
+        { path: 'template', name: 'ComponentGanttFormTemplate', component: () => import('@/views/gantt/form/template/CodeExample.vue') }
       ]
     },
     {
@@ -331,16 +334,36 @@ export const ganttRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'toolbar', name: 'ComponentGanttCustomsToolbar', component: () => import('@/views/gantt/custom/toolbar/CodeExample.vue') },
         { path: 'modal', name: 'ComponentGanttCustomsModal', component: () => import('@/views/gantt/custom/modal/CodeExample.vue') },
-        { path: 'drawer', name: 'ComponentGanttCustomsDrawer', component: () => import('@/views/gantt/custom/drawer/CodeExample.vue') }
+        { path: 'drawer', name: 'ComponentGanttCustomsDrawer', component: () => import('@/views/gantt/custom/drawer/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentGanttCustomsMaxHeight', component: () => import('@/views/gantt/custom/maxHeight/CodeExample.vue') }
       ]
     },
     {
       path: 'pager',
       component: RouteLayout,
       children: [
+        { path: 'page', name: 'ComponentGanttPagerPage', component: () => import('@/views/gantt/pager/page/CodeExample.vue') },
         { path: 'mockPage', name: 'ComponentGanttPagerMockPage', component: () => import('@/views/gantt/pager/mockPage/CodeExample.vue') },
         { path: 'layouts', name: 'ComponentGanttPagerLayouts', component: () => import('@/views/gantt/pager/layouts/CodeExample.vue') },
-        { path: 'start', name: 'ComponentGanttPagerStart', component: () => import('@/views/gantt/pager/start/CodeExample.vue') }
+        { path: 'start', name: 'ComponentGanttPagerStart', component: () => import('@/views/gantt/pager/start/CodeExample.vue') },
+        {
+          path: 'template',
+          component: RouteLayout,
+          children: [
+            { path: 'pager', name: 'ComponentGanttPagerTemplatePager', component: () => import('@/views/gantt/pager/template/pager/CodeExample.vue') },
+            { path: 'left', name: 'ComponentGanttPagerTemplateLeft', component: () => import('@/views/gantt/pager/template/left/CodeExample.vue') },
+            { path: 'right', name: 'ComponentGanttPagerTemplateRight', component: () => import('@/views/gantt/pager/template/right/CodeExample.vue') },
+            { path: 'func', name: 'ComponentGanttPagerTemplateFunc', component: () => import('@/views/gantt/pager/template/func/CodeExample.vue') }
+          ]
+        }
+      ]
+    },
+    {
+      path: 'permission',
+      component: RouteLayout,
+      children: [
+        { path: 'column', name: 'ComponentGanttPermissionColumn', component: () => import('@/views/gantt/permission/column/CodeExample.vue') },
+        { path: 'menu', name: 'ComponentGanttPermissionMenu', component: () => import('@/views/gantt/permission/menu/CodeExample.vue') }
       ]
     },
     {
@@ -413,7 +436,22 @@ export const ganttRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'query', name: 'ComponentGanttProxyQuery', component: () => import('@/views/gantt/proxy/query/CodeExample.vue') },
-        { path: 'pager', name: 'ComponentGanttProxyPager', component: () => import('@/views/gantt/proxy/pager/CodeExample.vue') }
+        { path: 'pager', name: 'ComponentGanttProxyPager', component: () => import('@/views/gantt/proxy/pager/CodeExample.vue') },
+        { path: 'manualPager', name: 'ComponentGanttProxyManualPager', component: () => import('@/views/gantt/proxy/manualPager/CodeExample.vue') },
+        { path: 'toolbarQuery', name: 'ComponentGanttProxyToolbarQuery', component: () => import('@/views/gantt/proxy/toolbarQuery/CodeExample.vue') },
+        { path: 'manualQuery', name: 'ComponentGanttProxyManualQuery', component: () => import('@/views/gantt/proxy/manualQuery/CodeExample.vue') },
+        { path: 'sort', name: 'ComponentGanttProxySort', component: () => import('@/views/gantt/proxy/sort/CodeExample.vue') },
+        { path: 'manualSort', name: 'ComponentGanttProxyManualSort', component: () => import('@/views/gantt/proxy/manualSort/CodeExample.vue') },
+        { path: 'filter', name: 'ComponentGanttProxyFilter', component: () => import('@/views/gantt/proxy/filter/CodeExample.vue') },
+        { path: 'form', name: 'ComponentGanttProxyForm', component: () => import('@/views/gantt/proxy/form/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentGanttProxyFooter', component: () => import('@/views/gantt/proxy/footer/CodeExample.vue') },
+        { path: 'seq', name: 'ComponentGanttProxySeq', component: () => import('@/views/gantt/proxy/seq/CodeExample.vue') },
+        { path: 'toolbarDelete', name: 'ComponentGanttProxyToolbarDelete', component: () => import('@/views/gantt/proxy/toolbarDelete/CodeExample.vue') },
+        { path: 'manualDelete', name: 'ComponentGanttProxyManualDelete', component: () => import('@/views/gantt/proxy/manualDelete/CodeExample.vue') },
+        { path: 'toolbarMark', name: 'ComponentGanttProxyToolbarMark', component: () => import('@/views/gantt/proxy/toolbarMark/CodeExample.vue') },
+        { path: 'manualMark', name: 'ComponentGanttProxyManualMark', component: () => import('@/views/gantt/proxy/manualMark/CodeExample.vue') },
+        { path: 'toolbarSave', name: 'ComponentGanttProxyToolbarSave', component: () => import('@/views/gantt/proxy/toolbarSave/CodeExample.vue') },
+        { path: 'manualSave', name: 'ComponentGanttProxyManualSave', component: () => import('@/views/gantt/proxy/manualSave/CodeExample.vue') }
       ]
     },
     {

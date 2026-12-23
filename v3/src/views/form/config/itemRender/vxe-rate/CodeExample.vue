@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-rate/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="评分">
+        <!--VxeRate 评分-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemRenderVxeRate')">
           <div>演示 <ApiLink name="form" /> 的评分</div>
         </vxe-tip>
       </template>

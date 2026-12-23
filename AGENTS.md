@@ -200,6 +200,12 @@ src/
 2. 若某个 `routerLink.name` 出现多次，这些项改用**原 key 的后缀**，不使用 name 推导；例如 gantt 中的 `ganttTaskBarDraggable`、`ganttConnectionLine`、`ganttTaskDragAutoMoveDate`、`ganttTaskDragAutoResizeDate`、`ganttAutoScheduleAfterDrag`、`ganttConfigConnectionLine`、`ganttVisualCreateLine`、`ganttAutoCalculateCriticalPath` 仍保持 `app.compMenu.<原后缀>`；
 3. 其余子级仍按常规规则推导。
 
+## 示例页面标题国际化
+
+`CodeExample.vue` 中第一个 `CodeLight` 的第 1 个 tip 仍用当前配置菜单的国际化 key，如 `:title="$t('app.compMenu.alertBase')"`；其余 tip 一律用 `app.compTips` 键，命名 `{组件}{页面}D{CodeLight 序号}{该 tip 在该 CodeLight 内的实际位置}`：第一个 `CodeLight` 的第 2 个 tip 为 `alertBaseD12`、第 3 个为 `alertBaseD13`；第二个 `CodeLight` 的第 1 个 tip 为 `alertBaseD21`、第 2 个为 `alertBaseD22`、第 3 个为 `alertBaseD23`，以此类推。例：`:title="$t('app.compTips.alertBaseD12')"`。
+   - **中文注释（用户定案）**：每个已 $t 化 title 的 `vxe-tip`，在其正上方一行补对应中文注释，与 `vxe-tip` 同行缩进、标记内侧无空格；中文值 = 该 key 在 `i18n/zh-CN.json` 的当前值，zh-CN 值改动时注释同步改。例：`<!--基础-->` 写在 `<vxe-tip status="primary" :title="$t('app.compMenu.alertBase')">` 的上一行。
+   - **适用范围**：每一个 compMenu/compTips title 的 `vxe-tip`（不只页面第 1 个）；v4/v3 双端都要加，`CodeExample.vue` 双端保持逐字节一致。同款逻辑见规则 16（菜单注释）。
+
 ## 6. 双版本同步与差异保留
 
 - 同源功能原则上在 v3/v4、other3/other4 间同步；用户明确限定单版本时，以用户要求为准。

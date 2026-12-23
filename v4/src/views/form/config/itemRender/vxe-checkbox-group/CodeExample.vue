@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-checkbox-group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-checkbox-group">
+        <!--VxeCheckboxGroup 复选组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemRenderVxeCheckboxGroup')">
           <div>复选组</div>
         </vxe-tip>
       </template>

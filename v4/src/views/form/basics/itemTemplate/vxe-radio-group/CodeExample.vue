@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/basics/itemTemplate/vxe-radio-group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-radio-group">
+        <!--VxeRadioGroup 单选组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formBasicsItemTemplateVxeRadioGroup')">
           <div>单选组</div>
         </vxe-tip>
       </template>

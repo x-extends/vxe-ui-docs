@@ -474,8 +474,14 @@ export const ganttNavConfig: NavVO = {
       children: [
         // 查询表单
         { i18nKey: 'app.compMenu.ganttFormSearch', routerLink: { name: 'ComponentGanttFormSearch' } },
+        // 表单的默认值
+        { i18nKey: 'app.compMenu.ganttFormFormData', routerLink: { name: 'ComponentGanttFormFormData' } },
         // 带折叠的查询表单
-        { i18nKey: 'app.compMenu.ganttFormCollapse', routerLink: { name: 'ComponentGanttFormCollapse' } }
+        { i18nKey: 'app.compMenu.ganttFormCollapse', routerLink: { name: 'ComponentGanttFormCollapse' } },
+        // 自定义项插槽模板
+        { i18nKey: 'app.compMenu.ganttFormItemTemplate', routerLink: { name: 'ComponentGanttFormItemTemplate' } },
+        // 自定义表单插槽模板
+        { i18nKey: 'app.compMenu.ganttFormTemplate', routerLink: { name: 'ComponentGanttFormTemplate' } }
       ]
     },
     {
@@ -501,19 +507,47 @@ export const ganttNavConfig: NavVO = {
         // 窗口模式
         { i18nKey: 'app.compMenu.ganttCustomsModal', routerLink: { name: 'ComponentGanttCustomsModal' } },
         // 抽屉模式
-        { i18nKey: 'app.compMenu.ganttCustomsDrawer', routerLink: { name: 'ComponentGanttCustomsDrawer' } }
+        { i18nKey: 'app.compMenu.ganttCustomsDrawer', routerLink: { name: 'ComponentGanttCustomsDrawer' } },
+        // 弹出层展示模式
+        { i18nKey: 'app.compMenu.ganttCustomsMaxHeight', routerLink: { name: 'ComponentGanttCustomsMaxHeight' } }
       ]
     },
     {
       // 数据分页
       i18nKey: 'app.compMenu.ganttDataPagination',
       children: [
+        // 实现后端分页
+        { i18nKey: 'app.compMenu.ganttPagerPage', routerLink: { name: 'ComponentGanttPagerPage' } },
         // 实现前端分页
         { i18nKey: 'app.compMenu.ganttPagerMockPage', routerLink: { name: 'ComponentGanttPagerMockPage' } },
         // 自定义布局
         { i18nKey: 'app.compMenu.ganttPagerLayouts', routerLink: { name: 'ComponentGanttPagerLayouts' } },
         // 自定义序号
-        { i18nKey: 'app.compMenu.ganttPagerStart', routerLink: { name: 'ComponentGanttPagerStart' } }
+        { i18nKey: 'app.compMenu.ganttPagerStart', routerLink: { name: 'ComponentGanttPagerStart' } },
+        {
+          // 自定义插槽模板
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
+          children: [
+            // 自定义分页模板
+            { i18nKey: 'app.compMenu.ganttPagerTemplatePager', routerLink: { name: 'ComponentGanttPagerTemplatePager' } },
+            // 自定义左侧模板
+            { i18nKey: 'app.compMenu.ganttPagerTemplateLeft', routerLink: { name: 'ComponentGanttPagerTemplateLeft' } },
+            // 自定义右侧模板
+            { i18nKey: 'app.compMenu.ganttPagerTemplateRight', routerLink: { name: 'ComponentGanttPagerTemplateRight' } },
+            // 自定义功能模板
+            { i18nKey: 'app.compMenu.ganttPagerTemplateFunc', routerLink: { name: 'ComponentGanttPagerTemplateFunc' } }
+          ]
+        }
+      ]
+    },
+    {
+      // 权限码
+      i18nKey: 'app.compMenu.ganttPermissionCode',
+      children: [
+        // 列权限
+        { i18nKey: 'app.compMenu.ganttPermissionColumn', routerLink: { name: 'ComponentGanttPermissionColumn' } },
+        // 右键菜单权限
+        { i18nKey: 'app.compMenu.ganttPermissionMenu', routerLink: { name: 'ComponentGanttPermissionMenu' } }
       ]
     },
     {
@@ -654,7 +688,37 @@ export const ganttNavConfig: NavVO = {
         // 查询接口
         { i18nKey: 'app.compMenu.ganttProxyQuery', routerLink: { name: 'ComponentGanttProxyQuery' } },
         // 分页查询接口
-        { i18nKey: 'app.compMenu.ganttProxyPager', routerLink: { name: 'ComponentGanttProxyPager' } }
+        { i18nKey: 'app.compMenu.ganttProxyPager', routerLink: { name: 'ComponentGanttProxyPager' } },
+        // 手动调用 - 操作分页
+        { i18nKey: 'app.compMenu.ganttProxyManualPager', routerLink: { name: 'ComponentGanttProxyManualPager' } },
+        // 工具栏 - 查询
+        { i18nKey: 'app.compMenu.ganttProxyToolbarQuery', routerLink: { name: 'ComponentGanttProxyToolbarQuery' } },
+        // 手动调用 - 查询
+        { i18nKey: 'app.compMenu.ganttProxyManualQuery', routerLink: { name: 'ComponentGanttProxyManualQuery' } },
+        // 集成排序查询
+        { i18nKey: 'app.compMenu.ganttProxySort', routerLink: { name: 'ComponentGanttProxySort' } },
+        // 手动调用 - 操作排序
+        { i18nKey: 'app.compMenu.ganttProxyManualSort', routerLink: { name: 'ComponentGanttProxyManualSort' } },
+        // 集成筛选查询
+        { i18nKey: 'app.compMenu.ganttProxyFilter', routerLink: { name: 'ComponentGanttProxyFilter' } },
+        // 集成表单查询
+        { i18nKey: 'app.compMenu.ganttProxyForm', routerLink: { name: 'ComponentGanttProxyForm' } },
+        // 集成表尾查询
+        { i18nKey: 'app.compMenu.ganttProxyFooter', routerLink: { name: 'ComponentGanttProxyFooter' } },
+        // 集成分页序号
+        { i18nKey: 'app.compMenu.ganttProxySeq', routerLink: { name: 'ComponentGanttProxySeq' } },
+        // 工具栏 - 删除已选
+        { i18nKey: 'app.compMenu.ganttProxyToolbarDelete', routerLink: { name: 'ComponentGanttProxyToolbarDelete' } },
+        // 手动调用 - 删除已选
+        { i18nKey: 'app.compMenu.ganttProxyManualDelete', routerLink: { name: 'ComponentGanttProxyManualDelete' } },
+        // 工具栏 - 批量标记删除
+        { i18nKey: 'app.compMenu.ganttProxyToolbarMark', routerLink: { name: 'ComponentGanttProxyToolbarMark' } },
+        // 手动调用 - 标记删除状态
+        { i18nKey: 'app.compMenu.ganttProxyManualMark', routerLink: { name: 'ComponentGanttProxyManualMark' } },
+        // 工具栏 - 增删改查
+        { i18nKey: 'app.compMenu.ganttProxyToolbarSave', routerLink: { name: 'ComponentGanttProxyToolbarSave' } },
+        // 手动调用 - 增删改查
+        { i18nKey: 'app.compMenu.ganttProxyManualSave', routerLink: { name: 'ComponentGanttProxyManualSave' } }
       ]
     },
     {

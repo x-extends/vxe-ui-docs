@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/basics/group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="分组">
+        <!--分组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formBasicsGroup')">
           <div>实现分组</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="form/basics/group/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="实现分行/分列">
+        <!--实现分行/分列-->
+        <vxe-tip status="primary" :title="$t('app.compTips.formBasicsGroupD21')">
           <div>演示 <ApiLink name="form" /> 的实现分行/分列</div>
         </vxe-tip>
       </template>

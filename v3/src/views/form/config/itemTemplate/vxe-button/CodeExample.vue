@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemTemplate/vxe-button/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-button">
+        <!--VxeButton 按钮-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemTemplateVxeButton')">
           <div>按钮</div>
         </vxe-tip>
       </template>

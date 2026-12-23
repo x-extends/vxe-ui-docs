@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemRender/vxe-date-range-picker/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-date-range-picker">
+        <!--VxeDateRangePicker 日期范围选择-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemRenderVxeDateRangePicker')">
           <div>日期范围选择</div>
         </vxe-tip>
       </template>

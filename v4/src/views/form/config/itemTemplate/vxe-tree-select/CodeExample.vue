@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/config/itemTemplate/vxe-tree-select/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="vxe-tree-select">
+        <!--VxeTreeSelect 下拉树选择-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemTemplateVxeTreeSelect')">
           <div>下拉树</div>
         </vxe-tip>
       </template>

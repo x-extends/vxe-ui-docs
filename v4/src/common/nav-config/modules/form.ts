@@ -337,7 +337,7 @@ export const formNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.formConfigItemRenderVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemRenderVxeCheckboxGroup' } },
             // VxeRate 评分
             { i18nKey: 'app.compMenu.formConfigItemRenderVxeRate', routerLink: { name: 'ComponentFormConfigItemRenderVxeRate' } },
-            // VxeRate 滑块
+            // VxeSlider 滑块
             { i18nKey: 'app.compMenu.formConfigItemRenderVxeSlider', routerLink: { name: 'ComponentFormConfigItemRenderVxeSlider' } },
             // VxeImage 图片
             { i18nKey: 'app.compMenu.formConfigItemRenderVxeImage', routerLink: { name: 'ComponentFormConfigItemRenderVxeImage' } },
@@ -386,7 +386,7 @@ export const formNavConfig: NavVO = {
             { i18nKey: 'app.compMenu.formConfigItemTemplateVxeCheckboxGroup', routerLink: { name: 'ComponentFormConfigItemTemplateVxeCheckboxGroup' } },
             // VxeRate 评分
             { i18nKey: 'app.compMenu.formConfigItemTemplateVxeRate', routerLink: { name: 'ComponentFormConfigItemTemplateVxeRate' } },
-            // VxeRate 滑块
+            // VxeSlider 滑块
             { i18nKey: 'app.compMenu.formConfigItemTemplateVxeSlider', routerLink: { name: 'ComponentFormConfigItemTemplateVxeSlider' } },
             // VxeImage 图片
             { i18nKey: 'app.compMenu.formConfigItemTemplateVxeImage', routerLink: { name: 'ComponentFormConfigItemTemplateVxeImage' } },

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/basics/itemRender/vxe-slider/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="滑动输入">
+        <!--VxeSlider 滑块-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formBasicsItemRenderVxeSlider')">
           <div>通过 <ApiLink name="form" prop="item-render" /> 设置自定义渲染</div>
         </vxe-tip>
       </template>

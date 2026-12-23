@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="form/config/itemRender/disabled/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="禁用模式">
+        <!--禁用模式-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formConfigItemRenderDisabled')">
           <div>通过 <ApiLink name="form" prop="disabled" /> 参数设置表单只读，所有被支持的控件会默认继承该属性</div>
         </vxe-tip>
-        <vxe-tip status="success" title="禁用模式">
+        <!--禁用模式-->
+        <vxe-tip status="success" :title="$t('app.compTips.formConfigItemRenderDisabledD12')">
           <div>在禁用模式中，校验功能是有效的</div>
         </vxe-tip>
       </template>

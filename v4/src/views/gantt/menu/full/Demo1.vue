@@ -61,13 +61,6 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     { id: 10010, title: '功能验收', start: '2024-03-12', end: '2024-03-20', progress: 81 }
   ],
   menuConfig: {
-    header: {
-      options: [
-        [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
-        ]
-      ]
-    },
     body: {
       options: [
         [
@@ -85,17 +78,6 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
               { code: 'fixedRight', name: '冻结在右侧', prefixConfig: { icon: 'vxe-icon-fixed-right' } }
             ]
           }
-        ],
-        [
-          { code: 'myPrint', name: '打印（Ctrl+P）', prefixConfig: { icon: 'vxe-icon-print' }, visible: true, disabled: false },
-          { code: 'myExport', name: '导出.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
-        ]
-      ]
-    },
-    footer: {
-      options: [
-        [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
         ]
       ]
     }

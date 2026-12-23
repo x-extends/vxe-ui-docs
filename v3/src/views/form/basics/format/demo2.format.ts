@@ -1,7 +1,7 @@
 import { VxeUI } from 'vxe-pc-ui'
 import XEUtils from 'xe-utils'
 
-// 式化日期，默认 yyyy-MM-dd HH:mm:ss
+// 格式化日期，默认 yyyy-MM-dd HH:mm:ss
 VxeUI.formats.add('formatDate', {
   formItemFormatMethod ({ itemValue }, format?: string) {
     return XEUtils.toDateString(itemValue, format || 'yyyy-MM-dd HH:mm:ss')

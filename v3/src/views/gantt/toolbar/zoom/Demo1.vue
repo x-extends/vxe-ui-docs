@@ -21,7 +21,6 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       height: 500,
-      printConfig: {},
       columnConfig: {
         resizable: true
       },

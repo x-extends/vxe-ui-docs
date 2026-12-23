@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="form/basics/itemRender/input/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="input">
+        <!--input 原生-输入框-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formBasicsItemRenderInput')">
           <div>原生输入框</div>
         </vxe-tip>
       </template>

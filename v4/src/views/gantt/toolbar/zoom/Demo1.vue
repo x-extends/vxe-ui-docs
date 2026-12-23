@@ -19,7 +19,6 @@ interface RowVO {
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   height: 500,
-  printConfig: {},
   columnConfig: {
     resizable: true
   },

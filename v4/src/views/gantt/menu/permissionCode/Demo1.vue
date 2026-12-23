@@ -63,7 +63,6 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     header: {
       options: [
         [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' } },
           { code: 'download', name: '下载（无权限显示）', permissionCode: 'UserDownloadPage' }
         ]
       ]
@@ -85,17 +84,12 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
               { code: 'fixedRight', name: '冻结在右侧', prefixConfig: { icon: 'vxe-icon-fixed-right' } }
             ]
           }
-        ],
-        [
-          { code: 'myPrint', name: '打印', prefixConfig: { icon: 'vxe-icon-print' } },
-          { code: 'myExport', name: '导出.csv', prefixConfig: { icon: 'vxe-icon-download' } }
         ]
       ]
     },
     footer: {
       options: [
         [
-          { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' } },
           { code: 'download', name: '下载（无权限显示）', permissionCode: 'UserDownloadPage' }
         ]
       ]

@@ -28,40 +28,20 @@ export default Vue.extend({
   data () {
     const menuConfig: VxeTablePropTypes.MenuConfig<RowVO> = {
       enabled: true,
-      header: {
-        options: [
-          [
-            { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
-          ]
-        ]
-      },
       body: {
         options: [
           [
             { code: 'copy', name: '复制内容（Ctrl+C）', prefixConfig: { icon: 'vxe-icon-copy' }, visible: true, disabled: false },
             { code: 'clear', name: '清除内容', visible: true, disabled: false },
             { code: 'reload', name: '刷新表格', visible: true, disabled: false }
-          ],
-          [
-            { code: 'myPrint', name: '打印（Ctrl+P）', prefixConfig: { icon: 'vxe-icon-print' }, visible: true, disabled: false },
-            { code: 'myExport', name: '导出.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
           ]
         ]
       },
-      footer: {
-        options: [
-          [
-            { code: 'exportAll', name: '导出所有.csv', prefixConfig: { icon: 'vxe-icon-download' }, visible: true, disabled: false }
-          ]
-        ]
-      },
-      visibleMethod ({ options, row, column }) {
+      visibleMethod ({ options, column }) {
         // 示例：只有 title 列允许操作，清除按钮只能在 start,end 才显示
         // 显示之前处理按钮的操作权限
         const isCopyDisabled = !column || column.field !== 'title'
         const isClearVisible = column && column.field === 'title'
-        const isMyPrintVisible = row && row.progress < 30
-        const isMyExportVisible = row && row.progress > 80
         options.forEach(list => {
           list.forEach(item => {
             if (item.code === 'copy') {
@@ -69,12 +49,6 @@ export default Vue.extend({
             }
             if (item.code === 'clear') {
               item.visible = isClearVisible
-            }
-            if (item.code === 'myPrint') {
-              item.visible = isMyPrintVisible
-            }
-            if (item.code === 'myExport') {
-              item.visible = isMyExportVisible
             }
           })
         })
@@ -145,12 +119,6 @@ export default Vue.extend({
             break
           case 'clear':
             $gantt.clearData(row, column.field)
-            break
-          case 'myPrint':
-            $gantt.print()
-            break
-          case 'myExport':
-            $gantt.exportData()
             break
         }
       }
