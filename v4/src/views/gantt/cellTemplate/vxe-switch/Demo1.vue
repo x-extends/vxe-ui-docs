@@ -1,0 +1,59 @@
+<template>
+  <div>
+    <vxe-gantt v-bind="ganttOptions">
+      <template #flag1_default="{ row }">
+        <vxe-switch v-model="row.flag1" disabled></vxe-switch>
+      </template>
+
+      <template #flag2_default="{ row }">
+        <vxe-switch v-model="row.flag2"></vxe-switch>
+      </template>
+    </vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive } from 'vue'
+import type { VxeGanttProps } from 'vxe-gantt'
+
+interface RowVO {
+  id: number
+  name: string
+  role: string
+  flag1: boolean
+  flag2: boolean
+  start: string
+  end: string
+  progress: number
+}
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  border: true,
+  taskConfig: {
+    titleField: 'name'
+  },
+  taskBarConfig: {
+    showProgress: true,
+    showContent: true
+  },
+  taskViewConfig: {
+    tableStyle: {
+      width: 480
+    }
+  },
+  rowConfig: {
+    keyField: 'id'
+  },
+  columns: [
+    { type: 'seq', width: 70 },
+    { field: 'name', title: '姓名', minWidth: 200 },
+    { field: 'flag1', title: '开关', width: 120, slots: { default: 'flag1_default' } },
+    { field: 'flag2', title: '可编辑', width: 120, slots: { default: 'flag2_default' } }
+  ],
+  data: [
+    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', flag1: false, flag2: false },
+    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', flag1: true, flag2: true },
+    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', flag1: false, flag2: false }
+  ]
+})
+</script>

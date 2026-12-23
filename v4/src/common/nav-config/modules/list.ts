@@ -28,6 +28,8 @@ export const listNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.listBaseShowSeq', routerLink: { name: 'ComponentListBaseShowSeq' } },
         // 加载中
         { i18nKey: 'app.compMenu.listBaseLoading', routerLink: { name: 'ComponentListBaseLoading' } },
+        // 加载数据
+        { i18nKey: 'app.compMenu.listBaseLoadData', routerLink: { name: 'ComponentListBaseLoadData' } },
         // 自定义类名
         { i18nKey: 'app.compMenu.listBaseClassName', routerLink: { name: 'ComponentListBaseClassName' } },
         // 事件监听
@@ -54,7 +56,7 @@ export const listNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.listRadioBase', routerLink: { name: 'ComponentListRadioBase' } },
         // 手动操作
         { i18nKey: 'app.compMenu.listRadioHandleManual', routerLink: { name: 'ComponentListRadioHandleManual' } },
-        // 高亮选中节点
+        // 高亮选择行
         { i18nKey: 'app.compMenu.listRadioHighlight', routerLink: { name: 'ComponentListRadioHighlight' } },
         // 触发方法
         { i18nKey: 'app.compMenu.listRadioTrigger', routerLink: { name: 'ComponentListRadioTrigger' } },
@@ -74,7 +76,7 @@ export const listNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.listCheckboxBase', routerLink: { name: 'ComponentListCheckboxBase' } },
         // 手动操作
         { i18nKey: 'app.compMenu.listCheckboxHandleManual', routerLink: { name: 'ComponentListCheckboxHandleManual' } },
-        // 高亮选中节点
+        // 高亮选择行
         { i18nKey: 'app.compMenu.listCheckboxHighlight', routerLink: { name: 'ComponentListCheckboxHighlight' } },
         // 触发方法
         { i18nKey: 'app.compMenu.listCheckboxTrigger', routerLink: { name: 'ComponentListCheckboxTrigger' } },
@@ -92,13 +94,13 @@ export const listNavConfig: NavVO = {
       children: [
         // 配置菜单
         { i18nKey: 'app.compMenu.listMenuBasics', routerLink: { name: 'ComponentListMenuBasics' } },
-        // 前缀与后缀
+        // 前缀与后缀图标
         { i18nKey: 'app.compMenu.listMenuIcon', routerLink: { name: 'ComponentListMenuIcon' } },
         // 是否禁用
         { i18nKey: 'app.compMenu.listMenuDisabled', routerLink: { name: 'ComponentListMenuDisabled' } },
         // 是否显示
         { i18nKey: 'app.compMenu.listMenuVisible', routerLink: { name: 'ComponentListMenuVisible' } },
-        // 异步加载中
+        // 加载中
         { i18nKey: 'app.compMenu.listMenuLoading', routerLink: { name: 'ComponentListMenuLoading' } },
         // 权限控制
         { i18nKey: 'app.compMenu.listMenuVisibleMethod', routerLink: { name: 'ComponentListMenuVisibleMethod' } },
@@ -110,7 +112,7 @@ export const listNavConfig: NavVO = {
       // 拖拽
       i18nKey: 'app.compMenu.listDrag',
       children: [
-        // 拖拽调整节点顺序
+        // 拖拽调整行顺序
         { i18nKey: 'app.compMenu.listDragSort', routerLink: { name: 'ComponentListDragSort' } },
         // 自定义图标
         { i18nKey: 'app.compMenu.listDragIcon', routerLink: { name: 'ComponentListDragIcon' } },
@@ -129,7 +131,7 @@ export const listNavConfig: NavVO = {
         // 拖拽拦截
         { i18nKey: 'app.compMenu.listDragDragMethod', routerLink: { name: 'ComponentListDragDragMethod' } },
         // 跨列表拖拽
-        { i18nKey: 'app.compMenu.listDragDragCossList', routerLink: { name: 'ComponentListDragDragCossList' } }
+        { i18nKey: 'app.compMenu.listDragDragCrossList', routerLink: { name: 'ComponentListDragDragCrossList' } }
       ]
     },
     {
@@ -182,6 +184,8 @@ export const listNavConfig: NavVO = {
       children: [
         // 纵向虚拟滚动
         { i18nKey: 'app.compMenu.listScrollBasics', routerLink: { name: 'ComponentListScrollBasics' } },
+        // 滚动到指定位置
+        { i18nKey: 'app.compMenu.listScrollScrollTo', routerLink: { name: 'ComponentListScrollScrollTo' } },
         // 事件监听
         { i18nKey: 'app.compMenu.listScrollEvents', routerLink: { name: 'ComponentListScrollEvents' } }
       ]
@@ -190,13 +194,13 @@ export const listNavConfig: NavVO = {
       // 自定义插槽模板
       i18nKey: 'app.compMenu.listCustomSlotTemplate',
       children: [
-        // 自定义内顶部插槽模板
+        // 自定义顶部插槽模板
         { i18nKey: 'app.compMenu.listTemplateHeader', routerLink: { name: 'ComponentListTemplateHeader' } },
         // 自定义底部插槽模板
         { i18nKey: 'app.compMenu.listTemplateFooter', routerLink: { name: 'ComponentListTemplateFooter' } },
         // 自定义内容插槽模板
         { i18nKey: 'app.compMenu.listTemplateContent', routerLink: { name: 'ComponentListTemplateContent' } },
-        // 自定义列表插槽模板
+        // 自定义默认插槽模板
         { i18nKey: 'app.compMenu.listTemplateDefault', routerLink: { name: 'ComponentListTemplateDefault' } },
         // 自定义右侧插槽模板
         { i18nKey: 'app.compMenu.listTemplateExtra', routerLink: { name: 'ComponentListTemplateExtra' } },

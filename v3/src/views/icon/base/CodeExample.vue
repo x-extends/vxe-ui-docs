@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="icon/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="字体图标">
+        <!--图标列表-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.iconBase')">
           <div>支持通过组件方式渲染，也支持直接使用 class 方式</div>
         </vxe-tip>
       </template>

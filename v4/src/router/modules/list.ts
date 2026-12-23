@@ -19,6 +19,7 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'hover', name: 'ComponentListBaseHover', component: () => import('@/views/list/base/hover/CodeExample.vue') },
         { path: 'showSeq', name: 'ComponentListBaseShowSeq', component: () => import('@/views/list/base/showSeq/CodeExample.vue') },
         { path: 'loading', name: 'ComponentListBaseLoading', component: () => import('@/views/list/base/loading/CodeExample.vue') },
+        { path: 'loadData', name: 'ComponentListBaseLoadData', component: () => import('@/views/list/base/loadData/CodeExample.vue') },
         { path: 'className', name: 'ComponentListBaseClassName', component: () => import('@/views/list/base/className/CodeExample.vue') },
         { path: 'events', name: 'ComponentListBaseEvents', component: () => import('@/views/list/base/events/CodeExample.vue') }
       ]
@@ -84,7 +85,7 @@ export const listRouteConfig: RouteRecordConfig = {
         { path: 'disabledMethod', name: 'ComponentListDragDisabledMethod', component: () => import('@/views/list/drag/disabledMethod/CodeExample.vue') },
         { path: 'visibleMethod', name: 'ComponentListDragVisibleMethod', component: () => import('@/views/list/drag/visibleMethod/CodeExample.vue') },
         { path: 'dragMethod', name: 'ComponentListDragDragMethod', component: () => import('@/views/list/drag/dragMethod/CodeExample.vue') },
-        { path: 'cossList', name: 'ComponentListDragDragCossList', component: () => import('@/views/list/drag/cossList/CodeExample.vue') }
+        { path: 'crossList', name: 'ComponentListDragDragCrossList', component: () => import('@/views/list/drag/crossList/CodeExample.vue') }
       ]
     },
     {
@@ -126,6 +127,7 @@ export const listRouteConfig: RouteRecordConfig = {
       component: RouteLayout,
       children: [
         { path: 'basics', name: 'ComponentListScrollBasics', component: () => import('@/views/list/scroll/basics/CodeExample.vue') },
+        { path: 'scrollTo', name: 'ComponentListScrollScrollTo', component: () => import('@/views/list/scroll/scrollTo/CodeExample.vue') },
         { path: 'events', name: 'ComponentListScrollEvents', component: () => import('@/views/list/scroll/events/CodeExample.vue') }
       ]
     },

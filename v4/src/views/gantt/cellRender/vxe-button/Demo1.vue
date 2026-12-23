@@ -1,0 +1,99 @@
+<template>
+  <div>
+    <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive } from 'vue'
+import { VxeUI } from 'vxe-table'
+import type { VxeGanttProps } from 'vxe-gantt'
+
+interface RowVO {
+  id: number
+  name: string
+  role: string
+  start: string
+  end: string
+  progress: number
+}
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  border: true,
+  taskConfig: {
+    titleField: 'name'
+  },
+  taskBarConfig: {
+    showProgress: true,
+    showContent: true
+  },
+  taskViewConfig: {
+    tableStyle: {
+      width: 480
+    }
+  },
+  columns: [
+    { type: 'seq', width: 70 },
+    { field: 'name', title: '姓名', minWidth: 200 },
+    {
+      title: '按钮',
+      width: 200,
+      cellRender: {
+        name: 'VxeButton',
+        props: {
+          mode: 'text',
+          content: '查看',
+          status: 'primary'
+        },
+        events: {
+          click (cellParams) {
+            const { row } = cellParams
+            VxeUI.modal.message({
+              content: `点击了按钮 ${row.name}`,
+              status: 'success'
+            })
+          }
+        }
+      }
+    },
+    {
+      title: '下拉按钮',
+      width: 200,
+      cellRender: {
+        name: 'VxeButton',
+        props: {
+          mode: 'text',
+          content: '查看',
+          status: 'primary',
+          options: [
+            { name: '1', content: '下拉按钮1', status: 'primary' },
+            { name: '2', content: '下拉按钮2', status: 'error' },
+            { name: '3', content: '下拉按钮3' }
+          ]
+        },
+        events: {
+          click (cellParams) {
+            const { row } = cellParams
+            VxeUI.modal.message({
+              content: `点击了按钮 ${row.name}`,
+              status: 'success'
+            })
+          },
+          dropdownClick (cellParams) {
+            const { row } = cellParams
+            VxeUI.modal.message({
+              content: `点击了下拉按钮 ${row.name}`,
+              status: 'success'
+            })
+          }
+        }
+      }
+    }
+  ],
+  data: [
+    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
+    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
+    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' }
+  ]
+})
+</script>

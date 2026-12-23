@@ -146,6 +146,79 @@ export const ganttRouteConfig: RouteRecordConfig = {
       ]
     },
     {
+      path: 'cellRender',
+      component: RouteLayout,
+      children: [
+        { path: 'format-number-input', name: 'ComponentGanttCellRenderFormatNumberInput', component: () => import('@/views/gantt/cellRender/format-number-input/CodeExample.vue') },
+        { path: 'format-option', name: 'ComponentGanttCellRenderFormatOption', component: () => import('@/views/gantt/cellRender/format-option/CodeExample.vue') },
+        { path: 'format-tree', name: 'ComponentGanttCellRenderFormatTree', component: () => import('@/views/gantt/cellRender/format-tree/CodeExample.vue') },
+        { path: 'vxe-text', name: 'ComponentGanttCellRenderVxeText', component: () => import('@/views/gantt/cellRender/vxe-text/CodeExample.vue') },
+        { path: 'vxe-link', name: 'ComponentGanttCellRenderVxeLink', component: () => import('@/views/gantt/cellRender/vxe-link/CodeExample.vue') },
+        { path: 'vxe-switch', name: 'ComponentGanttCellRenderVxeSwitch', component: () => import('@/views/gantt/cellRender/vxe-switch/CodeExample.vue') },
+        { path: 'vxe-radio', name: 'ComponentGanttCellRenderVxeRadioGroup', component: () => import('@/views/gantt/cellRender/vxe-radio-group/CodeExample.vue') },
+        { path: 'vxe-checkbox', name: 'ComponentGanttCellRenderVxeCheckbox', component: () => import('@/views/gantt/cellRender/vxe-checkbox/CodeExample.vue') },
+        { path: 'vxe-checkbox-group', name: 'ComponentGanttCellRenderVxeCheckboxGroup', component: () => import('@/views/gantt/cellRender/vxe-checkbox-group/CodeExample.vue') },
+        { path: 'vxe-button', name: 'ComponentGanttCellRenderVxeButton', component: () => import('@/views/gantt/cellRender/vxe-button/CodeExample.vue') },
+        { path: 'vxe-button-group', name: 'ComponentGanttCellRenderVxeButtonGroup', component: () => import('@/views/gantt/cellRender/vxe-button-group/CodeExample.vue') },
+        { path: 'vxe-image', name: 'ComponentGanttCellRenderVxeImage', component: () => import('@/views/gantt/cellRender/vxe-image/CodeExample.vue') },
+        { path: 'vxe-image-group', name: 'ComponentGanttCellRenderVxeImageGroup', component: () => import('@/views/gantt/cellRender/vxe-image-group/CodeExample.vue') },
+        { path: 'vxe-text-ellipsis', name: 'ComponentGanttCellRenderVxeTextEllipsis', component: () => import('@/views/gantt/cellRender/vxe-text-ellipsis/CodeExample.vue') },
+        { path: 'vxe-rate', name: 'ComponentGanttCellRenderVxeRate', component: () => import('@/views/gantt/cellRender/vxe-rate/CodeExample.vue') },
+        { path: 'vxe-upload', name: 'ComponentGanttCellRenderVxeUpload', component: () => import('@/views/gantt/cellRender/vxe-upload/CodeExample.vue') },
+        { path: 'vxe-slider', name: 'ComponentGanttCellRenderVxeSlider', component: () => import('@/views/gantt/cellRender/vxe-slider/CodeExample.vue') },
+        { path: 'allEdit', name: 'ComponentGanttCellRenderAllEdit', component: () => import('@/views/gantt/cellRender/allEdit/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'cellTemplate',
+      component: RouteLayout,
+      children: [
+        { path: 'vxe-text', name: 'ComponentGanttCellTemplateVxeText', component: () => import('@/views/gantt/cellTemplate/vxe-text/CodeExample.vue') },
+        { path: 'vxe-link', name: 'ComponentGanttCellTemplateVxeLink', component: () => import('@/views/gantt/cellTemplate/vxe-link/CodeExample.vue') },
+        { path: 'vxe-tag', name: 'ComponentGanttCellTemplateVxeTag', component: () => import('@/views/gantt/cellTemplate/vxe-tag/CodeExample.vue') },
+        { path: 'vxe-checkbox', name: 'ComponentGanttCellTemplateVxeCheckbox', component: () => import('@/views/gantt/cellTemplate/vxe-checkbox/CodeExample.vue') },
+        { path: 'vxe-checkbox-group', name: 'ComponentGanttCellTemplateVxeCheckboxGroup', component: () => import('@/views/gantt/cellTemplate/vxe-checkbox-group/CodeExample.vue') },
+        { path: 'vxe-switch', name: 'ComponentGanttCellTemplateVxeSwitch', component: () => import('@/views/gantt/cellTemplate/vxe-switch/CodeExample.vue') },
+        { path: 'vxe-button-group', name: 'ComponentGanttCellTemplateVxeButtonGroup', component: () => import('@/views/gantt/cellTemplate/vxe-button-group/CodeExample.vue') },
+        { path: 'vxe-button', name: 'ComponentGanttCellTemplateVxeButton', component: () => import('@/views/gantt/cellTemplate/vxe-button/CodeExample.vue') },
+        { path: 'vxe-image', name: 'ComponentGanttCellTemplateVxeImage', component: () => import('@/views/gantt/cellTemplate/vxe-image/CodeExample.vue') },
+        { path: 'vxe-input', name: 'ComponentGanttCellTemplateVxeInput', component: () => import('@/views/gantt/cellTemplate/vxe-input/CodeExample.vue') },
+        { path: 'vxe-textarea', name: 'ComponentGanttCellTemplateVxeTextarea', component: () => import('@/views/gantt/cellTemplate/vxe-textarea/CodeExample.vue') },
+        { path: 'vxe-upload', name: 'ComponentGanttCellTemplateVxeUpload', component: () => import('@/views/gantt/cellTemplate/vxe-upload/CodeExample.vue') },
+        { path: 'vxe-modal', name: 'ComponentGanttCellTemplateVxeModal', component: () => import('@/views/gantt/cellTemplate/vxe-modal/CodeExample.vue') },
+        { path: 'vxe-drawer', name: 'ComponentGanttCellTemplateVxeDrawer', component: () => import('@/views/gantt/cellTemplate/vxe-drawer/CodeExample.vue') },
+        { path: 'vxe-image-group', name: 'ComponentGanttCellTemplateVxeImageGroup', component: () => import('@/views/gantt/cellTemplate/vxe-image-group/CodeExample.vue') },
+        { path: 'vxe-radio-group', name: 'ComponentGanttCellTemplateVxeRadioGroup', component: () => import('@/views/gantt/cellTemplate/vxe-radio-group/CodeExample.vue') },
+        { path: 'vxe-rate', name: 'ComponentGanttCellTemplateVxeRate', component: () => import('@/views/gantt/cellTemplate/vxe-rate/CodeExample.vue') },
+        { path: 'vxe-slider', name: 'ComponentGanttCellTemplateVxeSlider', component: () => import('@/views/gantt/cellTemplate/vxe-slider/CodeExample.vue') },
+        { path: 'vxe-text-ellipsis', name: 'ComponentGanttCellTemplateVxeTextEllipsis', component: () => import('@/views/gantt/cellTemplate/vxe-text-ellipsis/CodeExample.vue') },
+        { path: 'allEdit', name: 'ComponentGanttCellTemplateAllEdit', component: () => import('@/views/gantt/cellTemplate/allEdit/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'cellTip',
+      component: RouteLayout,
+      children: [
+        { path: 'mode', name: 'ComponentGanttCellTipMode', component: () => import('@/views/gantt/cellTip/mode/CodeExample.vue') },
+        { path: 'showAll', name: 'ComponentGanttCellTipShowAll', component: () => import('@/views/gantt/cellTip/showAll/CodeExample.vue') },
+        { path: 'wh', name: 'ComponentGanttCellTipWh', component: () => import('@/views/gantt/cellTip/wh/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'colResizable',
+      component: RouteLayout,
+      children: [
+        { path: 'mode', name: 'ComponentGanttColResizableMode', component: () => import('@/views/gantt/colResizable/mode/CodeExample.vue') },
+        { path: 'group', name: 'ComponentGanttColResizableGroup', component: () => import('@/views/gantt/colResizable/group/CodeExample.vue') },
+        { path: 'fixed', name: 'ComponentGanttColResizableFixed', component: () => import('@/views/gantt/colResizable/fixed/CodeExample.vue') },
+        { path: 'dblclickAutoWidth', name: 'ComponentGanttColResizableDblclickAutoWidth', component: () => import('@/views/gantt/colResizable/dblclickAutoWidth/CodeExample.vue') },
+        { path: 'allColumnDrag', name: 'ComponentGanttColResizableAllColumnDrag', component: () => import('@/views/gantt/colResizable/allColumnDrag/CodeExample.vue') },
+        { path: 'minWidth', name: 'ComponentGanttColResizableMinWidth', component: () => import('@/views/gantt/colResizable/minWidth/CodeExample.vue') },
+        { path: 'maxWidth', name: 'ComponentGanttColResizableMaxWidth', component: () => import('@/views/gantt/colResizable/maxWidth/CodeExample.vue') },
+        { path: 'manual', name: 'ComponentGanttColResizableManual', component: () => import('@/views/gantt/colResizable/manual/CodeExample.vue') }
+      ]
+    },
+    {
       path: 'checkbox',
       component: RouteLayout,
       children: [
@@ -153,6 +226,9 @@ export const ganttRouteConfig: RouteRecordConfig = {
         { path: 'field', name: 'ComponentGanttCheckboxField', component: () => import('@/views/gantt/checkbox/field/CodeExample.vue') },
         { path: 'checkMethod', name: 'ComponentGanttCheckboxCheckMethod', component: () => import('@/views/gantt/checkbox/checkMethod/CodeExample.vue') },
         { path: 'batch', name: 'ComponentGanttCheckboxBatch', component: () => import('@/views/gantt/checkbox/batch/CodeExample.vue') },
+        { path: 'showRecords', name: 'ComponentGanttCheckboxShowRecords', component: () => import('@/views/gantt/checkbox/showRecords/CodeExample.vue') },
+        { path: 'template', name: 'ComponentGanttCheckboxTemplate', component: () => import('@/views/gantt/checkbox/template/CodeExample.vue') },
+        { path: 'customChecked', name: 'ComponentGanttCheckboxCustomChecked', component: () => import('@/views/gantt/checkbox/customChecked/CodeExample.vue') },
         { path: 'range', name: 'ComponentGanttCheckboxRange', component: () => import('@/views/gantt/checkbox/range/CodeExample.vue') },
         { path: 'reserve', name: 'ComponentGanttCheckboxReserve', component: () => import('@/views/gantt/checkbox/reserve/CodeExample.vue') },
         { path: 'showReserveStatus', name: 'ComponentGanttCheckboxShowReserveStatus', component: () => import('@/views/gantt/checkbox/showReserveStatus/CodeExample.vue') },

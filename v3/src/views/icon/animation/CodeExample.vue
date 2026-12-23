@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="icon/animation/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="效果">
-          <div>演示 <ApiLink name="icon" /> 的效果</div>
+        <!--效果-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.iconAnimation')">
+          <div>通过 <ApiLink name="icon" prop="roll" /> 设置旋转效果</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -201,6 +201,128 @@ export const ganttNavConfig: NavVO = {
       ]
     },
     {
+      // 单元格 - 渲染 - 配置式
+      i18nKey: 'app.compMenu.ganttCellRender',
+      children: [
+        // FormatNumberInput 格式化数值
+        { i18nKey: 'app.compMenu.ganttCellRenderFormatNumberInput', routerLink: { name: 'ComponentGanttCellRenderFormatNumberInput' } },
+        // FormatSelect 格式化列表选项
+        { i18nKey: 'app.compMenu.ganttCellRenderFormatOption', routerLink: { name: 'ComponentGanttCellRenderFormatOption' } },
+        // FormatTreeSelect 格式化树选项
+        { i18nKey: 'app.compMenu.ganttCellRenderFormatTree', routerLink: { name: 'ComponentGanttCellRenderFormatTree' } },
+        // VxeText 文本
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeText', routerLink: { name: 'ComponentGanttCellRenderVxeText' } },
+        // VxeLink 链接
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeLink', routerLink: { name: 'ComponentGanttCellRenderVxeLink' } },
+        // VxeSwitch 开关
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeSwitch', routerLink: { name: 'ComponentGanttCellRenderVxeSwitch' } },
+        // VxeRadioGroup 单选组
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeRadioGroup', routerLink: { name: 'ComponentGanttCellRenderVxeRadioGroup' } },
+        // VxeCheckbox 复选框
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeCheckbox', routerLink: { name: 'ComponentGanttCellRenderVxeCheckbox' } },
+        // VxeCheckboxGroup 复选组
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeCheckboxGroup', routerLink: { name: 'ComponentGanttCellRenderVxeCheckboxGroup' } },
+        // VxeButton 按钮
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeButton', routerLink: { name: 'ComponentGanttCellRenderVxeButton' } },
+        // VxeButtonGroup 按钮组
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeButtonGroup', routerLink: { name: 'ComponentGanttCellRenderVxeButtonGroup' } },
+        // VxeImage 图片
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeImage', routerLink: { name: 'ComponentGanttCellRenderVxeImage' } },
+        // VxeImageGroup 图片组
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeImageGroup', routerLink: { name: 'ComponentGanttCellRenderVxeImageGroup' } },
+        // VxeTextEllipsis 多行文本溢出省略
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeTextEllipsis', routerLink: { name: 'ComponentGanttCellRenderVxeTextEllipsis' } },
+        // VxeRate 评分
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeRate', routerLink: { name: 'ComponentGanttCellRenderVxeRate' } },
+        // VxeUpload 上传
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeUpload', routerLink: { name: 'ComponentGanttCellRenderVxeUpload' } },
+        // VxeSlider 滑块
+        { i18nKey: 'app.compMenu.ganttCellRenderVxeSlider', routerLink: { name: 'ComponentGanttCellRenderVxeSlider' } },
+        // 实现全部单元格可编辑
+        { i18nKey: 'app.compMenu.ganttCellRenderAllEdit', routerLink: { name: 'ComponentGanttCellRenderAllEdit' } }
+      ]
+    },
+    {
+      // 自定义插槽模板
+      i18nKey: 'app.compMenu.ganttCellTemplate',
+      children: [
+        // VxeText 文本
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeText', routerLink: { name: 'ComponentGanttCellTemplateVxeText' } },
+        // VxeLink 链接
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeLink', routerLink: { name: 'ComponentGanttCellTemplateVxeLink' } },
+        // VxeTag 标签
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeTag', routerLink: { name: 'ComponentGanttCellTemplateVxeTag' } },
+        // VxeCheckbox 复选框
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeCheckbox', routerLink: { name: 'ComponentGanttCellTemplateVxeCheckbox' } },
+        // VxeCheckboxGroup 复选组
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeCheckboxGroup', routerLink: { name: 'ComponentGanttCellTemplateVxeCheckboxGroup' } },
+        // VxeSwitch 开关
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeSwitch', routerLink: { name: 'ComponentGanttCellTemplateVxeSwitch' } },
+        // VxeButtonGroup 按钮组
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeButtonGroup', routerLink: { name: 'ComponentGanttCellTemplateVxeButtonGroup' } },
+        // VxeButton 按钮
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeButton', routerLink: { name: 'ComponentGanttCellTemplateVxeButton' } },
+        // VxeImage 图片
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeImage', routerLink: { name: 'ComponentGanttCellTemplateVxeImage' } },
+        // VxeInput 单行输入框
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeInput', routerLink: { name: 'ComponentGanttCellTemplateVxeInput' } },
+        // VxeTextarea 文本域
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeTextarea', routerLink: { name: 'ComponentGanttCellTemplateVxeTextarea' } },
+        // VxeUpload 上传
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeUpload', routerLink: { name: 'ComponentGanttCellTemplateVxeUpload' } },
+        // VxeModal 弹窗
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeModal', routerLink: { name: 'ComponentGanttCellTemplateVxeModal' } },
+        // VxeDrawer 抽屉
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeDrawer', routerLink: { name: 'ComponentGanttCellTemplateVxeDrawer' } },
+        // VxeImageGroup 图片组
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeImageGroup', routerLink: { name: 'ComponentGanttCellTemplateVxeImageGroup' } },
+        // VxeRadioGroup 单选组
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeRadioGroup', routerLink: { name: 'ComponentGanttCellTemplateVxeRadioGroup' } },
+        // VxeRate 评分
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeRate', routerLink: { name: 'ComponentGanttCellTemplateVxeRate' } },
+        // VxeSlider 滑块
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeSlider', routerLink: { name: 'ComponentGanttCellTemplateVxeSlider' } },
+        // VxeTextEllipsis 文本溢出省略
+        { i18nKey: 'app.compMenu.ganttCellTemplateVxeTextEllipsis', routerLink: { name: 'ComponentGanttCellTemplateVxeTextEllipsis' } },
+        // 实现全部单元格可编辑
+        { i18nKey: 'app.compMenu.ganttCellTemplateAllEdit', routerLink: { name: 'ComponentGanttCellTemplateAllEdit' } }
+      ]
+    },
+    {
+      // 单元格提示
+      i18nKey: 'app.compMenu.ganttCellTip',
+      children: [
+        // 默认提示方式
+        { i18nKey: 'app.compMenu.ganttCellTipMode', routerLink: { name: 'ComponentGanttCellTipMode' } },
+        // 自定义单元格提示
+        { i18nKey: 'app.compMenu.ganttCellTipShowAll', routerLink: { name: 'ComponentGanttCellTipShowAll' } },
+        // 自定义宽高
+        { i18nKey: 'app.compMenu.ganttCellTipWh', routerLink: { name: 'ComponentGanttCellTipWh' } }
+      ]
+    },
+    {
+      // 允许调整列宽
+      i18nKey: 'app.compMenu.ganttColResizable',
+      children: [
+        // 拖拽模式
+        { i18nKey: 'app.compMenu.ganttColResizableMode', routerLink: { name: 'ComponentGanttColResizableMode' } },
+        // 分组列头
+        { i18nKey: 'app.compMenu.ganttColResizableGroup', routerLink: { name: 'ComponentGanttColResizableGroup' } },
+        // 冻结列
+        { i18nKey: 'app.compMenu.ganttColResizableFixed', routerLink: { name: 'ComponentGanttColResizableFixed' } },
+        // 双击自适应列宽
+        { i18nKey: 'app.compMenu.ganttColResizableDblclickAutoWidth', routerLink: { name: 'ComponentGanttColResizableDblclickAutoWidth' } },
+        // 所有单元格可拖拽
+        { i18nKey: 'app.compMenu.ganttColResizableAllColumnDrag', routerLink: { name: 'ComponentGanttColResizableAllColumnDrag' } },
+        // 限制拖拽最小列宽
+        { i18nKey: 'app.compMenu.ganttColResizableMinWidth', routerLink: { name: 'ComponentGanttColResizableMinWidth' } },
+        // 限制拖拽最大列宽
+        { i18nKey: 'app.compMenu.ganttColResizableMaxWidth', routerLink: { name: 'ComponentGanttColResizableMaxWidth' } },
+        // 手动操作列宽
+        { i18nKey: 'app.compMenu.ganttColResizableManual', routerLink: { name: 'ComponentGanttColResizableManual' } }
+      ]
+    },
+    {
       // 表尾数据
       i18nKey: 'app.compMenu.ganttFooterData',
       children: [
@@ -245,7 +367,13 @@ export const ganttNavConfig: NavVO = {
         // 鼠标滑动范围选择
         { i18nKey: 'app.compMenu.ganttCheckboxRange', routerLink: { name: 'ComponentGanttCheckboxRange' } },
         // 按键批量范围选择
-        { i18nKey: 'app.compMenu.ganttCheckboxBatch', routerLink: { name: 'ComponentGanttCheckboxBatch' } }
+        { i18nKey: 'app.compMenu.ganttCheckboxBatch', routerLink: { name: 'ComponentGanttCheckboxBatch' } },
+        // 显示已选数量
+        { i18nKey: 'app.compMenu.ganttCheckboxShowRecords', routerLink: { name: 'ComponentGanttCheckboxShowRecords' } },
+        // 自定义模板
+        { i18nKey: 'app.compMenu.ganttCheckboxTemplate', routerLink: { name: 'ComponentGanttCheckboxTemplate' } },
+        // 自定义实现复选框
+        { i18nKey: 'app.compMenu.ganttCheckboxCustomChecked', routerLink: { name: 'ComponentGanttCheckboxCustomChecked' } }
       ]
     },
     {
