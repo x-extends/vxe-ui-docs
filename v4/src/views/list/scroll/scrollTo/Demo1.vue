@@ -10,7 +10,7 @@
 
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
-import { VxeListInstance, VxeListProps } from 'vxe-pc-ui'
+import { VxeListInstance, VxeListProps, VxeWithRequired } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number
@@ -20,7 +20,7 @@ interface RowVO {
 
 const listRef = ref<VxeListInstance<RowVO>>()
 
-const listOptions = reactive<VxeListProps<RowVO>>({
+const listOptions = reactive<VxeWithRequired<VxeListProps<RowVO>, 'data'>>({
   height: 400,
   rowConfig: {
     contentField: 'name',
@@ -41,11 +41,10 @@ const loadList = () => {
 const scrollEvent = (position: string) => {
   const $list = listRef.value
   if ($list) {
-    const rowCount = listOptions.data.length
     if (position === 'middle') {
-      $list.scrollTo(0, Math.floor(rowCount / 2) * 30)
+      $list.scrollTo(0, Math.floor(listOptions.data.length / 2) * 30)
     } else if (position === 'bottom') {
-      $list.scrollTo(0, rowCount * 30)
+      $list.scrollTo(0, listOptions.data.length * 30)
     } else {
       $list.scrollTo(0, 0)
     }

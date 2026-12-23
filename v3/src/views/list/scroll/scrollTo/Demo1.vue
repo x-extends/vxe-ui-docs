@@ -10,7 +10,7 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import { VxeListInstance, VxeListProps } from 'vxe-pc-ui'
+import { VxeListInstance, VxeListProps, VxeWithRequired } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number
@@ -20,7 +20,7 @@ interface RowVO {
 
 export default Vue.extend({
   data () {
-    const listOptions: VxeListProps<RowVO> = {
+    const listOptions: VxeWithRequired<VxeListProps<RowVO>, 'data'> = {
       height: 400,
       rowConfig: {
         contentField: 'name',
@@ -48,11 +48,10 @@ export default Vue.extend({
     scrollEvent (position: string) {
       const $list = this.$refs.listRef as VxeListInstance<RowVO>
       if ($list) {
-        const rowCount = this.listOptions.data.length
         if (position === 'middle') {
-          $list.scrollTo(0, Math.floor(rowCount / 2) * 30)
+          $list.scrollTo(0, Math.floor(this.listOptions.data.length / 2) * 30)
         } else if (position === 'bottom') {
-          $list.scrollTo(0, rowCount * 30)
+          $list.scrollTo(0, this.listOptions.data.length * 30)
         } else {
           $list.scrollTo(0, 0)
         }
