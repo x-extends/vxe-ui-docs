@@ -243,7 +243,7 @@ export const ganttNavConfig: NavVO = {
       ]
     },
     {
-      // 自定义插槽模板
+      // 单元格 - 渲染 - 插槽式
       i18nKey: 'app.compMenu.ganttCellTemplate',
       children: [
         // VxeText 文本
@@ -623,7 +623,31 @@ export const ganttNavConfig: NavVO = {
         // 刷新列表
         { i18nKey: 'app.compMenu.ganttToolbarRefresh', routerLink: { name: 'ComponentGanttToolbarRefresh' } },
         // 最大化显示
-        { i18nKey: 'app.compMenu.ganttToolbarZoom', routerLink: { name: 'ComponentGanttToolbarZoom' } }
+        { i18nKey: 'app.compMenu.ganttToolbarZoom', routerLink: { name: 'ComponentGanttToolbarZoom' } },
+        // 个性化设置
+        { i18nKey: 'app.compMenu.ganttToolbarCustom', routerLink: { name: 'ComponentGanttToolbarCustom' } },
+        // 完整功能
+        { i18nKey: 'app.compMenu.ganttToolbarFull', routerLink: { name: 'ComponentGanttToolbarFull' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.ganttToolbarIcon', routerLink: { name: 'ComponentGanttToolbarIcon' } },
+        {
+          // 自定义插槽模板
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
+          children: [
+            // 自定义左侧模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateButtons', routerLink: { name: 'ComponentGanttToolbarTemplateButtons' } },
+            // 自定义左侧前缀模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateButtonPrefix', routerLink: { name: 'ComponentGanttToolbarTemplateButtonPrefix' } },
+            // 自定义左侧后缀模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateButtonSuffix', routerLink: { name: 'ComponentGanttToolbarTemplateButtonSuffix' } },
+            // 自定义右侧模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateTools', routerLink: { name: 'ComponentGanttToolbarTemplateTools' } },
+            // 自定义右侧前缀模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateToolPrefix', routerLink: { name: 'ComponentGanttToolbarTemplateToolPrefix' } },
+            // 自定义右侧后缀模板
+            { i18nKey: 'app.compMenu.ganttToolbarTemplateToolSuffix', routerLink: { name: 'ComponentGanttToolbarTemplateToolSuffix' } }
+          ]
+        }
       ]
     },
     {

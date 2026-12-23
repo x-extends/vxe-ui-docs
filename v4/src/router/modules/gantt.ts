@@ -401,7 +401,22 @@ export const ganttRouteConfig: RouteRecordConfig = {
         { path: 'buttons', name: 'ComponentGanttToolbarButtons', component: () => import('@/views/gantt/toolbar/buttons/CodeExample.vue') },
         { path: 'tools', name: 'ComponentGanttToolbarTools', component: () => import('@/views/gantt/toolbar/tools/CodeExample.vue') },
         { path: 'refresh', name: 'ComponentGanttToolbarRefresh', component: () => import('@/views/gantt/toolbar/refresh/CodeExample.vue') },
-        { path: 'zoom', name: 'ComponentGanttToolbarZoom', component: () => import('@/views/gantt/toolbar/zoom/CodeExample.vue') }
+        { path: 'zoom', name: 'ComponentGanttToolbarZoom', component: () => import('@/views/gantt/toolbar/zoom/CodeExample.vue') },
+        { path: 'custom', name: 'ComponentGanttToolbarCustom', component: () => import('@/views/gantt/toolbar/custom/CodeExample.vue') },
+        { path: 'full', name: 'ComponentGanttToolbarFull', component: () => import('@/views/gantt/toolbar/full/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentGanttToolbarIcon', component: () => import('@/views/gantt/toolbar/icon/CodeExample.vue') },
+        {
+          path: 'template',
+          component: RouteLayout,
+          children: [
+            { path: 'buttons', name: 'ComponentGanttToolbarTemplateButtons', component: () => import('@/views/gantt/toolbar/template/buttons/CodeExample.vue') },
+            { path: 'buttonPrefix', name: 'ComponentGanttToolbarTemplateButtonPrefix', component: () => import('@/views/gantt/toolbar/template/buttonPrefix/CodeExample.vue') },
+            { path: 'buttonSuffix', name: 'ComponentGanttToolbarTemplateButtonSuffix', component: () => import('@/views/gantt/toolbar/template/buttonSuffix/CodeExample.vue') },
+            { path: 'tools', name: 'ComponentGanttToolbarTemplateTools', component: () => import('@/views/gantt/toolbar/template/tools/CodeExample.vue') },
+            { path: 'toolPrefix', name: 'ComponentGanttToolbarTemplateToolPrefix', component: () => import('@/views/gantt/toolbar/template/toolPrefix/CodeExample.vue') },
+            { path: 'toolSuffix', name: 'ComponentGanttToolbarTemplateToolSuffix', component: () => import('@/views/gantt/toolbar/template/toolSuffix/CodeExample.vue') }
+          ]
+        }
       ]
     },
     {
