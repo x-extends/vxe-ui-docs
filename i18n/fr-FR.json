@@ -3835,6 +3835,13 @@
       "Methods": "Méthodes"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "Les bases"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "Exporter xlsx",
         "vnExport": "Défilement virtuel (données volumineuses)",
         "areaJspdf": "Plugin tiers - export jspdf",
-        "areaExportJspdf": "Exporter PDF",
         "scroll": "Défilement virtuel (tableau volumineux)",
         "scrollVertical": "Défilement virtuel vertical",
         "scrollHorizontal": "Défilement virtuel horizontal",

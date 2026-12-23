@@ -3835,6 +3835,13 @@
       "Methods": "Методы"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "Основы"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "Экспорт xlsx",
         "vnExport": "Виртуальная прокрутка (очень большой объем данных)",
         "areaJspdf": "Сторонний плагин - экспорт jspdf",
-        "areaExportJspdf": "Экспорт pdf",
         "scroll": "Виртуальная прокрутка (очень большие данные)",
         "scrollVertical": "Вертикальная виртуальная прокрутка",
         "scrollHorizontal": "Горизонтальная виртуальная прокрутка",

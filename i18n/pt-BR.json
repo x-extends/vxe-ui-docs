@@ -3835,6 +3835,13 @@
       "Methods": "método"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "Noções básicas"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "Exportar XLSX",
         "vnExport": "Rolagem virtual (volume de dados muito grande)",
         "areaJspdf": "Plug-in de terceiros-exportação JSPDF",
-        "areaExportJspdf": "Exportar PDF",
         "scroll": "Rolagem virtual (tabela de escala de dados ultra-grande)",
         "scrollVertical": "Rolagem vertical",
         "scrollHorizontal": "Rolagem virtual horizontal",

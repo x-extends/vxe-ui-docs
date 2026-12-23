@@ -3835,6 +3835,13 @@
       "Methods": "방법"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "기본사항"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "XLSX 내보내기",
         "vnExport": "가상 스크롤(매우 큰 데이터 볼륨)",
         "areaJspdf": "타사 플러그인 -JSPDF 내보내기",
-        "areaExportJspdf": "수출 PDF",
         "scroll": "가상 스크롤 (초대형 데이터 스케일 테이블)",
         "scrollVertical": "수직 스크롤",
         "scrollHorizontal": "수평 가상 스크롤",

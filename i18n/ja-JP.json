@@ -3835,6 +3835,13 @@
       "Methods": "メソッド"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "基本"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "xlsx をエクスポート",
         "vnExport": "仮想スクロール（超大容量データ）",
         "areaJspdf": "サードパーティプラグイン - jspdf エクスポート",
-        "areaExportJspdf": "pdf をエクスポート",
         "scroll": "仮想スクロール（超大容量テーブル）",
         "scrollVertical": "縦方向仮想スクロール",
         "scrollHorizontal": "横方向仮想スクロール",

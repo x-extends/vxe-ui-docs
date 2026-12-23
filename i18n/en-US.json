@@ -3835,6 +3835,13 @@
       "Methods": "Methods"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "Basic"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "Export xlsx",
         "vnExport": "Virtual Scroll (Large Data)",
         "areaJspdf": "Third-party Plugin - jspdf Export",
-        "areaExportJspdf": "Export pdf",
         "scroll": "Virtual Scroll (Large Data Table)",
         "scrollVertical": "Vertical Virtual Scroll",
         "scrollHorizontal": "Horizontal Virtual Scroll",

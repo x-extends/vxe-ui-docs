@@ -3835,6 +3835,13 @@
       "Methods": "الطرق"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "أساسي"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "تصدير xlsx",
         "vnExport": "تمرير افتراضي (بيانات ضخمة)",
         "areaJspdf": "إضافة خارجية - تصدير jspdf",
-        "areaExportJspdf": "تصدير pdf",
         "scroll": "تمرير افتراضي (جدول بيانات ضخم)",
         "scrollVertical": "تمرير افتراضي رأسي",
         "scrollHorizontal": "تمرير افتراضي أفقي",

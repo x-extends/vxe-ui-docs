@@ -3835,6 +3835,13 @@
       "Methods": "方法"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "基础"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "导出 xlsx",
         "vnExport": "虚拟滚动（超大数据量）",
         "areaJspdf": "第三方插件 - jspdf 导出",
-        "areaExportJspdf": "导出 pdf",
         "scroll": "虚拟滚动（超大数据量表格）",
         "scrollVertical": "纵向虚拟滚动",
         "scrollHorizontal": "横向虚拟滚动",

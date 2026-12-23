@@ -3835,6 +3835,13 @@
       "Methods": "метод"
     }
   },
+  "others": {
+    "exportPdf": {
+      "nav": {
+        "gridBase": "основи"
+      }
+    }
+  },
   "plugins": {
     "base": {
       "nav": {
@@ -3964,7 +3971,6 @@
         "areaExportExceljs": "Експорт XLSX",
         "vnExport": "Віртуальне прокручування (дуже великий обсяг даних)",
         "areaJspdf": "Сторонній плагін-Export JSPDF",
-        "areaExportJspdf": "Експорт PDF",
         "scroll": "Віртуальна прокрутка (ультра велика таблиця масштабів даних)",
         "scrollVertical": "Вертикальна прокрутка",
         "scrollHorizontal": "Горизонтальна віртуальна прокрутка",
