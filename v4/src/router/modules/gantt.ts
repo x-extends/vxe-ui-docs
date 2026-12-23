@@ -602,6 +602,130 @@ export const ganttRouteConfig: RouteRecordConfig = {
       ]
     },
     {
+      path: 'filter',
+      component: RouteLayout,
+      children: [
+        { path: 'base', name: 'ComponentGanttFilterBase', component: () => import('@/views/gantt/filter/base/CodeExample.vue') },
+        { path: 'icon', name: 'ComponentGanttFilterIcon', component: () => import('@/views/gantt/filter/icon/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentGanttFilterFooter', component: () => import('@/views/gantt/filter/footer/CodeExample.vue') },
+        { path: 'remote', name: 'ComponentGanttFilterRemote', component: () => import('@/views/gantt/filter/remote/CodeExample.vue') },
+        { path: 'pager', name: 'ComponentGanttFilterPager', component: () => import('@/views/gantt/filter/pager/CodeExample.vue') },
+        { path: 'tree', name: 'ComponentGanttFilterTree', component: () => import('@/views/gantt/filter/tree/CodeExample.vue') },
+        { path: 'setFilter', name: 'ComponentGanttFilterSetFilter', component: () => import('@/views/gantt/filter/setFilter/CodeExample.vue') },
+        { path: 'manual', name: 'ComponentGanttFilterManual', component: () => import('@/views/gantt/filter/manual/CodeExample.vue') },
+        { path: 'iconVisibleMethod', name: 'ComponentGanttFilterIconVisibleMethod', component: () => import('@/views/gantt/filter/iconVisibleMethod/CodeExample.vue') },
+        {
+          path: 'floating',
+          component: RouteLayout,
+          children: [
+            { path: 'vxe-input', name: 'ComponentGanttFilterFloatingVxeInput', component: () => import('@/views/gantt/filter/floating/vxe-input/CodeExample.vue') },
+            { path: 'vxe-number-input', name: 'ComponentGanttFilterFloatingVxeNumberInput', component: () => import('@/views/gantt/filter/floating/vxe-number-input/CodeExample.vue') },
+            { path: 'vxe-date-picker', name: 'ComponentGanttFilterFloatingVxeDatePicker', component: () => import('@/views/gantt/filter/floating/vxe-date-picker/CodeExample.vue') },
+            { path: 'vxe-date-range-picker', name: 'ComponentGanttFilterFloatingVxeDateRangePicker', component: () => import('@/views/gantt/filter/floating/vxe-date-range-picker/CodeExample.vue') },
+            { path: 'vxe-select', name: 'ComponentGanttFilterFloatingVxeSelect', component: () => import('@/views/gantt/filter/floating/vxe-select/CodeExample.vue') },
+            { path: 'vxe-tree-select', name: 'ComponentGanttFilterFloatingVxeTreeSelect', component: () => import('@/views/gantt/filter/floating/vxe-tree-select/CodeExample.vue') },
+            { path: 'showIcon', name: 'ComponentGanttFilterFloatingShowIcon', component: () => import('@/views/gantt/filter/floating/showIcon/CodeExample.vue') },
+            { path: 'position', name: 'ComponentGanttFilterFloatingPosition', component: () => import('@/views/gantt/filter/floating/position/CodeExample.vue') },
+            { path: 'full', name: 'ComponentGanttFilterFloatingFull', component: () => import('@/views/gantt/filter/floating/full/CodeExample.vue') },
+            { path: 'group', name: 'ComponentGanttFilterFloatingGroup', component: () => import('@/views/gantt/filter/floating/group/CodeExample.vue') },
+            { path: 'remote', name: 'ComponentGanttFilterFloatingRemote', component: () => import('@/views/gantt/filter/floating/remote/CodeExample.vue') },
+            { path: 'className', name: 'ComponentGanttFilterFloatingClassName', component: () => import('@/views/gantt/filter/floating/className/CodeExample.vue') },
+            { path: 'template', name: 'ComponentGanttFilterFloatingTemplate', component: () => import('@/views/gantt/filter/floating/template/CodeExample.vue') }
+          ]
+        },
+        { path: 'transfer', name: 'ComponentGanttFilterTransfer', component: () => import('@/views/gantt/filter/transfer/CodeExample.vue') },
+        { path: 'maxHeight', name: 'ComponentGanttFilterMaxHeight', component: () => import('@/views/gantt/filter/maxHeight/CodeExample.vue') },
+        {
+          path: 'template',
+          children: [
+            { path: 'filter', name: 'ComponentGanttFilterTemplateFilter', component: () => import('@/views/gantt/filter/template/filter/CodeExample.vue') }
+          ]
+        }
+      ]
+    },
+    {
+      path: 'filterRender',
+      component: RouteLayout,
+      children: [
+        { path: 'vxe-input', name: 'ComponentGanttFilterRenderVxeInput', component: () => import('@/views/gantt/filterRender/vxe-input/CodeExample.vue') },
+        { path: 'vxe-number-input', name: 'ComponentGanttFilterRenderVxeNumberInput', component: () => import('@/views/gantt/filterRender/vxe-number-input/CodeExample.vue') },
+        { path: 'vxe-select', name: 'ComponentGanttFilterRenderVxeSelect', component: () => import('@/views/gantt/filterRender/vxe-select/CodeExample.vue') },
+        { path: 'vxe-date-picker', name: 'ComponentGanttFilterRenderVxeDatePicker', component: () => import('@/views/gantt/filterRender/vxe-date-picker/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'filterTemplate',
+      component: RouteLayout,
+      children: [
+        { path: 'vxe-input', name: 'ComponentGanttFilterTemplateVxeInput', component: () => import('@/views/gantt/filterTemplate/vxe-input/CodeExample.vue') },
+        { path: 'vxe-select', name: 'ComponentGanttFilterTemplateVxeSelect', component: () => import('@/views/gantt/filterTemplate/vxe-select/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'editRender',
+      component: RouteLayout,
+      children: [
+        { path: 'input', name: 'ComponentGanttEditRenderInput', component: () => import('@/views/gantt/editRender/input/CodeExample.vue') },
+        { path: 'select', name: 'ComponentGanttEditRenderSelect', component: () => import('@/views/gantt/editRender/select/CodeExample.vue') },
+        { path: 'vxe-input', name: 'ComponentGanttEditRenderVxeInput', component: () => import('@/views/gantt/editRender/vxe-input/CodeExample.vue') },
+        { path: 'vxe-number-input', name: 'ComponentGanttEditRenderVxeNumberInput', component: () => import('@/views/gantt/editRender/vxe-number-input/CodeExample.vue') },
+        { path: 'vxe-icon-picker', name: 'ComponentGanttEditRenderVxeIconPicker', component: () => import('@/views/gantt/editRender/vxe-icon-picker/CodeExample.vue') },
+        { path: 'vxe-color-picker', name: 'ComponentGanttEditRenderVxeColorPicker', component: () => import('@/views/gantt/editRender/vxe-color-picker/CodeExample.vue') },
+        { path: 'vxe-date-picker', name: 'ComponentGanttEditRenderVxeDatePicker', component: () => import('@/views/gantt/editRender/vxe-date-picker/CodeExample.vue') },
+        { path: 'vxe-date-range-picker', name: 'ComponentGanttEditRenderVxeDateRangePicker', component: () => import('@/views/gantt/editRender/vxe-date-range-picker/CodeExample.vue') },
+        { path: 'vxe-select', name: 'ComponentGanttEditRenderVxeSelect', component: () => import('@/views/gantt/editRender/vxe-select/CodeExample.vue') },
+        { path: 'vxe-tree-select', name: 'ComponentGanttEditRenderVxeTreeSelect', component: () => import('@/views/gantt/editRender/vxe-tree-select/CodeExample.vue') },
+        { path: 'vxe-cascader', name: 'ComponentGanttEditRenderVxeCascader', component: () => import('@/views/gantt/editRender/vxe-cascader/CodeExample.vue') },
+        { path: 'vxe-table-select', name: 'ComponentGanttEditRenderVxeTableSelect', component: () => import('@/views/gantt/editRender/vxe-table-select/CodeExample.vue') },
+        { path: 'events', name: 'ComponentGanttEditRenderEvents', component: () => import('@/views/gantt/editRender/events/CodeExample.vue') },
+        { path: 'beforeEdit', name: 'ComponentGanttEditRenderBeforeEdit', component: () => import('@/views/gantt/editRender/beforeEdit/CodeExample.vue') },
+        { path: 'enabled', name: 'ComponentGanttEditRenderEnabled', component: () => import('@/views/gantt/editRender/enabled/CodeExample.vue') },
+        { path: 'disableEdit', name: 'ComponentGanttEditRenderDisableEdit', component: () => import('@/views/gantt/editRender/disableEdit/CodeExample.vue') },
+        { path: 'readonly', name: 'ComponentGanttEditRenderReadonly', component: () => import('@/views/gantt/editRender/readonly/CodeExample.vue') },
+        {
+          path: 'customRenser',
+          component: RouteLayout,
+          children: [
+            { path: 'myInput', name: 'ComponentGanttEditRenderCustomRenserMyInput', component: () => import('@/views/gantt/editRender/customRenser/myInput/CodeExample.vue') },
+            { path: 'mixLabel', name: 'ComponentGanttEditRenderCustomRenserMixLabel', component: () => import('@/views/gantt/editRender/customRenser/mixLabel/CodeExample.vue') }
+          ]
+        }
+      ]
+    },
+    {
+      path: 'editTemplate',
+      component: RouteLayout,
+      children: [
+        { path: 'input', name: 'ComponentGanttEditTemplateInput', component: () => import('@/views/gantt/editTemplate/input/CodeExample.vue') },
+        { path: 'select', name: 'ComponentGanttEditTemplateSelect', component: () => import('@/views/gantt/editTemplate/select/CodeExample.vue') },
+        { path: 'vxe-button', name: 'ComponentGanttEditTemplateVxeButton', component: () => import('@/views/gantt/editTemplate/vxe-button/CodeExample.vue') },
+        { path: 'vxe-input', name: 'ComponentGanttEditTemplateVxeInput', component: () => import('@/views/gantt/editTemplate/vxe-input/CodeExample.vue') },
+        { path: 'vxe-number-input', name: 'ComponentGanttEditTemplateVxeNumberInput', component: () => import('@/views/gantt/editTemplate/vxe-number-input/CodeExample.vue') },
+        { path: 'vxe-icon-picker', name: 'ComponentGanttEditTemplateVxeIconPicker', component: () => import('@/views/gantt/editTemplate/vxe-icon-picker/CodeExample.vue') },
+        { path: 'vxe-date-picker', name: 'ComponentGanttEditTemplateVxeDatePicker', component: () => import('@/views/gantt/editTemplate/vxe-date-picker/CodeExample.vue') },
+        { path: 'vxe-date-range-picker', name: 'ComponentGanttEditTemplateVxeDateRangePicker', component: () => import('@/views/gantt/editTemplate/vxe-date-range-picker/CodeExample.vue') },
+        { path: 'vxe-select', name: 'ComponentGanttEditTemplateVxeSelect', component: () => import('@/views/gantt/editTemplate/vxe-select/CodeExample.vue') },
+        { path: 'vxe-tree-select', name: 'ComponentGanttEditTemplateVxeTreeSelect', component: () => import('@/views/gantt/editTemplate/vxe-tree-select/CodeExample.vue') },
+        { path: 'vxe-cascader', name: 'ComponentGanttEditTemplateVxeCascader', component: () => import('@/views/gantt/editTemplate/vxe-cascader/CodeExample.vue') },
+        { path: 'vxe-table-select', name: 'ComponentGanttEditTemplateVxeTableSelect', component: () => import('@/views/gantt/editTemplate/vxe-table-select/CodeExample.vue') },
+        { path: 'vxe-pulldown', name: 'ComponentGanttEditTemplateVxePulldown', component: () => import('@/views/gantt/editTemplate/vxe-pulldown/CodeExample.vue') },
+        { path: 'vxe-modal', name: 'ComponentGanttEditTemplateVxeModal', component: () => import('@/views/gantt/editTemplate/vxe-modal/CodeExample.vue') },
+        { path: 'vxe-drawer', name: 'ComponentGanttEditTemplateVxeDrawer', component: () => import('@/views/gantt/editTemplate/vxe-drawer/CodeExample.vue') },
+        { path: 'beforeEdit', name: 'ComponentGanttEditTemplateBeforeEdit', component: () => import('@/views/gantt/editTemplate/beforeEdit/CodeExample.vue') },
+        { path: 'disableEdit', name: 'ComponentGanttEditTemplateDisableEdit', component: () => import('@/views/gantt/editTemplate/disableEdit/CodeExample.vue') }
+      ]
+    },
+    {
+      path: 'events',
+      component: RouteLayout,
+      children: [
+        { path: 'ready', name: 'ComponentGanttEventsReady', component: () => import('@/views/gantt/events/ready/CodeExample.vue') },
+        { path: 'rendered', name: 'ComponentGanttEventsRendered', component: () => import('@/views/gantt/events/rendered/CodeExample.vue') },
+        { path: 'click', name: 'ComponentGanttEventsClick', component: () => import('@/views/gantt/events/click/CodeExample.vue') },
+        { path: 'scroll', name: 'ComponentGanttEventsScroll', component: () => import('@/views/gantt/events/scroll/CodeExample.vue') }
+      ]
+    },
+    {
       path: 'other',
       component: RouteLayout,
       children: [

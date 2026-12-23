@@ -970,6 +970,190 @@ export const ganttNavConfig: NavVO = {
         // 定位行、定位列、定位任务
         { i18nKey: 'app.compMenu.ganttOtherScrollTo', routerLink: { name: 'ComponentGanttOtherScrollTo' } }
       ]
+    },
+    {
+      // 筛选
+      i18nKey: 'app.compMenu.ganttFilter',
+      children: [
+        // 数据筛选
+        { i18nKey: 'app.compMenu.ganttFilterBase', routerLink: { name: 'ComponentGanttFilterBase' } },
+        // 实现表尾合计
+        { i18nKey: 'app.compMenu.ganttFilterFooter', routerLink: { name: 'ComponentGanttFilterFooter' } },
+        // 自定义图标
+        { i18nKey: 'app.compMenu.ganttFilterIcon', routerLink: { name: 'ComponentGanttFilterIcon' } },
+        // 显示隐藏图标
+        { i18nKey: 'app.compMenu.ganttFilterIconVisibleMethod', routerLink: { name: 'ComponentGanttFilterIconVisibleMethod' } },
+        // 服务端筛选
+        { i18nKey: 'app.compMenu.ganttFilterRemote', routerLink: { name: 'ComponentGanttFilterRemote' } },
+        // 服务端分页筛选
+        { i18nKey: 'app.compMenu.ganttFilterPager', routerLink: { name: 'ComponentGanttFilterPager' } },
+        // 树结构
+        { i18nKey: 'app.compMenu.ganttFilterTree', routerLink: { name: 'ComponentGanttFilterTree' } },
+        // 手动弹出
+        { i18nKey: 'app.compMenu.ganttFilterManual', routerLink: { name: 'ComponentGanttFilterManual' } },
+        // 手动筛选
+        { i18nKey: 'app.compMenu.ganttFilterSetFilter', routerLink: { name: 'ComponentGanttFilterSetFilter' } },
+        {
+          // 浮动筛选
+          i18nKey: 'app.compMenu.ganttFloatingFilter',
+          children: [
+            { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeInput' } },
+            { title: 'VxeNumberInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeNumberInput' } },
+            { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeSelect' } },
+            { title: 'VxeDatePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDatePicker' } },
+            { title: 'VxeDateRangePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDateRangePicker' } },
+            { title: 'VxeTreeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeTreeSelect' } },
+            // 显示图标
+            { i18nKey: 'app.compMenu.ganttFilterFloatingShowIcon', routerLink: { name: 'ComponentGanttFilterFloatingShowIcon' } },
+            // 显示位置
+            { i18nKey: 'app.compMenu.ganttFilterFloatingPosition', routerLink: { name: 'ComponentGanttFilterFloatingPosition' } },
+            // 完整筛选
+            { i18nKey: 'app.compMenu.ganttFilterFloatingFull', routerLink: { name: 'ComponentGanttFilterFloatingFull' } },
+            // 分组表头
+            { i18nKey: 'app.compMenu.ganttFilterFloatingGroup', routerLink: { name: 'ComponentGanttFilterFloatingGroup' } },
+            // 服务端筛选
+            { i18nKey: 'app.compMenu.ganttFilterFloatingRemote', routerLink: { name: 'ComponentGanttFilterFloatingRemote' } },
+            // 自定义样式
+            { i18nKey: 'app.compMenu.ganttFilterFloatingClassName', routerLink: { name: 'ComponentGanttFilterFloatingClassName' } },
+            // 自定义插槽模板
+            { i18nKey: 'app.compMenu.ganttFilterFloatingTemplate', routerLink: { name: 'ComponentGanttFilterFloatingTemplate' } }
+          ]
+        },
+        // 挂载到 body 中
+        { i18nKey: 'app.compMenu.ganttFilterTransfer', routerLink: { name: 'ComponentGanttFilterTransfer' } },
+        // 最大高度
+        { i18nKey: 'app.compMenu.ganttFilterMaxHeight', routerLink: { name: 'ComponentGanttFilterMaxHeight' } },
+        {
+          // 自定义插槽模板
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
+          children: [
+            // 自定义筛选内容模板
+            { i18nKey: 'app.compMenu.ganttFilterTemplateFilter', routerLink: { name: 'ComponentGanttFilterTemplateFilter' } }
+          ]
+        }
+      ]
+    },
+    {
+      // 筛选 - 渲染 - 配置式
+      i18nKey: 'app.compMenu.ganttFilterRenderConfig',
+      children: [
+        { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterRenderVxeInput' } },
+        { title: 'VxeNumberInput', routerLink: { name: 'ComponentGanttFilterRenderVxeNumberInput' } },
+        { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterRenderVxeSelect' } },
+        { title: 'VxeDatePicker', routerLink: { name: 'ComponentGanttFilterRenderVxeDatePicker' } }
+      ]
+    },
+    {
+      // 筛选 - 渲染 - 插槽式
+      i18nKey: 'app.compMenu.ganttFilterRenderSlot',
+      children: [
+        { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterTemplateVxeInput' } },
+        { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterTemplateVxeSelect' } }
+      ]
+    },
+    {
+      // 可编辑 - 渲染 - 配置式
+      i18nKey: 'app.compMenu.ganttEditableRenderConfig',
+      children: [
+        // input 原生-输入框
+        { i18nKey: 'app.compMenu.ganttEditRenderInput', routerLink: { name: 'ComponentGanttEditRenderInput' } },
+        // select 原生-下拉框
+        { i18nKey: 'app.compMenu.ganttEditRenderSelect', routerLink: { name: 'ComponentGanttEditRenderSelect' } },
+        // VxeInput 单行输入框
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeInput', routerLink: { name: 'ComponentGanttEditRenderVxeInput' } },
+        // VxeNumberInput 数值输入
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeNumberInput', routerLink: { name: 'ComponentGanttEditRenderVxeNumberInput' } },
+        // VxeIconPicker 图标选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeIconPicker', routerLink: { name: 'ComponentGanttEditRenderVxeIconPicker' } },
+        // VxeColorPicker 颜色选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeColorPicker', routerLink: { name: 'ComponentGanttEditRenderVxeColorPicker' } },
+        // VxeDatePicker 日期选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeDatePicker', routerLink: { name: 'ComponentGanttEditRenderVxeDatePicker' } },
+        // VxeDateRangePicker 日期范围选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeDateRangePicker', routerLink: { name: 'ComponentGanttEditRenderVxeDateRangePicker' } },
+        // VxeSelect 下拉选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeSelect', routerLink: { name: 'ComponentGanttEditRenderVxeSelect' } },
+        // VxeTreeSelect 下拉树选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeTreeSelect', routerLink: { name: 'ComponentGanttEditRenderVxeTreeSelect' } },
+        // VxeCascader 级联选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeCascader', routerLink: { name: 'ComponentGanttEditRenderVxeCascader' } },
+        // VxeTableSelect 下拉表格选择
+        { i18nKey: 'app.compMenu.ganttEditRenderVxeTableSelect', routerLink: { name: 'ComponentGanttEditRenderVxeTableSelect' } },
+        // 启用与关闭
+        { i18nKey: 'app.compMenu.ganttEditRenderEnabled', routerLink: { name: 'ComponentGanttEditRenderEnabled' } },
+        // 禁用编辑
+        { i18nKey: 'app.compMenu.ganttEditRenderDisableEdit', routerLink: { name: 'ComponentGanttEditRenderDisableEdit' } },
+        // 切换编辑与只读
+        { i18nKey: 'app.compMenu.ganttEditRenderReadonly', routerLink: { name: 'ComponentGanttEditRenderReadonly' } },
+        // 阻止激活编辑
+        { i18nKey: 'app.compMenu.ganttEditRenderBeforeEdit', routerLink: { name: 'ComponentGanttEditRenderBeforeEdit' } },
+        // 事件监听
+        { i18nKey: 'app.compMenu.ganttEditRenderEvents', routerLink: { name: 'ComponentGanttEditRenderEvents' } },
+        {
+          // 自定义渲染器
+          i18nKey: 'app.compMenu.ganttCustomRenderer',
+          children: [
+            // 实现输入框渲染器
+            { i18nKey: 'app.compMenu.ganttEditRenderCustomRenserMyInput', routerLink: { name: 'ComponentGanttEditRenderCustomRenserMyInput' } },
+            // 渲染器组合使用
+            { i18nKey: 'app.compMenu.ganttEditRenderCustomRenserMixLabel', routerLink: { name: 'ComponentGanttEditRenderCustomRenserMixLabel' } }
+          ]
+        }
+      ]
+    },
+    {
+      // 可编辑 - 渲染 - 插槽式
+      i18nKey: 'app.compMenu.ganttEditableRenderSlot',
+      children: [
+        // input 原生-输入框
+        { i18nKey: 'app.compMenu.ganttEditTemplateInput', routerLink: { name: 'ComponentGanttEditTemplateInput' } },
+        // select 原生-下拉框
+        { i18nKey: 'app.compMenu.ganttEditTemplateSelect', routerLink: { name: 'ComponentGanttEditTemplateSelect' } },
+        // VxeButton 按钮
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeButton', routerLink: { name: 'ComponentGanttEditTemplateVxeButton' } },
+        // VxeInput 单行输入框
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeInput', routerLink: { name: 'ComponentGanttEditTemplateVxeInput' } },
+        // VxeNumberInput 数值输入
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeNumberInput', routerLink: { name: 'ComponentGanttEditTemplateVxeNumberInput' } },
+        // VxeIconPicker 图标选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeIconPicker', routerLink: { name: 'ComponentGanttEditTemplateVxeIconPicker' } },
+        // VxeDatePicker 日期选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeDatePicker', routerLink: { name: 'ComponentGanttEditTemplateVxeDatePicker' } },
+        // VxeDateRangePicker 日期范围选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeDateRangePicker', routerLink: { name: 'ComponentGanttEditTemplateVxeDateRangePicker' } },
+        // VxeSelect 下拉选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeSelect', routerLink: { name: 'ComponentGanttEditTemplateVxeSelect' } },
+        // VxeTreeSelect 下拉树选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeTreeSelect', routerLink: { name: 'ComponentGanttEditTemplateVxeTreeSelect' } },
+        // VxeCascader 级联选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeCascader', routerLink: { name: 'ComponentGanttEditTemplateVxeCascader' } },
+        // VxeTableSelect 下拉表格选择
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeTableSelect', routerLink: { name: 'ComponentGanttEditTemplateVxeTableSelect' } },
+        // VxePulldown 下拉容器
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxePulldown', routerLink: { name: 'ComponentGanttEditTemplateVxePulldown' } },
+        // VxeModal 弹窗
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeModal', routerLink: { name: 'ComponentGanttEditTemplateVxeModal' } },
+        // VxeDrawer 抽屉
+        { i18nKey: 'app.compMenu.ganttEditTemplateVxeDrawer', routerLink: { name: 'ComponentGanttEditTemplateVxeDrawer' } },
+        // 阻止激活编辑
+        { i18nKey: 'app.compMenu.ganttEditTemplateBeforeEdit', routerLink: { name: 'ComponentGanttEditTemplateBeforeEdit' } },
+        // 禁用编辑
+        { i18nKey: 'app.compMenu.ganttEditTemplateDisableEdit', routerLink: { name: 'ComponentGanttEditTemplateDisableEdit' } }
+      ]
+    },
+    {
+      // 事件监听
+      i18nKey: 'app.compMenu.ganttEventListen',
+      children: [
+        // 准备就绪
+        { i18nKey: 'app.compMenu.ganttEventsReady', routerLink: { name: 'ComponentGanttEventsReady' } },
+        // 数据加载事件
+        { i18nKey: 'app.compMenu.ganttEventsRendered', routerLink: { name: 'ComponentGanttEventsRendered' } },
+        // 点击/双击事件
+        { i18nKey: 'app.compMenu.ganttEventsClick', routerLink: { name: 'ComponentGanttEventsClick' } },
+        // 滚动事件
+        { i18nKey: 'app.compMenu.ganttEventsScroll', routerLink: { name: 'ComponentGanttEventsScroll' } }
+      ]
     }
   ]
 }

@@ -1,0 +1,11 @@
+<template>
+  <div>
+    <CodeLight path="gantt/editRender/events/Demo1">
+      <template #tip>
+        <vxe-tip status="primary" title="事件监听">
+          <div>使用渲染器时，事件由 <ApiLink name="gantt" prop="edit-render" />.events 传入，如果渲染器有实现对应的事件则有效，否则无效</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+  </div>
+</template>

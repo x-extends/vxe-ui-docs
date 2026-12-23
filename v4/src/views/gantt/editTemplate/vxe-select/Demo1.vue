@@ -1,0 +1,99 @@
+<template>
+  <div>
+    <vxe-gantt v-bind="ganttOptions">
+      <template #edit_name="{ row }">
+        <vxe-input v-model="row.name"></vxe-input>
+      </template>
+      <template #default_name="{ row }">
+        <span>{{ row.name }}</span>
+      </template>
+
+      <template #edit_sex="{ row }">
+        <vxe-select v-model="row.sex" :options="sexOptions"></vxe-select>
+      </template>
+      <template #default_sex="{ row }">
+        <span>{{ formatSexLabel([row.sex]) }}</span>
+      </template>
+
+      <template #edit_sexList="{ row }">
+        <vxe-select v-model="row.sexList" :options="sexOptions" multiple></vxe-select>
+      </template>
+      <template #default_sexList="{ row }">
+        <span>{{ formatSexLabel(row.sexList) }}</span>
+      </template>
+    </vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive, ref } from 'vue'
+import { VxeSelectPropTypes } from 'vxe-pc-ui'
+import type { VxeGanttProps } from 'vxe-gantt'
+
+interface RowVO {
+  id: number
+  name: string
+  role: string
+  sex: string
+  sexList: string[]
+  type: string
+  typeList: string[]
+  start: string
+  end: string
+  progress: number
+}
+
+const sexOptions = ref<VxeSelectPropTypes.Options>([])
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  border: true,
+  taskConfig: {
+    titleField: 'name'
+  },
+  taskBarConfig: {
+    showProgress: true,
+    showContent: true
+  },
+  taskViewConfig: {
+    tableStyle: {
+      width: 480
+    }
+  },
+  rowConfig: {
+    keyField: 'id'
+  },
+  editConfig: {
+    trigger: 'click',
+    mode: 'row'
+  },
+  columns: [
+    { type: 'seq', width: 70 },
+    { field: 'name', title: '姓名', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'sex', title: '下拉框', width: 200, editRender: {}, slots: { edit: 'edit_sex', default: 'default_sex' } },
+    { field: 'sexList', title: '下拉框多选', width: 200, editRender: {}, slots: { edit: 'edit_sexList', default: 'default_sexList' } }
+  ],
+  data: [
+    { id: 10001, name: '张三1', role: 'role2', sex: '', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, name: '李四2', role: 'role10', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10003, name: '王五3', role: 'role200', sex: '男', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+  ]
+})
+
+const formatSexLabel = (sexList: string[]) => {
+  if (sexList) {
+    return sexList.map(sex => {
+      const item = sexOptions.value.find(item => item.value === sex)
+      return item ? item.label : sex
+    }).join(',')
+  }
+  return ''
+}
+
+// 模拟后端接口
+setTimeout(() => {
+  sexOptions.value = [
+    { label: '女', value: '女' },
+    { label: '男', value: '男' }
+  ]
+}, 300)
+</script>

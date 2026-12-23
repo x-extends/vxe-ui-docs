@@ -1,0 +1,62 @@
+<template>
+  <div>
+    <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { reactive } from 'vue'
+import type { VxeColumnPropTypes } from 'vxe-table'
+
+import type { VxeGanttProps } from 'vxe-gantt'
+
+interface RowVO {
+  id: number
+  name: string
+  icon1: string
+  icon2: string
+  start: string
+  end: string
+  progress: number
+}
+
+const icon2EditRender = reactive<VxeColumnPropTypes.EditRender<RowVO>>({
+  name: 'VxeIconPicker',
+  options: [
+    'home', 'company', 'comment', 'setting', 'send', 'envelope', 'envelope-open', 'bell', 'search', 'print', 'pc', 'goods', 'chart-line', 'edit', 'delete', 'save', 'sunny', 'rmb', 'usd', 'user'
+  ]
+})
+
+const ganttOptions = reactive<VxeGanttProps<RowVO>>({
+  border: true,
+  taskConfig: {
+    titleField: 'name'
+  },
+  taskBarConfig: {
+    showProgress: true,
+    showContent: true
+  },
+  taskViewConfig: {
+    tableStyle: {
+      width: 480
+    }
+  },
+  rowConfig: {
+    keyField: 'id'
+  },
+  editConfig: {
+    trigger: 'click',
+    mode: 'row'
+  },
+  columns: [
+    { type: 'seq', width: 70 },
+    { field: 'name', title: '姓名', minWidth: 180, editRender: { name: 'VxeInput', props: { clearable: true } } },
+    { field: 'icon1', title: '图标1', width: 100, editRender: { name: 'VxeIconPicker' } },
+    { field: 'icon2', title: '图标2', width: 100, editRender: icon2EditRender }
+  ],
+  data: [
+    { id: 10001, name: '张三1', icon1: '', icon2: 'vxe-icon-home', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, name: '李四2', icon1: 'vxe-icon-home', icon2: '', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+  ]
+})
+</script>
