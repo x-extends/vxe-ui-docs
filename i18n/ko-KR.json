@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "파일 다운로드",
       "uploadFileBeforeDownloadMethod": "다운로드 차단",
       "uploadFileMultiple": "다중 선택 모드",
+      "uploadFileDirectory": "폴더 업로드",
       "uploadFileShowList": "목록 표시",
       "uploadFileTip": "팁",
       "uploadFileDragToUpload": "드래그 앤 드롭 업로드",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "파일 다운로드",
       "uploadImageBeforeDownloadMethod": "다운로드 차단",
       "uploadImageMultiple": "다중 선택 모드",
+      "uploadImageDirectory": "폴더 업로드",
       "uploadImageShowList": "목록 표시",
       "uploadImageTip": "팁",
       "uploadImageDragToUpload": "드래그 앤 드롭 업로드",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "기본사항"
+        "gridBase": "기본사항",
+        "tableBase": "기본사항"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "XLSX 내보내기",
+        "gridVn": "가상 스크롤(매우 큰 데이터 볼륨)",
+        "tableBase": "XLSX 내보내기",
+        "tableVn": "가상 스크롤(매우 큰 데이터 볼륨)",
+        "gridPivotBase": "XLSX 내보내기",
+        "gridPivotScroll": "가상 스크롤(매우 큰 데이터 볼륨)",
+        "tablePivotBase": "XLSX 내보내기",
+        "tablePivotScroll": "가상 스크롤(매우 큰 데이터 볼륨)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "셀 메뉴를 마우스 오른쪽 버튼으로 클릭하십시오",
+        "tableBase": "셀 메뉴를 마우스 오른쪽 버튼으로 클릭하십시오",
+        "gridPivotBase": "셀 메뉴를 마우스 오른쪽 버튼으로 클릭하십시오",
+        "tablePivotBase": "셀 메뉴를 마우스 오른쪽 버튼으로 클릭하십시오"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "막대 차트",
+        "gridPie": "원형 차트",
+        "gridRate": "등급",
+        "tableBar": "막대 차트",
+        "tablePie": "원형 차트",
+        "tableRate": "등급",
+        "ganttBar": "막대 차트",
+        "ganttPie": "원형 차트",
+        "gridPivotBase": "간단한 차트 렌더링",
+        "tablePivotBase": "간단한 차트 렌더링"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "셀 차트",
+        "gridFormatCell": "셀 서식 지정",
+        "gridRowGroupCount": "그룹 합계",
+        "tableBase": "셀 차트",
+        "tableFormatCell": "셀 서식 지정",
+        "tableRowGroupCount": "그룹 합계"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "검색 및 교체",
         "multiLine": "여러 줄 문자",
         "areaMenu": "공식 플러그인 - 마우스 오른쪽 버튼 클릭 메뉴",
-        "areaCellMenu": "셀 메뉴를 마우스 오른쪽 버튼으로 클릭하십시오",
         "areaEdit": "편집 가능한",
         "areaEditDisabled": "셀 편집을 비활성화합니다",
         "areaEditValid": "데이터 검증",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "단일 영역을 수동으로 작동합니다",
         "areaHandleMultiArea": "여러 지역의 수동 작동",
         "areaChart": "공식 플러그인 - 셀 차트",
-        "chartBar": "막대 차트",
-        "chartPie": "원형 차트",
-        "chartRate": "등급",
         "areaCellChart": "간단한 차트를 렌더링합니다",
         "areaEcharts": "타사 플러그인 -ECHARTS 차트",
-        "areaBasicsEcharts": "셀 차트",
-        "formatCell": "셀 서식 지정",
         "areaExceljs": "타사 플러그인-Exceljs 가져 오기 및 내보내기",
-        "areaExportExceljs": "XLSX 내보내기",
-        "vnExport": "가상 스크롤(매우 큰 데이터 볼륨)",
         "areaJspdf": "타사 플러그인 -JSPDF 내보내기",
         "scroll": "가상 스크롤 (초대형 데이터 스케일 테이블)",
         "scrollVertical": "수직 스크롤",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "사용자 정의 그룹 콘텐츠 템플릿",
         "templateGroupValues": "사용자 정의 그룹화된 열 집계 데이터 템플릿",
         "exceljs": "타사 플러그인 - exceljs 가져오기 및 내보내기",
-        "exportXlsx": "xlsx 내보내기",
-        "vnExport": "가상 스크롤(매우 큰 데이터 볼륨)",
         "menu": "공식 플러그인 - 마우스 오른쪽 버튼 클릭 메뉴",
         "menuBase": "셀 마우스 오른쪽 버튼 클릭 메뉴",
-        "chart": "공식 플러그인 - 셀 차트",
-        "chartBase": "간단한 차트 렌더링",
-        "chartBar": "막대 차트",
-        "chartPie": "원형 차트"
+        "chart": "공식 플러그인 - 셀 차트"
       }
     },
     "filtersComplexInput": {

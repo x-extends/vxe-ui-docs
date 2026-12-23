@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "تنزيل ملف",
       "uploadFileBeforeDownloadMethod": "منع التنزيل",
       "uploadFileMultiple": "وضع الاختيار المتعدد",
+      "uploadFileDirectory": "تحميل المجلد",
       "uploadFileShowList": "إظهار القائمة",
       "uploadFileTip": "تلميح",
       "uploadFileDragToUpload": "رفع بالسحب",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "تنزيل ملف",
       "uploadImageBeforeDownloadMethod": "منع التنزيل",
       "uploadImageMultiple": "وضع الاختيار المتعدد",
+      "uploadImageDirectory": "تحميل المجلد",
       "uploadImageShowList": "إظهار القائمة",
       "uploadImageTip": "تلميح",
       "uploadImageDragToUpload": "رفع بالسحب",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "أساسي"
+        "gridBase": "أساسي",
+        "tableBase": "أساسي"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "تصدير xlsx",
+        "gridVn": "تمرير افتراضي (بيانات ضخمة)",
+        "tableBase": "تصدير xlsx",
+        "tableVn": "تمرير افتراضي (بيانات ضخمة)",
+        "gridPivotBase": "تصدير xlsx",
+        "gridPivotScroll": "تمرير افتراضي (بيانات ضخمة)",
+        "tablePivotBase": "تصدير xlsx",
+        "tablePivotScroll": "تمرير افتراضي (بيانات ضخمة)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "قائمة سياق الخلية",
+        "tableBase": "قائمة سياق الخلية",
+        "gridPivotBase": "قائمة سياق الخلية",
+        "tablePivotBase": "قائمة سياق الخلية"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "مخطط شريطي",
+        "gridPie": "مخطط دائري",
+        "gridRate": "تقييم",
+        "tableBar": "مخطط شريطي",
+        "tablePie": "مخطط دائري",
+        "tableRate": "تقييم",
+        "ganttBar": "مخطط شريطي",
+        "ganttPie": "مخطط دائري",
+        "gridPivotBase": "عرض مخططات بسيطة",
+        "tablePivotBase": "عرض مخططات بسيطة"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "مخطط الخلية",
+        "gridFormatCell": "تنسيق الخلية",
+        "gridRowGroupCount": "مجموع المجموعة",
+        "tableBase": "مخطط الخلية",
+        "tableFormatCell": "تنسيق الخلية",
+        "tableRowGroupCount": "مجموع المجموعة"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "بحث واستبدال",
         "multiLine": "نص متعدد الأسطر",
         "areaMenu": "إضافة رسمية - قائمة السياق",
-        "areaCellMenu": "قائمة سياق الخلية",
         "areaEdit": "قابل للتعديل",
         "areaEditDisabled": "تعطيل تعديل الخلية",
         "areaEditValid": "تحقق البيانات",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "عملية يدوية لمنطقة واحدة",
         "areaHandleMultiArea": "عملية يدوية لمناطق متعددة",
         "areaChart": "إضافة رسمية - مخطط الخلية",
-        "chartBar": "مخطط شريطي",
-        "chartPie": "مخطط دائري",
-        "chartRate": "تقييم",
         "areaCellChart": "عرض مخططات بسيطة",
         "areaEcharts": "إضافة خارجية - مخططات echarts",
-        "areaBasicsEcharts": "مخطط الخلية",
-        "formatCell": "تنسيق الخلية",
         "areaExceljs": "إضافة خارجية - استيراد/تصدير exceljs",
-        "areaExportExceljs": "تصدير xlsx",
-        "vnExport": "تمرير افتراضي (بيانات ضخمة)",
         "areaJspdf": "إضافة خارجية - تصدير jspdf",
         "scroll": "تمرير افتراضي (جدول بيانات ضخم)",
         "scrollVertical": "تمرير افتراضي رأسي",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "قالب محتوى مجموعة مخصص",
         "templateGroupValues": "قالب بيانات تجميع أعمدة المجموعة المخصص",
         "exceljs": "إضافة خارجية - استيراد/تصدير exceljs",
-        "exportXlsx": "تصدير xlsx",
-        "vnExport": "تمرير افتراضي (بيانات ضخمة)",
         "menu": "إضافة رسمية - قائمة السياق",
         "menuBase": "قائمة سياق الخلية",
-        "chart": "إضافة رسمية - مخطط الخلية",
-        "chartBase": "عرض مخططات بسيطة",
-        "chartBar": "مخطط شريطي",
-        "chartPie": "مخطط دائري"
+        "chart": "إضافة رسمية - مخطط الخلية"
       }
     },
     "filtersComplexInput": {

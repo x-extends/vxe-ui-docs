@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "下載文件",
       "uploadFileBeforeDownloadMethod": "阻止下載",
       "uploadFileMultiple": "多選模式",
+      "uploadFileDirectory": "文件夾上傳",
       "uploadFileShowList": "顯示列表",
       "uploadFileTip": "提示",
       "uploadFileDragToUpload": "拖拽上傳",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "下載文件",
       "uploadImageBeforeDownloadMethod": "阻止下載",
       "uploadImageMultiple": "多選模式",
+      "uploadImageDirectory": "文件夾上傳",
       "uploadImageShowList": "顯示列表",
       "uploadImageTip": "提示",
       "uploadImageDragToUpload": "拖拽上傳",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "基礎"
+        "gridBase": "基礎",
+        "tableBase": "基礎"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "導出 xlsx",
+        "gridVn": "虛擬滾動（超大數據量）",
+        "tableBase": "導出 xlsx",
+        "tableVn": "虛擬滾動（超大數據量）",
+        "gridPivotBase": "導出 xlsx",
+        "gridPivotScroll": "虛擬滾動（超大數據量）",
+        "tablePivotBase": "導出 xlsx",
+        "tablePivotScroll": "虛擬滾動（超大數據量）"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "單元格右鍵菜單",
+        "tableBase": "單元格右鍵菜單",
+        "gridPivotBase": "單元格右鍵菜單",
+        "tablePivotBase": "單元格右鍵菜單"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "柱狀圖",
+        "gridPie": "餅圖",
+        "gridRate": "評分",
+        "tableBar": "柱狀圖",
+        "tablePie": "餅圖",
+        "tableRate": "評分",
+        "ganttBar": "柱狀圖",
+        "ganttPie": "餅圖",
+        "gridPivotBase": "渲染簡單圖表",
+        "tablePivotBase": "渲染簡單圖表"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "單元格圖表",
+        "gridFormatCell": "格式化單元格",
+        "gridRowGroupCount": "分組合計",
+        "tableBase": "單元格圖表",
+        "tableFormatCell": "格式化單元格",
+        "tableRowGroupCount": "分組合計"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "查找與替換",
         "multiLine": "多行文本",
         "areaMenu": "官方插件 - 右鍵菜單",
-        "areaCellMenu": "單元格右鍵菜單",
         "areaEdit": "可編輯",
         "areaEditDisabled": "禁用單元格編輯",
         "areaEditValid": "數據校驗",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "手動操作單區域",
         "areaHandleMultiArea": "手動操作多區域",
         "areaChart": "官方插件 - 單元格圖表",
-        "chartBar": "柱狀圖",
-        "chartPie": "餅圖",
-        "chartRate": "評分",
         "areaCellChart": "渲染簡單圖表",
         "areaEcharts": "第三方插件 - echarts 圖表",
-        "areaBasicsEcharts": "單元格圖表",
-        "formatCell": "格式化單元格",
         "areaExceljs": "第三方插件 - exceljs 導入導出",
-        "areaExportExceljs": "導出 xlsx",
-        "vnExport": "虛擬滾動（超大數據量）",
         "areaJspdf": "第三方插件 - jspdf 導出",
         "scroll": "虛擬滾動（超大數據量表格）",
         "scrollVertical": "縱向虛擬滾動",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "自定義分組內容模板",
         "templateGroupValues": "自定義分組列聚合數據模板",
         "exceljs": "第三方插件 - exceljs 導入導出",
-        "exportXlsx": "導出 xlsx",
-        "vnExport": "虛擬滾動（超大數據量）",
         "menu": "官方插件 - 右鍵菜單",
         "menuBase": "單元格右鍵菜單",
-        "chart": "官方插件 - 單元格圖表",
-        "chartBase": "渲染簡單圖表",
-        "chartBar": "柱狀圖",
-        "chartPie": "餅圖"
+        "chart": "官方插件 - 單元格圖表"
       }
     },
     "filtersComplexInput": {

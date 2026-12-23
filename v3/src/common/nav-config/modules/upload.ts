@@ -39,6 +39,8 @@ export const uploadNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.uploadFileBeforeDownloadMethod', routerLink: { name: 'ComponentUploadFileBeforeDownloadMethod' } },
         // 多选模式
         { i18nKey: 'app.compMenu.uploadFileMultiple', routerLink: { name: 'ComponentUploadFileMultiple' } },
+        // 文件夹上传
+        { i18nKey: 'app.compMenu.uploadFileDirectory', routerLink: { name: 'ComponentUploadFileDirectory' } },
         // 显示列表
         { i18nKey: 'app.compMenu.uploadFileShowList', routerLink: { name: 'ComponentUploadFileShowList' } },
         // 提示
@@ -127,6 +129,8 @@ export const uploadNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.uploadImageBeforeDownloadMethod', routerLink: { name: 'ComponentUploadImageBeforeDownloadMethod' } },
         // 多选模式
         { i18nKey: 'app.compMenu.uploadImageMultiple', routerLink: { name: 'ComponentUploadImageMultiple' } },
+        // 文件夹上传
+        { i18nKey: 'app.compMenu.uploadImageDirectory', routerLink: { name: 'ComponentUploadImageDirectory' } },
         // 显示列表
         { i18nKey: 'app.compMenu.uploadImageShowList', routerLink: { name: 'ComponentUploadImageShowList' } },
         // 提示

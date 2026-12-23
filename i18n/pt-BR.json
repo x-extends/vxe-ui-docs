@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Baixar arquivo",
       "uploadFileBeforeDownloadMethod": "Bloquear downloads",
       "uploadFileMultiple": "Modo de seleção múltipla",
+      "uploadFileDirectory": "Upload de pasta",
       "uploadFileShowList": "mostrar lista",
       "uploadFileTip": "Dicas",
       "uploadFileDragToUpload": "Arrastar e soltar upload",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Baixar arquivo",
       "uploadImageBeforeDownloadMethod": "Bloquear downloads",
       "uploadImageMultiple": "Modo de seleção múltipla",
+      "uploadImageDirectory": "Upload de pasta",
       "uploadImageShowList": "mostrar lista",
       "uploadImageTip": "Dicas",
       "uploadImageDragToUpload": "Arrastar e soltar upload",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "Noções básicas"
+        "gridBase": "Noções básicas",
+        "tableBase": "Noções básicas"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "Exportar XLSX",
+        "gridVn": "Rolagem virtual (volume de dados muito grande)",
+        "tableBase": "Exportar XLSX",
+        "tableVn": "Rolagem virtual (volume de dados muito grande)",
+        "gridPivotBase": "Exportar XLSX",
+        "gridPivotScroll": "Rolagem virtual (volume de dados muito grande)",
+        "tablePivotBase": "Exportar XLSX",
+        "tablePivotScroll": "Rolagem virtual (volume de dados muito grande)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Clique com o botão direito do mouse no menu celular",
+        "tableBase": "Clique com o botão direito do mouse no menu celular",
+        "gridPivotBase": "Clique com o botão direito do mouse no menu celular",
+        "tablePivotBase": "Clique com o botão direito do mouse no menu celular"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "gráfico de barras",
+        "gridPie": "gráfico de pizza",
+        "gridRate": "Avaliação",
+        "tableBar": "gráfico de barras",
+        "tablePie": "gráfico de pizza",
+        "tableRate": "Avaliação",
+        "ganttBar": "gráfico de barras",
+        "ganttPie": "gráfico de pizza",
+        "gridPivotBase": "Renderizar um gráfico simples",
+        "tablePivotBase": "Renderizar um gráfico simples"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Gráfico de células",
+        "gridFormatCell": "Formatar células",
+        "gridRowGroupCount": "Total do grupo",
+        "tableBase": "Gráfico de células",
+        "tableFormatCell": "Formatar células",
+        "tableRowGroupCount": "Total do grupo"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Pesquise e substitua",
         "multiLine": "texto multilinha",
         "areaMenu": "Plug -in oficial - clique com o botão direito do mouse",
-        "areaCellMenu": "Clique com o botão direito do mouse no menu celular",
         "areaEdit": "Editável",
         "areaEditDisabled": "Desative a edição de células",
         "areaEditValid": "Verificação de dados",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Operar manualmente área única",
         "areaHandleMultiArea": "Operação manual de várias regiões",
         "areaChart": "Plug -in oficial - gráfico de células",
-        "chartBar": "gráfico de barras",
-        "chartPie": "gráfico de pizza",
-        "chartRate": "Avaliação",
         "areaCellChart": "Renderizar gráficos simples",
         "areaEcharts": "Plug-ins de terceiros-gráficos de echarts",
-        "areaBasicsEcharts": "Gráfico de células",
-        "formatCell": "Formatar células",
         "areaExceljs": "Plug-in de terceiros-Exceljs Importar e exportar",
-        "areaExportExceljs": "Exportar XLSX",
-        "vnExport": "Rolagem virtual (volume de dados muito grande)",
         "areaJspdf": "Plug-in de terceiros-exportação JSPDF",
         "scroll": "Rolagem virtual (tabela de escala de dados ultra-grande)",
         "scrollVertical": "Rolagem vertical",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Modelo de conteúdo de grupo personalizado",
         "templateGroupValues": "Modelo de dados de agregação de coluna agrupada personalizada",
         "exceljs": "Plug-in de terceiros - importação e exportação exceljs",
-        "exportXlsx": "Exportar xlsx",
-        "vnExport": "Rolagem virtual (volume de dados muito grande)",
         "menu": "Plug-in oficial - menu do botão direito",
         "menuBase": "Menu de clique com o botão direito da célula",
-        "chart": "Plug-in oficial - gráfico de células",
-        "chartBase": "Renderizar um gráfico simples",
-        "chartBar": "gráfico de barras",
-        "chartPie": "gráfico de pizza"
+        "chart": "Plug-in oficial - gráfico de células"
       }
     },
     "filtersComplexInput": {

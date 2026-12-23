@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "ファイルダウンロード",
       "uploadFileBeforeDownloadMethod": "ダウンロードを阻止",
       "uploadFileMultiple": "複数選択モード",
+      "uploadFileDirectory": "フォルダアップロード",
       "uploadFileShowList": "リスト表示",
       "uploadFileTip": "ヒント",
       "uploadFileDragToUpload": "ドラッグアップロード",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "ファイルダウンロード",
       "uploadImageBeforeDownloadMethod": "ダウンロードを阻止",
       "uploadImageMultiple": "複数選択モード",
+      "uploadImageDirectory": "フォルダアップロード",
       "uploadImageShowList": "リスト表示",
       "uploadImageTip": "ヒント",
       "uploadImageDragToUpload": "ドラッグアップロード",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "基本"
+        "gridBase": "基本",
+        "tableBase": "基本"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "xlsx をエクスポート",
+        "gridVn": "仮想スクロール（超大容量データ）",
+        "tableBase": "xlsx をエクスポート",
+        "tableVn": "仮想スクロール（超大容量データ）",
+        "gridPivotBase": "xlsx をエクスポート",
+        "gridPivotScroll": "仮想スクロール（超大容量データ）",
+        "tablePivotBase": "xlsx をエクスポート",
+        "tablePivotScroll": "仮想スクロール（超大容量データ）"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "セル右クリックメニュー",
+        "tableBase": "セル右クリックメニュー",
+        "gridPivotBase": "セル右クリックメニュー",
+        "tablePivotBase": "セル右クリックメニュー"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "棒グラフ",
+        "gridPie": "円グラフ",
+        "gridRate": "評価",
+        "tableBar": "棒グラフ",
+        "tablePie": "円グラフ",
+        "tableRate": "評価",
+        "ganttBar": "棒グラフ",
+        "ganttPie": "円グラフ",
+        "gridPivotBase": "簡単なチャートを描画",
+        "tablePivotBase": "簡単なチャートを描画"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "セルチャート",
+        "gridFormatCell": "セルをフォーマット",
+        "gridRowGroupCount": "グループ合計",
+        "tableBase": "セルチャート",
+        "tableFormatCell": "セルをフォーマット",
+        "tableRowGroupCount": "グループ合計"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "検索と置換",
         "multiLine": "複数行テキスト",
         "areaMenu": "公式プラグイン - 右クリックメニュー",
-        "areaCellMenu": "セル右クリックメニュー",
         "areaEdit": "編集可能",
         "areaEditDisabled": "セル編集を無効化",
         "areaEditValid": "データバリデーション",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "手動単一領域操作",
         "areaHandleMultiArea": "手動複数領域操作",
         "areaChart": "公式プラグイン - セルチャート",
-        "chartBar": "棒グラフ",
-        "chartPie": "円グラフ",
-        "chartRate": "評価",
         "areaCellChart": "簡単なチャートを描画",
         "areaEcharts": "サードパーティプラグイン - echarts チャート",
-        "areaBasicsEcharts": "セルチャート",
-        "formatCell": "セルをフォーマット",
         "areaExceljs": "サードパーティプラグイン - exceljs インポート/エクスポート",
-        "areaExportExceljs": "xlsx をエクスポート",
-        "vnExport": "仮想スクロール（超大容量データ）",
         "areaJspdf": "サードパーティプラグイン - jspdf エクスポート",
         "scroll": "仮想スクロール（超大容量テーブル）",
         "scrollVertical": "縦方向仮想スクロール",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "カスタムグループ内容テンプレート",
         "templateGroupValues": "カスタムグループ列集計データテンプレート",
         "exceljs": "サードパーティプラグイン - exceljs インポート/エクスポート",
-        "exportXlsx": "xlsx をエクスポート",
-        "vnExport": "仮想スクロール（超大容量データ）",
         "menu": "公式プラグイン - 右クリックメニュー",
         "menuBase": "セル右クリックメニュー",
-        "chart": "公式プラグイン - セルチャート",
-        "chartBase": "簡単なチャートを描画",
-        "chartBar": "棒グラフ",
-        "chartPie": "円グラフ"
+        "chart": "公式プラグイン - セルチャート"
       }
     },
     "filtersComplexInput": {

@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Télécharger le fichier",
       "uploadFileBeforeDownloadMethod": "Bloquer les téléchargements",
       "uploadFileMultiple": "Mode de sélection multiple",
+      "uploadFileDirectory": "Téléchargement de dossier",
       "uploadFileShowList": "afficher la liste",
       "uploadFileTip": "Conseils",
       "uploadFileDragToUpload": "Téléchargement par glisser-déposer",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Télécharger le fichier",
       "uploadImageBeforeDownloadMethod": "Bloquer les téléchargements",
       "uploadImageMultiple": "Mode de sélection multiple",
+      "uploadImageDirectory": "Téléchargement de dossier",
       "uploadImageShowList": "afficher la liste",
       "uploadImageTip": "Conseils",
       "uploadImageDragToUpload": "Téléchargement par glisser-déposer",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "Les bases"
+        "gridBase": "Les bases",
+        "tableBase": "Les bases"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "Exporter xlsx",
+        "gridVn": "Défilement virtuel (données volumineuses)",
+        "tableBase": "Exporter xlsx",
+        "tableVn": "Défilement virtuel (données volumineuses)",
+        "gridPivotBase": "Exporter xlsx",
+        "gridPivotScroll": "Défilement virtuel (données volumineuses)",
+        "tablePivotBase": "Exporter xlsx",
+        "tablePivotScroll": "Défilement virtuel (données volumineuses)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Menu contextuel de cellule",
+        "tableBase": "Menu contextuel de cellule",
+        "gridPivotBase": "Menu contextuel de cellule",
+        "tablePivotBase": "Menu contextuel de cellule"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "Graphique à barres",
+        "gridPie": "Graphique circulaire",
+        "gridRate": "Évaluation",
+        "tableBar": "Graphique à barres",
+        "tablePie": "Graphique circulaire",
+        "tableRate": "Évaluation",
+        "ganttBar": "Graphique à barres",
+        "ganttPie": "Graphique circulaire",
+        "gridPivotBase": "Rendre des graphiques simples",
+        "tablePivotBase": "Rendre des graphiques simples"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Graphique de cellule",
+        "gridFormatCell": "Formater la cellule",
+        "gridRowGroupCount": "Total du groupe",
+        "tableBase": "Graphique de cellule",
+        "tableFormatCell": "Formater la cellule",
+        "tableRowGroupCount": "Total du groupe"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Rechercher et remplacer",
         "multiLine": "Texte multiligne",
         "areaMenu": "Plugin officiel - menu contextuel",
-        "areaCellMenu": "Menu contextuel de cellule",
         "areaEdit": "Éditable",
         "areaEditDisabled": "Désactiver l'édition de cellule",
         "areaEditValid": "Validation des données",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Opérer manuellement sur une seule zone",
         "areaHandleMultiArea": "Opérer manuellement sur plusieurs zones",
         "areaChart": "Plugin officiel - graphique de cellule",
-        "chartBar": "Graphique à barres",
-        "chartPie": "Graphique circulaire",
-        "chartRate": "Évaluation",
         "areaCellChart": "Rendre des graphiques simples",
         "areaEcharts": "Plugin tiers - graphiques echarts",
-        "areaBasicsEcharts": "Graphique de cellule",
-        "formatCell": "Formater la cellule",
         "areaExceljs": "Plugin tiers - import/export exceljs",
-        "areaExportExceljs": "Exporter xlsx",
-        "vnExport": "Défilement virtuel (données volumineuses)",
         "areaJspdf": "Plugin tiers - export jspdf",
         "scroll": "Défilement virtuel (tableau volumineux)",
         "scrollVertical": "Défilement virtuel vertical",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Modèle personnalisé de contenu de groupe",
         "templateGroupValues": "Modèle personnalisé de données agrégées de colonnes groupées",
         "exceljs": "Plugin tiers - import/export exceljs",
-        "exportXlsx": "Exporter xlsx",
-        "vnExport": "Défilement virtuel (données volumineuses)",
         "menu": "Plugin officiel - menu contextuel",
         "menuBase": "Menu contextuel de cellule",
-        "chart": "Plugin officiel - graphique de cellule",
-        "chartBase": "Rendre des graphiques simples",
-        "chartBar": "Graphique à barres",
-        "chartPie": "Graphique circulaire"
+        "chart": "Plugin officiel - graphique de cellule"
       }
     },
     "filtersComplexInput": {

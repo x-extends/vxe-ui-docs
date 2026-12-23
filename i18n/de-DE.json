@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Datei herunterladen",
       "uploadFileBeforeDownloadMethod": "Herunterladen verhindern",
       "uploadFileMultiple": "Mehrfachauswahlmodus",
+      "uploadFileDirectory": "Ordner-Upload",
       "uploadFileShowList": "Liste anzeigen",
       "uploadFileTip": "Hinweis",
       "uploadFileDragToUpload": "Drag & Drop-Upload",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Datei herunterladen",
       "uploadImageBeforeDownloadMethod": "Herunterladen verhindern",
       "uploadImageMultiple": "Mehrfachauswahlmodus",
+      "uploadImageDirectory": "Ordner-Upload",
       "uploadImageShowList": "Liste anzeigen",
       "uploadImageTip": "Hinweis",
       "uploadImageDragToUpload": "Drag & Drop-Upload",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "Basis"
+        "gridBase": "Basis",
+        "tableBase": "Basis"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "xlsx exportieren",
+        "gridVn": "Virtuelles Scrollen (sehr große Datenmengen)",
+        "tableBase": "xlsx exportieren",
+        "tableVn": "Virtuelles Scrollen (sehr große Datenmengen)",
+        "gridPivotBase": "xlsx exportieren",
+        "gridPivotScroll": "Virtuelles Scrollen (sehr große Datenmengen)",
+        "tablePivotBase": "xlsx exportieren",
+        "tablePivotScroll": "Virtuelles Scrollen (sehr große Datenmengen)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Zellen-Kontextmenü",
+        "tableBase": "Zellen-Kontextmenü",
+        "gridPivotBase": "Zellen-Kontextmenü",
+        "tablePivotBase": "Zellen-Kontextmenü"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "Balkendiagramm",
+        "gridPie": "Kreisdiagramm",
+        "gridRate": "Bewertung",
+        "tableBar": "Balkendiagramm",
+        "tablePie": "Kreisdiagramm",
+        "tableRate": "Bewertung",
+        "ganttBar": "Balkendiagramm",
+        "ganttPie": "Kreisdiagramm",
+        "gridPivotBase": "Einfache Diagramme rendern",
+        "tablePivotBase": "Einfache Diagramme rendern"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Zellendiagramm",
+        "gridFormatCell": "Zelle formatieren",
+        "gridRowGroupCount": "Gruppensumme",
+        "tableBase": "Zellendiagramm",
+        "tableFormatCell": "Zelle formatieren",
+        "tableRowGroupCount": "Gruppensumme"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Suchen und Ersetzen",
         "multiLine": "Mehrzeiliger Text",
         "areaMenu": "Offizielles Plugin - Kontextmenü",
-        "areaCellMenu": "Zellen-Kontextmenü",
         "areaEdit": "Bearbeitbar",
         "areaEditDisabled": "Zellenbearbeitung deaktivieren",
         "areaEditValid": "Datenvalidierung",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Manuelle Operation für einen Bereich",
         "areaHandleMultiArea": "Manuelle Operation für mehrere Bereiche",
         "areaChart": "Offizielles Plugin - Zellendiagramm",
-        "chartBar": "Balkendiagramm",
-        "chartPie": "Kreisdiagramm",
-        "chartRate": "Bewertung",
         "areaCellChart": "Einfache Diagramme rendern",
         "areaEcharts": "Drittanbieter-Plugin - echarts-Diagramme",
-        "areaBasicsEcharts": "Zellendiagramm",
-        "formatCell": "Zelle formatieren",
         "areaExceljs": "Drittanbieter-Plugin - exceljs Import/Export",
-        "areaExportExceljs": "xlsx exportieren",
-        "vnExport": "Virtuelles Scrollen (sehr große Datenmengen)",
         "areaJspdf": "Drittanbieter-Plugin - jspdf Export",
         "scroll": "Virtuelles Scrollen (sehr große Datentabelle)",
         "scrollVertical": "Vertikales virtuelles Scrollen",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Benutzerdefinierte Gruppeninhalt-Vorlage",
         "templateGroupValues": "Benutzerdefinierte Vorlage für Aggregatdaten der Gruppenspalten",
         "exceljs": "Drittanbieter-Plugin - exceljs Import/Export",
-        "exportXlsx": "xlsx exportieren",
-        "vnExport": "Virtuelles Scrollen (sehr große Datenmengen)",
         "menu": "Offizielles Plugin - Kontextmenü",
         "menuBase": "Zellen-Kontextmenü",
-        "chart": "Offizielles Plugin - Zellendiagramm",
-        "chartBase": "Einfache Diagramme rendern",
-        "chartBar": "Balkendiagramm",
-        "chartPie": "Kreisdiagramm"
+        "chart": "Offizielles Plugin - Zellendiagramm"
       }
     },
     "filtersComplexInput": {

@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Скачать файл",
       "uploadFileBeforeDownloadMethod": "Блокировать загрузки",
       "uploadFileMultiple": "Режим множественного выбора",
+      "uploadFileDirectory": "Загрузка папки",
       "uploadFileShowList": "показать список",
       "uploadFileTip": "Советы",
       "uploadFileDragToUpload": "Перетащите загрузку",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Скачать файл",
       "uploadImageBeforeDownloadMethod": "Блокировать загрузки",
       "uploadImageMultiple": "Режим множественного выбора",
+      "uploadImageDirectory": "Загрузка папки",
       "uploadImageShowList": "показать список",
       "uploadImageTip": "Советы",
       "uploadImageDragToUpload": "Перетащите загрузку",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "Основы"
+        "gridBase": "Основы",
+        "tableBase": "Основы"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "Экспорт xlsx",
+        "gridVn": "Виртуальная прокрутка (очень большой объем данных)",
+        "tableBase": "Экспорт xlsx",
+        "tableVn": "Виртуальная прокрутка (очень большой объем данных)",
+        "gridPivotBase": "Экспорт xlsx",
+        "gridPivotScroll": "Виртуальная прокрутка (очень большой объем данных)",
+        "tablePivotBase": "Экспорт xlsx",
+        "tablePivotScroll": "Виртуальная прокрутка (очень большой объем данных)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Контекстное меню ячейки",
+        "tableBase": "Контекстное меню ячейки",
+        "gridPivotBase": "Контекстное меню ячейки",
+        "tablePivotBase": "Контекстное меню ячейки"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "гистограмма",
+        "gridPie": "круговая диаграмма",
+        "gridRate": "Рейтинг",
+        "tableBar": "гистограмма",
+        "tablePie": "круговая диаграмма",
+        "tableRate": "Рейтинг",
+        "ganttBar": "гистограмма",
+        "ganttPie": "круговая диаграмма",
+        "gridPivotBase": "Отобразить простую диаграмму",
+        "tablePivotBase": "Отобразить простую диаграмму"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Диаграммы в ячейках",
+        "gridFormatCell": "Форматирование ячейки",
+        "gridRowGroupCount": "Итоги по группам",
+        "tableBase": "Диаграммы в ячейках",
+        "tableFormatCell": "Форматирование ячейки",
+        "tableRowGroupCount": "Итоги по группам"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Поиск и замена",
         "multiLine": "Многострочный текст",
         "areaMenu": "Официальный плагин - контекстное меню",
-        "areaCellMenu": "Контекстное меню ячейки",
         "areaEdit": "Редактируемый",
         "areaEditDisabled": "Отключить редактирование ячеек",
         "areaEditValid": "Проверка данных",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Ручная операция с одной областью",
         "areaHandleMultiArea": "Ручная операция с несколькими областями",
         "areaChart": "Официальный плагин - диаграммы в ячейках",
-        "chartBar": "гистограмма",
-        "chartPie": "круговая диаграмма",
-        "chartRate": "Рейтинг",
         "areaCellChart": "Рендеринг простых диаграмм",
         "areaEcharts": "Сторонний плагин - диаграммы echarts",
-        "areaBasicsEcharts": "Диаграммы в ячейках",
-        "formatCell": "Форматирование ячейки",
         "areaExceljs": "Сторонний плагин - импорт/экспорт exceljs",
-        "areaExportExceljs": "Экспорт xlsx",
-        "vnExport": "Виртуальная прокрутка (очень большой объем данных)",
         "areaJspdf": "Сторонний плагин - экспорт jspdf",
         "scroll": "Виртуальная прокрутка (очень большие данные)",
         "scrollVertical": "Вертикальная виртуальная прокрутка",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Пользовательский шаблон содержимого группы",
         "templateGroupValues": "Пользовательский шаблон агрегированных данных группы",
         "exceljs": "Сторонний плагин — импорт и экспорт exceljs",
-        "exportXlsx": "Экспортировать xlsx",
-        "vnExport": "Виртуальная прокрутка (очень большой объем данных)",
         "menu": "Официальный плагин - контекстное меню",
         "menuBase": "Контекстное меню ячейки",
-        "chart": "Официальный плагин - диаграмма ячеек",
-        "chartBase": "Отобразить простую диаграмму",
-        "chartBar": "гистограмма",
-        "chartPie": "круговая диаграмма"
+        "chart": "Официальный плагин - диаграмма ячеек"
       }
     },
     "filtersComplexInput": {

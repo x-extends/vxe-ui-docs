@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Завантажити файл",
       "uploadFileBeforeDownloadMethod": "Блокувати завантаження",
       "uploadFileMultiple": "Режим множинного вибору",
+      "uploadFileDirectory": "Завантаження папки",
       "uploadFileShowList": "показати список",
       "uploadFileTip": "Поради",
       "uploadFileDragToUpload": "Перетягніть завантаження",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Завантажити файл",
       "uploadImageBeforeDownloadMethod": "Блокувати завантаження",
       "uploadImageMultiple": "Режим множинного вибору",
+      "uploadImageDirectory": "Завантаження папки",
       "uploadImageShowList": "показати список",
       "uploadImageTip": "Поради",
       "uploadImageDragToUpload": "Перетягніть завантаження",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "основи"
+        "gridBase": "основи",
+        "tableBase": "основи"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "Експорт XLSX",
+        "gridVn": "Віртуальне прокручування (дуже великий обсяг даних)",
+        "tableBase": "Експорт XLSX",
+        "tableVn": "Віртуальне прокручування (дуже великий обсяг даних)",
+        "gridPivotBase": "Експорт XLSX",
+        "gridPivotScroll": "Віртуальне прокручування (дуже великий обсяг даних)",
+        "tablePivotBase": "Експорт XLSX",
+        "tablePivotScroll": "Віртуальне прокручування (дуже великий обсяг даних)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Клацніть правою кнопкою миші меню комірок",
+        "tableBase": "Клацніть правою кнопкою миші меню комірок",
+        "gridPivotBase": "Клацніть правою кнопкою миші меню комірок",
+        "tablePivotBase": "Клацніть правою кнопкою миші меню комірок"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "стовпчаста діаграма",
+        "gridPie": "кругова діаграма",
+        "gridRate": "Рейтинг",
+        "tableBar": "стовпчаста діаграма",
+        "tablePie": "кругова діаграма",
+        "tableRate": "Рейтинг",
+        "ganttBar": "стовпчаста діаграма",
+        "ganttPie": "кругова діаграма",
+        "gridPivotBase": "Зробіть просту діаграму",
+        "tablePivotBase": "Зробіть просту діаграму"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Клітинна діаграма",
+        "gridFormatCell": "Відформатувати клітинки",
+        "gridRowGroupCount": "Підсумок групи",
+        "tableBase": "Клітинна діаграма",
+        "tableFormatCell": "Відформатувати клітинки",
+        "tableRowGroupCount": "Підсумок групи"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Пошук та заміну",
         "multiLine": "багаторядковий текст",
         "areaMenu": "Офіційний плагін - меню клацання правою кнопкою миші",
-        "areaCellMenu": "Клацніть правою кнопкою миші меню комірок",
         "areaEdit": "Редагований",
         "areaEditDisabled": "Вимкнути редагування клітин",
         "areaEditValid": "Перевірка даних",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Вручну експлуатуйте єдину зону",
         "areaHandleMultiArea": "Ручна робота декількох регіонів",
         "areaChart": "Офіційний плагін - Cell Chart",
-        "chartBar": "стовпчаста діаграма",
-        "chartPie": "кругова діаграма",
-        "chartRate": "Рейтинг",
         "areaCellChart": "Надати прості діаграми",
         "areaEcharts": "Сторонні плагіни-графіки Echarts",
-        "areaBasicsEcharts": "Клітинна діаграма",
-        "formatCell": "Відформатувати клітинки",
         "areaExceljs": "Сторонній плагін-імпорт та експорт ExcelJS",
-        "areaExportExceljs": "Експорт XLSX",
-        "vnExport": "Віртуальне прокручування (дуже великий обсяг даних)",
         "areaJspdf": "Сторонній плагін-Export JSPDF",
         "scroll": "Віртуальна прокрутка (ультра велика таблиця масштабів даних)",
         "scrollVertical": "Вертикальна прокрутка",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Шаблон вмісту спеціальної групи",
         "templateGroupValues": "Спеціальний шаблон агрегації даних у згрупованих стовпцях",
         "exceljs": "Сторонній плагін - імпорт і експорт exceljs",
-        "exportXlsx": "Експорт xlsx",
-        "vnExport": "Віртуальне прокручування (дуже великий обсяг даних)",
         "menu": "Офіційний плагін - меню правої кнопки миші",
         "menuBase": "Меню комірки правою кнопкою миші",
-        "chart": "Офіційний плагін - клітинна діаграма",
-        "chartBase": "Зробіть просту діаграму",
-        "chartBar": "стовпчаста діаграма",
-        "chartPie": "кругова діаграма"
+        "chart": "Офіційний плагін - клітинна діаграма"
       }
     },
     "filtersComplexInput": {

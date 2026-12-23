@@ -474,6 +474,7 @@
       "uploadFileDownloadMethod": "Download File",
       "uploadFileBeforeDownloadMethod": "Prevent Download",
       "uploadFileMultiple": "Multiple Select Mode",
+      "uploadFileDirectory": "Folder Upload",
       "uploadFileShowList": "Show List",
       "uploadFileTip": "Tip",
       "uploadFileDragToUpload": "Drag Upload",
@@ -513,6 +514,7 @@
       "uploadImageDownloadMethod": "Download File",
       "uploadImageBeforeDownloadMethod": "Prevent Download",
       "uploadImageMultiple": "Multiple Select Mode",
+      "uploadImageDirectory": "Folder Upload",
       "uploadImageShowList": "Show List",
       "uploadImageTip": "Tip",
       "uploadImageDragToUpload": "Drag Upload",
@@ -3905,7 +3907,52 @@
   "others": {
     "exportPdf": {
       "nav": {
-        "gridBase": "Basic"
+        "gridBase": "Basic",
+        "tableBase": "Basic"
+      }
+    },
+    "exportXlsx": {
+      "nav": {
+        "gridBase": "Export xlsx",
+        "gridVn": "Virtual Scroll (Large Data)",
+        "tableBase": "Export xlsx",
+        "tableVn": "Virtual Scroll (Large Data)",
+        "gridPivotBase": "Export xlsx",
+        "gridPivotScroll": "Virtual Scroll (Large Data)",
+        "tablePivotBase": "Export xlsx",
+        "tablePivotScroll": "Virtual Scroll (Large Data)"
+      }
+    },
+    "menu": {
+      "nav": {
+        "gridBase": "Cell Context Menu",
+        "tableBase": "Cell Context Menu",
+        "gridPivotBase": "Cell Context Menu",
+        "tablePivotBase": "Cell Context Menu"
+      }
+    },
+    "renderChart": {
+      "nav": {
+        "gridBar": "Bar Chart",
+        "gridPie": "Pie Chart",
+        "gridRate": "Rate",
+        "tableBar": "Bar Chart",
+        "tablePie": "Pie Chart",
+        "tableRate": "Rate",
+        "ganttBar": "Bar Chart",
+        "ganttPie": "Pie Chart",
+        "gridPivotBase": "Render Simple Charts",
+        "tablePivotBase": "Render Simple Charts"
+      }
+    },
+    "renderEcharts": {
+      "nav": {
+        "gridBase": "Cell Chart",
+        "gridFormatCell": "Format Cell",
+        "gridRowGroupCount": "Group Total",
+        "tableBase": "Cell Chart",
+        "tableFormatCell": "Format Cell",
+        "tableRowGroupCount": "Group Total"
       }
     }
   },
@@ -4007,7 +4054,6 @@
         "areaFNR": "Find and Replace",
         "multiLine": "Multiline Text",
         "areaMenu": "Official Plugin - Context Menu",
-        "areaCellMenu": "Cell Context Menu",
         "areaEdit": "Editable",
         "areaEditDisabled": "Disable Cell Edit",
         "areaEditValid": "Data Validation",
@@ -4027,16 +4073,9 @@
         "areaHandleSingleArea": "Manual Single Area Operation",
         "areaHandleMultiArea": "Manual Multi-area Operation",
         "areaChart": "Official Plugin - Cell Chart",
-        "chartBar": "Bar Chart",
-        "chartPie": "Pie Chart",
-        "chartRate": "Rate",
         "areaCellChart": "Render Simple Charts",
         "areaEcharts": "Third-party Plugin - echarts",
-        "areaBasicsEcharts": "Cell Chart",
-        "formatCell": "Format Cell",
         "areaExceljs": "Third-party Plugin - exceljs Import/Export",
-        "areaExportExceljs": "Export xlsx",
-        "vnExport": "Virtual Scroll (Large Data)",
         "areaJspdf": "Third-party Plugin - jspdf Export",
         "scroll": "Virtual Scroll (Large Data Table)",
         "scrollVertical": "Vertical Virtual Scroll",
@@ -4081,14 +4120,9 @@
         "templateGroupContent": "Custom Group Content Template",
         "templateGroupValues": "Custom Group Column Aggregate Data Template",
         "exceljs": "Third-party Plugin - exceljs Import/Export",
-        "exportXlsx": "Export xlsx",
-        "vnExport": "Virtual Scroll (Large Data)",
         "menu": "Official Plugin - Context Menu",
         "menuBase": "Cell Context Menu",
-        "chart": "Official Plugin - Cell Chart",
-        "chartBase": "Render Simple Charts",
-        "chartBar": "Bar Chart",
-        "chartPie": "Pie Chart"
+        "chart": "Official Plugin - Cell Chart"
       }
     },
     "filtersComplexInput": {
