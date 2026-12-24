@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="select/base/defaultValue/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="默认值">
+        <!--默认值-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.selectBaseDefaultValue')">
           <div>通过 <ApiLink name="select" prop="default-config" />.<ApiLink name="select" prop="selectMode" /> 可以提前设置默认值，会在初始化的时候触发一次默认值行为</div>
         </vxe-tip>
-        <vxe-tip status="error" title="注意事项">
+        <!--注意事项-->
+        <vxe-tip status="error" :title="$t('app.compTips.selectBaseDefaultValueD12')">
           <div>当绑定值为 null 或 undefined 且首次初始化时自动触发默认值行为</div>
         </vxe-tip>
       </template>
@@ -13,7 +15,8 @@
 
     <CodeLight path="select/base/defaultValue/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="默认行为">
+        <!--默认行为-->
+        <vxe-tip status="primary" :title="$t('app.compTips.selectBaseDefaultValueD21')">
           <div>异步加载，会在首次加载完成后触发默认行为</div>
         </vxe-tip>
       </template>

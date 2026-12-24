@@ -2,7 +2,8 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="全局默认参数">
+        <!--全局参数-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.globalConfig')">
           <div>通过调用 setConfig({ ... }) 方法可以给组件设置全局默认参数</div>
         </vxe-tip>
       </template>

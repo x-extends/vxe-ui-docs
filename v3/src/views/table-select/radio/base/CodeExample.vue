@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table-select/radio/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="单选框">
+        <!--显示复选框-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableSelectRadioBase')">
           <div>演示 <ApiLink name="table-select" /> 的单选框</div>
         </vxe-tip>
       </template>

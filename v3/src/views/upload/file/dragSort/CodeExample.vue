@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="upload/file/dragSort/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="拖拽调整顺序">
+        <!--拖拽调整顺序-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.uploadFileDragSort')">
           <div>演示 <ApiLink name="upload" /> 的拖拽调整顺序</div>
         </vxe-tip>
       </template>

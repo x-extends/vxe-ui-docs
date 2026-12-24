@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="tag/events/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="点击事件">
+        <!--事件监听-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tagEvents')">
           <div>监听 <ApiLink name="tag" prop="click" /> 事件</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="tag/events/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="双击事件">
+        <!--双击事件-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tagEventsD21')">
           <div>监听 <ApiLink name="tag" prop="dblclick" /> 事件，双击标签触发</div>
         </vxe-tip>
       </template>

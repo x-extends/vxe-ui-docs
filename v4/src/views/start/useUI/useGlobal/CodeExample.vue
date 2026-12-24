@@ -2,10 +2,12 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="配置按需加载 - 全局使用方式">
+        <!--全局安装 - 按需导入-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.lazyUseGlobal')">
           <div>当只用得到部分组件时，只需三步，通过按需加载插件可以去掉未被使用的组件。</div>
         </vxe-tip>
-        <vxe-tip status="success" title="步骤 1. 插件配置">
+        <!--步骤 1. 插件配置-->
+        <vxe-tip status="success" :title="$t('app.compTips.startUseUIUseGlobalD12')">
           <div>安装按需加载插件，并在构建配置中完成插件配置</div>
         </vxe-tip>
       </template>
@@ -42,7 +44,8 @@
             })
           </pre-code>
         </pre>
-        <vxe-tip status="error" title="建议版本号">
+        <!--建议版本号-->
+        <vxe-tip status="error" :title="$t('app.compTips.startUseUIUseGlobalD13')">
           <div>检查并修改 package.json 文件，将 <span class="bold red">^</span> 改成 <span class="bold red">~</span>，避免版本自动升级新功能影响旧功能</div>
         </vxe-tip>
         <pre>
@@ -100,10 +103,12 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="success" title="步骤 2. 全局导入">
+        <!--步骤 2. 全局导入-->
+        <vxe-tip status="success" :title="$t('app.compTips.startUseUIUseGlobalD21')">
           <div>根据需要选择引入就可以实现按需加载模块，减少文件体积，以下是全量的组件及模块安装列表。</div>
         </vxe-tip>
-        <vxe-tip status="error" title="注意事项">
+        <!--注意事项-->
+        <vxe-tip status="error" :title="$t('app.compTips.startUseUIUseGlobalD22')">
           <div>组件按需加载是不带语言包和主题的，需要手动导入语言包和主题变量。</div>
         </vxe-tip>
       </template>
@@ -316,7 +321,8 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="success" title="步骤 3. 开始使用">
+        <!--步骤 3. 开始使用-->
+        <vxe-tip status="success" :title="$t('app.compTips.startUseUIUseGlobalD31')">
           <div>由于是全局安装，直接就可以使用</div>
         </vxe-tip>
       </template>

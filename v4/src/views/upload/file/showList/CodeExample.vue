@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="upload/file/showList/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="显示列表">
+        <!--显示列表-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.uploadFileShowList')">
           <div>通过 <ApiLink name="upload" prop="show-list" /> 设置是否显示列表</div>
         </vxe-tip>
       </template>

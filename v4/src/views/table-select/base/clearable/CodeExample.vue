@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table-select/base/clearable/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="可清除">
+        <!--可清除-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableSelectBaseClearable')">
           <div>通过 <ApiLink name="table-select" prop="clearable" /> 开启可清除状态</div>
         </vxe-tip>
       </template>

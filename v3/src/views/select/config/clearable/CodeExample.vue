@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="select/config/clearable/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="可清除">
+        <!--可清除-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.selectConfigClearable')">
           <div>演示 <ApiLink name="select" /> 的可清除</div>
         </vxe-tip>
       </template>

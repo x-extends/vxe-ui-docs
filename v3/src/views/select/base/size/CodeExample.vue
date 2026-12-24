@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="select/base/size/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="尺寸大小">
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.selectBaseSize')">
           <div>通过 <ApiLink name="select" prop="size" /> 设置尺寸</div>
         </vxe-tip>
-        <vxe-tip status="error" title="注意事项">
+        <!--注意事项-->
+        <vxe-tip status="error" :title="$t('app.compTips.selectBaseSizeD12')">
           <div>需要注意，value 值不能包含逗号，逗号属于分割值</div>
         </vxe-tip>
       </template>

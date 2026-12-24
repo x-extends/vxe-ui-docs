@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="select/base/group/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="分组">
+        <!--分组-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.selectBaseGroup')">
           <div>演示 <ApiLink name="select" /> 的分组</div>
         </vxe-tip>
       </template>

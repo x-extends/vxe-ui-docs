@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="timeline/size/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="尺寸大小">
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.timelineSize')">
           <div>通过 <ApiLink name="timeline" prop="size" /> 设置尺寸</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="timeline/size/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="横向布局">
+        <!--横向布局-->
+        <vxe-tip status="primary" :title="$t('app.compTips.timelineSizeD21')">
           <div>通过 <ApiLink name="timeline" prop="size" /> 设置尺寸</div>
         </vxe-tip>
       </template>

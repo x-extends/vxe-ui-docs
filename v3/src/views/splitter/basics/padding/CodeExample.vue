@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="splitter/basics/padding/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="边距">
+        <!--边距-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.splitterBasicsPadding')">
           <div>演示 <ApiLink name="splitter" /> 的边距</div>
         </vxe-tip>
       </template>

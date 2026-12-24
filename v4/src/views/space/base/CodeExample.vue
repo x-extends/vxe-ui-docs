@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="space/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="间距">
+        <!--基础-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.spaceBase')">
           <div>演示 <ApiLink name="space" /> 的间距</div>
         </vxe-tip>
       </template>

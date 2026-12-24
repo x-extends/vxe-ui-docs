@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="table-select/radio/trigger/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="触发方式">
+        <!--点击行自动选中-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tableSelectRadioTrigger')">
           <div>演示 <ApiLink name="table-select" /> 的触发方式</div>
         </vxe-tip>
       </template>

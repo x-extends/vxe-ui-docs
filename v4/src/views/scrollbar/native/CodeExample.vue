@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="scrollbar/native/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="原生滚动条">
+        <!--原生滚动条-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.scrollbarNative')">
           <div>通过 <ApiLink name="scrollbar" prop="native" /> 设置为原生滚动条</div>
         </vxe-tip>
       </template>

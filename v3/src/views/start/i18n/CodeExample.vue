@@ -2,7 +2,8 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="对组件内置内容进行翻译">
+        <!--对组件内置内容进行翻译-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.configI18n')">
           <div>通过调用 VxeUI.setLanguage('zh-CN') 方法可以切换组件语言</div>
         </vxe-tip>
       </template>
@@ -75,7 +76,8 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="使用自定义国际化的方式进行翻译">
+        <!--使用自定义国际化的方式进行翻译-->
+        <vxe-tip status="primary" :title="$t('app.compTips.startI18nD21')">
           <div>当使用其他国际化插件时，例如 vue-i18n，可以使用自定义国际化</div>
         </vxe-tip>
       </template>

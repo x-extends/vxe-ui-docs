@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="tabs/card/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="卡片风格的页签">
+        <!--样式 - 卡片风格-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.tabsCard')">
           <div>演示 <ApiLink name="tabs" /> 的卡片风格的页签</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="tabs/card/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="带间距">
+        <!--带间距-->
+        <vxe-tip status="primary" :title="$t('app.compTips.tabsCardD21')">
           <div>演示 <ApiLink name="tabs" /> 的带间距</div>
         </vxe-tip>
       </template>

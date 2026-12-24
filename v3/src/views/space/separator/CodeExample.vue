@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="space/separator/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="间隔符">
+        <!--间隔符-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.spaceSeparator')">
           <div>通过 <ApiLink name="space" prop="separator" /> 设置间隔符</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="space/separator/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="使用插槽模板">
+        <!--使用插槽模板-->
+        <vxe-tip status="primary" :title="$t('app.compTips.spaceSeparatorD21')">
           <div>通过自定义插槽实现使用内容，可按需替换默认渲染内容</div>
         </vxe-tip>
       </template>

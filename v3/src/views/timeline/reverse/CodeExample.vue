@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="timeline/reverse/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="逆序排序">
+        <!--逆序排序-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.timelineReverse')">
           <div>通过 <ApiLink name="timeline" prop="reverse" /> 是否逆序排序</div>
         </vxe-tip>
       </template>

@@ -2,7 +2,8 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="内置主题切换">
+        <!--全局主题-->
+        <vxe-tip status="primary" :title="$t('app.aside.menu.globalTheme')">
           <div>默认支持 light 和 dark 两种主题样式，通过调用 VxeUI.setTheme('light') 方式修改组件主题样式</div>
         </vxe-tip>
       </template>
@@ -25,7 +26,8 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="（推荐）方式一：内置主题样式修改">
+        <!--（推荐）方式一：内置主题样式修改-->
+        <vxe-tip status="primary" :title="$t('app.compTips.startThemeD21')">
           <div>通过修改内置主题 css 变量（<vxe-link href="https://github.com/x-extends/vxe-pc-ui/blob/main/styles/theme/base.scss" status="primary" target="_blank">查看全部变量</vxe-link>）方式修改内置主题的样式：</div>
         </vxe-tip>
       </template>
@@ -66,7 +68,8 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="方式二：自定义主题的样式修改">
+        <!--方式二：自定义主题的样式修改-->
+        <vxe-tip status="primary" :title="$t('app.compTips.startThemeD31')">
           <div>通过修改自定义的 css 变量（<vxe-link href="https://gitee.com/x-extends/vxe-pc-ui/blob/main/styles/theme/base.scss" status="primary" target="_blank">查看全部变量</vxe-link>）方式修改组件样式，给 html 加个 class="my-theme"，示例：</div>
         </vxe-tip>
       </template>
@@ -86,7 +89,8 @@
 
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="方式三：自定义全局 scss 变量">
+        <!--方式三：自定义全局 scss 变量-->
+        <vxe-tip status="primary" :title="$t('app.compTips.startThemeD41')">
           <div>通过修改自定义 scss 变量（<vxe-link href="https://gitee.com/x-extends/vxe-pc-ui/blob/main/styles/variable.scss" status="primary" target="_blank">查看全部变量</vxe-link>）方式修改全局组件样式，示例：</div>
         </vxe-tip>
       </template>
