@@ -2,10 +2,12 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="全局调用">
+        <!--全局调用-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.modalMessageGlobal')">
           <div>提供全局调用方法，可通过 VxeUI.modal.message 弹出消息提示，并支持按 ID 获取或关闭弹框</div>
         </vxe-tip>
-        <vxe-tip status="success" title="调用方式">
+        <!--调用方式-->
+        <vxe-tip status="success" :title="$t('app.compTips.modalMessageGlobalD12')">
           <div>弹出消息框：VxeUI.modal.message({})</div>
           <div>根据ID获取指定弹框：VxeUI.modal.get(id)</div>
           <div>根据ID关闭指定弹框：VxeUI.modal.close(id)</div>

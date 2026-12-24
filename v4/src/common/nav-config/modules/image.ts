@@ -19,6 +19,8 @@ export const imageNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.imageShowPreview', routerLink: { name: 'ComponentImageShowPreview' } },
     // 点击遮罩层关闭
     { i18nKey: 'app.compMenu.imageMaskClosable', routerLink: { name: 'ComponentImageMaskClosable' } },
+    // 显示打印按钮
+    { i18nKey: 'app.compMenu.imageShowPrintButton', routerLink: { name: 'ComponentImageShowPrintButton' } },
     // 工具栏按钮
     { i18nKey: 'app.compMenu.imageToolBtn', routerLink: { name: 'ComponentImageToolBtn' } },
     // 工具栏图标

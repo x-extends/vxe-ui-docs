@@ -2,15 +2,17 @@
   <div>
     <CodeLight path="input/type/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="类型">
-          <div>文本类型，设置 type=text</div>
+        <!--类型-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.inputType')">
+          <div>文本类型，type 默认值为 text</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="input/type/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="搜索类型">
+        <!--搜索类型-->
+        <vxe-tip status="primary" :title="$t('app.compTips.inputTypeD21')">
           <div>搜索类型，设置 type=search</div>
         </vxe-tip>
       </template>

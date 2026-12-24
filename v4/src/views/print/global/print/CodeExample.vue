@@ -2,10 +2,12 @@
   <div>
     <CodeLight>
       <template #tip>
-        <vxe-tip status="primary" title="全局调用">
+        <!--打印-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.printGlobalPrint')">
           <div>提供全局调用方法，可直接调用 VxeUI.print 打印指定内容</div>
         </vxe-tip>
-        <vxe-tip status="success" title="调用打印">
+        <!--调用打印-->
+        <vxe-tip status="success" :title="$t('app.compTips.printGlobalPrintD12')">
           <div>调用打印：VxeUI.print({})</div>
         </vxe-tip>
       </template>

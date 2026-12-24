@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="number-input/integer/readonly/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="只读模式">
+        <!--只读模式-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.numberInputIntegerReadonly')">
           <div>通过 <ApiLink name="number-input" prop="readonly" /> 设置查看模式</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="number-input/integer/readonly/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="编辑模式">
+        <!--编辑模式-->
+        <vxe-tip status="primary" :title="$t('app.compTips.numberInputIntegerReadonlyD21')">
           <div>通过 <ApiLink name="number-input" prop="editable" /> 设置禁止输入，但是依然可以通过点击控制按钮调整数值</div>
         </vxe-tip>
       </template>

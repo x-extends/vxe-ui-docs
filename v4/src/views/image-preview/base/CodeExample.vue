@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="image-preview/base/Demo1" preview-path="/resource/docsImg/image_preview_full.gif">
       <template #tip>
-        <vxe-tip status="primary" title="基础">
+        <!--基础-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.imagePreviewBase')">
           <div>通过 VxeUI.previewImage 打开图片预览，通过 <ApiLink name="image-preview" prop="url-list" /> 传入字符串数组，activeIndex 指定初始位置（对应 <ApiLink name="image-preview" prop="model-value" />），切换和旋转会触发 <ApiLink name="image-preview" prop="change" /> 与 <ApiLink name="image-preview" prop="rotate" /> 事件</div>
         </vxe-tip>
       </template>
@@ -29,7 +30,8 @@
 
     <CodeLight path="image-preview/base/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="对象数组">
+        <!--对象数组-->
+        <vxe-tip status="primary" :title="$t('app.compTips.imagePreviewBaseD21')">
           <div>通过 <ApiLink name="image-preview" prop="url-list" /> 传入对象数组格式，默认按 <ApiLink name="image-preview" prop="url-field" /> 指定的字段取图片链接</div>
         </vxe-tip>
       </template>
@@ -37,7 +39,8 @@
 
     <CodeLight path="image-preview/base/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="自定义字段名">
+        <!--自定义字段名-->
+        <vxe-tip status="primary" :title="$t('app.compTips.imagePreviewBaseD31')">
           <div>通过 <ApiLink name="image-preview" prop="url-field" /> 自定义图片链接的字段名</div>
         </vxe-tip>
       </template>

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="print/page/image/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="分页打印多张图片">
+        <!--批量打印图片-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.printPageImage')">
           <div>演示 <ApiLink name="print" /> 的分页打印多张图片</div>
         </vxe-tip>
       </template>

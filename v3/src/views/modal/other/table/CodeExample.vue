@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="modal/other/table/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="在弹窗中使用表格">
-          <div>与表单配合使用</div>
+        <!--弹窗与表格-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.modalModalOtherTable')">
+          <div>与表格配合使用</div>
         </vxe-tip>
       </template>
     </CodeLight>

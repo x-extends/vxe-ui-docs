@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="menu/accordion/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="手风琴效果">
+        <!--手风琴效果-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.menuAccordion')">
           <div>通过 <ApiLink name="menu" prop="accordion" /> 设置单一展开模式</div>
         </vxe-tip>
       </template>

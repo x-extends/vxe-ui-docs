@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="modal/other/form/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="在弹窗中使用表单">
+        <!--弹窗与表单-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.modalModalOtherForm')">
           <div>与表单配合使用</div>
         </vxe-tip>
       </template>

@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="pager/align/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="对齐方式">
+        <!--对齐方式-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.pagerAlign')">
           <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
         </vxe-tip>
       </template>
@@ -23,7 +24,8 @@
 
     <CodeLight path="pager/align/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="居左对齐">
+        <!--居中对齐-->
+        <vxe-tip status="primary" :title="$t('app.compTips.pagerAlignD21')">
           <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
         </vxe-tip>
       </template>
@@ -31,7 +33,8 @@
 
     <CodeLight path="pager/align/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="右对齐">
+        <!--右对齐-->
+        <vxe-tip status="primary" :title="$t('app.compTips.pagerAlignD31')">
           <div>通过 <ApiLink name="pager" prop="align" /> 设置对齐方式</div>
         </vxe-tip>
       </template>
