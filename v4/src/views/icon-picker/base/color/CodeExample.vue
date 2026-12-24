@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="icon-picker/base/color/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="自定义图标颜色">
-          <div>通过自定义插槽实现图标颜色，可按需替换默认渲染内容</div>
+        <!--图标颜色-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.iconPickerBaseColor')">
+          <div>通过自定义图标类名与 CSS 样式实现图标颜色</div>
         </vxe-tip>
       </template>
     </CodeLight>
