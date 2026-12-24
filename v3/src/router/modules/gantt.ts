@@ -561,8 +561,8 @@ export const ganttRouteConfig: RouteRecordConfig = {
           path: 'native',
           component: RouteLayout,
           children: [
-            { path: 'barStyle', name: 'ComponentGantScrollbarNativeBarStyle', component: () => import('@/views/gantt/scrollbar/native/barStyle/CodeExample.vue') },
-            { path: 'barPos', name: 'ComponentGantScrollbarNativeBarPos', component: () => import('@/views/gantt/scrollbar/native/barPos/CodeExample.vue') }
+            { path: 'barStyle', name: 'ComponentGanttScrollbarNativeBarStyle', component: () => import('@/views/gantt/scrollbar/native/barStyle/CodeExample.vue') },
+            { path: 'barPos', name: 'ComponentGanttScrollbarNativeBarPos', component: () => import('@/views/gantt/scrollbar/native/barPos/CodeExample.vue') }
           ]
         },
         {
@@ -583,22 +583,22 @@ export const ganttRouteConfig: RouteRecordConfig = {
       path: 'template',
       component: RouteLayout,
       children: [
-        { path: 'layout', name: 'ComponentGantTemplateLayout', component: () => import('@/views/gantt/template/layout/CodeExample.vue') },
-        { path: 'taskNowLine', name: 'ComponentGantTemplateTaskNowLine', component: () => import('@/views/gantt/template/taskNowLine/CodeExample.vue') },
-        { path: 'taskBar', name: 'ComponentGantTemplateTaskBar', component: () => import('@/views/gantt/template/taskBar/CodeExample.vue') },
-        { path: 'taskCellTitle', name: 'ComponentGantTemplateTaskCellTitle', component: () => import('@/views/gantt/template/taskCellTitle/CodeExample.vue') },
-        { path: 'taskBarTip', name: 'ComponentGantTemplateTaskBarTip', component: () => import('@/views/gantt/template/taskBarTip/CodeExample.vue') },
-        { path: 'form', name: 'ComponentGantTemplateForm', component: () => import('@/views/gantt/template/form/CodeExample.vue') },
-        { path: 'pager', name: 'ComponentGantTemplatePager', component: () => import('@/views/gantt/template/pager/CodeExample.vue') },
-        { path: 'default', name: 'ComponentGantTemplateDefault', component: () => import('@/views/gantt/template/default/CodeExample.vue') },
-        { path: 'header', name: 'ComponentGantTemplateHeader', component: () => import('@/views/gantt/template/header/CodeExample.vue') },
-        { path: 'footer', name: 'ComponentGantTemplateFooter', component: () => import('@/views/gantt/template/footer/CodeExample.vue') },
-        { path: 'tooltip', name: 'ComponentGantTemplateTooltip', component: () => import('@/views/gantt/template/tooltip/CodeExample.vue') },
-        { path: 'radio', name: 'ComponentGantTemplateRadio', component: () => import('@/views/gantt/template/radio/CodeExample.vue') },
-        { path: 'checkbox', name: 'ComponentGantTemplateCheckbox', component: () => import('@/views/gantt/template/checkbox/CodeExample.vue') },
-        { path: 'filter', name: 'ComponentGantTemplateFilter', component: () => import('@/views/gantt/template/filter/CodeExample.vue') },
-        { path: 'edit', name: 'ComponentGantTemplateEdit', component: () => import('@/views/gantt/template/edit/CodeExample.vue') },
-        { path: 'valid', name: 'ComponentGantTemplateValid', component: () => import('@/views/gantt/template/valid/CodeExample.vue') }
+        { path: 'layout', name: 'ComponentGanttTemplateLayout', component: () => import('@/views/gantt/template/layout/CodeExample.vue') },
+        { path: 'taskNowLine', name: 'ComponentGanttTemplateTaskNowLine', component: () => import('@/views/gantt/template/taskNowLine/CodeExample.vue') },
+        { path: 'taskBar', name: 'ComponentGanttTemplateTaskBar', component: () => import('@/views/gantt/template/taskBar/CodeExample.vue') },
+        { path: 'taskCellTitle', name: 'ComponentGanttTemplateTaskCellTitle', component: () => import('@/views/gantt/template/taskCellTitle/CodeExample.vue') },
+        { path: 'taskBarTip', name: 'ComponentGanttTemplateTaskBarTip', component: () => import('@/views/gantt/template/taskBarTip/CodeExample.vue') },
+        { path: 'form', name: 'ComponentGanttTemplateForm', component: () => import('@/views/gantt/template/form/CodeExample.vue') },
+        { path: 'pager', name: 'ComponentGanttTemplatePager', component: () => import('@/views/gantt/template/pager/CodeExample.vue') },
+        { path: 'default', name: 'ComponentGanttTemplateDefault', component: () => import('@/views/gantt/template/default/CodeExample.vue') },
+        { path: 'header', name: 'ComponentGanttTemplateHeader', component: () => import('@/views/gantt/template/header/CodeExample.vue') },
+        { path: 'footer', name: 'ComponentGanttTemplateFooter', component: () => import('@/views/gantt/template/footer/CodeExample.vue') },
+        { path: 'tooltip', name: 'ComponentGanttTemplateTooltip', component: () => import('@/views/gantt/template/tooltip/CodeExample.vue') },
+        { path: 'radio', name: 'ComponentGanttTemplateRadio', component: () => import('@/views/gantt/template/radio/CodeExample.vue') },
+        { path: 'checkbox', name: 'ComponentGanttTemplateCheckbox', component: () => import('@/views/gantt/template/checkbox/CodeExample.vue') },
+        { path: 'filter', name: 'ComponentGanttTemplateFilter', component: () => import('@/views/gantt/template/filter/CodeExample.vue') },
+        { path: 'edit', name: 'ComponentGanttTemplateEdit', component: () => import('@/views/gantt/template/edit/CodeExample.vue') },
+        { path: 'valid', name: 'ComponentGanttTemplateValid', component: () => import('@/views/gantt/template/valid/CodeExample.vue') }
       ]
     },
     {

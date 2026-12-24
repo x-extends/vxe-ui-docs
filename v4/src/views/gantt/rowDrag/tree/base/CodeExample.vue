@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="gantt/rowDrag/tree/base/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="树结构">
+        <!--树拖拽-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.ganttRowDragTreeBase')">
           <div>树结构的拖动，默认情况下可以拖拽第一级的数据</div>
         </vxe-tip>
       </template>

@@ -756,13 +756,18 @@ export const ganttNavConfig: NavVO = {
         },
         // 自定义日期轴
         { i18nKey: 'app.compMenu.ganttScalesDefault', routerLink: { name: 'ComponentGanttScalesDefault' } },
-        // { title: '日', routerLink: { name: 'ComponentGanttScalesDate' } },
-        // { title: '年-月-日', routerLink: { name: 'ComponentGanttScalesYearMonthDate' } },
-        // { title: '年-周-日', routerLink: { name: 'ComponentGanttScalesYearWeekDate' } },
-        // { title: '季-月-日', routerLink: { name: 'ComponentGanttScalesQuarterMonthDate' } },
+        // 日
+        { i18nKey: 'app.compMenu.ganttScalesDate', routerLink: { name: 'ComponentGanttScalesDate' } },
+        // 年-月-日
+        { i18nKey: 'app.compMenu.ganttScalesYearMonthDate', routerLink: { name: 'ComponentGanttScalesYearMonthDate' } },
+        // 年-周-日
+        { i18nKey: 'app.compMenu.ganttScalesYearWeekDate', routerLink: { name: 'ComponentGanttScalesYearWeekDate' } },
+        // 季-月-日
+        { i18nKey: 'app.compMenu.ganttScalesQuarterMonthDate', routerLink: { name: 'ComponentGanttScalesQuarterMonthDate' } },
         // 自定义周的开始日
         { i18nKey: 'app.compMenu.ganttScalesWeekDayDate', routerLink: { name: 'ComponentGanttScalesWeekDayDate' } },
-        // { title: '按天来显示小时', routerLink: { name: 'ComponentGanttScalesHourToDate' } },
+        // 按天来显示小时
+        { i18nKey: 'app.compMenu.ganttScalesHourToDate', routerLink: { name: 'ComponentGanttScalesHourToDate' } },
         // 格式化列头标题
         { i18nKey: 'app.compMenu.ganttScalesTitleFormat', routerLink: { name: 'ComponentGanttScalesTitleFormat' } },
         // 自定义列头标题
@@ -892,9 +897,9 @@ export const ganttNavConfig: NavVO = {
           i18nKey: 'app.compMenu.ganttNativeScrollbar',
           children: [
             // 滚动条样式
-            { i18nKey: 'app.compMenu.gantScrollbarNativeBarStyle', routerLink: { name: 'ComponentGantScrollbarNativeBarStyle' } },
+            { i18nKey: 'app.compMenu.ganttScrollbarNativeBarStyle', routerLink: { name: 'ComponentGanttScrollbarNativeBarStyle' } },
             // 滚动条位置
-            { i18nKey: 'app.compMenu.gantScrollbarNativeBarPos', routerLink: { name: 'ComponentGantScrollbarNativeBarPos' } }
+            { i18nKey: 'app.compMenu.ganttScrollbarNativeBarPos', routerLink: { name: 'ComponentGanttScrollbarNativeBarPos' } }
           ]
         },
         {
@@ -922,37 +927,37 @@ export const ganttNavConfig: NavVO = {
       i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
       children: [
         // 自定义布局模板
-        { i18nKey: 'app.compMenu.gantTemplateLayout', routerLink: { name: 'ComponentGantTemplateLayout' } },
+        { i18nKey: 'app.compMenu.ganttTemplateLayout', routerLink: { name: 'ComponentGanttTemplateLayout' } },
         // 自定义表单模板
-        { i18nKey: 'app.compMenu.gantTemplateForm', routerLink: { name: 'ComponentGantTemplateForm' } },
+        { i18nKey: 'app.compMenu.ganttTemplateForm', routerLink: { name: 'ComponentGanttTemplateForm' } },
         // 自定义单元格模板
-        { i18nKey: 'app.compMenu.gantTemplateDefault', routerLink: { name: 'ComponentGantTemplateDefault' } },
+        { i18nKey: 'app.compMenu.ganttTemplateDefault', routerLink: { name: 'ComponentGanttTemplateDefault' } },
         // 自定义表头模板
-        { i18nKey: 'app.compMenu.gantTemplateHeader', routerLink: { name: 'ComponentGantTemplateHeader' } },
+        { i18nKey: 'app.compMenu.ganttTemplateHeader', routerLink: { name: 'ComponentGanttTemplateHeader' } },
         // 自定义表尾模板
-        { i18nKey: 'app.compMenu.gantTemplateFooter', routerLink: { name: 'ComponentGantTemplateFooter' } },
+        { i18nKey: 'app.compMenu.ganttTemplateFooter', routerLink: { name: 'ComponentGanttTemplateFooter' } },
         // 自定义单元格提示模板
-        { i18nKey: 'app.compMenu.gantTemplateTooltip', routerLink: { name: 'ComponentGantTemplateTooltip' } },
+        { i18nKey: 'app.compMenu.ganttTemplateTooltip', routerLink: { name: 'ComponentGanttTemplateTooltip' } },
         // 自定义分页模板
-        { i18nKey: 'app.compMenu.gantTemplatePager', routerLink: { name: 'ComponentGantTemplatePager' } },
+        { i18nKey: 'app.compMenu.ganttTemplatePager', routerLink: { name: 'ComponentGanttTemplatePager' } },
         // 自定义此刻线模板
-        { i18nKey: 'app.compMenu.gantTemplateTaskNowLine', routerLink: { name: 'ComponentGantTemplateTaskNowLine' } },
+        { i18nKey: 'app.compMenu.ganttTemplateTaskNowLine', routerLink: { name: 'ComponentGanttTemplateTaskNowLine' } },
         // 自定义任务条模板
-        { i18nKey: 'app.compMenu.gantTemplateTaskBar', routerLink: { name: 'ComponentGantTemplateTaskBar' } },
+        { i18nKey: 'app.compMenu.ganttTemplateTaskBar', routerLink: { name: 'ComponentGanttTemplateTaskBar' } },
         // 自定义任务视图标题模板
-        { i18nKey: 'app.compMenu.gantTemplateTaskCellTitle', routerLink: { name: 'ComponentGantTemplateTaskCellTitle' } },
+        { i18nKey: 'app.compMenu.ganttTemplateTaskCellTitle', routerLink: { name: 'ComponentGanttTemplateTaskCellTitle' } },
         // 自定义任务条提示模板
-        { i18nKey: 'app.compMenu.gantTemplateTaskBarTip', routerLink: { name: 'ComponentGantTemplateTaskBarTip' } },
+        { i18nKey: 'app.compMenu.ganttTemplateTaskBarTip', routerLink: { name: 'ComponentGanttTemplateTaskBarTip' } },
         // 自定义复选框模板
-        { i18nKey: 'app.compMenu.gantTemplateCheckbox', routerLink: { name: 'ComponentGantTemplateCheckbox' } },
+        { i18nKey: 'app.compMenu.ganttTemplateCheckbox', routerLink: { name: 'ComponentGanttTemplateCheckbox' } },
         // 自定义单选框模板
-        { i18nKey: 'app.compMenu.gantTemplateRadio', routerLink: { name: 'ComponentGantTemplateRadio' } },
+        { i18nKey: 'app.compMenu.ganttTemplateRadio', routerLink: { name: 'ComponentGanttTemplateRadio' } },
         // 自定义筛选模板
-        { i18nKey: 'app.compMenu.gantTemplateFilter', routerLink: { name: 'ComponentGantTemplateFilter' } },
+        { i18nKey: 'app.compMenu.ganttTemplateFilter', routerLink: { name: 'ComponentGanttTemplateFilter' } },
         // 自定义编辑模板
-        { i18nKey: 'app.compMenu.gantTemplateEdit', routerLink: { name: 'ComponentGantTemplateEdit' } },
+        { i18nKey: 'app.compMenu.ganttTemplateEdit', routerLink: { name: 'ComponentGanttTemplateEdit' } },
         // 自定义单元格校验模板
-        { i18nKey: 'app.compMenu.gantTemplateValid', routerLink: { name: 'ComponentGantTemplateValid' } }
+        { i18nKey: 'app.compMenu.ganttTemplateValid', routerLink: { name: 'ComponentGanttTemplateValid' } }
       ]
     },
     {
@@ -997,12 +1002,18 @@ export const ganttNavConfig: NavVO = {
           // 浮动筛选
           i18nKey: 'app.compMenu.ganttFloatingFilter',
           children: [
-            { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeInput' } },
-            { title: 'VxeNumberInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeNumberInput' } },
-            { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeSelect' } },
-            { title: 'VxeDatePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDatePicker' } },
-            { title: 'VxeDateRangePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDateRangePicker' } },
-            { title: 'VxeTreeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeTreeSelect' } },
+            // VxeInput
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeInput' } },
+            // VxeNumberInput
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeNumberInput', routerLink: { name: 'ComponentGanttFilterFloatingVxeNumberInput' } },
+            // VxeSelect
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeSelect' } },
+            // VxeDatePicker
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeDatePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDatePicker' } },
+            // VxeDateRangePicker
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeDateRangePicker', routerLink: { name: 'ComponentGanttFilterFloatingVxeDateRangePicker' } },
+            // VxeTreeSelect
+            { i18nKey: 'app.compMenu.ganttFilterFloatingVxeTreeSelect', routerLink: { name: 'ComponentGanttFilterFloatingVxeTreeSelect' } },
             // 显示图标
             { i18nKey: 'app.compMenu.ganttFilterFloatingShowIcon', routerLink: { name: 'ComponentGanttFilterFloatingShowIcon' } },
             // 显示位置
@@ -1037,18 +1048,24 @@ export const ganttNavConfig: NavVO = {
       // 筛选 - 渲染 - 配置式
       i18nKey: 'app.compMenu.ganttFilterRenderConfig',
       children: [
-        { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterRenderVxeInput' } },
-        { title: 'VxeNumberInput', routerLink: { name: 'ComponentGanttFilterRenderVxeNumberInput' } },
-        { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterRenderVxeSelect' } },
-        { title: 'VxeDatePicker', routerLink: { name: 'ComponentGanttFilterRenderVxeDatePicker' } }
+        // VxeInput
+        { i18nKey: 'app.compMenu.ganttFilterRenderVxeInput', routerLink: { name: 'ComponentGanttFilterRenderVxeInput' } },
+        // VxeNumberInput
+        { i18nKey: 'app.compMenu.ganttFilterRenderVxeNumberInput', routerLink: { name: 'ComponentGanttFilterRenderVxeNumberInput' } },
+        // VxeSelect
+        { i18nKey: 'app.compMenu.ganttFilterRenderVxeSelect', routerLink: { name: 'ComponentGanttFilterRenderVxeSelect' } },
+        // VxeDatePicker
+        { i18nKey: 'app.compMenu.ganttFilterRenderVxeDatePicker', routerLink: { name: 'ComponentGanttFilterRenderVxeDatePicker' } }
       ]
     },
     {
       // 筛选 - 渲染 - 插槽式
       i18nKey: 'app.compMenu.ganttFilterRenderSlot',
       children: [
-        { title: 'VxeInput', routerLink: { name: 'ComponentGanttFilterTemplateVxeInput' } },
-        { title: 'VxeSelect', routerLink: { name: 'ComponentGanttFilterTemplateVxeSelect' } }
+        // VxeInput
+        { i18nKey: 'app.compMenu.ganttFilterTemplateVxeInput', routerLink: { name: 'ComponentGanttFilterTemplateVxeInput' } },
+        // VxeSelect
+        { i18nKey: 'app.compMenu.ganttFilterTemplateVxeSelect', routerLink: { name: 'ComponentGanttFilterTemplateVxeSelect' } }
       ]
     },
     {

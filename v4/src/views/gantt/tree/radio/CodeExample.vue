@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="gantt/tree/radio/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="树结构场景下使用单选框选择">
+        <!--单选框-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.ganttTreeRadio')">
           <div>通过配置列 <ApiLink name="column" prop="type" />='radio' 在树结构场景下使用单选框选择</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="gantt/tree/radio/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="单选子任务">
+        <!--单选子任务-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttTreeRadioD21')">
           <div>单选子任务,使用 radio 方式</div>
         </vxe-tip>
       </template>
@@ -18,7 +20,8 @@
 
     <CodeLight path="gantt/tree/radio/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="两种方式同时使用">
+        <!--两种方式同时使用-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttTreeRadioD31')">
           <div>单选框和复选框两种选择方式也可以同时使用</div>
         </vxe-tip>
       </template>

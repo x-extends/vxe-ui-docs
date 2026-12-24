@@ -2,10 +2,12 @@
   <div>
     <CodeLight path="gantt/toolbar/custom/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="个性化设置">
+        <!--个性化设置-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.ganttToolbarCustom')">
           <div>工具栏：通过 <ApiLink name="gantt" prop="toolbar-config" /> 属性配置，支持显示/隐藏列、列宽拖动状态的保存功能，可以通过表格的 <ApiLink name="table" prop="custom-config" /> 参数开启将列个性化的设置状态保存到本地</div>
         </vxe-tip>
-        <vxe-tip status="success" title="补充说明">
+        <!--补充说明-->
+        <vxe-tip status="success" :title="$t('app.compTips.ganttToolbarCustomD12')">
           <div>内置 code 功能：custom 个性化设置</div>
         </vxe-tip>
       </template>
@@ -13,7 +15,8 @@
 
     <CodeLight path="gantt/toolbar/custom/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="个性化设置">
+        <!--个性化设置-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttToolbarCustomD21')">
           <div>通过 <ApiLink name="gantt" prop="custom-config" />.<ApiLink name="gantt" prop="mode" /> 设置弹窗模式</div>
         </vxe-tip>
       </template>
@@ -21,8 +24,9 @@
 
     <CodeLight path="gantt/toolbar/custom/Demo3">
       <template #tip>
-        <vxe-tip status="primary" title="个性化设置">
-          <div>通过 <ApiLink name="gantt" prop="custom-config" />.<ApiLink name="gantt" prop="drawer" /> 设置抽屉模式</div>
+        <!--个性化设置-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttToolbarCustomD31')">
+          <div>通过 <ApiLink name="gantt" prop="custom-config" />.<ApiLink name="gantt" prop="mode" /> 设置抽屉模式</div>
         </vxe-tip>
       </template>
     </CodeLight>

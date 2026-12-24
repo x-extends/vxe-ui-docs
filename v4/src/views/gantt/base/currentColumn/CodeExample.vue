@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="gantt/base/currentColumn/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="高亮当前列">
+        <!--高亮列-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.ganttBaseCurrentColumn')">
           <div>通过设置 <ApiLink name="gantt" prop="column-config" />.<ApiLink name="gantt" prop="isCurrent" /> 参数</div>
         </vxe-tip>
       </template>
@@ -10,7 +11,8 @@
 
     <CodeLight path="gantt/base/currentColumn/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="是否允许被选择">
+        <!--是否允许被选择-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttBaseCurrentColumnD21')">
           <div>通过设置 <ApiLink name="gantt" prop="current-column-config" />.<ApiLink name="gantt" prop="beforeSelectMethod" /> 来控制是否允许被选择</div>
         </vxe-tip>
       </template>

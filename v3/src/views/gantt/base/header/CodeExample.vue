@@ -2,15 +2,17 @@
   <div>
     <CodeLight path="gantt/base/header/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="隐藏表头">
-          <div>隐藏头部，通过设置 <ApiLink name="column" prop="show-header" /> 参数</div>
+        <!--隐藏表头-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.ganttBaseHeader')">
+          <div>隐藏头部，通过设置 <ApiLink name="gantt" prop="show-header" /> 参数</div>
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="gantt/base/header/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="显示/隐藏头部">
+        <!--显示/隐藏头部-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttBaseHeaderD21')">
           <div>通过动态修改 <ApiLink name="gantt" prop="show-header" /> 控制表头的显示或隐藏</div>
         </vxe-tip>
       </template>
