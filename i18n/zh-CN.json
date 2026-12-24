@@ -1391,7 +1391,7 @@
       "formDesignBasicsCustomGroup": "自定义控件分组",
       "formDesignBasicsStyleSetting": "显示样式配置",
       "formDesignContextMenu": "右键菜单",
-      "formDesignMenuBasics": "生成表单视图",
+      "formDesignMenuBasics": "右键菜单",
       "formDesignMultiPlatformConfig": "多端配置",
       "formDesignMobile": "仅移动端",
       "formDesignPcAndMobile": "同时配置 PC 端和移动端",

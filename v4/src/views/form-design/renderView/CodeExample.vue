@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="form-design/renderView/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="表单渲染">
-          <div>表单渲染，将表单设计器的 JSON 传给进去就可以渲染一个表单</div>
+        <!--生成表单视图-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formDesignRenderView')">
+          <div>点击按钮，通过 <ApiLink name="form-design" prop="getConfig" /> 获取表单设计器的 JSON 数据，传给 vxe-form-view 渲染表单</div>
         </vxe-tip>
       </template>
     </CodeLight>

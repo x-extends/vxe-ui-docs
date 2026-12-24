@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="form-design/pcAndMobile/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="渲染多端">
-          <div>渲染多端，一份 JSON 可以渲染多端： PC 端 和 H5 端、小程序</div>
+        <!--同时配置 PC 端和移动端-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formDesignPcAndMobile')">
+          <div>通过 <ApiLink name="form-design" prop="show-mobile" /> 开启移动端设计器，与 PC 端设计器同时显示</div>
         </vxe-tip>
       </template>
     </CodeLight>

@@ -2,8 +2,9 @@
   <div>
     <CodeLight path="form-design/mobile/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="移动端设计器">
-          <div>演示 <ApiLink name="form-design" /> 的移动端设计器</div>
+        <!--仅移动端-->
+        <vxe-tip status="primary" :title="$t('app.compMenu.formDesignMobile')">
+          <div>通过 <ApiLink name="form-design" prop="show-pc" /> 和 <ApiLink name="form-design" prop="show-mobile" /> 只显示移动端设计器</div>
         </vxe-tip>
       </template>
     </CodeLight>

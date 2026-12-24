@@ -26,7 +26,7 @@ export const formDesignNavConfig: NavVO = {
           // 右键菜单
           i18nKey: 'app.compMenu.formDesignContextMenu',
           children: [
-            // 生成表单视图
+            // 右键菜单
             { i18nKey: 'app.compMenu.formDesignMenuBasics', routerLink: { name: 'ComponentFormDesignMenuBasics' } }
           ]
         },
