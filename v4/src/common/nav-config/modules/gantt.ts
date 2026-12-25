@@ -835,7 +835,7 @@ export const ganttNavConfig: NavVO = {
       i18nKey: 'app.compMenu.ganttCriticalPath',
       children: [
         // 自动计算关键路径
-        { i18nKey: 'app.compMenu.ganttAutoCalculateCriticalPath', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_critical_path_show_critical_path' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FcriticalPath%2Flinks' } } }
+        { i18nKey: 'app.compMenu.ganttAutoCalculateCriticalPath', isEnterprise: true, routerLink: { name: 'EnterprisePreview', params: { previewCode: 'extend_gantt_chart_gantt_critical_path_show_critical_path' }, query: { previewPath: '%2FextendGanttChart%2Fgantt%2FcriticalPath%2FshowCriticalPath' } } }
       ]
     },
     {
