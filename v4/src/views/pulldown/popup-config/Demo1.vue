@@ -1,12 +1,12 @@
 <template>
   <div>
-    <vxe-pulldown ref="pulldownRef" v-model="show1" :popup-config="popupConfig" :options="pullOptions">
+    <vxe-pulldown v-model="show1" :popup-config="popupConfig" :options="pullOptions">
       <template #default>
         <vxe-button mode="text">点击触发</vxe-button>
         <vxe-icon name="arrow-down"></vxe-icon>
       </template>
     </vxe-pulldown>
-    <vxe-pulldown v-model="show2" :popup-config="manualConfig" :options="pullOptions" show-popup-shadow>
+    <vxe-pulldown ref="pulldown2Ref" v-model="show2" :popup-config="manualConfig" :options="pullOptions" show-popup-shadow>
       <template #default>
         <vxe-button mode="text">手动触发</vxe-button>
         <vxe-icon name="arrow-down"></vxe-icon>
@@ -37,13 +37,13 @@ const manualConfig = ref<VxePulldownPropTypes.PopupConfig>({
   placement: 'bottom'
 })
 
-const pulldownRef = ref()
+const pulldown2Ref = ref()
 
 const show1 = ref(false)
 const show2 = ref(false)
 
 const toggleEvent = () => {
-  pulldownRef.value.togglePanel()
+  pulldown2Ref.value.togglePanel()
 }
 </script>
 

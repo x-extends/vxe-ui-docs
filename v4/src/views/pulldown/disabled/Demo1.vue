@@ -1,12 +1,12 @@
 <template>
   <div>
-    <vxe-pulldown v-model="show1" :options="pullOptions" show-popup-shadow @visible-change="visibleChangeEvent">
+    <vxe-pulldown v-model="show1" :options="pullOptions" :popup-config="{ trigger: 'click' }" show-popup-shadow @visible-change="visibleChangeEvent">
       <template #default>
         <vxe-button mode="text">未禁用</vxe-button>
         <vxe-icon name="arrow-down"></vxe-icon>
       </template>
     </vxe-pulldown>
-    <vxe-pulldown v-model="show2" disabled :options="pullOptions" show-popup-shadow>
+    <vxe-pulldown v-model="show2" disabled :options="pullOptions" :popup-config="{ trigger: 'click' }" show-popup-shadow>
       <template #default>
         <vxe-button mode="text">已禁用</vxe-button>
         <vxe-icon name="arrow-down"></vxe-icon>

@@ -1,15 +1,15 @@
 <template>
-  <div style="height: 320px;">
-    <div style="margin-top: 120px;">
-      <vxe-pulldown v-model="show1" placement="bottom" :options="pullOptions" show-popup-shadow>
+  <div>
+    <div style="margin-top: 200px;">
+      <vxe-pulldown v-model="show1" :options="pullOptions" :popup-config="{ trigger: 'click', placement: 'bottom' }" show-popup-shadow>
         <template #default>
           <vxe-button mode="text">下方展开</vxe-button>
           <vxe-icon name="arrow-down"></vxe-icon>
         </template>
       </vxe-pulldown>
     </div>
-    <div style="position: absolute; top: 10px; left: 300px;">
-      <vxe-pulldown v-model="show2" placement="top" :options="pullOptions" show-popup-shadow>
+    <div style="margin-top: 200px;">
+      <vxe-pulldown v-model="show2" :options="pullOptions" :popup-config="{ trigger: 'click', placement: 'top' }" show-popup-shadow>
         <template #default>
           <vxe-button mode="text">上方展开</vxe-button>
           <vxe-icon name="arrow-up"></vxe-icon>

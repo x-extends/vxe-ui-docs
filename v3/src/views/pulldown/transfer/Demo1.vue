@@ -1,7 +1,7 @@
 <template>
   <div>
     <div class="transfer-wrapper">
-      <vxe-pulldown v-model="show1" :options="pullOptions" show-popup-shadow>
+      <vxe-pulldown v-model="show1" :options="pullOptions" :popup-config="{ trigger: 'click' }" show-popup-shadow>
         <template #default>
           <vxe-button mode="text">未开启元素挂载</vxe-button>
           <vxe-icon name="arrow-down"></vxe-icon>
@@ -9,7 +9,7 @@
       </vxe-pulldown>
     </div>
     <div class="transfer-wrapper">
-      <vxe-pulldown v-model="show2" :options="pullOptions" transfer show-popup-shadow>
+      <vxe-pulldown v-model="show2" :options="pullOptions" :popup-config="{ trigger: 'click' }" transfer show-popup-shadow>
         <template #default>
           <vxe-button mode="text">开启元素挂载</vxe-button>
           <vxe-icon name="arrow-down"></vxe-icon>
