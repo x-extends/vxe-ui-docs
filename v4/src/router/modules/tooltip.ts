@@ -19,6 +19,7 @@ export const tooltipRouteConfig: RouteRecordConfig = {
     { path: 'html', name: 'ComponentTooltipHtml', component: () => import('@/views/tooltip/html/CodeExample.vue') },
     { path: 'manual', name: 'ComponentTooltipManual', component: () => import('@/views/tooltip/manual/CodeExample.vue') },
     { path: 'single', name: 'ComponentTooltipSingle', component: () => import('@/views/tooltip/single/CodeExample.vue') },
-    { path: 'table', name: 'ComponentTooltipTable', component: () => import('@/views/tooltip/table/CodeExample.vue') }
+    { path: 'table', name: 'ComponentTooltipTable', component: () => import('@/views/tooltip/table/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentTooltipPermissionCode', component: () => import('@/views/tooltip/permissionCode/CodeExample.vue') }
   ]
 }

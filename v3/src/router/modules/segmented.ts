@@ -18,6 +18,7 @@ export const segmentedRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'default', name: 'ComponentSegmentedTemplateDefault', component: () => import('@/views/segmented/template/default/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentSegmentedPermissionCode', component: () => import('@/views/segmented/permissionCode/CodeExample.vue') }
   ]
 }

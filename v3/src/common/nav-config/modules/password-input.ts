@@ -27,6 +27,8 @@ export const passwordInputNavConfig: NavVO = {
     // 控制按钮
     { i18nKey: 'app.compMenu.passwordInputControls', routerLink: { name: 'ComponentPasswordInputControls' } },
     // 自定义模板
-    { i18nKey: 'app.compMenu.passwordInputTemplate', routerLink: { name: 'ComponentPasswordInputTemplate' } }
+    { i18nKey: 'app.compMenu.passwordInputTemplate', routerLink: { name: 'ComponentPasswordInputTemplate' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.passwordInputPermissionCode', routerLink: { name: 'ComponentPasswordInputPermissionCode' } }
   ]
 }

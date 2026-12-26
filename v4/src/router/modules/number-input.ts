@@ -78,6 +78,7 @@ export const numberInputRouteConfig: RouteRecordConfig = {
         { path: 'showTip', name: 'ComponentNumberInputAmountShowTip', component: () => import('@/views/number-input/amount/showTip/CodeExample.vue') },
         { path: 'template', name: 'ComponentNumberInputAmountTemplate', component: () => import('@/views/number-input/amount/template/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentNumberInputPermissionCode', component: () => import('@/views/number-input/permissionCode/CodeExample.vue') }
   ]
 }

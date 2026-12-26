@@ -19,6 +19,7 @@ export const checkboxRouteConfig: RouteRecordConfig = {
     { path: 'max', name: 'ComponentCheckboxMax', component: () => import('@/views/checkbox/max/CodeExample.vue') },
     { path: 'options', name: 'ComponentCheckboxOptions', component: () => import('@/views/checkbox/options/CodeExample.vue') },
     { path: 'defaultValue', name: 'ComponentCheckboxDefaultValue', component: () => import('@/views/checkbox/defaultValue/CodeExample.vue') },
-    { path: 'template', name: 'ComponentCheckboxTemplate', component: () => import('@/views/checkbox/template/CodeExample.vue') }
+    { path: 'template', name: 'ComponentCheckboxTemplate', component: () => import('@/views/checkbox/template/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentCheckboxPermissionCode', component: () => import('@/views/checkbox/permissionCode/CodeExample.vue') }
   ]
 }

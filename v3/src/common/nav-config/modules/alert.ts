@@ -28,6 +28,8 @@ export const alertNavConfig: NavVO = {
         // 图标插槽模板
         { i18nKey: 'app.compMenu.alertTemplateIcon', routerLink: { name: 'ComponentAlertTemplateIcon' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.alertPermissionCode', routerLink: { name: 'ComponentAlertPermissionCode' } }
   ]
 }

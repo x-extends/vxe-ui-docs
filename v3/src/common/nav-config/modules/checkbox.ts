@@ -34,6 +34,8 @@ export const checkboxNavConfig: NavVO = {
     // 默认值
     { i18nKey: 'app.compMenu.checkboxDefaultValue', routerLink: { name: 'ComponentCheckboxDefaultValue' } },
     // 自定义插槽模板
-    { i18nKey: 'app.compMenu.checkboxTemplate', routerLink: { name: 'ComponentCheckboxTemplate' } }
+    { i18nKey: 'app.compMenu.checkboxTemplate', routerLink: { name: 'ComponentCheckboxTemplate' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.checkboxPermissionCode', routerLink: { name: 'ComponentCheckboxPermissionCode' } }
   ]
 }

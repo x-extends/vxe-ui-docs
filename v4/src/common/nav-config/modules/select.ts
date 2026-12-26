@@ -120,6 +120,8 @@ export const selectNavConfig: NavVO = {
           ]
         }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.selectPermissionCode', routerLink: { name: 'ComponentSelectPermissionCode' } }
   ]
 }

@@ -39,6 +39,7 @@ export const drawerRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'scrollbar', name: 'ComponentDrawerUseScrollbarScrollbar', component: () => import('@/views/drawer/useScrollbar/scrollbar/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentDrawerPermissionCode', component: () => import('@/views/drawer/permissionCode/CodeExample.vue') }
   ]
 }

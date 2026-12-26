@@ -36,6 +36,8 @@ export const tagNavConfig: NavVO = {
         // 自定义关闭图标模板
         { i18nKey: 'app.compMenu.tagTemplateCloseIcon', routerLink: { name: 'ComponentTagTemplateCloseIcon' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.tagPermissionCode', routerLink: { name: 'ComponentTagPermissionCode' } }
   ]
 }

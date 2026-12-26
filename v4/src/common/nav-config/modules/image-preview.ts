@@ -10,6 +10,8 @@ export const imagePreviewNavConfig: NavVO = {
     // 工具栏
     { i18nKey: 'app.compMenu.imagePreviewToolbar', routerLink: { name: 'ComponentImagePreviewToolbar' } },
     // 遮罩
-    { i18nKey: 'app.compMenu.imagePreviewMask', routerLink: { name: 'ComponentImagePreviewMask' } }
+    { i18nKey: 'app.compMenu.imagePreviewMask', routerLink: { name: 'ComponentImagePreviewMask' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.imagePreviewPermissionCode', routerLink: { name: 'ComponentImagePreviewPermissionCode' } }
   ]
 }

@@ -11,6 +11,7 @@ export const switchRouteConfig: RouteRecordConfig = {
     { path: 'disabled', name: 'ComponentSwitchDisabled', component: () => import('@/views/switch/disabled/CodeExample.vue') },
     { path: 'label', name: 'ComponentSwitchLabel', component: () => import('@/views/switch/label/CodeExample.vue') },
     { path: 'value', name: 'ComponentSwitchValue', component: () => import('@/views/switch/value/CodeExample.vue') },
-    { path: 'icon', name: 'ComponentSwitchIcon', component: () => import('@/views/switch/icon/CodeExample.vue') }
+    { path: 'icon', name: 'ComponentSwitchIcon', component: () => import('@/views/switch/icon/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentSwitchPermissionCode', component: () => import('@/views/switch/permissionCode/CodeExample.vue') }
   ]
 }

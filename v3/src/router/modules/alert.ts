@@ -20,6 +20,7 @@ export const alertRouteConfig: RouteRecordConfig = {
         { path: 'default', name: 'ComponentAlertTemplateDefault', component: () => import('@/views/alert/template/default/CodeExample.vue') },
         { path: 'icon', name: 'ComponentAlertTemplateIcon', component: () => import('@/views/alert/template/icon/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentAlertPermissionCode', component: () => import('@/views/alert/permissionCode/CodeExample.vue') }
   ]
 }

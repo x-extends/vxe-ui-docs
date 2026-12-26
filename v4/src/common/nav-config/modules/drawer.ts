@@ -54,6 +54,8 @@ export const drawerNavConfig: NavVO = {
         // 使用滚动条
         { i18nKey: 'app.compMenu.drawerUseScrollbarScrollbar', routerLink: { name: 'ComponentDrawerUseScrollbarScrollbar' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.drawerPermissionCode', routerLink: { name: 'ComponentDrawerPermissionCode' } }
   ]
 }

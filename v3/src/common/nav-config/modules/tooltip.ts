@@ -26,6 +26,8 @@ export const tooltipNavConfig: NavVO = {
     // 单例模式
     { i18nKey: 'app.compMenu.tooltipSingle', routerLink: { name: 'ComponentTooltipSingle' } },
     // 在表格中使用
-    { i18nKey: 'app.compMenu.tooltipTable', routerLink: { name: 'ComponentTooltipTable' } }
+    { i18nKey: 'app.compMenu.tooltipTable', routerLink: { name: 'ComponentTooltipTable' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.tooltipPermissionCode', routerLink: { name: 'ComponentTooltipPermissionCode' } }
   ]
 }

@@ -24,6 +24,7 @@ export const tagRouteConfig: RouteRecordConfig = {
         { path: 'icon', name: 'ComponentTagTemplateIcon', component: () => import('@/views/tag/template/icon/CodeExample.vue') },
         { path: 'closeIcon', name: 'ComponentTagTemplateCloseIcon', component: () => import('@/views/tag/template/closeIcon/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentTagPermissionCode', component: () => import('@/views/tag/permissionCode/CodeExample.vue') }
   ]
 }

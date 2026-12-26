@@ -32,6 +32,8 @@ export const noticeBarNavConfig: NavVO = {
         // 自定义后缀模板
         { i18nKey: 'app.compMenu.noticeBarTemplateSuffix', routerLink: { name: 'ComponentNoticeBarTemplateSuffix' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.noticeBarPermissionCode', routerLink: { name: 'ComponentNoticeBarPermissionCode' } }
   ]
 }

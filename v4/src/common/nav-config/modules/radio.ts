@@ -32,6 +32,8 @@ export const radioNavConfig: NavVO = {
     // 默认值
     { i18nKey: 'app.compMenu.radioDefaultValue', routerLink: { name: 'ComponentRadioDefaultValue' } },
     // 自定义插槽模板
-    { i18nKey: 'app.compMenu.radioTemplate', routerLink: { name: 'ComponentRadioTemplate' } }
+    { i18nKey: 'app.compMenu.radioTemplate', routerLink: { name: 'ComponentRadioTemplate' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.radioPermissionCode', routerLink: { name: 'ComponentRadioPermissionCode' } }
   ]
 }

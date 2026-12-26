@@ -155,6 +155,8 @@ export const treeSelectNavConfig: NavVO = {
         // 省市区
         { i18nKey: 'app.compMenu.treeSelectOtherRegion', routerLink: { name: 'ComponentTreeSelectOtherRegion' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.treeSelectPermissionCode', routerLink: { name: 'ComponentTreeSelectPermissionCode' } }
   ]
 }

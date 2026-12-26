@@ -16,6 +16,8 @@ export const switchNavConfig: NavVO = {
     // 自定义实际值
     { i18nKey: 'app.compMenu.switchValue', routerLink: { name: 'ComponentSwitchValue' } },
     // 自定义图标
-    { i18nKey: 'app.compMenu.switchIcon', routerLink: { name: 'ComponentSwitchIcon' } }
+    { i18nKey: 'app.compMenu.switchIcon', routerLink: { name: 'ComponentSwitchIcon' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.switchPermissionCode', routerLink: { name: 'ComponentSwitchPermissionCode' } }
   ]
 }

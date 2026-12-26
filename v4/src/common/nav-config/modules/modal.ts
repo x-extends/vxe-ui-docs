@@ -191,6 +191,8 @@ export const modalNavConfig: NavVO = {
         // 弹窗中展示多表格
         { i18nKey: 'app.compMenu.modalModalOtherSplitTable', routerLink: { name: 'ComponentModalModalOtherSplitTable' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.modalPermissionCode', routerLink: { name: 'ComponentModalPermissionCode' } }
   ]
 }

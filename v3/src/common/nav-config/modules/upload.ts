@@ -191,6 +191,8 @@ export const uploadNavConfig: NavVO = {
           ]
         }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.uploadPermissionCode', routerLink: { name: 'ComponentUploadPermissionCode' } }
   ]
 }

@@ -22,6 +22,8 @@ export const sliderNavConfig: NavVO = {
     // 实时更新
     { i18nKey: 'app.compMenu.sliderImmediate', routerLink: { name: 'ComponentSliderImmediate' } },
     // 显示 Tooltip 提示
-    { i18nKey: 'app.compMenu.sliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } }
+    { i18nKey: 'app.compMenu.sliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.sliderPermissionCode', routerLink: { name: 'ComponentSliderPermissionCode' } }
   ]
 }

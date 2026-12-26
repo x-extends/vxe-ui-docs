@@ -12,6 +12,8 @@ export const rateNavConfig: NavVO = {
     // 状态颜色
     { i18nKey: 'app.compMenu.rateStatus', routerLink: { name: 'ComponentRateStatus' } },
     // 禁用状态
-    { i18nKey: 'app.compMenu.rateDisabled', routerLink: { name: 'ComponentRateDisabled' } }
+    { i18nKey: 'app.compMenu.rateDisabled', routerLink: { name: 'ComponentRateDisabled' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.ratePermissionCode', routerLink: { name: 'ComponentRatePermissionCode' } }
   ]
 }

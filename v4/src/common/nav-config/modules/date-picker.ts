@@ -410,6 +410,8 @@ export const datePickerNavConfig: NavVO = {
         // 快捷按钮
         { i18nKey: 'app.compMenu.globalCommandsDatePickerBase', routerLink: { name: 'GlobalCommandsDatePickerBase' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.datePickerPermissionCode', routerLink: { name: 'ComponentDatePickerPermissionCode' } }
   ]
 }

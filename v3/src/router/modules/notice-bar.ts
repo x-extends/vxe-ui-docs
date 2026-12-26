@@ -21,6 +21,7 @@ export const noticeBarRouteConfig: RouteRecordConfig = {
         { path: 'prefix', name: 'ComponentNoticeBarTemplatePrefix', component: () => import('@/views/notice-bar/template/prefix/CodeExample.vue') },
         { path: 'suffix', name: 'ComponentNoticeBarTemplateSuffix', component: () => import('@/views/notice-bar/template/suffix/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentNoticeBarPermissionCode', component: () => import('@/views/notice-bar/permissionCode/CodeExample.vue') }
   ]
 }

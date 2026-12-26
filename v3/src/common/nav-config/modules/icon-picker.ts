@@ -57,6 +57,8 @@ export const iconPickerNavConfig: NavVO = {
       ]
     },
     // 使用第三方图标
-    { i18nKey: 'app.compMenu.iconPickerUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/icon-picker/icons`, linkTarget: '_blank' }
+    { i18nKey: 'app.compMenu.iconPickerUseThirdPartyIcon', isPlugin: true, linkUrl: `${otherUrl}#/other-iconfont/symbol/icon-picker/icons`, linkTarget: '_blank' },
+    // 权限码
+    { i18nKey: 'app.compMenu.iconPickerPermissionCode', routerLink: { name: 'ComponentIconPickerPermissionCode' } }
   ]
 }

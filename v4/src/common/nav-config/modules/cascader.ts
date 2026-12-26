@@ -74,6 +74,8 @@ export const cascaderNavConfig: NavVO = {
         // 省市区
         { i18nKey: 'app.compMenu.cascaderOtherRegion', routerLink: { name: 'ComponentCascaderOtherRegion' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.cascaderPermissionCode', routerLink: { name: 'ComponentCascaderPermissionCode' } }
   ]
 }

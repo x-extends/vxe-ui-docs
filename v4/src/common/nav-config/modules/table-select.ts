@@ -118,6 +118,8 @@ export const tableSelectNavConfig: NavVO = {
         // 使用分组表头
         { i18nKey: 'app.compMenu.tableSelectScrollGroup', routerLink: { name: 'ComponentTableSelectScrollGroup' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.tableSelectPermissionCode', routerLink: { name: 'ComponentTableSelectPermissionCode' } }
   ]
 }

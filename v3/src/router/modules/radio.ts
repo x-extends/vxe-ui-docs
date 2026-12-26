@@ -18,6 +18,7 @@ export const radioRouteConfig: RouteRecordConfig = {
     { path: 'buttonIcon', name: 'ComponentRadioButtonIcon', component: () => import('@/views/radio/buttonIcon/CodeExample.vue') },
     { path: 'options', name: 'ComponentRadioOptions', component: () => import('@/views/radio/options/CodeExample.vue') },
     { path: 'defaultValue', name: 'ComponentRadioDefaultValue', component: () => import('@/views/radio/defaultValue/CodeExample.vue') },
-    { path: 'template', name: 'ComponentRadioTemplate', component: () => import('@/views/radio/template/CodeExample.vue') }
+    { path: 'template', name: 'ComponentRadioTemplate', component: () => import('@/views/radio/template/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentRadioPermissionCode', component: () => import('@/views/radio/permissionCode/CodeExample.vue') }
   ]
 }

@@ -58,6 +58,7 @@ export const cascaderRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'region', name: 'ComponentCascaderOtherRegion', component: () => import('@/views/cascader/other/region/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentCascaderPermissionCode', component: () => import('@/views/cascader/permissionCode/CodeExample.vue') }
   ]
 }

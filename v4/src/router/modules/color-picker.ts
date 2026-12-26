@@ -21,6 +21,7 @@ export const colorPickerRouteConfig: RouteRecordConfig = {
     { path: 'colors', name: 'ComponentColorPickerColors', component: () => import('@/views/color-picker/colors/CodeExample.vue') },
     { path: 'rgb', name: 'ComponentColorPickerRgb', component: () => import('@/views/color-picker/rgb/CodeExample.vue') },
     { path: 'hex', name: 'ComponentColorPickerHex', component: () => import('@/views/color-picker/hex/CodeExample.vue') },
-    { path: 'showEyeDropper', name: 'ComponentColorPickerShowEyeDropper', component: () => import('@/views/color-picker/showEyeDropper/CodeExample.vue') }
+    { path: 'showEyeDropper', name: 'ComponentColorPickerShowEyeDropper', component: () => import('@/views/color-picker/showEyeDropper/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentColorPickerPermissionCode', component: () => import('@/views/color-picker/permissionCode/CodeExample.vue') }
   ]
 }

@@ -89,6 +89,7 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
         { path: 'hv', name: 'ComponentTableSelectScrollHV', component: () => import('@/views/table-select/scroll/hv/CodeExample.vue') },
         { path: 'group', name: 'ComponentTableSelectScrollGroup', component: () => import('@/views/table-select/scroll/group/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentTableSelectPermissionCode', component: () => import('@/views/table-select/permissionCode/CodeExample.vue') }
   ]
 }

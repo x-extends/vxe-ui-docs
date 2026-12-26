@@ -126,6 +126,8 @@ export const numberInputNavConfig: NavVO = {
         // 自定义模板
         { i18nKey: 'app.compMenu.numberInputAmountTemplate', routerLink: { name: 'ComponentNumberInputAmountTemplate' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.numberInputPermissionCode', routerLink: { name: 'ComponentNumberInputPermissionCode' } }
   ]
 }

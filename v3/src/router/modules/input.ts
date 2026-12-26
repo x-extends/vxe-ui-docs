@@ -25,6 +25,7 @@ export const inputRouteConfig: RouteRecordConfig = {
         { path: 'prefix', name: 'ComponentInputTemplatePrefix', component: () => import('@/views/input/template/prefix/CodeExample.vue') },
         { path: 'suffix', name: 'ComponentInputTemplateSuffix', component: () => import('@/views/input/template/suffix/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentInputPermissionCode', component: () => import('@/views/input/permissionCode/CodeExample.vue') }
   ]
 }

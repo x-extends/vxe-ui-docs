@@ -30,6 +30,8 @@ export const colorPickerNavConfig: NavVO = {
     // HEX 类型
     { i18nKey: 'app.compMenu.colorPickerHex', routerLink: { name: 'ComponentColorPickerHex' } },
     // 显示取色器
-    { i18nKey: 'app.compMenu.colorPickerShowEyeDropper', routerLink: { name: 'ComponentColorPickerShowEyeDropper' } }
+    { i18nKey: 'app.compMenu.colorPickerShowEyeDropper', routerLink: { name: 'ComponentColorPickerShowEyeDropper' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.colorPickerPermissionCode', routerLink: { name: 'ComponentColorPickerPermissionCode' } }
   ]
 }

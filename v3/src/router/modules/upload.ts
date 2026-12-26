@@ -114,6 +114,7 @@ export const uploadRouteConfig: RouteRecordConfig = {
           ]
         }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentUploadPermissionCode', component: () => import('@/views/upload/permissionCode/CodeExample.vue') }
   ]
 }

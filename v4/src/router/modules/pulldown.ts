@@ -24,6 +24,7 @@ export const pulldownRouteConfig: RouteRecordConfig = {
     { path: 'select', name: 'ComponentPulldownSelect', component: () => import('@/views/pulldown/select/CodeExample.vue') },
     { path: 'selectUser', name: 'ComponentPulldownSelectUser', component: () => import('@/views/pulldown/selectUser/CodeExample.vue') },
     { path: 'table', name: 'ComponentPulldownTable', component: () => import('@/views/pulldown/table/CodeExample.vue') },
-    { path: 'events', name: 'ComponentPulldownEvents', component: () => import('@/views/pulldown/events/CodeExample.vue') }
+    { path: 'events', name: 'ComponentPulldownEvents', component: () => import('@/views/pulldown/events/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentPulldownPermissionCode', component: () => import('@/views/pulldown/permissionCode/CodeExample.vue') }
   ]
 }

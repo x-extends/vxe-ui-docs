@@ -212,6 +212,7 @@ export const dateRangePickerRouteConfig: RouteRecordConfig = {
       ]
     },
     { path: 'festivalMethod', name: 'ComponentDateRangePickerFestivalMethod', component: () => import('@/views/date-range-picker/festivalMethod/CodeExample.vue') },
-    { path: 'holidays', name: 'ComponentDateRangePickerHolidays', component: () => import('@/views/date-range-picker/holidays/CodeExample.vue') }
+    { path: 'holidays', name: 'ComponentDateRangePickerHolidays', component: () => import('@/views/date-range-picker/holidays/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentDateRangePickerPermissionCode', component: () => import('@/views/date-range-picker/permissionCode/CodeExample.vue') }
   ]
 }

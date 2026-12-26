@@ -24,6 +24,8 @@ export const segmentedNavConfig: NavVO = {
         // 自定义内容模板
         { i18nKey: 'app.compMenu.segmentedTemplateDefault', routerLink: { name: 'ComponentSegmentedTemplateDefault' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.segmentedPermissionCode', routerLink: { name: 'ComponentSegmentedPermissionCode' } }
   ]
 }

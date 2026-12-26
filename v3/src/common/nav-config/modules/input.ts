@@ -38,6 +38,8 @@ export const inputNavConfig: NavVO = {
         // 后缀插槽模板
         { i18nKey: 'app.compMenu.inputTemplateSuffix', routerLink: { name: 'ComponentInputTemplateSuffix' } }
       ]
-    }
+    },
+    // 权限码
+    { i18nKey: 'app.compMenu.inputPermissionCode', routerLink: { name: 'ComponentInputPermissionCode' } }
   ]
 }

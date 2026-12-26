@@ -35,6 +35,7 @@ export const iconPickerRouteConfig: RouteRecordConfig = {
         { path: 'wh', name: 'ComponentIconPickerPopupWh', component: () => import('@/views/icon-picker/popup/wh/CodeExample.vue') },
         { path: 'chunkSize', name: 'ComponentIconPickerPopupChunkSize', component: () => import('@/views/icon-picker/popup/chunkSize/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentIconPickerPermissionCode', component: () => import('@/views/icon-picker/permissionCode/CodeExample.vue') }
   ]
 }

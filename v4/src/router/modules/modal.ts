@@ -131,6 +131,7 @@ export const modalRouteConfig: RouteRecordConfig = {
           ]
         }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentModalPermissionCode', component: () => import('@/views/modal/permissionCode/CodeExample.vue') }
   ]
 }

@@ -22,6 +22,8 @@ export const textareaNavConfig: NavVO = {
     // 自适应高度
     { i18nKey: 'app.compMenu.textareaAutosize', routerLink: { name: 'ComponentTextareaAutosize' } },
     // 可调节高度
-    { i18nKey: 'app.compMenu.textareaResize', routerLink: { name: 'ComponentTextareaResize' } }
+    { i18nKey: 'app.compMenu.textareaResize', routerLink: { name: 'ComponentTextareaResize' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.textareaPermissionCode', routerLink: { name: 'ComponentTextareaPermissionCode' } }
   ]
 }

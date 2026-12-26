@@ -38,6 +38,8 @@ export const pulldownNavConfig: NavVO = {
     // 实现下拉表格
     { i18nKey: 'app.compMenu.pulldownTable', routerLink: { name: 'ComponentPulldownTable' } },
     // 事件监听
-    { i18nKey: 'app.compMenu.pulldownEvents', routerLink: { name: 'ComponentPulldownEvents' } }
+    { i18nKey: 'app.compMenu.pulldownEvents', routerLink: { name: 'ComponentPulldownEvents' } },
+    // 权限码
+    { i18nKey: 'app.compMenu.pulldownPermissionCode', routerLink: { name: 'ComponentPulldownPermissionCode' } }
   ]
 }

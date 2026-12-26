@@ -78,6 +78,7 @@ export const selectRouteConfig: RouteRecordConfig = {
           ]
         }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentSelectPermissionCode', component: () => import('@/views/select/permissionCode/CodeExample.vue') }
   ]
 }

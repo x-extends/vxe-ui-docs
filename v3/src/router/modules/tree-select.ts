@@ -118,6 +118,7 @@ export const treeSelectRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'region', name: 'ComponentTreeSelectOtherRegion', component: () => import('@/views/tree-select/other/region/CodeExample.vue') }
       ]
-    }
+    },
+    { path: 'permissionCode', name: 'ComponentTreeSelectPermissionCode', component: () => import('@/views/tree-select/permissionCode/CodeExample.vue') }
   ]
 }

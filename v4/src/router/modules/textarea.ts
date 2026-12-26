@@ -14,6 +14,7 @@ export const textareaRouteConfig: RouteRecordConfig = {
     { path: 'trim', name: 'ComponentTextareaTrim', component: () => import('@/views/textarea/trim/CodeExample.vue') },
     { path: 'count', name: 'ComponentTextareaCount', component: () => import('@/views/textarea/count/CodeExample.vue') },
     { path: 'autosize', name: 'ComponentTextareaAutosize', component: () => import('@/views/textarea/autosize/CodeExample.vue') },
-    { path: 'resize', name: 'ComponentTextareaResize', component: () => import('@/views/textarea/resize/CodeExample.vue') }
+    { path: 'resize', name: 'ComponentTextareaResize', component: () => import('@/views/textarea/resize/CodeExample.vue') },
+    { path: 'permissionCode', name: 'ComponentTextareaPermissionCode', component: () => import('@/views/textarea/permissionCode/CodeExample.vue') }
   ]
 }
