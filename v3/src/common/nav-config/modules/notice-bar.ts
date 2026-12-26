@@ -9,6 +9,8 @@ export const noticeBarNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.noticeBarSize', routerLink: { name: 'ComponentNoticeBarSize' } },
     // 横向滚动
     { i18nKey: 'app.compMenu.noticeBarHorizontal', routerLink: { name: 'ComponentNoticeBarHorizontal' } },
+    // 垂直滚动
+    { i18nKey: 'app.compMenu.noticeBarVertical', routerLink: { name: 'ComponentNoticeBarVertical' } },
     // 滚动方向
     { i18nKey: 'app.compMenu.noticeBarDirection', routerLink: { name: 'ComponentNoticeBarDirection' } },
     // 滚动速度

@@ -4,7 +4,7 @@
       <template #tip>
         <!--动画时间-->
         <vxe-tip status="primary" :title="$t('app.compMenu.noticeBarDuration')">
-          <div>可以通过 <ApiLink name="notice-bar" prop="duration" />='15s' 设置动画时间来自定义控制速度</div>
+          <div>通过 <ApiLink name="notice-bar" prop="duration" /> 设置动画时间，自定义滚动速度</div>
         </vxe-tip>
       </template>
     </CodeLight>

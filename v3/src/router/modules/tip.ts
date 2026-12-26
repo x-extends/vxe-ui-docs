@@ -7,7 +7,9 @@ export const tipRouteConfig: RouteRecordConfig = {
   component: RouteLayout,
   children: [
     { path: 'base', name: 'ComponentTipBase', component: () => import('@/views/tip/base/CodeExample.vue') },
+    { path: 'status', name: 'ComponentTipStatus', component: () => import('@/views/tip/status/CodeExample.vue') },
     { path: 'icon', name: 'ComponentTipIcon', component: () => import('@/views/tip/icon/CodeExample.vue') },
-    { path: 'title', name: 'ComponentTipTitle', component: () => import('@/views/tip/title/CodeExample.vue') }
+    { path: 'title', name: 'ComponentTipTitle', component: () => import('@/views/tip/title/CodeExample.vue') },
+    { path: 'close', name: 'ComponentTipClose', component: () => import('@/views/tip/close/CodeExample.vue') }
   ]
 }

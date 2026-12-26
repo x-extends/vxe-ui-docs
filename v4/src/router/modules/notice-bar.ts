@@ -8,6 +8,7 @@ export const noticeBarRouteConfig: RouteRecordConfig = {
   children: [
     { path: 'size', name: 'ComponentNoticeBarSize', component: () => import('@/views/notice-bar/size/CodeExample.vue') },
     { path: 'horizontal', name: 'ComponentNoticeBarHorizontal', component: () => import('@/views/notice-bar/horizontal/CodeExample.vue') },
+    { path: 'vertical', name: 'ComponentNoticeBarVertical', component: () => import('@/views/notice-bar/vertical/CodeExample.vue') },
     { path: 'direction', name: 'ComponentNoticeBarDirection', component: () => import('@/views/notice-bar/direction/CodeExample.vue') },
     { path: 'speed', name: 'ComponentNoticeBarSpeed', component: () => import('@/views/notice-bar/speed/CodeExample.vue') },
     { path: 'duration', name: 'ComponentNoticeBarDuration', component: () => import('@/views/notice-bar/duration/CodeExample.vue') },

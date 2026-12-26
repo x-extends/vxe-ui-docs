@@ -17,6 +17,7 @@ export const tabsRouteConfig: RouteRecordConfig = {
     { path: 'position', name: 'ComponentTabsRoundPosition', component: () => import('@/views/tabs/position/CodeExample.vue') },
     { path: 'showContent', name: 'ComponentTabsRoundShowContent', component: () => import('@/views/tabs/showContent/CodeExample.vue') },
     { path: 'preload', name: 'ComponentTabsRoundPreload', component: () => import('@/views/tabs/preload/CodeExample.vue') },
+    { path: 'disabled', name: 'ComponentTabsDisabled', component: () => import('@/views/tabs/disabled/CodeExample.vue') },
     { path: 'over', name: 'ComponentTabsOver', component: () => import('@/views/tabs/over/CodeExample.vue') },
     { path: 'beforeChangeMethod', name: 'ComponentTabsBeforeChangeMethod', component: () => import('@/views/tabs/beforeChangeMethod/CodeExample.vue') },
     { path: 'closeConfig', name: 'ComponentTabsCloseConfig', component: () => import('@/views/tabs/closeConfig/CodeExample.vue') },

@@ -41,6 +41,7 @@ import { numberInputNavConfig } from './modules/number-input'
 import { pagerNavConfig } from './modules/pager'
 import { passwordInputNavConfig } from './modules/password-input'
 import { printNavConfig } from './modules/print'
+import { progressNavConfig } from './modules/progress'
 import { pulldownNavConfig } from './modules/pulldown'
 import { radioNavConfig } from './modules/radio'
 import { rateNavConfig } from './modules/rate'
@@ -277,7 +278,8 @@ export const navConfigList: NavVO[] = [
       tipNavConfig,
       alertNavConfig,
       drawerNavConfig,
-      tooltipNavConfig
+      tooltipNavConfig,
+      progressNavConfig
     ]
   },
   modalNavConfig,

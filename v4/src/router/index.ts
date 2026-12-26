@@ -72,6 +72,7 @@ import { printRouteConfig } from './modules/print'
 import { watermarkRouteConfig } from './modules/watermark'
 import { contextMenuRouteConfig } from './modules/context-menu'
 import { countdownRouteConfig } from './modules/countdown'
+import { progressRouteConfig } from './modules/progress'
 import { tableSelectRouteConfig } from './modules/table-select'
 
 import RouteLayout from '@/components/RouteLayout.vue'
@@ -227,6 +228,7 @@ const routes: Array<RouteRecordRaw> = [
       contextMenuRouteConfig,
       stepsRouteConfig,
       countdownRouteConfig,
+      progressRouteConfig,
       treeRouteConfig,
       treeSelectRouteConfig,
       tableSelectRouteConfig,

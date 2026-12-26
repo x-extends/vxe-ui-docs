@@ -23,8 +23,8 @@ import { VxeTabsPropTypes } from 'vxe-pc-ui'
 const selectTab = ref('1')
 
 const tabList = ref<VxeTabsPropTypes.Options>([
-  { name: '1', title: '标题1', permissionCode: 'xxx', slots: { default: 'default1' } },
-  { name: '2', title: '标题2', permissionCode: 'xxx', slots: { default: 'default2' } },
-  { name: '3', title: '标题3', permissionCode: 'xxx', slots: { default: 'default3' } }
+  { name: '1', title: '标题1', permissionCode: 'HomePage', slots: { default: 'default1' } },
+  { name: '2', title: '标题2', permissionCode: 'UserManagePage', slots: { default: 'default2' } },
+  { name: '3', title: '标题3（无权限显示）', permissionCode: 'UserDownloadPage', slots: { default: 'default3' } }
 ])
 </script>

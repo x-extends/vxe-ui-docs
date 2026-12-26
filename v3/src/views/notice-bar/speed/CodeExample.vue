@@ -22,7 +22,7 @@
       <template #tip>
         <!--快速模式-->
         <vxe-tip status="primary" :title="$t('app.compTips.noticeBarSpeedD31')">
-          <div>通过 <ApiLink name="notice-bar" prop="speed" /> 设置播放速度</div>
+          <div>通过 <ApiLink name="notice-bar" prop="speed" /> 设置滚动速度</div>
         </vxe-tip>
       </template>
     </CodeLight>

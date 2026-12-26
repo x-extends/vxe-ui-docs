@@ -28,6 +28,8 @@ export const tabsNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.tabsRoundShowContent', routerLink: { name: 'ComponentTabsRoundShowContent' } },
     // 预加载页签
     { i18nKey: 'app.compMenu.tabsRoundPreload', routerLink: { name: 'ComponentTabsRoundPreload' } },
+    // 禁用
+    { i18nKey: 'app.compMenu.tabsDisabled', routerLink: { name: 'ComponentTabsDisabled' } },
     // 页签超出可滚动
     { i18nKey: 'app.compMenu.tabsOver', routerLink: { name: 'ComponentTabsOver' } },
     // 拦截页签切换

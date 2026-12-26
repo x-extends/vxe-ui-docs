@@ -5,11 +5,15 @@ export const tipNavConfig: NavVO = {
   i18nKey: 'app.compNames.tip',
   children: [
     { title: 'API', isSelfAPI: true, routerLink: { name: 'DocsApi', params: { name: 'tip' } } },
-    // 状态
+    // 基础
     { i18nKey: 'app.compMenu.tipBase', routerLink: { name: 'ComponentTipBase' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.tipStatus', routerLink: { name: 'ComponentTipStatus' } },
     // 图标
     { i18nKey: 'app.compMenu.tipIcon', routerLink: { name: 'ComponentTipIcon' } },
     // 带标题
-    { i18nKey: 'app.compMenu.tipTitle', routerLink: { name: 'ComponentTipTitle' } }
+    { i18nKey: 'app.compMenu.tipTitle', routerLink: { name: 'ComponentTipTitle' } },
+    // 可关闭
+    { i18nKey: 'app.compMenu.tipClose', routerLink: { name: 'ComponentTipClose' } }
   ]
 }
