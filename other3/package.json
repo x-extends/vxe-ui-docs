@@ -43,7 +43,7 @@
     "vxe-design": "~3.0.3",
     "vxe-table": "~3.26.18",
     "vxe-gantt": "~3.10.2",
-    "xe-utils": "^4.4.1"
+    "xe-utils": "^4.4.2"
   },
   "devDependencies": {
     "@types/node": "~26.6.5",
