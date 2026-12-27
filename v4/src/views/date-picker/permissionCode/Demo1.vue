@@ -1,8 +1,8 @@
 <template>
   <div>
-    <vxe-date-picker v-model="val1" placeholder="选择日期" permission-code="HomePage"></vxe-date-picker>
-    <vxe-date-picker v-model="val2" placeholder="选择日期" permission-code="UserManagePage"></vxe-date-picker>
-    <vxe-date-picker v-model="val3" placeholder="选择日期" permission-code="UserDownloadPage"></vxe-date-picker>
+    <vxe-date-picker v-model="val1" placeholder="选择日期" permission-code="HomePage" title="有权限"></vxe-date-picker>
+    <vxe-date-picker v-model="val2" placeholder="选择日期" permission-code="AddUserBtn1" title="权限被禁用"></vxe-date-picker>
+    <vxe-date-picker v-model="val3" placeholder="选择日期" permission-code="UserDownloadPage" title="无权限显示"></vxe-date-picker>
   </div>
 </template>
 

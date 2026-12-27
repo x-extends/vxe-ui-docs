@@ -1,15 +1,15 @@
 <template>
   <div>
     <p>
-      <vxe-upload v-model="fileList1" permission-code="HomePage"></vxe-upload>
+      <vxe-upload v-model="fileList1" permission-code="HomePage" title="有权限"></vxe-upload>
     </p>
 
     <p>
-      <vxe-upload v-model="fileList2" permission-code="UserManagePage"></vxe-upload>
+      <vxe-upload v-model="fileList2" permission-code="AddUserBtn1" title="权限被禁用"></vxe-upload>
     </p>
 
     <p>
-      <vxe-upload v-model="fileList3" permission-code="UserDownloadPage"></vxe-upload>
+      <vxe-upload v-model="fileList3" permission-code="UserDownloadPage" title="无权限显示"></vxe-upload>
     </p>
   </div>
 </template>

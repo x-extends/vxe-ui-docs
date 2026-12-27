@@ -1,8 +1,8 @@
 <template>
   <div>
-    <vxe-cascader v-model="val1" :options="treeList" permission-code="HomePage"></vxe-cascader>
-    <vxe-cascader v-model="val2" :options="treeList" permission-code="UserManagePage"></vxe-cascader>
-    <vxe-cascader v-model="val3" :options="treeList" permission-code="UserDownloadPage"></vxe-cascader>
+    <vxe-cascader v-model="val1" :options="treeList" permission-code="HomePage" title="有权限"></vxe-cascader>
+    <vxe-cascader v-model="val2" :options="treeList" permission-code="AddUserBtn1" title="权限被禁用"></vxe-cascader>
+    <vxe-cascader v-model="val3" :options="treeList" permission-code="UserDownloadPage" title="无权限显示"></vxe-cascader>
   </div>
 </template>
 

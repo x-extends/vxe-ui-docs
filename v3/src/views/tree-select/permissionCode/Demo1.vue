@@ -1,8 +1,8 @@
 <template>
   <div>
-    <vxe-tree-select v-model="val1" :options="treeList" permission-code="HomePage"></vxe-tree-select>
-    <vxe-tree-select v-model="val2" :options="treeList" permission-code="UserManagePage"></vxe-tree-select>
-    <vxe-tree-select v-model="val3" :options="treeList" permission-code="UserDownloadPage"></vxe-tree-select>
+    <vxe-tree-select v-model="val1" :options="treeList" permission-code="HomePage" title="有权限"></vxe-tree-select>
+    <vxe-tree-select v-model="val2" :options="treeList" permission-code="AddUserBtn1" title="权限被禁用"></vxe-tree-select>
+    <vxe-tree-select v-model="val3" :options="treeList" permission-code="UserDownloadPage" title="无权限显示"></vxe-tree-select>
   </div>
 </template>
 

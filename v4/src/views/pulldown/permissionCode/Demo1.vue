@@ -2,7 +2,7 @@
   <div>
     <vxe-pulldown v-model="showPull1" permission-code="HomePage" :popup-config="{ trigger: 'click' }">
       <template #default>
-        <vxe-button mode="text" icon="vxe-icon-arrow-down">下拉菜单</vxe-button>
+        <vxe-button mode="text" icon="vxe-icon-arrow-down">下拉菜单（有权限）</vxe-button>
       </template>
       <template #dropdown>
         <div>
@@ -12,9 +12,9 @@
       </template>
     </vxe-pulldown>
 
-    <vxe-pulldown v-model="showPull2" permission-code="UserManagePage" :popup-config="{ trigger: 'click' }">
+    <vxe-pulldown v-model="showPull2" permission-code="AddUserBtn1" :popup-config="{ trigger: 'click' }">
       <template #default>
-        <vxe-button mode="text" icon="vxe-icon-arrow-down">下拉菜单</vxe-button>
+        <vxe-button mode="text" icon="vxe-icon-arrow-down">下拉菜单（权限被禁用）</vxe-button>
       </template>
       <template #dropdown>
         <div>

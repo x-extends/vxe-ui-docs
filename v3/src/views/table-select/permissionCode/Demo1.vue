@@ -1,8 +1,8 @@
 <template>
   <div>
-    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData" permission-code="HomePage"></vxe-table-select>
-    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" permission-code="UserManagePage"></vxe-table-select>
-    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData" permission-code="UserDownloadPage"></vxe-table-select>
+    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData" permission-code="HomePage" title="有权限"></vxe-table-select>
+    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" permission-code="AddUserBtn1" title="权限被禁用"></vxe-table-select>
+    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData" permission-code="UserDownloadPage" title="无权限显示"></vxe-table-select>
   </div>
 </template>
 

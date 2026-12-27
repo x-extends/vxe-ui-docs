@@ -1,15 +1,15 @@
 <template>
   <div>
     <p>
-      <vxe-segmented v-model="val1" :options="optList" permission-code="HomePage"></vxe-segmented>
+      <vxe-segmented v-model="val1" :options="optList" permission-code="HomePage" title="有权限"></vxe-segmented>
     </p>
 
     <p>
-      <vxe-segmented v-model="val2" :options="optList" permission-code="UserManagePage"></vxe-segmented>
+      <vxe-segmented v-model="val2" :options="optList" permission-code="AddUserBtn1" title="权限被禁用"></vxe-segmented>
     </p>
 
     <p>
-      <vxe-segmented v-model="val3" :options="optList" permission-code="UserDownloadPage"></vxe-segmented>
+      <vxe-segmented v-model="val3" :options="optList" permission-code="UserDownloadPage" title="无权限显示"></vxe-segmented>
     </p>
   </div>
 </template>

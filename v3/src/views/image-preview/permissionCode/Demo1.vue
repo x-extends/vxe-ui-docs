@@ -1,8 +1,7 @@
 <template>
   <div>
-    <vxe-image-preview v-model="val1" permission-code="HomePage" :url-list="urlList" style="height: 300px"></vxe-image-preview>
-    <vxe-image-preview v-model="val2" permission-code="UserManagePage" :url-list="urlList" style="height: 300px"></vxe-image-preview>
-    <vxe-image-preview v-model="val3" permission-code="UserDownloadPage" :url-list="urlList" style="height: 300px"></vxe-image-preview>
+    <vxe-image-preview v-model="val1" permission-code="HomePage" title="有权限" :url-list="urlList" style="height: 300px"></vxe-image-preview>
+    <vxe-image-preview v-model="val3" permission-code="UserDownloadPage" title="无权限显示" :url-list="urlList" style="height: 300px"></vxe-image-preview>
   </div>
 </template>
 
@@ -19,7 +18,6 @@ export default Vue.extend({
 
     return {
       val1: 0,
-      val2: 0,
       val3: 0,
       urlList
     }
