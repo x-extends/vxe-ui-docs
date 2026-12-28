@@ -322,9 +322,25 @@ export const ganttRouteConfig: RouteRecordConfig = {
       path: 'validate',
       component: RouteLayout,
       children: [
+        { path: 'rules', name: 'ComponentGanttValidateRules', component: () => import('@/views/gantt/validate/rules/CodeExample.vue') },
+        { path: 'string', name: 'ComponentGanttValidateString', component: () => import('@/views/gantt/validate/string/CodeExample.vue') },
+        { path: 'number', name: 'ComponentGanttValidateNumber', component: () => import('@/views/gantt/validate/number/CodeExample.vue') },
+        { path: 'regexp', name: 'ComponentGanttValidateRegexp', component: () => import('@/views/gantt/validate/regexp/CodeExample.vue') },
+        { path: 'array', name: 'ComponentGanttValidateArray', component: () => import('@/views/gantt/validate/array/CodeExample.vue') },
+        { path: 'field', name: 'ComponentGanttValidateField', component: () => import('@/views/gantt/validate/field/CodeExample.vue') },
+        { path: 'custom', name: 'ComponentGanttValidateCustom', component: () => import('@/views/gantt/validate/custom/CodeExample.vue') },
         { path: 'mode', name: 'ComponentGanttValidateMode', component: () => import('@/views/gantt/validate/mode/CodeExample.vue') },
         { path: 'validateField', name: 'ComponentGanttValidateValidateField', component: () => import('@/views/gantt/validate/validateField/CodeExample.vue') },
-        { path: 'theme', name: 'ComponentGanttValidateTheme', component: () => import('@/views/gantt/validate/theme/CodeExample.vue') }
+        { path: 'theme', name: 'ComponentGanttValidateTheme', component: () => import('@/views/gantt/validate/theme/CodeExample.vue') },
+        { path: 'autoClear', name: 'ComponentGanttValidateAutoClear', component: () => import('@/views/gantt/validate/autoClear/CodeExample.vue') },
+        {
+          path: 'template',
+          component: RouteLayout,
+          children: [
+            { path: 'edit', name: 'ComponentGanttValidateTemplateEdit', component: () => import('@/views/gantt/validate/template/edit/CodeExample.vue') },
+            { path: 'valid', name: 'ComponentGanttValidateTemplateValid', component: () => import('@/views/gantt/validate/template/valid/CodeExample.vue') }
+          ]
+        }
       ]
     },
     {

@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Код разрешения",
       "treeSelectMenuBasics": "Меню конфигурации",
       "treeSelectMenuVisibleMethod": "Контроль разрешений",
-      "treeSelectPermissionCode": "Код разрешения"
+      "treeSelectPermissionCode": "Код разрешения",
+      "tableValidateField": "Правила проверки нескольких связанных полей",
+      "tableValidateValidateField": "Проверить указанные ячейки",
+      "ganttValidateRules": "Настройка правила проверки",
+      "ganttValidateString": "Правила проверки строки",
+      "ganttValidateNumber": "Правила числовой проверки",
+      "ganttValidateRegexp": "Правила регулярной проверки",
+      "ganttValidateArray": "Правила проверки массива",
+      "ganttValidateField": "Правила проверки нескольких связанных полей",
+      "ganttValidateCustom": "Пользовательские правила проверки",
+      "ganttValidateAutoClear": "Автоматически очищать проверку",
+      "ganttValidateTemplateEdit": "Пользовательский шаблон редактирования",
+      "ganttValidateTemplateValid": "Пользовательский шаблон сообщения об ошибке"
     },
     "compTips": {
       "alertBaseD21": "Установить содержимое",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "Спецификация z-index",
       "varsTableRoundD12": "Примечания",
       "varsTableRoundD21": "Вертикальная полоса прокрутки",
-      "varsTableRoundD31": "Горизонтальная и вертикальная полосы прокрутки"
+      "varsTableRoundD31": "Горизонтальная и вертикальная полосы прокрутки",
+      "tableValidateCustomD12": "Примечания",
+      "tableValidateCustomD21": "Редактирование ячейки",
+      "tableValidateThemeD31": "Стиль подсказки об ошибке",
+      "tableValidateValidateFieldD21": "Проверить указанные ячейки",
+      "ganttValidateRulesD21": "Проверка редактирования строки",
+      "ganttValidateCustomD12": "Примечания",
+      "ganttValidateCustomD21": "Редактирование ячейки",
+      "ganttValidateThemeD31": "Стиль подсказки об ошибке",
+      "ganttValidateAutoClearD21": "Принудительное редактирование",
+      "ganttValidateTemplateEditD12": "Примечания"
     },
     "pluginNames": {
       "pluginExportPdf": "Сторонний плагин - экспорт jspdf",

@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Код дозволу",
       "treeSelectMenuBasics": "Меню конфігурації",
       "treeSelectMenuVisibleMethod": "Контроль дозволів",
-      "treeSelectPermissionCode": "Код дозволу"
+      "treeSelectPermissionCode": "Код дозволу",
+      "tableValidateField": "Правила перевірки багатопов’язаних полів",
+      "tableValidateValidateField": "Перевірте вказані клітинки",
+      "ganttValidateRules": "Конфігурація правила перевірки",
+      "ganttValidateString": "Правила перевірки рядків",
+      "ganttValidateNumber": "Числові правила перевірки",
+      "ganttValidateRegexp": "Правила регулярної перевірки",
+      "ganttValidateArray": "Правила перевірки масиву",
+      "ganttValidateField": "Правила перевірки багатопов’язаних полів",
+      "ganttValidateCustom": "Спеціальні правила перевірки",
+      "ganttValidateAutoClear": "Автоматично очищати перевірку",
+      "ganttValidateTemplateEdit": "Користувацький шаблон редагування",
+      "ganttValidateTemplateValid": "Спеціальний шаблон повідомлення про помилку"
     },
     "compTips": {
       "alertBaseD21": "Встановити вміст",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "Специфікація z-index",
       "varsTableRoundD12": "Примітки",
       "varsTableRoundD21": "Вертикальна смуга прокрутки",
-      "varsTableRoundD31": "Горизонтальна та вертикальна смуги прокрутки"
+      "varsTableRoundD31": "Горизонтальна та вертикальна смуги прокрутки",
+      "tableValidateCustomD12": "Примітки",
+      "tableValidateCustomD21": "Редагування клітинки",
+      "tableValidateThemeD31": "Стиль повідомлення про помилку",
+      "tableValidateValidateFieldD21": "Перевірте вказані клітинки",
+      "ganttValidateRulesD21": "Перевірка редагування рядка",
+      "ganttValidateCustomD12": "Примітки",
+      "ganttValidateCustomD21": "Редагування клітинки",
+      "ganttValidateThemeD31": "Стиль повідомлення про помилку",
+      "ganttValidateAutoClearD21": "Примусове редагування",
+      "ganttValidateTemplateEditD12": "Примітки"
     },
     "pluginNames": {
       "pluginExportPdf": "Сторонній плагін-Export JSPDF",

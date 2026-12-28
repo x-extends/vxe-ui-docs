@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "权限码",
       "treeSelectMenuBasics": "配置菜单",
       "treeSelectMenuVisibleMethod": "权限控制",
-      "treeSelectPermissionCode": "权限码"
+      "treeSelectPermissionCode": "权限码",
+      "tableValidateField": "多关联字段校验规则",
+      "tableValidateValidateField": "校验指定单元格",
+      "ganttValidateRules": "校验规则配置",
+      "ganttValidateString": "字符串校验规则",
+      "ganttValidateNumber": "数值校验规则",
+      "ganttValidateRegexp": "正则校验规则",
+      "ganttValidateArray": "数组校验规则",
+      "ganttValidateField": "多关联字段校验规则",
+      "ganttValidateCustom": "自定义校验规则",
+      "ganttValidateAutoClear": "自动清除校验",
+      "ganttValidateTemplateEdit": "自定义编辑模板",
+      "ganttValidateTemplateValid": "自定义错误提示模板"
     },
     "compTips": {
       "alertBaseD21": "设置内容",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "z-index 规范",
       "varsTableRoundD12": "注意事项",
       "varsTableRoundD21": "纵向滚动条",
-      "varsTableRoundD31": "横向滚动条与纵向滚动条"
+      "varsTableRoundD31": "横向滚动条与纵向滚动条",
+      "tableValidateCustomD12": "注意事项",
+      "tableValidateCustomD21": "单元格编辑",
+      "tableValidateThemeD31": "错误提示样式",
+      "tableValidateValidateFieldD21": "校验指定单元格",
+      "ganttValidateRulesD21": "行编辑的校验",
+      "ganttValidateCustomD12": "注意事项",
+      "ganttValidateCustomD21": "单元格编辑",
+      "ganttValidateThemeD31": "错误提示样式",
+      "ganttValidateAutoClearD21": "实现强制编辑",
+      "ganttValidateTemplateEditD12": "注意事项"
     },
     "pluginNames": {
       "pluginExportPdf": "第三方插件 - jspdf 导出",

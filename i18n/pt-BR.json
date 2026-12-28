@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Código de permissão",
       "treeSelectMenuBasics": "Menu de configuração",
       "treeSelectMenuVisibleMethod": "Controle de permissão",
-      "treeSelectPermissionCode": "Código de permissão"
+      "treeSelectPermissionCode": "Código de permissão",
+      "tableValidateField": "Regras de verificação de campos multi-relacionados",
+      "tableValidateValidateField": "Verifique as células especificadas",
+      "ganttValidateRules": "Configuração da regra de verificação",
+      "ganttValidateString": "Regras de validação de string",
+      "ganttValidateNumber": "Regras de validação numérica",
+      "ganttValidateRegexp": "Regras de verificação regulares",
+      "ganttValidateArray": "Regras de validação de array",
+      "ganttValidateField": "Regras de verificação de campos multi-relacionados",
+      "ganttValidateCustom": "Regras de verificação personalizadas",
+      "ganttValidateAutoClear": "Limpar verificação automaticamente",
+      "ganttValidateTemplateEdit": "Modelo de edição personalizado",
+      "ganttValidateTemplateValid": "Modelo de prompt de erro personalizado"
     },
     "compTips": {
       "alertBaseD21": "Definir conteúdo",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "Especificação de z-index",
       "varsTableRoundD12": "Observações",
       "varsTableRoundD21": "Barra de rolagem vertical",
-      "varsTableRoundD31": "Barras de rolagem horizontal e vertical"
+      "varsTableRoundD31": "Barras de rolagem horizontal e vertical",
+      "tableValidateCustomD12": "Observações",
+      "tableValidateCustomD21": "Edição de célula",
+      "tableValidateThemeD31": "Estilo de prompt de erro",
+      "tableValidateValidateFieldD21": "Verifique as células especificadas",
+      "ganttValidateRulesD21": "Validação da edição de linha",
+      "ganttValidateCustomD12": "Observações",
+      "ganttValidateCustomD21": "Edição de célula",
+      "ganttValidateThemeD31": "Estilo de prompt de erro",
+      "ganttValidateAutoClearD21": "Edição obrigatória",
+      "ganttValidateTemplateEditD12": "Observações"
     },
     "pluginNames": {
       "pluginExportPdf": "Plug-in de terceiros-exportação JSPDF",

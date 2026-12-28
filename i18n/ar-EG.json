@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "رمز الصلاحية",
       "treeSelectMenuBasics": "قائمة التكوين",
       "treeSelectMenuVisibleMethod": "التحكم في الصلاحيات",
-      "treeSelectPermissionCode": "رمز الصلاحية"
+      "treeSelectPermissionCode": "رمز الصلاحية",
+      "tableValidateField": "قاعدة تحقق متعددة الحقول المرتبطة",
+      "tableValidateValidateField": "تحقق من خلية محددة",
+      "ganttValidateRules": "إعدادات قواعد التحقق",
+      "ganttValidateString": "قاعدة تحقق نصية",
+      "ganttValidateNumber": "قاعدة تحقق رقمية",
+      "ganttValidateRegexp": "قاعدة تحقق بتعبير نمطي",
+      "ganttValidateArray": "قاعدة تحقق مصفوفة",
+      "ganttValidateField": "قاعدة تحقق متعددة الحقول المرتبطة",
+      "ganttValidateCustom": "قاعدة تحقق مخصصة",
+      "ganttValidateAutoClear": "مسح التحقق تلقائيًا",
+      "ganttValidateTemplateEdit": "قالب تعديل مخصص",
+      "ganttValidateTemplateValid": "قالب تلميح خطأ مخصص"
     },
     "compTips": {
       "alertBaseD21": "ضبط المحتوى",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "مواصفات z-index",
       "varsTableRoundD12": "ملاحظات",
       "varsTableRoundD21": "شريط التمرير العمودي",
-      "varsTableRoundD31": "أشرطة التمرير الأفقية والعمودية"
+      "varsTableRoundD31": "أشرطة التمرير الأفقية والعمودية",
+      "tableValidateCustomD12": "ملاحظات",
+      "tableValidateCustomD21": "تحرير الخلية",
+      "tableValidateThemeD31": "نمط تلميح الخطأ",
+      "tableValidateValidateFieldD21": "تحقق من خلية محددة",
+      "ganttValidateRulesD21": "التحقق من تحرير الصف",
+      "ganttValidateCustomD12": "ملاحظات",
+      "ganttValidateCustomD21": "تحرير الخلية",
+      "ganttValidateThemeD31": "نمط تلميح الخطأ",
+      "ganttValidateAutoClearD21": "التحرير الإجباري",
+      "ganttValidateTemplateEditD12": "ملاحظات"
     },
     "pluginNames": {
       "pluginExportPdf": "إضافة خارجية - تصدير jspdf",

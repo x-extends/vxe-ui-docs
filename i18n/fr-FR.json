@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Code d'autorisation",
       "treeSelectMenuBasics": "Menu de configuration",
       "treeSelectMenuVisibleMethod": "Contrôle des autorisations",
-      "treeSelectPermissionCode": "Code d'autorisation"
+      "treeSelectPermissionCode": "Code d'autorisation",
+      "tableValidateField": "Règles de vérification de champs multi-liées",
+      "tableValidateValidateField": "Vérifier les cellules spécifiées",
+      "ganttValidateRules": "Configuration des règles de vérification",
+      "ganttValidateString": "Règles de validation des chaînes",
+      "ganttValidateNumber": "Règles de validation numérique",
+      "ganttValidateRegexp": "Règles de vérification régulières",
+      "ganttValidateArray": "Règles de validation des tableaux",
+      "ganttValidateField": "Règles de vérification de champs multi-liées",
+      "ganttValidateCustom": "Règles de vérification personnalisées",
+      "ganttValidateAutoClear": "Effacer automatiquement la vérification",
+      "ganttValidateTemplateEdit": "Modèle d'édition personnalisé",
+      "ganttValidateTemplateValid": "Modèle d'invite d'erreur personnalisé"
     },
     "compTips": {
       "alertBaseD21": "Définir le contenu",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "Spécification z-index",
       "varsTableRoundD12": "Remarques",
       "varsTableRoundD21": "Barre de défilement verticale",
-      "varsTableRoundD31": "Barres de défilement horizontale et verticale"
+      "varsTableRoundD31": "Barres de défilement horizontale et verticale",
+      "tableValidateCustomD12": "Remarques",
+      "tableValidateCustomD21": "Modification de cellule",
+      "tableValidateThemeD31": "Style d'invite d'erreur",
+      "tableValidateValidateFieldD21": "Vérifier les cellules spécifiées",
+      "ganttValidateRulesD21": "Vérification de la modification de ligne",
+      "ganttValidateCustomD12": "Remarques",
+      "ganttValidateCustomD21": "Modification de cellule",
+      "ganttValidateThemeD31": "Style d'invite d'erreur",
+      "ganttValidateAutoClearD21": "Édition obligatoire",
+      "ganttValidateTemplateEditD12": "Remarques"
     },
     "pluginNames": {
       "pluginExportPdf": "Plugin tiers - export jspdf",

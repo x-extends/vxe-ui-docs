@@ -17,7 +17,16 @@
       <template #tip>
         <!--错误提示样式-->
         <vxe-tip status="primary" :title="$t('app.compTips.ganttValidateThemeD21')">
-          <div>通过设置 <ApiLink name="gantt" prop="valid-config" />.<ApiLink name="gantt" prop="msgMode" />='full'，同时显示多个错误提示，调用 fullValidate 方法校验，用法是一样的。</div>
+          <div>同时显示多个错误提示，调用 fullValidate 方法校验，用法是一样的。</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="gantt/validate/theme/Demo3">
+      <template #tip>
+        <!--错误提示样式-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttValidateThemeD31')">
+          <div>通过设置 <ApiLink name="gantt" prop="valid-config" />.<ApiLink name="gantt" prop="showErrorBackground" /> 显示校验错误单元格背景色</div>
         </vxe-tip>
       </template>
     </CodeLight>

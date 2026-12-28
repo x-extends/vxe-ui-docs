@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "権限コード",
       "treeSelectMenuBasics": "設定メニュー",
       "treeSelectMenuVisibleMethod": "権限制御",
-      "treeSelectPermissionCode": "権限コード"
+      "treeSelectPermissionCode": "権限コード",
+      "tableValidateField": "複数関連フィールドバリデーションルール",
+      "tableValidateValidateField": "指定セルを検証",
+      "ganttValidateRules": "バリデーションルール設定",
+      "ganttValidateString": "文字列バリデーションルール",
+      "ganttValidateNumber": "数値バリデーションルール",
+      "ganttValidateRegexp": "正規表現バリデーションルール",
+      "ganttValidateArray": "配列バリデーションルール",
+      "ganttValidateField": "複数関連フィールドバリデーションルール",
+      "ganttValidateCustom": "カスタムバリデーションルール",
+      "ganttValidateAutoClear": "バリデーションの自動クリア",
+      "ganttValidateTemplateEdit": "カスタム編集テンプレート",
+      "ganttValidateTemplateValid": "カスタムエラーヒントテンプレート"
     },
     "compTips": {
       "alertBaseD21": "内容を設定",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "z-index の仕様",
       "varsTableRoundD12": "注意事項",
       "varsTableRoundD21": "縦スクロールバー",
-      "varsTableRoundD31": "横スクロールバーと縦スクロールバー"
+      "varsTableRoundD31": "横スクロールバーと縦スクロールバー",
+      "tableValidateCustomD12": "注意事項",
+      "tableValidateCustomD21": "セル編集",
+      "tableValidateThemeD31": "エラーヒントスタイル",
+      "tableValidateValidateFieldD21": "指定セルを検証",
+      "ganttValidateRulesD21": "行編集のバリデーション",
+      "ganttValidateCustomD12": "注意事項",
+      "ganttValidateCustomD21": "セル編集",
+      "ganttValidateThemeD31": "エラーヒントスタイル",
+      "ganttValidateAutoClearD21": "強制編集",
+      "ganttValidateTemplateEditD12": "注意事項"
     },
     "pluginNames": {
       "pluginExportPdf": "サードパーティプラグイン - jspdf エクスポート",

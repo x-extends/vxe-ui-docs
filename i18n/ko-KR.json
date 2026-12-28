@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "허가 코드",
       "treeSelectMenuBasics": "구성 메뉴",
       "treeSelectMenuVisibleMethod": "권한 제어",
-      "treeSelectPermissionCode": "허가 코드"
+      "treeSelectPermissionCode": "허가 코드",
+      "tableValidateField": "다중 관련 필드 확인 규칙",
+      "tableValidateValidateField": "지정된 셀 확인",
+      "ganttValidateRules": "확인 규칙 구성",
+      "ganttValidateString": "문자열 유효성 검사 규칙",
+      "ganttValidateNumber": "숫자 유효성 검사 규칙",
+      "ganttValidateRegexp": "정기 검증 규칙",
+      "ganttValidateArray": "어레이 검증 규칙",
+      "ganttValidateField": "다중 관련 필드 확인 규칙",
+      "ganttValidateCustom": "맞춤 확인 규칙",
+      "ganttValidateAutoClear": "검증 자동 지우기",
+      "ganttValidateTemplateEdit": "맞춤 편집 템플릿",
+      "ganttValidateTemplateValid": "사용자 정의 오류 프롬프트 템플릿"
     },
     "compTips": {
       "alertBaseD21": "내용 설정",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "z-index 규격",
       "varsTableRoundD12": "주의사항",
       "varsTableRoundD21": "세로 스크롤바",
-      "varsTableRoundD31": "가로 및 세로 스크롤바"
+      "varsTableRoundD31": "가로 및 세로 스크롤바",
+      "tableValidateCustomD12": "주의사항",
+      "tableValidateCustomD21": "셀 편집",
+      "tableValidateThemeD31": "오류 프롬프트 스타일",
+      "tableValidateValidateFieldD21": "지정된 셀 확인",
+      "ganttValidateRulesD21": "행 편집 검증",
+      "ganttValidateCustomD12": "주의사항",
+      "ganttValidateCustomD21": "셀 편집",
+      "ganttValidateThemeD31": "오류 프롬프트 스타일",
+      "ganttValidateAutoClearD21": "강제 편집",
+      "ganttValidateTemplateEditD12": "주의사항"
     },
     "pluginNames": {
       "pluginExportPdf": "타사 플러그인 -JSPDF 내보내기",

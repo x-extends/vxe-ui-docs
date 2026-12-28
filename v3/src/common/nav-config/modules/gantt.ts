@@ -506,12 +506,38 @@ export const ganttNavConfig: NavVO = {
       // 数据校验
       i18nKey: 'app.compMenu.ganttDataValidation',
       children: [
+        // 校验规则配置
+        { i18nKey: 'app.compMenu.ganttValidateRules', routerLink: { name: 'ComponentGanttValidateRules' } },
+        // 字符串校验规则
+        { i18nKey: 'app.compMenu.ganttValidateString', routerLink: { name: 'ComponentGanttValidateString' } },
+        // 数值校验规则
+        { i18nKey: 'app.compMenu.ganttValidateNumber', routerLink: { name: 'ComponentGanttValidateNumber' } },
+        // 正则校验规则
+        { i18nKey: 'app.compMenu.ganttValidateRegexp', routerLink: { name: 'ComponentGanttValidateRegexp' } },
+        // 数组校验规则
+        { i18nKey: 'app.compMenu.ganttValidateArray', routerLink: { name: 'ComponentGanttValidateArray' } },
+        // 多关联字段校验规则
+        { i18nKey: 'app.compMenu.ganttValidateField', routerLink: { name: 'ComponentGanttValidateField' } },
+        // 自定义校验规则
+        { i18nKey: 'app.compMenu.ganttValidateCustom', routerLink: { name: 'ComponentGanttValidateCustom' } },
         // 校验模式
         { i18nKey: 'app.compMenu.ganttValidateMode', routerLink: { name: 'ComponentGanttValidateMode' } },
         // 校验指定单元格
         { i18nKey: 'app.compMenu.ganttValidateValidateField', routerLink: { name: 'ComponentGanttValidateValidateField' } },
         // 错误提示样式
-        { i18nKey: 'app.compMenu.ganttValidateTheme', routerLink: { name: 'ComponentGanttValidateTheme' } }
+        { i18nKey: 'app.compMenu.ganttValidateTheme', routerLink: { name: 'ComponentGanttValidateTheme' } },
+        // 自动清除校验
+        { i18nKey: 'app.compMenu.ganttValidateAutoClear', routerLink: { name: 'ComponentGanttValidateAutoClear' } },
+        {
+          // 自定义插槽模板
+          i18nKey: 'app.compMenu.ganttCustomSlotTemplate',
+          children: [
+            // 自定义编辑模板
+            { i18nKey: 'app.compMenu.ganttValidateTemplateEdit', routerLink: { name: 'ComponentGanttValidateTemplateEdit' } },
+            // 自定义错误提示模板
+            { i18nKey: 'app.compMenu.ganttValidateTemplateValid', routerLink: { name: 'ComponentGanttValidateTemplateValid' } }
+          ]
+        }
       ]
     },
     {

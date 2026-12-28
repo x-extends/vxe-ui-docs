@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Permission Code",
       "treeSelectMenuBasics": "Config Menu",
       "treeSelectMenuVisibleMethod": "Permission Control",
-      "treeSelectPermissionCode": "Permission Code"
+      "treeSelectPermissionCode": "Permission Code",
+      "tableValidateField": "Multi-related Field Validation Rule",
+      "tableValidateValidateField": "Validate Specified Cell",
+      "ganttValidateRules": "Validation Rules Config",
+      "ganttValidateString": "String Validation Rule",
+      "ganttValidateNumber": "Number Validation Rule",
+      "ganttValidateRegexp": "Regexp Validation Rule",
+      "ganttValidateArray": "Array Validation Rule",
+      "ganttValidateField": "Multi-related Field Validation Rule",
+      "ganttValidateCustom": "Custom Validation Rule",
+      "ganttValidateAutoClear": "Auto Clear Validation",
+      "ganttValidateTemplateEdit": "Custom Edit Template",
+      "ganttValidateTemplateValid": "Custom Error Tip Template"
     },
     "compTips": {
       "alertBaseD21": "Set Content",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "z-index Specification",
       "varsTableRoundD12": "Notice",
       "varsTableRoundD21": "Vertical Scrollbar",
-      "varsTableRoundD31": "Horizontal and Vertical Scrollbars"
+      "varsTableRoundD31": "Horizontal and Vertical Scrollbars",
+      "tableValidateCustomD12": "Notice",
+      "tableValidateCustomD21": "Cell Editing",
+      "tableValidateThemeD31": "Error Tip Style",
+      "tableValidateValidateFieldD21": "Validate Specified Cell",
+      "ganttValidateRulesD21": "Validation of Row Editing",
+      "ganttValidateCustomD12": "Notice",
+      "ganttValidateCustomD21": "Cell Editing",
+      "ganttValidateThemeD31": "Error Tip Style",
+      "ganttValidateAutoClearD21": "Enforced Editing",
+      "ganttValidateTemplateEditD12": "Notice"
     },
     "pluginNames": {
       "pluginExportPdf": "Third-party Plugin - jspdf Export",

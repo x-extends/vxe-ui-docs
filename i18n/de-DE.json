@@ -3626,7 +3626,19 @@
       "uploadPermissionCode": "Berechtigungscode",
       "treeSelectMenuBasics": "Konfigurationsmenü",
       "treeSelectMenuVisibleMethod": "Berechtigungssteuerung",
-      "treeSelectPermissionCode": "Berechtigungscode"
+      "treeSelectPermissionCode": "Berechtigungscode",
+      "tableValidateField": "Validierungsregel für mehrere verknüpfte Felder",
+      "tableValidateValidateField": "Angegebene Zelle validieren",
+      "ganttValidateRules": "Validierungsregel-Konfiguration",
+      "ganttValidateString": "String-Validierungsregel",
+      "ganttValidateNumber": "Zahlen-Validierungsregel",
+      "ganttValidateRegexp": "Regex-Validierungsregel",
+      "ganttValidateArray": "Array-Validierungsregel",
+      "ganttValidateField": "Validierungsregel für mehrere verknüpfte Felder",
+      "ganttValidateCustom": "Benutzerdefinierte Validierungsregel",
+      "ganttValidateAutoClear": "Validierung automatisch löschen",
+      "ganttValidateTemplateEdit": "Benutzerdefinierte Bearbeitungsvorlage",
+      "ganttValidateTemplateValid": "Benutzerdefinierte Fehlerhinweis-Vorlage"
     },
     "compTips": {
       "alertBaseD21": "Inhalt festlegen",
@@ -5555,7 +5567,17 @@
       "startZIndexD12": "z-index-Spezifikation",
       "varsTableRoundD12": "Hinweise",
       "varsTableRoundD21": "Vertikale Scrollleiste",
-      "varsTableRoundD31": "Horizontale und vertikale Scrollleisten"
+      "varsTableRoundD31": "Horizontale und vertikale Scrollleisten",
+      "tableValidateCustomD12": "Hinweise",
+      "tableValidateCustomD21": "Zellenbearbeitung",
+      "tableValidateThemeD31": "Fehlerhinweis-Stil",
+      "tableValidateValidateFieldD21": "Angegebene Zelle validieren",
+      "ganttValidateRulesD21": "Validierung der Zeilenbearbeitung",
+      "ganttValidateCustomD12": "Hinweise",
+      "ganttValidateCustomD21": "Zellenbearbeitung",
+      "ganttValidateThemeD31": "Fehlerhinweis-Stil",
+      "ganttValidateAutoClearD21": "Erzwungene Bearbeitung",
+      "ganttValidateTemplateEditD12": "Hinweise"
     },
     "pluginNames": {
       "pluginExportPdf": "Drittanbieter-Plugin - jspdf Export",
