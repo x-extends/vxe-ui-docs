@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "Показать содержимое поля",
       "gridTreeCheckboxCheckStrictly": "Отец и сын не родственники",
       "gridTreeCheckboxStrictlyHeader": "Отец и сын не связаны между собой и выбирают все",
+      "gridTreeCheckboxCascadeChild": "Отец и сын не связаны и однонаправленное связывание",
       "gridTreeFixed": "Закрепить столбцы",
       "gridTreeSort": "сортировать",
       "gridTreeFilter": "Фильтр",

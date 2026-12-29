@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "Показати вміст поля",
       "gridTreeCheckboxCheckStrictly": "Батько і син не родичі",
       "gridTreeCheckboxStrictlyHeader": "Батько і син не родичі і вибирають усіх",
+      "gridTreeCheckboxCascadeChild": "Батько і син не пов’язані та односпрямоване зв’язування",
       "gridTreeFixed": "Заморозити колонки",
       "gridTreeSort": "сортувати",
       "gridTreeFilter": "фільтр",

@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "Mostrar contenido del campo",
       "gridTreeCheckboxCheckStrictly": "Padre e hijo no vinculados",
       "gridTreeCheckboxStrictlyHeader": "Padre e hijo no vinculados y seleccionar todo",
+      "gridTreeCheckboxCascadeChild": "Padre e hijo no vinculados y vinculación unidireccional",
       "gridTreeFixed": "Columna fija",
       "gridTreeSort": "Ordenar",
       "gridTreeFilter": "Filtrar",

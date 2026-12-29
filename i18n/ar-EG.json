@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "إظهار محتوى الحقل",
       "gridTreeCheckboxCheckStrictly": "الوالد والابن غير مرتبطين",
       "gridTreeCheckboxStrictlyHeader": "الوالد والابن غير مرتبطين وتحديد الكل",
+      "gridTreeCheckboxCascadeChild": "الوالد والابن غير مرتبطين وربط أحادي الاتجاه",
       "gridTreeFixed": "عمود ثابت",
       "gridTreeSort": "ترتيب",
       "gridTreeFilter": "تصفية",

@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "フィールド内容を表示",
       "gridTreeCheckboxCheckStrictly": "親子非連動",
       "gridTreeCheckboxStrictlyHeader": "親子非連動と全選択",
+      "gridTreeCheckboxCascadeChild": "親子非連動と片方向連動",
       "gridTreeFixed": "固定列",
       "gridTreeSort": "ソート",
       "gridTreeFilter": "フィルター",

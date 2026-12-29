@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "필드 내용 표시",
       "gridTreeCheckboxCheckStrictly": "아버지와 아들은 친척이 아니다",
       "gridTreeCheckboxStrictlyHeader": "아버지와 아들은 관련이 없습니다. 모두 선택하세요.",
+      "gridTreeCheckboxCascadeChild": "부모와 자식 비연결 및 단방향 연결",
       "gridTreeFixed": "열 고정",
       "gridTreeSort": "정렬",
       "gridTreeFilter": "필터",

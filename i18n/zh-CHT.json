@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "顯示字段內容",
       "gridTreeCheckboxCheckStrictly": "父子不關聯",
       "gridTreeCheckboxStrictlyHeader": "父子不關聯與全選",
+      "gridTreeCheckboxCascadeChild": "父子不關聯與單向聯動",
       "gridTreeFixed": "凍結列",
       "gridTreeSort": "排序",
       "gridTreeFilter": "篩選",

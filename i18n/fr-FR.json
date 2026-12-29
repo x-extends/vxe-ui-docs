@@ -1987,6 +1987,7 @@
       "gridTreeCheckboxLabelField": "Afficher le contenu du champ",
       "gridTreeCheckboxCheckStrictly": "Le père et le fils ne sont pas liés",
       "gridTreeCheckboxStrictlyHeader": "Le père et le fils ne sont pas liés et sélectionnent tout",
+      "gridTreeCheckboxCascadeChild": "Le père et le fils ne sont pas liés et liaison unidirectionnelle",
       "gridTreeFixed": "Geler les colonnes",
       "gridTreeSort": "trier",
       "gridTreeFilter": "Filtrer",
