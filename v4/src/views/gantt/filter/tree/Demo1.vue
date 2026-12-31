@@ -11,19 +11,19 @@ import type { VxeGanttProps } from 'vxe-gantt'
 interface RowVO {
   id: number
   parentId: number | null
-  name: string
   type: string
   size: number
   date: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -46,7 +46,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 300, treeNode: true },
+    { field: 'title', title: '任务名称', minWidth: 300, treeNode: true },
     { field: 'size', title: '尺寸' },
     {
       field: 'type',
@@ -69,24 +69,24 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     }
   ],
   data: [
-    { id: 10000, parentId: null, name: '张三1', type: 'js', size: 1024, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10050, parentId: null, name: 'Abc2', type: 'css', size: 0, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 24300, parentId: 10050, name: '王五3', type: 'js', size: 256, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 20045, parentId: 24300, name: 'Abc4', type: 'html', size: 600, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10053, parentId: 24300, name: '张三5', type: 'js', size: 0, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 24330, parentId: 10053, name: 'Abc6', type: 'js', size: 25, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 21011, parentId: 10053, name: '王五7', type: 'css', size: 512, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 22200, parentId: 10053, name: 'Abc8', type: 'js', size: 1024, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23666, parentId: null, name: '张三9', type: 'css', size: 4086, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23677, parentId: 23666, name: 'Abc10', type: 'js', size: 7226, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23671, parentId: 23677, name: '王五11', type: 'html', size: 8340, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23672, parentId: 23677, name: 'Abc12', type: 'css', size: 512, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23688, parentId: 23666, name: '张三13', type: 'html', size: 256, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23681, parentId: 23688, name: '李四14', type: 'mp3', size: 10240, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 23682, parentId: 23688, name: 'Abc15', type: 'js', size: 4086, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 24555, parentId: null, name: 'Abc16', type: 'css', size: 224, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 24566, parentId: 24555, name: 'Abc17', type: 'html', size: 1024, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 24577, parentId: 24555, name: '李四18', type: 'js', size: 9600, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10000, parentId: null, title: '项目立项', type: 'js', size: 1024, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10050, parentId: null, title: 'Abc2', type: 'css', size: 0, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 24300, parentId: 10050, title: '需求确认', type: 'js', size: 256, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 20045, parentId: 24300, title: 'Abc4', type: 'html', size: 600, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10053, parentId: 24300, title: '方案评审', type: 'js', size: 0, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 24330, parentId: 10053, title: 'Abc6', type: 'js', size: 25, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 21011, parentId: 10053, title: '方案设计', type: 'css', size: 512, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 22200, parentId: 10053, title: 'Abc8', type: 'js', size: 1024, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 23666, parentId: null, title: '界面设计', type: 'css', size: 4086, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 23677, parentId: 23666, title: 'Abc10', type: 'js', size: 7226, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 23671, parentId: 23677, title: '前端实现', type: 'html', size: 8340, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 23672, parentId: 23677, title: 'Abc12', type: 'css', size: 512, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 23688, parentId: 23666, title: '后端实现', type: 'html', size: 256, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 23681, parentId: 23688, title: '接口联调', type: 'mp3', size: 10240, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 23682, parentId: 23688, title: 'Abc15', type: 'js', size: 4086, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 24555, parentId: null, title: 'Abc16', type: 'css', size: 224, date: '2020-08-22', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 24566, parentId: 24555, title: 'Abc17', type: 'html', size: 1024, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 24577, parentId: 24555, title: '测试用例编制', type: 'js', size: 9600, date: '2021-06-11', start: '2024-03-01', end: '2024-03-05', progress: 35 }
   ]
 })
 </script>

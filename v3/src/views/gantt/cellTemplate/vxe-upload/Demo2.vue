@@ -12,7 +12,6 @@ import axios from 'axios'
 
 interface RowVO {
   id: number
-  name: string
   fileList1: VxeUploadPropTypes.ModelValue
   fileList2: VxeUploadPropTypes.ModelValue
   imgList1: VxeUploadPropTypes.ModelValue
@@ -20,6 +19,7 @@ interface RowVO {
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -27,7 +27,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -51,57 +51,57 @@ export default Vue.extend({
       data: [
         {
           id: 10001,
-          name: '张三1',
+          name: '项目经理',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
           imgList1: [],
           imgList2: [],
           fileList1: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' }
           ],
           fileList2: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' }
           ]
         },
         {
           id: 10002,
-          name: '李四2',
+          name: '前端工程师',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
           imgList1: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
-            { name: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
+            { title: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' }
           ],
           imgList2: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
-            { name: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
+            { title: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' }
           ],
           fileList1: [],
           fileList2: []
         },
         {
           id: 10003,
-          name: '王五3',
+          name: '后端工程师',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
           imgList1: [
-            { name: 'fj577.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj577.jpg' }
+            { title: 'fj577.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj577.jpg' }
           ],
           imgList2: [
-            { name: 'fj577.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj577.jpg' }
+            { title: 'fj577.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj577.jpg' }
           ],
           fileList1: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
-            { name: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' },
-            { name: 'fj187.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj187.jpg' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
+            { title: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' },
+            { title: 'fj187.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj187.jpg' }
           ],
           fileList2: [
-            { name: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
-            { name: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' },
-            { name: 'fj187.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj187.jpg' }
+            { title: 'fj562.png', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj562.png' },
+            { title: 'fj573.jpeg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj573.jpeg' },
+            { title: 'fj187.jpg', start: '2024-03-01', end: '2024-03-05', progress: 50, url: 'https://vxeui.com/resource/img/fj187.jpg' }
           ]
         }
       ]
@@ -126,7 +126,7 @@ export default Vue.extend({
   created () {
     this.ganttOptions.columns = [
       { type: 'seq', width: 70 },
-      { field: 'name', title: '姓名', minWidth: 180 },
+      { field: 'title', title: '任务名称', minWidth: 180 },
       {
         field: 'fileList1',
         title: '附件列表',

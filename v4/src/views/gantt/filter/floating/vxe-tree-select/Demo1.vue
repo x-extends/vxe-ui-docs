@@ -12,13 +12,13 @@ import { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   region: string
   regionList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const regionFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
@@ -53,7 +53,7 @@ const regionListCellRRender = reactive<VxeColumnPropTypes.CellRender>({
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -69,15 +69,15 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     enabled: true
   },
   columns: [
-    { field: 'name', title: '姓名' },
-    { field: 'role', title: '岗位' },
+    { field: 'title', title: '任务名称' },
+    { field: 'responsibleBy', title: '负责人' },
     { field: 'region', title: '下拉树单选', width: 200, filterRender: regionFilterRender, cellRender: regionCellRRender },
     { field: 'regionList', title: '下拉树多选', width: 200, filterRender: regionListFilterRender, cellRender: regionListCellRRender }
   ],
   data: [
-    { id: 10001, name: '张三1', role: '开发工程师', region: '1-1', regionList: ['1-1', '1-2'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', role: '测试工程师', region: '1', regionList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: '王五3', role: '产品经理', region: '2-2', regionList: ['2-2'], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', region: '1-1', regionList: ['1-1', '1-2'], start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', region: '1', regionList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10003, title: '方案评审', responsibleBy: '产品经理', region: '2-2', regionList: ['2-2'], start: '2024-03-01', end: '2024-03-05', progress: 70 }
   ]
 })
 

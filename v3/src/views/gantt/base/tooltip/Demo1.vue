@@ -9,15 +9,14 @@ import Vue from 'vue'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
-  name: string
-  role: string
+  responsibleBy: string
   date: string
   rate: number
-  address: string
   content: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -71,19 +70,18 @@ export default Vue.extend({
       },
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: '姓名' },
-        { field: 'role', title: '岗位' },
+        { field: 'title', title: '任务名称' },
+        { field: 'responsibleBy', title: '负责人' },
         { field: 'date', title: '日期' },
         { field: 'rate', title: '费率' },
-        { field: 'address', title: '地址', width: 160 },
-        { type: 'html', field: 'content', title: '内容', width: 200 }
+        { type: '开发', field: 'content', title: '内容', width: 200 }
       ],
       data: [
-        { name: '张三1', role: '前端', date: '2020-02-28', rate: 5, address: 'address1', content: 'xxxxx1<br>换行换行11111111111', start: '2024-03-01', end: '2024-03-04', progress: 10 },
-        { name: '李四2', role: '后端', date: '2020-02-22', rate: 2, address: 'address2', content: 'xxxxx1<br>换行换行2', start: '2024-03-03', end: '2024-03-08', progress: 17 },
-        { name: '王五3', role: '前端', date: '2020-01-01', rate: 0, address: 'address3', content: 'xxxxx1<br>换行换行<br>3333', start: '2024-03-05', end: '2024-03-12', progress: 24 },
-        { name: '赵六4', role: '设计师', date: '2020-02-23', rate: 1, address: 'address4', content: 'xxxxx1<br>换行换行4', start: '2024-03-07', end: '2024-03-16', progress: 31 },
-        { name: '张三5', role: '前端', date: '2020-01-20', rate: 3, address: 'address5', content: 'xxxxx1<br>换行换行55', start: '2024-03-09', end: '2024-03-20', progress: 38 }
+        { title: '项目立项', responsibleBy: '前端', date: '2020-02-28', rate: 5, content: 'xxxxx1<br>换行换行11111111111', start: '2024-03-01', end: '2024-03-04', progress: 10 },
+        { title: '需求确认', responsibleBy: '后端', date: '2020-02-22', rate: 2, content: 'xxxxx1<br>换行换行2', start: '2024-03-03', end: '2024-03-08', progress: 17 },
+        { title: '方案评审', responsibleBy: '前端', date: '2020-01-01', rate: 0, content: 'xxxxx1<br>换行换行<br>3333', start: '2024-03-05', end: '2024-03-12', progress: 24 },
+        { title: '方案设计', responsibleBy: '设计师', date: '2020-02-23', rate: 1, content: 'xxxxx1<br>换行换行4', start: '2024-03-07', end: '2024-03-16', progress: 31 },
+        { title: '界面设计', responsibleBy: '前端', date: '2020-01-20', rate: 3, content: 'xxxxx1<br>换行换行55', start: '2024-03-09', end: '2024-03-20', progress: 38 }
       ],
       footerData: [
         { seq: '合计', date: '2020-09-05', rate: 999.8 }

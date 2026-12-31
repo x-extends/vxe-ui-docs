@@ -1,7 +1,7 @@
 <template>
   <div>
-    <vxe-button status="primary" @click="modeRow(ganttOptions.data[0], ganttOptions.data[2])">Test1 移动到 Test3</vxe-button>
-    <vxe-button status="primary" @click="modeRow(ganttOptions.data[1], ganttOptions.data[5])">Test2 移动到 Test6</vxe-button>
+    <vxe-button status="primary" @click="modeRow(ganttOptions.data[0], ganttOptions.data[2])">项目立项 移动到 方案设计</vxe-button>
+    <vxe-button status="primary" @click="modeRow(ganttOptions.data[1], ganttOptions.data[4])">需求确认 移动到 界面设计</vxe-button>
     <vxe-button status="success" @click="resultEvent">获取数据</vxe-button>
 
     <vxe-gantt ref="ganttRef" v-bind="ganttOptions">

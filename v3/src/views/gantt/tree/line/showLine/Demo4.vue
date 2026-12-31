@@ -49,7 +49,7 @@ export default Vue.extend({
         { field: 'title', minWidth: 200, treeNode: true },
         {
           field: 'type',
-          title: 'Type',
+          title: '任务类型',
           width: 100,
           sortable: true,
           filters: [

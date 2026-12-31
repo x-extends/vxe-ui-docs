@@ -13,22 +13,21 @@ import type { VxeSelectProps } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  sexList: string[]
+  responsibleBy: string
+  participantList: string[]
   type: string
   typeList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
-const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps>>({
+const responsibleEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps>>({
   name: 'VxeSelect',
   options: [
-    { label: '女', value: '女' },
-    { label: '男', value: '男' }
+    { label: '测试', value: '测试' },
+    { label: '前端', value: '前端' }
   ],
   events: {
     change (cellParams, eventParams) {
@@ -38,7 +37,7 @@ const sexEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectPro
   }
 })
 
-const sexListEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps>>({
+const participantListEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelectProps>>({
   name: 'VxeSelect',
   props: {
     multiple: true,
@@ -54,7 +53,7 @@ const sexListEditRender = reactive<VxeColumnPropTypes.EditRender<RowVO, VxeSelec
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -75,28 +74,28 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 200, editRender: { name: 'VxeInput' } },
-    { field: 'sex', title: '下拉单选', width: 200, editRender: sexEditRender },
-    { field: 'sexList', title: '下拉多选', width: 200, editRender: sexListEditRender }
+    { field: 'title', title: '任务名称', minWidth: 200, editRender: { name: 'VxeInput' } },
+    { field: 'responsibleBy', title: '负责人', width: 160, editRender: responsibleEditRender },
+    { field: 'participantList', title: '下拉多选', width: 200, editRender: participantListEditRender }
   ],
   data: [
-    { id: 10001, name: '张三1', role: '开发工程师', sex: '', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', role: '测试工程师', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: '王五3', role: '产品经理', sex: '男', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10004, name: '赵六4', role: '开发工程师', sex: '男', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10005, name: '张三5', role: '测试工程师', sex: '女', sexList: ['男'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10006, name: '李四6', role: '开发工程师', sex: '男', sexList: ['男'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10007, name: '王五7', role: '产品经理', sex: '女', sexList: ['男', '女'], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10008, name: '赵六8', role: '开发工程师', sex: '女', sexList: [], type: '', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', participantList: ['前端', '测试'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10003, title: '方案评审', responsibleBy: '产品经理', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10004, title: '方案设计', responsibleBy: '开发工程师', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10005, title: '界面设计', responsibleBy: '测试工程师', participantList: ['前端'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10006, title: '前端实现', responsibleBy: '开发工程师', participantList: ['前端'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10007, title: '后端实现', responsibleBy: '产品经理', participantList: ['前端', '测试'], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10008, title: '接口联调', responsibleBy: '开发工程师', participantList: [], type: '', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 }
   ]
 })
 
 // 模拟后端接口
 const loadSexList = () => {
   setTimeout(() => {
-    sexListEditRender.options = [
-      { name: '女', code: '女' },
-      { name: '男', code: '男' }
+    participantListEditRender.options = [
+      { name: '测试', code: '测试' },
+      { name: '前端', code: '前端' }
     ]
   }, 300)
 }

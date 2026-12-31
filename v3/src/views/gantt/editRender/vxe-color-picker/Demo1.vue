@@ -12,12 +12,12 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
   color1: string
   color2: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -32,7 +32,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -52,13 +52,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 180, editRender: { name: 'VxeInput', props: { clearable: true } } },
+        { field: 'title', title: '任务名称', minWidth: 180, editRender: { name: 'VxeInput', props: { clearable: true } } },
         { field: 'color1', title: '颜色1', width: 100, editRender: { name: 'VxeColorPicker' } },
         { field: 'color2', title: '颜色2', width: 100, editRender: color2EditRender }
       ],
       data: [
-        { id: 10001, name: '张三1', color1: '', color2: '#FF00FF', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', color1: '#409eff', color2: '', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', color1: '', color2: '#FF00FF', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', color1: '#409eff', color2: '', start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 

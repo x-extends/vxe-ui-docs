@@ -45,9 +45,9 @@ VxeUI.formats.add('formatFixedNumber', {
   }
 })
 
-// 格式化性别
-VxeUI.formats.add('formatSex', {
+// 格式化任务状态
+VxeUI.formats.add('formatStatus', {
   tableCellFormatMethod ({ cellValue }) {
-    return cellValue ? (cellValue === '1' ? '男' : '女') : ''
+    return cellValue ? (cellValue === '1' ? '进行中' : '未开始') : ''
   }
 })

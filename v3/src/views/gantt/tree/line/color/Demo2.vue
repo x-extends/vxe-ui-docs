@@ -57,8 +57,8 @@ export default Vue.extend({
       },
       columns: [
         { type: 'checkbox', minWidth: 200, treeNode: true },
-        { field: 'size', title: 'Size' },
-        { field: 'type', title: 'Type' },
+        { field: 'size', title: '工作量' },
+        { field: 'type', title: '任务类型' },
         { field: 'date', title: 'Date' }
       ],
       data: [

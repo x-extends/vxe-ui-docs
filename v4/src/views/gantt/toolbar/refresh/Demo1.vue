@@ -2,16 +2,16 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #name_edit="{ row }">
-        <vxe-input v-model="row.name"></vxe-input>
+        <vxe-input v-model="row.title"></vxe-input>
       </template>
       <template #nickname_edit="{ row }">
-        <vxe-input v-model="row.nickname"></vxe-input>
+        <vxe-input v-model="row.description"></vxe-input>
       </template>
       <template #role_edit="{ row }">
-        <vxe-input v-model="row.role"></vxe-input>
+        <vxe-input v-model="row.responsibleBy"></vxe-input>
       </template>
       <template #address_edit="{ row }">
-        <vxe-input v-model="row.address"></vxe-input>
+        <vxe-input v-model="row.description"></vxe-input>
       </template>
     </vxe-gantt>
   </div>

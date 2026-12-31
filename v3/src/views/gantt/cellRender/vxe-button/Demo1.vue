@@ -11,11 +11,11 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -23,7 +23,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -36,7 +36,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200 },
+        { field: 'title', title: '任务名称', minWidth: 200 },
         {
           title: '按钮',
           width: 200,
@@ -51,7 +51,7 @@ export default Vue.extend({
               click (cellParams) {
                 const { row } = cellParams
                 VxeUI.modal.message({
-                  content: `点击了按钮 ${row.name}`,
+                  content: `点击了按钮 ${row.title}`,
                   status: 'success'
                 })
               }
@@ -77,14 +77,14 @@ export default Vue.extend({
               click (cellParams) {
                 const { row } = cellParams
                 VxeUI.modal.message({
-                  content: `点击了按钮 ${row.name}`,
+                  content: `点击了按钮 ${row.title}`,
                   status: 'success'
                 })
               },
               dropdownClick (cellParams) {
                 const { row } = cellParams
                 VxeUI.modal.message({
-                  content: `点击了下拉按钮 ${row.name}`,
+                  content: `点击了下拉按钮 ${row.title}`,
                   status: 'success'
                 })
               }
@@ -93,9 +93,9 @@ export default Vue.extend({
         }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' }
       ]
     }
 

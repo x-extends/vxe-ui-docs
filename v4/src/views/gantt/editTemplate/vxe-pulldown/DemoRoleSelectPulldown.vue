@@ -35,24 +35,24 @@ const emit = defineEmits([
 const showPopup = ref(false)
 
 const mockList: RowVO[] = [
-  { name: '张三1', role: '开发工程师', sex: '男' },
-  { name: '李四2', role: '测试工程师', sex: '女' },
-  { name: '王五3', role: '产品经理', sex: '男' },
-  { name: '王五43', role: '设计师', sex: '女' },
-  { name: '赵六512', role: '开发工程师', sex: '男' },
-  { name: '张三61', role: '开发工程师', sex: '男' },
-  { name: '王五71', role: '设计师', sex: '女' },
-  { name: '李四58', role: '开发工程师', sex: '男' },
-  { name: '张三77', role: '测试工程师', sex: '女' },
-  { name: '赵六916', role: '开发工程师', sex: '男' },
-  { name: '赵六28', role: '测试工程师', sex: '女' },
-  { name: '张三121', role: '开发工程师', sex: '男' },
-  { name: '李四834', role: '产品经理', sex: '女' },
-  { name: '赵六316', role: '开发工程师', sex: '女' },
-  { name: '张三97', role: '产品经理', sex: '男' },
-  { name: '张三41', role: '开发工程师', sex: '女' },
-  { name: '王五27', role: '产品经理', sex: '男' },
-  { name: '李四3218', role: '产品经理', sex: '女' }
+  { name: '项目经理', role: '开发工程师', sex: '前端' },
+  { name: '前端工程师', role: '测试工程师', sex: '测试' },
+  { name: '后端工程师', role: '产品经理', sex: '前端' },
+  { name: '后端工程师', role: '设计师', sex: '测试' },
+  { name: '测试工程师', role: '开发工程师', sex: '前端' },
+  { name: '项目经理', role: '开发工程师', sex: '前端' },
+  { name: '后端工程师', role: '设计师', sex: '测试' },
+  { name: '前端工程师', role: '开发工程师', sex: '前端' },
+  { name: '项目经理', role: '测试工程师', sex: '测试' },
+  { name: '测试工程师', role: '开发工程师', sex: '前端' },
+  { name: '测试工程师', role: '测试工程师', sex: '测试' },
+  { name: '项目经理', role: '开发工程师', sex: '前端' },
+  { name: '前端工程师', role: '产品经理', sex: '测试' },
+  { name: '测试工程师', role: '开发工程师', sex: '测试' },
+  { name: '项目经理', role: '产品经理', sex: '前端' },
+  { name: '项目经理', role: '开发工程师', sex: '测试' },
+  { name: '后端工程师', role: '产品经理', sex: '前端' },
+  { name: '前端工程师', role: '产品经理', sex: '测试' }
 ]
 
 const gridOptions = reactive<VxeGridProps<RowVO>>({
@@ -64,15 +64,14 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     isHover: true
   },
   columns: [
-    { field: 'name', title: '姓名' },
-    { field: 'role', title: '岗位' },
-    { field: 'sex', title: '性别' }
+    { field: 'title', title: '任务名称' },
+    { field: 'responsibleBy', title: '负责人' }
   ],
   data: mockList
 })
 
 const cellClickEvent: VxeGridEvents.CellClick<RowVO> = ({ row }) => {
-  emit('update:modelValue', row.role)
+  emit('update:modelValue', row.responsibleBy)
   showPopup.value = false
 }
 

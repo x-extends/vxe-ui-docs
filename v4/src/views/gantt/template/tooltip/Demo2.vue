@@ -4,26 +4,6 @@
       <template #header-tooltip="{ column }">
         <div>
           <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
         </div>
       </template>
       <template #tooltip="{ row, column }">
@@ -58,28 +38,6 @@
       </template>
       <template #footer-tooltip="{ row, column }">
         <div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
           <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
         </div>
       </template>

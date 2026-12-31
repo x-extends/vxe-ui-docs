@@ -12,14 +12,12 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
+  responsibleBy: string
   date: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -31,7 +29,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -45,16 +43,14 @@ export default Vue.extend({
       height: 400,
       columns: [
         { field: 'id', title: 'ID' },
-        { field: 'name', title: '姓名' },
-        { field: 'sex', title: '性别' },
-        { field: 'age', title: '年龄' },
+        { field: 'title', title: '任务名称' },
         { field: 'date', title: '日期', filters: [{ data: '' }], filterRender: dateFilterRender }
       ],
       data: [
-        { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, date: '2024-10-01', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, date: '2024-08-12', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 32, date: '2024-10-07', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 24, date: '2024-11-05', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', date: '2024-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', date: '2024-08-12', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', responsibleBy: '产品经理', date: '2024-10-07', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+        { id: 10004, title: '方案设计', responsibleBy: '设计师', date: '2024-11-05', start: '2024-03-01', end: '2024-03-05', progress: 90 }
       ]
     }
 

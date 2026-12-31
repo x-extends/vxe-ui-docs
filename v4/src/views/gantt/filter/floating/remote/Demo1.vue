@@ -10,17 +10,14 @@ import { VxeGanttProps, VxeGanttListeners } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
+  responsibleBy: string
   num: string
   num2: string
   date: string
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 interface QueryFilterConf {
@@ -33,7 +30,7 @@ const queryFilterConfs = ref<QueryFilterConf[]>([])
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -56,29 +53,28 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     enabled: true
   },
   columns: [
-    { field: 'name', title: '姓名', filterRender: { name: 'VxeInput', props: { clearable: true } } },
+    { field: 'title', title: '任务名称', filterRender: { name: 'VxeInput', props: { clearable: true } } },
     {
-      field: 'sex',
-      title: '性别',
+      field: 'responsibleBy',
+      title: '负责人',
       filterRender: {
         name: 'VxeSelect',
         props: {
           clearable: true
         },
         options: [
-          { label: '男', value: '1' },
-          { label: '女', value: '0' }
+          { label: '开发工程师', value: '开发工程师' },
+          { label: '测试工程师', value: '测试工程师' }
         ]
       },
       cellRender: {
         name: 'FormatSelect',
         options: [
-          { label: '男', value: '1' },
-          { label: '女', value: '0' }
+          { label: '开发工程师', value: '开发工程师' },
+          { label: '测试工程师', value: '测试工程师' }
         ]
       }
     },
-    { field: 'age', title: '年龄', filterRender: { name: 'VxeNumberInput', props: { clearable: true } } },
     { field: 'date', title: '日期', filterRender: { name: 'VxeDatePicker', props: { clearable: true } } }
   ],
   data: []
@@ -87,36 +83,36 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
 // 模拟后端接口
 const loadList = () => {
   const mockList: RowVO[] = [
-    { id: 10001, name: '张三1', role: '开发工程师', sex: '1', age: 28, num: '3.8', num2: '3.8', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', role: '测试工程师', sex: '0', age: 22, num: '511', num2: '511', date: '2026-10-01', address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: '王五3', role: '产品经理', sex: '1', age: 32, num: '12.8', num2: '12.8', date: '2026-10-10', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10004, name: '赵六4', role: '设计师', sex: '0', age: 23, num: '103', num2: '103', date: '2026-10-10', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10005, name: '张三5', role: '开发工程师', sex: '0', age: 30, num: '56', num2: '56', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10006, name: '李四6', role: '设计师', sex: '0', age: 21, num: '49', num2: '49', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10007, name: '王五7', role: '测试工程师', sex: '1', age: 29, num: '400.9', num2: '400.9', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10008, name: '赵六8', role: '开发工程师', sex: '1', age: 48, num: '5000', num2: '5000', date: '2026-10-18', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10009, name: '张三9', role: '开发工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-10', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10010, name: '李四10', role: '开发工程师', sex: '0', age: 29, num: '5000', num2: '5000', date: '2026-12-18', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10011, name: '王五11', role: '开发工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10012, name: '赵六12', role: '测试工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10013, name: '张三13', role: '开发工程师', sex: '1', age: 23, num: '5000', num2: '5000', date: '2026-12-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10014, name: '李四14', role: '开发工程师', sex: '0', age: 21, num: '5000', num2: '5000', date: '2026-12-18', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10015, name: '王五15', role: '开发工程师', sex: '0', age: 35, num: '5000', num2: '5000', date: '2026-12-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10016, name: '赵六16', role: '测试工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-20', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10017, name: '张三17', role: '开发工程师', sex: '1', age: 28, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10018, name: '李四18', role: '产品经理', sex: '0', age: 35, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10019, name: '王五19', role: '设计师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10020, name: '赵六20', role: '开发工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-12-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10021, name: '张三21', role: '设计师', sex: '1', age: 51, num: '5000', num2: '5000', date: '2026-10-20', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10022, name: '李四22', role: '产品经理', sex: '0', age: 64, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10023, name: '王五23', role: '产品经理', sex: '1', age: 67, num: '5000', num2: '5000', date: '2026-09-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10024, name: '赵六24', role: '开发工程师', sex: '0', age: 45, num: '5000', num2: '5000', date: '2026-09-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10023, name: '张三25', role: '产品经理', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10025, name: '王五23', role: '开发工程师', sex: '1', age: 59, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10026, name: '李四26', role: '设计师', sex: '0', age: 53, num: '5000', num2: '5000', date: '2026-06-24', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10027, name: '王五27', role: '开发工程师', sex: '1', age: 35, num: '5000', num2: '5000', date: '2026-06-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10028, name: '赵六28', role: '设计师', sex: '1', age: 30, num: '5000', num2: '5000', date: '2026-06-24', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10029, name: '张三29', role: '测试工程师', sex: '1', age: 25, num: '5000', num2: '5000', date: '2026-10-01', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', num: '3.8', num2: '3.8', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', num: '511', num2: '511', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10003, title: '方案评审', responsibleBy: '产品经理', num: '12.8', num2: '12.8', date: '2026-10-10', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10004, title: '方案设计', responsibleBy: '设计师', num: '103', num2: '103', date: '2026-10-10', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10005, title: '界面设计', responsibleBy: '开发工程师', num: '56', num2: '56', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10006, title: '前端实现', responsibleBy: '设计师', num: '49', num2: '49', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10007, title: '后端实现', responsibleBy: '测试工程师', num: '400.9', num2: '400.9', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10008, title: '接口联调', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-10-18', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10009, title: '测试用例编制', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-10-10', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10010, title: '功能测试', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-12-18', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10011, title: '性能优化', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10012, title: '功能验收', responsibleBy: '测试工程师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10013, title: '上线部署', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-12-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10014, title: '文档整理', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-12-18', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10015, title: '环境搭建', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-12-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10016, title: '数据迁移', responsibleBy: '测试工程师', num: '5000', num2: '5000', date: '2026-10-20', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10017, title: '代码审查', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10018, title: '原型设计', responsibleBy: '产品经理', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10019, title: '数据库设计', responsibleBy: '设计师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10020, title: '安全测试', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-12-01', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10021, title: '项目立项', responsibleBy: '设计师', num: '5000', num2: '5000', date: '2026-10-20', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10022, title: '需求确认', responsibleBy: '产品经理', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10023, title: '方案评审', responsibleBy: '产品经理', num: '5000', num2: '5000', date: '2026-09-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10024, title: '方案设计', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-09-01', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10023, title: '界面设计', responsibleBy: '产品经理', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10025, title: '前端实现', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10026, title: '后端实现', responsibleBy: '设计师', num: '5000', num2: '5000', date: '2026-06-24', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10027, title: '接口联调', responsibleBy: '开发工程师', num: '5000', num2: '5000', date: '2026-06-01', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+    { id: 10028, title: '测试用例编制', responsibleBy: '设计师', num: '5000', num2: '5000', date: '2026-06-24', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10029, title: '功能测试', responsibleBy: '测试工程师', num: '5000', num2: '5000', date: '2026-10-01', start: '2024-03-01', end: '2024-03-05', progress: 90 }
   ]
 
   ganttOptions.loading = true

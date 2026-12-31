@@ -2,10 +2,10 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name"></vxe-input>
+        <vxe-input v-model="row.title"></vxe-input>
       </template>
       <template #default_name="{ row }">
-        <span>{{ row.name }}</span>
+        <span>{{ row.title }}</span>
       </template>
 
       <template #region_edit="{ row }">
@@ -32,13 +32,13 @@ import XEUtils from 'xe-utils'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   region: string
   regionList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -46,7 +46,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -66,14 +66,14 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+        { field: 'title', title: '任务名称', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
         { field: 'region', title: '下拉树单选', width: 200, editRender: {}, slots: { edit: 'region_edit', default: 'region_default' } },
         { field: 'regionList', title: '下拉树多选', width: 200, editRender: {}, slots: { edit: 'regionList_edit', default: 'regionList_default' } }
       ],
       data: [
-        { id: 10001, name: '张三1', role: '开发工程师', region: '', regionList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', role: '测试工程师', region: '2-1', regionList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: '王五3', role: '产品经理', region: '', regionList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', region: '', regionList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', region: '2-1', regionList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', responsibleBy: '产品经理', region: '', regionList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 

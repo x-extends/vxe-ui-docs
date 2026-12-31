@@ -16,24 +16,18 @@ import { reactive } from 'vue'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
-  name: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名' },
-    { field: 'sex', title: '性别' },
-    { field: 'age', title: '年龄' },
-    { field: 'address', title: '地址' }
+    { field: 'title', title: '任务名称' }
   ],
   data: []
 })

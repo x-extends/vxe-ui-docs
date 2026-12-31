@@ -11,26 +11,26 @@ import type { VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string | string[] | null
+  responsibleBy: string
+  status: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
-const sexCellRender = reactive<VxeColumnPropTypes.CellRender>({
+const statusCellRender = reactive<VxeColumnPropTypes.CellRender>({
   name: 'FormatSelect',
   options: [
-    { label: '女', value: '0' },
-    { label: '男', value: '1' }
+    { label: '未开始', value: '0' },
+    { label: '进行中', value: '1' }
   ]
 })
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -46,15 +46,15 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 200 },
-    { field: 'sex', title: '性别', width: 300, cellRender: sexCellRender }
+    { field: 'title', title: '任务名称', minWidth: 200 },
+    { field: 'status', title: '状态', width: 160, cellRender: statusCellRender }
   ],
   data: [
-    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', sex: null },
-    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', sex: '0' },
-    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', sex: '1' },
-    { id: 10004, name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', sex: ['1'] },
-    { id: 10005, name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', sex: ['1', '0'] }
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+    { id: 10004, title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10005, title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' }
   ]
 })
 </script>

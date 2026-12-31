@@ -14,12 +14,12 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   imgList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -27,7 +27,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -40,13 +40,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200 },
+        { field: 'title', title: '任务名称', minWidth: 200 },
         { field: 'imgList', title: '图片组', width: 300, slots: { default: 'imgList_default' } }
       ],
       data: [
         {
           id: 10001,
-          name: '张三1',
+          name: '项目经理',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
@@ -57,7 +57,7 @@ export default Vue.extend({
         },
         {
           id: 10002,
-          name: '李四2',
+          name: '前端工程师',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
@@ -71,7 +71,7 @@ export default Vue.extend({
         },
         {
           id: 10003,
-          name: '王五3',
+          name: '后端工程师',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,

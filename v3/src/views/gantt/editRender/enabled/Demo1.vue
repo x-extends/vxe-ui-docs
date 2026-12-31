@@ -1,7 +1,7 @@
 <template>
   <div>
-    name编辑：<vxe-switch v-model="nameEditRender.enabled"></vxe-switch>
-    sex编辑：<vxe-switch v-model="sexEditRender.enabled"></vxe-switch>
+    name编辑：<vxe-switch v-model="titleEditRender.enabled"></vxe-switch>
+    sex编辑：<vxe-switch v-model="responsibleEditRender.enabled"></vxe-switch>
 
     <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
   </div>
@@ -15,34 +15,30 @@ import { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  nickname: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
   data () {
-    const nameEditRender: VxeColumnPropTypes.EditRender = {
+    const titleEditRender: VxeColumnPropTypes.EditRender = {
       name: 'VxeInput',
       enabled: true
     }
 
-    const sexEditRender: VxeColumnPropTypes.EditRender = {
+    const responsibleEditRender: VxeColumnPropTypes.EditRender = {
       name: 'VxeSelect',
       enabled: true,
       options: [
-        { label: '女', value: '女' },
-        { label: '男', value: '男' }
+        { label: '测试', value: '测试' },
+        { label: '前端', value: '前端' }
       ]
     }
 
-    const ageEditRender: VxeColumnPropTypes.EditRender = {
+    const progressEditRender: VxeColumnPropTypes.EditRender = {
       name: 'VxeNumberInput',
       props: {
         type: 'integer'
@@ -52,7 +48,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -72,25 +68,22 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 50 },
-        { field: 'name', title: '姓名', editRender: nameEditRender },
-        { field: 'sex', title: '性别', editRender: sexEditRender },
-        { field: 'age', title: '年龄', editRender: ageEditRender },
-        { field: 'address', title: '地址', editRender: { name: 'VxeInput' } }
+        { field: 'title', title: '任务名称', editRender: titleEditRender }
       ],
       data: [
-        { id: 10001, name: '张三1', nickname: 'T1', role: '开发工程师', sex: '男', age: 28, address: '深圳市南山区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', nickname: 'T2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: 'x1111', nickname: 'T3', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10004, name: '赵六4', nickname: 'T4', role: '设计师', sex: '女', age: 23, address: '深圳市南山区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10005, name: '张三5', nickname: 'T5', role: '开发工程师', sex: '女', age: 30, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: 'x1111', responsibleBy: '产品经理', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10004, title: '方案评审', responsibleBy: '设计师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10005, title: '方案设计', responsibleBy: '开发工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 
     return {
       ganttOptions,
-      nameEditRender,
-      sexEditRender,
-      ageEditRender
+      titleEditRender,
+      responsibleEditRender,
+      progressEditRender
     }
   }
 })

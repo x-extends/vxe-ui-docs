@@ -10,11 +10,11 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
   status: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -22,7 +22,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -39,7 +39,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200 },
+        { field: 'title', title: '任务名称', minWidth: 200 },
         {
           field: 'status',
           title: '标签',
@@ -57,14 +57,14 @@ export default Vue.extend({
         }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '3' },
-        { id: 10004, name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
-        { id: 10005, name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
-        { id: 10006, name: '李四6', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '3' },
-        { id: 10007, name: '王五7', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' },
-        { id: 10008, name: '赵六8', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '3' },
+        { id: 10004, title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
+        { id: 10005, title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '2' },
+        { id: 10006, title: '前端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '3' },
+        { id: 10007, title: '后端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' },
+        { id: 10008, title: '接口联调', start: '2024-03-01', end: '2024-03-05', progress: 50, status: '1' }
       ]
     }
 

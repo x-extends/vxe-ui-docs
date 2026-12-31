@@ -12,19 +12,16 @@ import type { VxeTextEllipsisProps } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
   data () {
-    const addressCellRender: VxeColumnPropTypes.CellRender<RowVO, VxeTextEllipsisProps> = {
+    const descriptionCellRender: VxeColumnPropTypes.CellRender<RowVO, VxeTextEllipsisProps> = {
       name: 'VxeTextEllipsis',
       props: {
         lineClamp: 3
@@ -34,7 +31,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -51,25 +48,23 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名' },
-        { field: 'sex', title: '性别', width: 100 },
-        { field: 'address', title: '多行文本溢出省略', width: 400, cellRender: addressCellRender }
+        { field: 'title', title: '任务名称' }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', sex: '男', age: 28, address: '这是一个多行的文本溢出省略组件，用于实现多行文本溢出省略，这将非常有用，如果没有超出，则显示全部文本，如超出指定行数之后，文字会被会自动截断，并且会出现省略，后面文字会被隐藏将不会被显示出来。' },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', sex: '女', age: 22, address: '这是一个多行的文本溢出省略组件' },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', sex: '男', age: 32, address: '这是一个多行的文本溢出省略组件，用于实现多行文本溢出省略' },
-        { id: 10004, name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '设计师', sex: '女', age: 24, address: '这是一个多行的文本溢出省略组件，用于实现多行文本溢出省略，这将非常有用，如果没有超出，则显示全部文本，如超出指定行数之后，文字会被会自动截断，并且会出现省略，后面文字会被隐藏将不会被显示出来。' },
-        { id: 10005, name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '设计师', sex: '女', age: 42, address: '这是一个多行的文本溢出省略组件' },
-        { id: 10006, name: '李四6', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', sex: '女', age: 36, address: '这是一个多行的文本溢出省略组件' },
-        { id: 10007, name: '王五7', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', sex: '女', age: 39, address: '这是一个多行的文本溢出省略组件，用于实现多行文本溢出省略，这将非常有用，如果没有超出，则显示全部文本，如超出指定行数之后，文字会被会自动截断，并且会出现省略，后面文字会被隐藏将不会被显示出来。' },
-        { id: 10008, name: '赵六8', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '设计师', sex: '女', age: 56, address: '这是一个多行的文本溢出省略组件' }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10004, title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '设计师' },
+        { id: 10005, title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '设计师' },
+        { id: 10006, title: '前端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10007, title: '后端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10008, title: '接口联调', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '设计师' }
       ]
     }
 
     return {
       ganttOptions,
-      addressCellRender
+      descriptionCellRender
     }
   }
 })

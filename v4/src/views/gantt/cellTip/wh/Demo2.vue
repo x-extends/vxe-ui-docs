@@ -4,26 +4,6 @@
       <template #header-tooltip="{ column }">
         <div>
           <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
-          <div style="color: red;">自定义表头：{{ column.title }}</div>
         </div>
       </template>
       <template #tooltip="{ row, column }">
@@ -59,28 +39,6 @@
       <template #footer-tooltip="{ row, column }">
         <div>
           <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
-          <div style="color: chartreuse">自定义表尾：{{ row[column.field] }}</div>
         </div>
       </template>
     </vxe-gantt>
@@ -92,19 +50,18 @@ import { reactive } from 'vue'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
-  name: string
-  role: string
+  responsibleBy: string
   date: string
   rate: number
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -132,18 +89,17 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { field: 'seq', type: 'seq', width: 70 },
-    { field: 'name', title: '姓名' },
-    { field: 'role', title: '岗位' },
+    { field: 'title', title: '任务名称' },
+    { field: 'responsibleBy', title: '负责人' },
     { field: 'date', title: '日期日期日期日期日期日期日期日期日期', width: 200 },
-    { field: 'rate', title: '费率' },
-    { field: 'address', title: '地址地址地址地址地址地址地址地址地址地址', width: 200 }
+    { field: 'rate', title: '费率' }
   ],
   data: [
-    { name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端', date: '2020-02-14', rate: 5, address: 'address1' },
-    { name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '后端', date: '2020-02-22', rate: 2, address: 'address1' },
-    { name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端前端前端前端前端前端前端前端', date: '2020-01-01', rate: 0, address: '深圳市深圳市深圳市深圳市深圳市深圳市' },
-    { name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '设计师设计师设计师设计师设计师设计师设计师', date: '2020-02-23', rate: 1, address: '上海市上海市上海市上海市上海市上海市' },
-    { name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端', date: '2020-01-20', rate: 3, address: '广州市广州市广州市广州市广州市广州市广州市广州市广州市' }
+    { title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端', date: '2020-02-14', rate: 5 },
+    { title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '后端', date: '2020-02-22', rate: 2 },
+    { title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端前端前端前端前端前端前端前端', date: '2020-01-01', rate: 0 },
+    { title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '设计师设计师设计师设计师设计师设计师设计师', date: '2020-02-23', rate: 1 },
+    { title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端', date: '2020-01-20', rate: 3 }
   ],
   footerData: [
     { seq: '合计', date: '2020-02-23', rate: '123456789123456789123456789123456789' }

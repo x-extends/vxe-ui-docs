@@ -58,8 +58,7 @@ export default Vue.extend({
         progress: 88
       },
       items: [
-        { field: 'name', title: '名称', itemRender: { name: 'VxeInput' } },
-        { field: 'age', title: '年龄', itemRender: { name: 'VxeNumberInput', props: { type: 'integer' } } },
+        { field: 'title', title: '名称', itemRender: { name: 'VxeInput' } },
         {
           itemRender: {
             name: 'VxeButtonGroup',

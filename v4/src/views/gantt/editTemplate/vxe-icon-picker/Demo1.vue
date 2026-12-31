@@ -2,10 +2,10 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name"></vxe-input>
+        <vxe-input v-model="row.title"></vxe-input>
       </template>
       <template #default_name="{ row }">
-        <span>{{ row.name }}</span>
+        <span>{{ row.title }}</span>
       </template>
 
       <template #icon_edit="{ row }">
@@ -24,18 +24,18 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
   icon: string
   iconList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -55,12 +55,12 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 180, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'title', title: '任务名称', minWidth: 180, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
     { field: 'icon', title: '图标', width: 100, editRender: {}, slots: { edit: 'icon_edit', default: 'icon_default' } }
   ],
   data: [
-    { id: 10001, name: '张三1', icon: '', iconList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', icon: 'vxe-icon-home', iconList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', icon: '', iconList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, title: '需求确认', icon: 'vxe-icon-home', iconList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
   ]
 })
 </script>

@@ -2,19 +2,10 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <input v-model="row.name" style="width: 100%">
+        <input v-model="row.title" style="width: 100%">
       </template>
       <template #default_name="{ row }">
-        <span>{{ row.name }}</span>
-      </template>
-
-      <template #edit_sex="{ row }">
-        <select v-model="row.sex" style="width: 100%">
-          <option v-for="item in sexOptions" :key="item.value" :value="item.value">{{ item.label }}</option>
-        </select>
-      </template>
-      <template #default_sex="{ row }">
-        <span>{{ formatSexLabel([row.sex]) }}</span>
+        <span>{{ row.title }}</span>
       </template>
 
       <template #edit_type="{ row }">
@@ -33,23 +24,19 @@
 
 <script lang="ts" setup>
 import { reactive, ref } from 'vue'
-import { VxeSelectPropTypes } from 'vxe-pc-ui'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  sexList: string[]
+  responsibleBy: string
+  participantList: string[]
   type: string
   typeList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
-
-const sexOptions = ref<VxeSelectPropTypes.Options>([])
 
 const typeOptions = ref([
   {
@@ -60,19 +47,19 @@ const typeOptions = ref([
     ]
   },
   {
-    label: '分类1',
+    label: '开发类',
     value: '1',
     options: [
-      { label: '跑步', value: '1-1' },
-      { label: '游泳', value: '1-2' }
+      { label: '前端开发', value: '1-1' },
+      { label: '后端开发', value: '1-2' }
     ]
   },
   {
-    label: '分类2',
+    label: '测试类',
     value: '2',
     options: [
-      { label: '爬山', value: '2-1' },
-      { label: '徒步', value: '2-2' }
+      { label: '功能测试', value: '2-1' },
+      { label: '性能测试', value: '2-2' }
     ]
   }
 ])
@@ -80,7 +67,7 @@ const typeOptions = ref([
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -100,26 +87,15 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
-    { field: 'sex', title: '下拉框', width: 200, editRender: {}, slots: { edit: 'edit_sex', default: 'default_sex' } },
-    { field: 'type', title: '下拉框分组', width: 200, editRender: {}, slots: { edit: 'edit_type', default: 'default_type' } }
+    { field: 'title', title: '任务名称', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+    { field: 'type', title: '任务类型', width: 200, editRender: {}, slots: { edit: 'edit_type', default: 'default_type' } }
   ],
   data: [
-    { id: 10001, name: '张三1', role: 'role2', sex: '', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', role: 'role10', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: '王五3', role: 'role200', sex: '男', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', participantList: ['前端', '测试'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10003, title: '方案评审', responsibleBy: '产品经理', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
   ]
 })
-
-const formatSexLabel = (sexList: string[]) => {
-  if (sexList) {
-    return sexList.map(sex => {
-      const item = sexOptions.value.find(item => item.value === sex)
-      return item ? item.label : sex
-    }).join(',')
-  }
-  return ''
-}
 
 const formatTypeLabel = (typeList: string[]) => {
   if (typeList) {
@@ -141,12 +117,4 @@ const formatTypeLabel = (typeList: string[]) => {
   return ''
 }
 
-// 模拟后端接口
-setTimeout(() => {
-  sexOptions.value = [
-    { label: '', value: '' },
-    { label: '女', value: '女' },
-    { label: '男', value: '男' }
-  ]
-}, 300)
 </script>

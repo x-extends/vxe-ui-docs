@@ -11,12 +11,12 @@ import type { VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   imgUrl: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const imgUrlCellRender = reactive<VxeColumnPropTypes.CellRender>({
@@ -30,7 +30,7 @@ const imgUrlCellRender = reactive<VxeColumnPropTypes.CellRender>({
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -46,13 +46,13 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 200 },
+    { field: 'title', title: '任务名称', minWidth: 200 },
     { field: 'imgUrl', title: '图片', width: 80, cellRender: imgUrlCellRender }
   ],
   data: [
-    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' },
-    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' },
-    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' }
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' },
+    { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' },
+    { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理', imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' }
   ]
 })
 </script>

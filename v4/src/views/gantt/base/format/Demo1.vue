@@ -11,9 +11,7 @@ import XEUtils from 'xe-utils'
 
 interface RowVO {
   id: number
-  name: string
   bankCard: string
-  sex: string
   time: number
   date: string
   amount: number
@@ -21,14 +19,16 @@ interface RowVO {
   num7: number
   num8: number
   num9: number
+  status: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
-const sexList = [
-  { label: '女', value: '0' },
-  { label: '男', value: '1' }
+const statusList = [
+  { label: '未开始', value: '0' },
+  { label: '进行中', value: '1' }
 ]
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
@@ -36,10 +36,10 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   showFooter: true,
   columns: [
     { field: 'seq', type: 'seq', width: 70 },
-    { field: 'name', title: '姓名' },
+    { field: 'title', title: '任务名称' },
     {
       field: 'num',
-      title: '数量',
+      title: '预估工时',
       formatter ({ cellValue }) {
         return XEUtils.commafy(Number(cellValue), { digits: 2 })
       },
@@ -51,10 +51,10 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
       }
     },
     {
-      field: 'sex',
-      title: '性别',
+      field: 'status',
+      title: '状态',
       formatter ({ cellValue }) {
-        const item = sexList.find(item => item.value === cellValue)
+        const item = statusList.find(item => item.value === cellValue)
         return item ? item.label : cellValue
       }
     },
@@ -67,10 +67,10 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     }
   ],
   data: [
-    { id: 10001, name: '张三1', bankCard: '6222525678789432', sex: '0', time: 1599320111520, date: '2020-11-14T07:14:41.000Z', amount: 998.3, num: 863.345, num7: 863.345, num8: 863.345, num9: 863.345, start: '2024-03-01', end: '2024-03-04', progress: 10 },
-    { id: 10002, name: '李四2', bankCard: '6222525675674564', sex: '1', time: 1590820967410, date: '2022-10-24T08:14:18.000Z', amount: 777776536.3, num: 854.7789, num7: 854.7789, num8: 854.7789, num9: 854.7789, start: '2024-03-03', end: '2024-03-08', progress: 17 },
-    { id: 10003, name: '王五3', bankCard: '6222525477686963', sex: '0', time: 1599390785410, date: '2020-09-04T06:08:25.000Z', amount: 253.486, num: 963.1456, num7: 963.1456, num8: 963.1456, num9: 963.1456, start: '2024-03-05', end: '2024-03-12', progress: 24 },
-    { id: 10004, name: '赵六4', bankCard: '6222525678678946', sex: '1', time: 1597385230710, date: '2019-10-20T20:40:20.000Z', amount: 9990000.66, num: 963.9856, num7: 963.9856, num8: 963.9856, num9: 963.9856, start: '2024-03-07', end: '2024-03-16', progress: 31 }
+    { id: 10001, title: '项目立项', bankCard: '6222525678789432', status: '0', time: 1599320111520, date: '2020-11-14T07:14:41.000Z', amount: 998.3, num: 863.345, num7: 863.345, num8: 863.345, num9: 863.345, start: '2024-03-01', end: '2024-03-04', progress: 10 },
+    { id: 10002, title: '需求确认', bankCard: '6222525675674564', status: '1', time: 1590820967410, date: '2022-10-24T08:14:18.000Z', amount: 777776536.3, num: 854.7789, num7: 854.7789, num8: 854.7789, num9: 854.7789, start: '2024-03-03', end: '2024-03-08', progress: 17 },
+    { id: 10003, title: '方案评审', bankCard: '6222525477686963', status: '0', time: 1599390785410, date: '2020-09-04T06:08:25.000Z', amount: 253.486, num: 963.1456, num7: 963.1456, num8: 963.1456, num9: 963.1456, start: '2024-03-05', end: '2024-03-12', progress: 24 },
+    { id: 10004, title: '方案设计', bankCard: '6222525678678946', status: '1', time: 1597385230710, date: '2019-10-20T20:40:20.000Z', amount: 9990000.66, num: 963.9856, num7: 963.9856, num8: 963.9856, num9: 963.9856, start: '2024-03-07', end: '2024-03-16', progress: 31 }
   ],
   footerData: [
     { seq: '合计', num: 15236.9844 }

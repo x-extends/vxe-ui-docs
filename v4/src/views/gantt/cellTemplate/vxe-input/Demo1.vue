@@ -2,7 +2,7 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #role_default="{ row }">
-        <vxe-input v-model="row.role"></vxe-input>
+        <vxe-input v-model="row.responsibleBy"></vxe-input>
       </template>
     </vxe-gantt>
   </div>
@@ -14,17 +14,17 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -40,13 +40,13 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名' },
-    { field: 'role', title: '岗位', slots: { default: 'role_default' } }
+    { field: 'title', title: '任务名称' },
+    { field: 'responsibleBy', title: '负责人', slots: { default: 'role_default' } }
   ],
   data: [
-    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
-    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' }
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' }
   ]
 })
 </script>

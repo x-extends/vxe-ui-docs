@@ -9,21 +9,20 @@ import Vue from 'vue'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
-  name: string
-  role: string
+  responsibleBy: string
   date: string
   rate: number
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
   data () {
     const ganttOptions: VxeGanttProps<RowVO> = {
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -50,18 +49,17 @@ export default Vue.extend({
       },
       columns: [
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: '名称（显示表格提示）', minWidth: 140 },
-        { field: 'role', title: '岗位' },
+        { field: 'title', title: '名称（显示表格提示）', minWidth: 140 },
+        { field: 'responsibleBy', title: '负责人' },
         { field: 'date', title: '日期', width: 200 },
-        { field: 'rate', title: '费率' },
-        { field: 'address', title: '地址（默认显示提示）', width: 200 }
+        { field: 'rate', title: '费率' }
       ],
       data: [
-        { name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端', date: '2020-02-14', rate: 5, address: '地址 地址 地址地址地址 地址 地址地址' },
-        { name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '后端', date: '2020-02-22', rate: 2, address: '地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址地址 地址 地址 地址 地址 地址' },
-        { name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端', date: '2020-01-01', rate: 0, address: '地址 地址 地址' },
-        { name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '设计师', date: '2020-02-23', rate: 1, address: '地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址地址 地址 地址' },
-        { name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '前端', date: '2020-01-20', rate: 3, address: '地址 地址 地址 地址 地址地址' }
+        { title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端', date: '2020-02-14', rate: 5 },
+        { title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '后端', date: '2020-02-22', rate: 2 },
+        { title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端', date: '2020-01-01', rate: 0 },
+        { title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '设计师', date: '2020-02-23', rate: 1 },
+        { title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '前端', date: '2020-01-20', rate: 3 }
       ]
     }
 

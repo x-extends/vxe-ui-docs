@@ -11,11 +11,11 @@ import { VxeUI, VxeButtonPropTypes } from 'vxe-pc-ui'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const downBtns = ref<VxeButtonPropTypes.Options>([
@@ -55,7 +55,7 @@ const downloadEvent = () => {
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -72,7 +72,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '姓名', minWidth: 200 },
+    { field: 'title', title: '任务名称', minWidth: 200 },
     {
       title: '按钮1',
       width: 200,
@@ -111,16 +111,16 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     }
   ],
   data: [
-    { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-    { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
-    { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' },
-    { id: 10004, name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' },
-    { id: 10005, name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-    { id: 10006, name: '李四6', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
-    { id: 10007, name: '王五7', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师' },
-    { id: 10008, name: '赵六8', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-    { id: 10009, name: '张三9', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师' },
-    { id: 100010, name: '李四10', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理' }
+    { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+    { id: 10004, title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+    { id: 10005, title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 10006, title: '前端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10007, title: '后端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+    { id: 10008, title: '接口联调', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 10009, title: '测试用例编制', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+    { id: 100010, title: '功能测试', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' }
   ]
 })
 </script>

@@ -28,13 +28,13 @@ import { VxeGridProps, VxeGridInstance } from 'vxe-table'
 
 interface RowVO {
   id: number
-  name: string
   productId: number | null
   productName: string
   productPrice: number| null
   start: string
   end: string
   progress: number
+  title: string
 }
 
 interface ProductVO {
@@ -51,7 +51,7 @@ const selectRow = ref<RowVO | null>(null)
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -67,15 +67,15 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 70 },
-    { field: 'name', title: '采购人员', minWidth: 200 },
+    { field: 'title', title: '采购人员', minWidth: 200 },
     { field: 'productName', title: '商品名称', minWidth: 200 },
     { field: 'productPrice', title: '商品价格', width: 120 },
     { title: '操作', width: 200, slots: { default: 'action' } }
   ],
   data: [
-    { id: 10001, productId: null, name: '张三', start: '2024-03-01', end: '2024-03-05', progress: 50, productName: '', productPrice: null },
-    { id: 10002, productId: 1002, name: '李四', start: '2024-03-01', end: '2024-03-05', progress: 50, productName: 'Vxe 企业版授权', productPrice: 12499 },
-    { id: 10003, productId: null, name: '王五', start: '2024-03-01', end: '2024-03-05', progress: 50, productName: '', productPrice: null }
+    { id: 10001, title: '项目立项', productId: null, start: '2024-03-01', end: '2024-03-05', progress: 50, productName: '', productPrice: null },
+    { id: 10002, title: '需求确认', productId: 1002, start: '2024-03-01', end: '2024-03-05', progress: 50, productName: 'Vxe 企业版授权', productPrice: 12499 },
+    { id: 10003, title: '方案评审', productId: null, start: '2024-03-01', end: '2024-03-05', progress: 50, productName: '', productPrice: null }
   ]
 })
 
@@ -87,7 +87,7 @@ const productGridOptions = reactive<VxeGridProps<ProductVO>>({
   },
   columns: [
     { type: 'radio', width: 60 },
-    { field: 'name', title: '姓名' },
+    { field: 'title', title: '任务名称' },
     { field: 'price', title: '价格' }
   ],
   data: [

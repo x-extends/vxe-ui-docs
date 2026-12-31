@@ -30,6 +30,7 @@ interface MultiRowVO extends RowVO {
   end: string
   progress: number
   type?: string
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<MultiRowVO>>({

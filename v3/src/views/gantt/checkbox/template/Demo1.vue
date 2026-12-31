@@ -29,15 +29,12 @@ import type { VxeGanttInstance, VxeGanttProps, VxeWithRequired } from 'vxe-gantt
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
+  responsibleBy: string
   num: number
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -45,7 +42,7 @@ export default Vue.extend({
     const ganttOptions: VxeWithRequired<VxeGanttProps<RowVO>, 'data'> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -61,16 +58,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'checkbox', width: 60, slots: { header: 'checkbox_header', checkbox: 'checkbox_cell' } },
-        { field: 'name', title: '姓名' },
-        { field: 'sex', title: '性别' },
-        { field: 'num', title: '数量' },
-        { field: 'age', title: '年龄' },
-        { field: 'address', title: '地址' }
+        { field: 'title', title: '任务名称' },
+        { field: 'num', title: '数量' }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '开发工程师', sex: '0', age: 28, num: 234, address: '上海市浦东新区' },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '测试工程师', sex: '1', age: 22, num: 34, address: '广州市天河区' },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, role: '产品经理', sex: '0', age: 32, num: 12, address: '上海市浦东新区' }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师', num: 234 },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师', num: 34 },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理', num: 12 }
       ]
     }
 

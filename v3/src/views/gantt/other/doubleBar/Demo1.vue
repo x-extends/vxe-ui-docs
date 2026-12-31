@@ -29,6 +29,7 @@ interface DoubleRowVO extends RowVO {
   end: string
   progress: number
   type?: string
+  title: string
 }
 
 // 将实际和计划一分二

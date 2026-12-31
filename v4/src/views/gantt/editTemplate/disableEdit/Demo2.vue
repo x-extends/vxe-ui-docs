@@ -2,19 +2,19 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name" :disabled="(row.name || '').indexOf('x') === 0"></vxe-input>
+        <vxe-input v-model="row.title" :disabled="(row.title || '').indexOf('需求') === 0"></vxe-input>
       </template>
 
       <template #edit_sex="{ row }">
-        <vxe-input v-model="row.sex"></vxe-input>
+        <vxe-input v-model="row.responsibleBy"></vxe-input>
       </template>
 
       <template #edit_age="{ row }">
-        <vxe-input v-model="row.age" :disabled="row.age < 27"></vxe-input>
+        <vxe-input v-model="row.progress" :disabled="row.progress < 27"></vxe-input>
       </template>
 
       <template #edit_address="{ row }">
-        <vxe-input v-model="row.address" :disabled="row.sex === '女'"></vxe-input>
+        <vxe-input v-model="row.description" :disabled="row.responsibleBy === '测试工程师'"></vxe-input>
       </template>
     </vxe-gantt>
   </div>
@@ -26,21 +26,17 @@ import { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  nickname: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -60,17 +56,14 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   },
   columns: [
     { type: 'seq', width: 50 },
-    { field: 'name', title: '姓名', editRender: {}, slots: { edit: 'edit_name' } },
-    { field: 'sex', title: '性别', editRender: {}, slots: { edit: 'edit_sex' } },
-    { field: 'age', title: '年龄', editRender: {}, slots: { edit: 'edit_age' } },
-    { field: 'address', title: '地址', editRender: {}, slots: { edit: 'edit_address' } }
+    { field: 'title', title: '任务名称', editRender: {}, slots: { edit: 'edit_name' } }
   ],
   data: [
-    { id: 10001, name: '张三1', nickname: 'T1', role: '开发工程师', sex: '男', age: 28, address: '深圳市南山区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', nickname: 'T2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: 'x1111', nickname: 'T3', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10004, name: '赵六4', nickname: 'T4', role: '设计师', sex: '女', age: 23, address: '深圳市南山区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10005, name: '张三5', nickname: 'T5', role: '开发工程师', sex: '女', age: 30, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10003, title: 'x1111', responsibleBy: '产品经理', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10004, title: '方案评审', responsibleBy: '设计师', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+    { id: 10005, title: '方案设计', responsibleBy: '开发工程师', start: '2024-03-01', end: '2024-03-05', progress: 50 }
   ]
 })
 </script>

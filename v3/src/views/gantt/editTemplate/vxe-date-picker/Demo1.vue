@@ -2,7 +2,7 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name"></vxe-input>
+        <vxe-input v-model="row.title"></vxe-input>
       </template>
 
       <template #edit_date="{ row }">
@@ -49,9 +49,7 @@ import XEUtils from 'xe-utils'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
+  responsibleBy: string
   date: string
   time: string
   year: string
@@ -59,10 +57,10 @@ interface RowVO {
   month: string
   week: string
   datetime: string
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -70,7 +68,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -90,7 +88,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 180, editRender: {}, slots: { edit: 'edit_name' } },
+        { field: 'title', title: '任务名称', minWidth: 180, editRender: {}, slots: { edit: 'edit_name' } },
         { field: 'date', title: '日期', width: 180, editRender: {}, slots: { edit: 'edit_date' } },
         { field: 'year', title: '年份', width: 180, editRender: {}, slots: { edit: 'edit_year' } },
         { field: 'quarter', title: '季度', width: 180, editRender: {}, slots: { edit: 'edit_quarter', default: 'default_quarter' } },
@@ -100,9 +98,9 @@ export default Vue.extend({
         { field: 'datetime', title: '日期带时间', width: 180, editRender: {}, slots: { edit: 'edit_datetime' } }
       ],
       data: [
-        { id: 10001, name: '张三1', role: '开发工程师', sex: '男', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: '王五3', role: '产品经理', sex: '男', date: '2024-06-06', time: '10:30:45', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', date: '', time: '', year: '', quarter: '', month: '', week: '', datetime: '', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', responsibleBy: '产品经理', date: '2024-06-06', time: '10:30:45', year: '2024', quarter: '2024-01-01', month: '2024-06', week: '2024-06-03', datetime: '2024-06-06 10:30:45', start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 

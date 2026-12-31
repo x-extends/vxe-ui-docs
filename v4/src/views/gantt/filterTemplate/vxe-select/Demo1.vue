@@ -1,9 +1,9 @@
 <template>
   <div>
     <vxe-gantt ref="ganttRef" v-bind="ganttOptions">
-      <template #filter_sex="{ column }">
+      <template #filter_responsibleBy="{ column }">
         <div v-for="(option, index) in column.filters" :key="index">
-          <vxe-select v-model="option.data" :options="sexOptions" @change="changeSexFilter(option)"></vxe-select>
+          <vxe-select v-model="option.data" :options="roleOptions" @change="changeRoleFilter(option)"></vxe-select>
         </div>
       </template>
     </vxe-gantt>
@@ -16,27 +16,26 @@ import type { VxeGanttInstance, VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
-  address: string
+  responsibleBy: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 const ganttRef = ref<VxeGanttInstance<RowVO>>()
 
-const sexOptions = ref([
-  { label: '女', value: '女' },
-  { label: '男', value: '男' }
+const roleOptions = ref([
+  { label: '开发工程师', value: '开发工程师' },
+  { label: '测试工程师', value: '测试工程师' },
+  { label: '产品经理', value: '产品经理' },
+  { label: '设计师', value: '设计师' }
 ])
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   border: true,
   taskConfig: {
-    titleField: 'name'
+    titleField: 'title'
   },
   taskBarConfig: {
     showProgress: true,
@@ -50,10 +49,10 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
   height: 400,
   columns: [
     { field: 'id', title: 'ID' },
-    { field: 'name', title: '姓名' },
+    { field: 'title', title: '任务名称' },
     {
-      field: 'sex',
-      title: '性别',
+      field: 'responsibleBy',
+      title: '负责人',
       filters: [
         { data: '' }
       ],
@@ -64,21 +63,19 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
         return true
       },
       slots: {
-        filter: 'filter_sex'
+        filter: 'filter_responsibleBy'
       }
-    },
-    { field: 'age', title: '年龄' },
-    { field: 'address', title: '地址' }
+    }
   ],
   data: [
-    { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 32, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-    { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 24, address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+    { id: 10001, title: '项目立项', responsibleBy: '开发工程师', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10002, title: '需求确认', responsibleBy: '测试工程师', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+    { id: 10003, title: '方案评审', responsibleBy: '产品经理', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+    { id: 10004, title: '方案设计', responsibleBy: '设计师', start: '2024-03-01', end: '2024-03-05', progress: 90 }
   ]
 })
 
-const changeSexFilter = (option: any) => {
+const changeRoleFilter = (option: any) => {
   const $gantt = ganttRef.value
   if ($gantt) {
     $gantt.updateFilterOptionStatus(option, !!option.data)

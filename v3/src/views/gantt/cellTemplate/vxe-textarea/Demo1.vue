@@ -14,11 +14,11 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
   remark: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -26,7 +26,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -42,13 +42,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名' },
+        { field: 'title', title: '任务名称' },
         { field: 'remark', title: '备注', width: 300, slots: { default: 'remark_default' } }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注11 备注 备注 备注 注' },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注22 备注 备注 备注备注备注 注' },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注 备注333 备注 备注备注333备注备注备注 备注备注333备注备注备注 备注备注333备注备注备注' }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注11 备注 备注 备注 注' },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注22 备注 备注 备注备注备注 注' },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, remark: '备注 备注333 备注 备注备注333备注备注备注 备注备注333备注备注备注 备注备注333备注备注备注' }
       ]
     }
 

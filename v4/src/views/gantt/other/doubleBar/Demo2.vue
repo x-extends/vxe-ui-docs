@@ -30,6 +30,7 @@ interface DoubleRowVO extends RowVO {
   end: string
   progress: number
   type?: string
+  title: string
 }
 
 const ganttOptions = reactive<VxeWithRequired<VxeGanttProps<DoubleRowVO>, 'treeConfig'>>({

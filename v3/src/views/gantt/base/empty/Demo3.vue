@@ -16,15 +16,12 @@ import Vue from 'vue'
 import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
-  name: string
-  role: string
-  sex: string
-  age: number
+  responsibleBy: string
   date12: string
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -35,11 +32,8 @@ export default Vue.extend({
       loading: false,
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', width: 300 },
-        { field: 'sex', title: '性别', width: 300 },
-        { field: 'age', title: '年龄', width: 300 },
-        { field: 'date12', title: '日期', width: 300 },
-        { field: 'address', title: '地址', width: 300 }
+        { field: 'title', title: '任务名称', width: 300 },
+        { field: 'date12', title: '日期', width: 300 }
       ],
       data: []
     }

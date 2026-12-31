@@ -2,24 +2,17 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name"></vxe-input>
+        <vxe-input v-model="row.title"></vxe-input>
       </template>
       <template #default_name="{ row }">
-        <span>{{ row.name }}</span>
+        <span>{{ row.title }}</span>
       </template>
 
-      <template #edit_sex="{ row }">
-        <vxe-select v-model="row.sex" :options="sexOptions"></vxe-select>
+      <template #edit_participantList="{ row }">
+        <vxe-select v-model="row.participantList" :options="participantOptions" multiple></vxe-select>
       </template>
-      <template #default_sex="{ row }">
-        <span>{{ formatSexLabel([row.sex]) }}</span>
-      </template>
-
-      <template #edit_sexList="{ row }">
-        <vxe-select v-model="row.sexList" :options="sexOptions" multiple></vxe-select>
-      </template>
-      <template #default_sexList="{ row }">
-        <span>{{ formatSexLabel(row.sexList) }}</span>
+      <template #default_participantList="{ row }">
+        <span>{{ formatParticipantLabel(row.participantList) }}</span>
       </template>
     </vxe-gantt>
   </div>
@@ -32,15 +25,14 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  sexList: string[]
+  responsibleBy: string
+  participantList: string[]
   type: string
   typeList: string[]
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -48,7 +40,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -68,39 +60,38 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200, editRender: {}, slots: { edit: 'edit_name', default: 'default_name' } },
-        { field: 'sex', title: '下拉框', width: 200, editRender: {}, slots: { edit: 'edit_sex', default: 'default_sex' } },
-        { field: 'sexList', title: '下拉框多选', width: 200, editRender: {}, slots: { edit: 'edit_sexList', default: 'default_sexList' } }
+        { field: 'title', title: '任务名称', minWidth: 200, editRender: { autoFocus: 'input' }, slots: { edit: 'edit_name', default: 'default_name' } },
+        { field: 'participantList', title: '下拉框多选', width: 200, editRender: {}, slots: { edit: 'edit_participantList', default: 'default_participantList' } }
       ],
       data: [
-        { id: 10001, name: '张三1', role: '开发工程师', sex: '', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', sexList: ['男', '女'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: '王五3', role: '产品经理', sex: '男', sexList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', participantList: ['前端', '测试'], type: '2-1', typeList: ['1-2', '2-1'], start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', responsibleBy: '产品经理', participantList: [], type: '', typeList: [], start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 
-    const sexOptions: VxeSelectPropTypes.Options = []
+    const participantOptions: VxeSelectPropTypes.Options = []
 
     return {
       ganttOptions,
-      sexOptions
+      participantOptions
     }
   },
   created () {
     // 模拟后端接口
     setTimeout(() => {
-      this.sexOptions = [
-        { label: '女', value: '女' },
-        { label: '男', value: '男' }
+      this.participantOptions = [
+        { label: '前端', value: '前端' },
+        { label: '测试', value: '测试' }
       ]
     }, 300)
   },
   methods: {
-    formatSexLabel  (sexList: string[]) {
-      if (sexList) {
-        return sexList.map(sex => {
-          const item = this.sexOptions.find(item => item.value === sex)
-          return item ? item.label : sex
+    formatParticipantLabel (participantList: string[]) {
+      if (participantList) {
+        return participantList.map(participant => {
+          const item = this.participantOptions.find(item => item.value === participant)
+          return item ? item.label : participant
         }).join(',')
       }
       return ''

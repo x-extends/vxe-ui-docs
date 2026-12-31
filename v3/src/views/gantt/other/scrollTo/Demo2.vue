@@ -95,8 +95,7 @@ export default Vue.extend({
                 { field: 'attr7', title: 'Attr7', width: 160 },
                 { field: 'attr8', title: 'Attr8', width: 80 },
                 { field: 'attr9', title: 'Attr9', width: 70 },
-                { field: 'attr10', title: 'Attr10', width: 100 },
-                { field: 'age', title: 'Age', width: 90 }
+                { field: 'attr10', title: 'Attr10', width: 100 }
               ]
             }
           ]

@@ -10,13 +10,12 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  nickname: string
-  role: string
+  responsibleBy: string
   age: number | null
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -24,7 +23,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -41,32 +40,30 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名', minWidth: 200, cellRender: { name: 'VxeInput' } },
-        { field: 'nickname', title: '昵称', width: 300, cellRender: { name: 'VxeInput' } },
-        { field: 'role', title: '岗位', width: 300, cellRender: { name: 'VxeInput' } },
-        { field: 'age', title: '年龄', width: 140, cellRender: { name: 'VxeInput' } }
+        { field: 'title', title: '任务名称', minWidth: 200, cellRender: { name: 'VxeInput' } },
+        { field: 'responsibleBy', title: '负责人', width: 300, cellRender: { name: 'VxeInput' } }
       ],
       data: [
-        { id: 10001, name: '张三1', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname1', role: '开发工程师', age: null },
-        { id: 10002, name: '李四2', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname2', role: '测试工程师', age: 41 },
-        { id: 10003, name: '王五3', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname3', role: '产品经理', age: 58 },
-        { id: 10004, name: '赵六4', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname4', role: '开发工程师', age: 37 },
-        { id: 10005, name: '张三5', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname5', role: '测试工程师', age: 20 },
-        { id: 10006, name: '李四6', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname6', role: '测试工程师', age: 39 },
-        { id: 10007, name: '王五7', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname7', role: '开发工程师', age: 22 },
-        { id: 10008, name: '赵六8', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname8', role: '开发工程师', age: 29 },
-        { id: 10009, name: '张三9', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname9', role: '测试工程师', age: 22 },
-        { id: 10010, name: '李四10', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname10', role: '产品经理', age: 33 },
-        { id: 10011, name: '王五11', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname11', role: '开发工程师', age: 45 },
-        { id: 10012, name: '赵六12', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname12', role: '测试工程师', age: 27 },
-        { id: 10013, name: '张三13', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname13', role: '开发工程师', age: 31 },
-        { id: 10014, name: '李四14', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname14', role: '产品经理', age: 50 },
-        { id: 10015, name: '王五15', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname15', role: '测试工程师', age: 24 },
-        { id: 10016, name: '赵六16', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname16', role: '开发工程师', age: 36 },
-        { id: 10017, name: '张三17', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname17', role: '测试工程师', age: 28 },
-        { id: 10018, name: '李四18', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname18', role: '产品经理', age: 42 },
-        { id: 10019, name: '王五19', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname19', role: '开发工程师', age: 25 },
-        { id: 10020, name: '赵六20', start: '2024-03-01', end: '2024-03-05', progress: 50, nickname: 'Nickname20', role: '测试工程师', age: 34 }
+        { id: 10001, title: '项目立项', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10002, title: '需求确认', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10003, title: '方案评审', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10004, title: '方案设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10005, title: '界面设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10006, title: '前端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10007, title: '后端实现', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10008, title: '接口联调', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10009, title: '测试用例编制', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10010, title: '功能测试', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10011, title: '性能优化', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10012, title: '功能验收', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10013, title: '上线部署', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10014, title: '文档整理', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10015, title: '环境搭建', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10016, title: '数据迁移', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10017, title: '代码审查', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' },
+        { id: 10018, title: '原型设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '产品经理' },
+        { id: 10019, title: '数据库设计', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '开发工程师' },
+        { id: 10020, title: '安全测试', start: '2024-03-01', end: '2024-03-05', progress: 50, responsibleBy: '测试工程师' }
       ]
     }
 

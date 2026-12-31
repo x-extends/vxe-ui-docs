@@ -13,16 +13,13 @@ import { VxeGanttInstance, VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
-  role: string
-  sex: string
-  age: number
+  responsibleBy: string
   num: string
   num2: string
-  address: string
   start: string
   end: string
   progress: number
+  title: string
 }
 
 export default Vue.extend({
@@ -30,7 +27,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -44,30 +41,27 @@ export default Vue.extend({
       height: 300,
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '姓名' },
+        { field: 'title', title: '任务名称' },
         {
-          field: 'role',
-          title: '岗位',
+          field: 'responsibleBy',
+          title: '负责人',
           filters: [
             { label: '开发工程师', value: '开发工程师' },
             { label: '测试工程师', value: '测试工程师' },
             { label: '产品经理', value: '产品经理' },
             { label: '设计师', value: '设计师' }
           ]
-        },
-        { field: 'sex', title: '性别' },
-        { field: 'age', title: '年龄' },
-        { field: 'address', title: '地址' }
+        }
       ],
       data: [
-        { id: 10001, name: '张三1', role: '开发工程师', sex: '男', age: 28, num: '3.8', num2: '3.8', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, name: '李四2', role: '测试工程师', sex: '女', age: 22, num: '511', num2: '511', address: '广州市天河区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, name: '王五3', role: '产品经理', sex: '男', age: 32, num: '12.8', num2: '12.8', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10004, name: '赵六4', role: '设计师', sex: '女', age: 23, num: '103', num2: '103', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10005, name: '张三5', role: '开发工程师', sex: '女', age: 30, num: '56', num2: '56', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10006, name: '李四6', role: '设计师', sex: '女', age: 21, num: '49', num2: '49', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10007, name: '王五7', role: '测试工程师', sex: '男', age: 29, num: '400.9', num2: '400.9', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10008, name: '赵六8', role: '开发工程师', sex: '男', age: 35, num: '5000', num2: '5000', address: '上海市浦东新区', start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', responsibleBy: '开发工程师', num: '3.8', num2: '3.8', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+        { id: 10002, title: '需求确认', responsibleBy: '测试工程师', num: '511', num2: '511', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', responsibleBy: '产品经理', num: '12.8', num2: '12.8', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+        { id: 10004, title: '方案设计', responsibleBy: '设计师', num: '103', num2: '103', start: '2024-03-01', end: '2024-03-05', progress: 90 },
+        { id: 10005, title: '界面设计', responsibleBy: '开发工程师', num: '56', num2: '56', start: '2024-03-01', end: '2024-03-05', progress: 35 },
+        { id: 10006, title: '前端实现', responsibleBy: '设计师', num: '49', num2: '49', start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10007, title: '后端实现', responsibleBy: '测试工程师', num: '400.9', num2: '400.9', start: '2024-03-01', end: '2024-03-05', progress: 70 },
+        { id: 10008, title: '接口联调', responsibleBy: '开发工程师', num: '5000', num2: '5000', start: '2024-03-01', end: '2024-03-05', progress: 90 }
       ]
     }
 
@@ -80,7 +74,7 @@ export default Vue.extend({
       const $gantt = this.$refs.ganttRef as VxeGanttInstance<RowVO>
       if ($gantt) {
         // 修改筛选选项，调用该方法不会触发任何事件
-        $gantt.setFilter('role', [
+        $gantt.setFilter('responsibleBy', [
           { label: '开发工程师', value: '开发工程师', checked: false },
           { label: '测试工程师', value: '测试工程师', checked: true },
           { label: '产品经理', value: '产品经理', checked: false },
@@ -92,7 +86,7 @@ export default Vue.extend({
       const $gantt = this.$refs.ganttRef as VxeGanttInstance<RowVO>
       if ($gantt) {
         // 修改筛选选项，如果传 true，则自动更新本地筛选，调用该方法不会触发任何事件；如果需要自动触发事件，需要调用 setFilterByEvent 方法
-        $gantt.setFilter('role', [
+        $gantt.setFilter('responsibleBy', [
           { label: '开发工程师', value: '开发工程师', checked: false },
           { label: '测试工程师', value: '测试工程师', checked: true },
           { label: '产品经理', value: '产品经理', checked: false },

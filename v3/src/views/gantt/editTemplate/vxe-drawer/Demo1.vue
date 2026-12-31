@@ -2,7 +2,7 @@
   <div>
     <vxe-gantt v-bind="ganttOptions">
       <template #edit_name="{ row }">
-        <vxe-input v-model="row.name" clearable></vxe-input>
+        <vxe-input v-model="row.title" clearable></vxe-input>
       </template>
 
       <template #edit_productName="{ row }">
@@ -39,13 +39,13 @@ import type { VxeGanttProps } from 'vxe-gantt'
 
 interface RowVO {
   id: number
-  name: string
   productId: number | null
   productName: string
   productPrice: number| null
   start: string
   end: string
   progress: number
+  title: string
 }
 
 interface ProductVO {
@@ -59,7 +59,7 @@ export default Vue.extend({
     const ganttOptions: VxeGanttProps<RowVO> = {
       border: true,
       taskConfig: {
-        titleField: 'name'
+        titleField: 'title'
       },
       taskBarConfig: {
         showProgress: true,
@@ -79,15 +79,15 @@ export default Vue.extend({
       },
       columns: [
         { type: 'seq', width: 70 },
-        { field: 'name', title: '采购人员', minWidth: 200, editRender: {}, slots: { edit: 'edit_name' } },
+        { field: 'title', title: '采购人员', minWidth: 200, editRender: {}, slots: { edit: 'edit_name' } },
         { field: 'productName', title: '商品名称', minWidth: 200, editRender: {}, slots: { edit: 'edit_productName' } },
         { field: 'productPrice', title: '商品价格', width: 120, editRender: {}, slots: { edit: 'edit_productPrice' } },
         { title: '操作', width: 200, slots: { default: 'action' } }
       ],
       data: [
-        { id: 10001, productId: null, name: '张三', productName: '', productPrice: null, start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10002, productId: 1002, name: '李四', productName: 'Vxe 企业版授权', productPrice: 12499, start: '2024-03-01', end: '2024-03-05', progress: 50 },
-        { id: 10003, productId: null, name: '王五', productName: '', productPrice: null, start: '2024-03-01', end: '2024-03-05', progress: 50 }
+        { id: 10001, title: '项目立项', productId: null, productName: '', productPrice: null, start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10002, title: '需求确认', productId: 1002, productName: 'Vxe 企业版授权', productPrice: 12499, start: '2024-03-01', end: '2024-03-05', progress: 50 },
+        { id: 10003, title: '方案评审', productId: null, productName: '', productPrice: null, start: '2024-03-01', end: '2024-03-05', progress: 50 }
       ]
     }
 
@@ -99,7 +99,7 @@ export default Vue.extend({
       },
       columns: [
         { type: 'radio', width: 60 },
-        { field: 'name', title: '姓名' },
+        { field: 'title', title: '任务名称' },
         { field: 'price', title: '价格' }
       ],
       data: [
