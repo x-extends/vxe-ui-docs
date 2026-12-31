@@ -25,7 +25,6 @@ interface RowVO {
   start: string
   end: string
   progress: number
-  title: string
 }
 
 export default Vue.extend({
