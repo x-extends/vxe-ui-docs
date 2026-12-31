@@ -12,6 +12,14 @@ export const timelineNavConfig: NavVO = {
     // 逆序排序
     { i18nKey: 'app.compMenu.timelineReverse', routerLink: { name: 'ComponentTimelineReverse' } },
     // 配置式
-    { i18nKey: 'app.compMenu.timelineOptions', routerLink: { name: 'ComponentTimelineOptions' } }
+    { i18nKey: 'app.compMenu.timelineOptions', routerLink: { name: 'ComponentTimelineOptions' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.timelineStatus', routerLink: { name: 'ComponentTimelineStatus' } },
+    // 节点图标
+    { i18nKey: 'app.compMenu.timelineIcon', routerLink: { name: 'ComponentTimelineIcon' } },
+    // 时间
+    { i18nKey: 'app.compMenu.timelineTime', routerLink: { name: 'ComponentTimelineTime' } },
+    // 点击事件
+    { i18nKey: 'app.compMenu.timelineEvents', routerLink: { name: 'ComponentTimelineEvents' } }
   ]
 }

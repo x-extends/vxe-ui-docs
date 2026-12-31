@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-date-picker v-model="val1" type="time" placeholder="默认尺寸"></vxe-date-picker>
-    <vxe-date-picker v-model="val2" type="time" placeholder="中等尺寸" size="medium"></vxe-date-picker>
-    <vxe-date-picker v-model="val3" type="time" placeholder="小型尺寸" size="small"></vxe-date-picker>
-    <vxe-date-picker v-model="val4" type="time" placeholder="超小尺寸" size="mini"></vxe-date-picker>
+    <vxe-date-picker v-model="val1" type="time" placeholder="特大尺寸" size="xlarge"></vxe-date-picker>
+    <vxe-date-picker v-model="val2" type="time" placeholder="大型尺寸" size="large"></vxe-date-picker>
+    <vxe-date-picker v-model="val3" type="time" placeholder="默认尺寸"></vxe-date-picker>
+    <vxe-date-picker v-model="val4" type="time" placeholder="中等尺寸" size="medium"></vxe-date-picker>
+    <vxe-date-picker v-model="val5" type="time" placeholder="小型尺寸" size="small"></vxe-date-picker>
+    <vxe-date-picker v-model="val6" type="time" placeholder="超小尺寸" size="mini"></vxe-date-picker>
   </div>
 </template>
 
@@ -16,7 +18,9 @@ export default Vue.extend({
       val1: '',
       val2: '',
       val3: '',
-      val4: ''
+      val4: '',
+      val5: '',
+      val6: ''
     }
   }
 })

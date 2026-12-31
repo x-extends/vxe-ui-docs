@@ -15,6 +15,9 @@ export const sliderRouteConfig: RouteRecordConfig = {
     { path: 'value', name: 'ComponentSliderValue', component: () => import('@/views/slider/value/CodeExample.vue') },
     { path: 'immediate', name: 'ComponentSliderImmediate', component: () => import('@/views/slider/immediate/CodeExample.vue') },
     { path: 'showTip', name: 'ComponentSliderShowTip', component: () => import('@/views/slider/showTip/CodeExample.vue') },
+    { path: 'marks', name: 'ComponentSliderMarks', component: () => import('@/views/slider/marks/CodeExample.vue') },
+    { path: 'input', name: 'ComponentSliderInput', component: () => import('@/views/slider/input/CodeExample.vue') },
+    { path: 'formatTooltip', name: 'ComponentSliderFormatTooltip', component: () => import('@/views/slider/formatTooltip/CodeExample.vue') },
     { path: 'permissionCode', name: 'ComponentSliderPermissionCode', component: () => import('@/views/slider/permissionCode/CodeExample.vue') }
   ]
 }

@@ -20,6 +20,7 @@ export const uploadRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'size', name: 'ComponentUploadFileSize', component: () => import('@/views/upload/file/size/CodeExample.vue') },
         { path: 'base', name: 'ComponentUploadFileBase', component: () => import('@/views/upload/file/base/CodeExample.vue') },
+        { path: 'className', name: 'ComponentUploadFileClassName', component: () => import('@/views/upload/file/className/CodeExample.vue') },
         { path: 'readonly', name: 'ComponentUploadFileReadonly', component: () => import('@/views/upload/file/readonly/CodeExample.vue') },
         { path: 'disabled', name: 'ComponentUploadFileDisabled', component: () => import('@/views/upload/file/disabled/CodeExample.vue') },
         { path: 'multiple', name: 'ComponentUploadFileMultiple', component: () => import('@/views/upload/file/multiple/CodeExample.vue') },

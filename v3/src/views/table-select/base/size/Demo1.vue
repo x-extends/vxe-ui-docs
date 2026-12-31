@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData"></vxe-table-select>
-    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" size="medium"></vxe-table-select>
-    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData" size="small"></vxe-table-select>
-    <vxe-table-select v-model="val4" :columns="columnList" :options="tableData" size="mini"></vxe-table-select>
+    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData" size="xlarge"></vxe-table-select>
+    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" size="large"></vxe-table-select>
+    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData"></vxe-table-select>
+    <vxe-table-select v-model="val4" :columns="columnList" :options="tableData" size="medium"></vxe-table-select>
+    <vxe-table-select v-model="val5" :columns="columnList" :options="tableData" size="small"></vxe-table-select>
+    <vxe-table-select v-model="val6" :columns="columnList" :options="tableData" size="mini"></vxe-table-select>
   </div>
 </template>
 
@@ -38,9 +40,11 @@ export default Vue.extend({
 
     return {
       val1: null,
-      val2: 10002,
+      val2: null,
       val3: null,
-      val4: 10004,
+      val4: 10002,
+      val5: null,
+      val6: 10004,
       columnList,
       tableData
     }

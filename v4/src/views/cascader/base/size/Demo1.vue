@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-cascader v-model="val1" :options="treeList"></vxe-cascader>
-    <vxe-cascader v-model="val2" :options="treeList" size="medium"></vxe-cascader>
-    <vxe-cascader v-model="val3" :options="treeList" size="small"></vxe-cascader>
-    <vxe-cascader v-model="val4" :options="treeList" size="mini"></vxe-cascader>
+    <vxe-cascader v-model="val1" :options="treeList" size="xlarge"></vxe-cascader>
+    <vxe-cascader v-model="val2" :options="treeList" size="large"></vxe-cascader>
+    <vxe-cascader v-model="val3" :options="treeList"></vxe-cascader>
+    <vxe-cascader v-model="val4" :options="treeList" size="medium"></vxe-cascader>
+    <vxe-cascader v-model="val5" :options="treeList" size="small"></vxe-cascader>
+    <vxe-cascader v-model="val6" :options="treeList" size="mini"></vxe-cascader>
   </div>
 </template>
 
@@ -15,6 +17,8 @@ const val1 = ref()
 const val2 = ref()
 const val3 = ref()
 const val4 = ref()
+const val5 = ref()
+const val6 = ref()
 
 const treeList = ref<VxeCascaderPropTypes.Options>([
   { label: '节点2', value: '2' },

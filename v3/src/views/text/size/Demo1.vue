@@ -1,5 +1,7 @@
 <template>
   <div>
+    <vxe-text size="xlarge">特大尺寸</vxe-text>
+    <vxe-text size="large">大型尺寸</vxe-text>
     <vxe-text>默认尺寸</vxe-text>
     <vxe-text size="medium">中等尺寸</vxe-text>
     <vxe-text size="small">小型尺寸</vxe-text>

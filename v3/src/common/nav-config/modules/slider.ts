@@ -23,6 +23,12 @@ export const sliderNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.sliderImmediate', routerLink: { name: 'ComponentSliderImmediate' } },
     // 显示 Tooltip 提示
     { i18nKey: 'app.compMenu.sliderShowTip', routerLink: { name: 'ComponentSliderShowTip' } },
+    // 刻度标记
+    { i18nKey: 'app.compMenu.sliderMarks', routerLink: { name: 'ComponentSliderMarks' } },
+    // 输入框
+    { i18nKey: 'app.compMenu.sliderInput', routerLink: { name: 'ComponentSliderInput' } },
+    // 自定义提示
+    { i18nKey: 'app.compMenu.sliderFormatTooltip', routerLink: { name: 'ComponentSliderFormatTooltip' } },
     // 权限码
     { i18nKey: 'app.compMenu.sliderPermissionCode', routerLink: { name: 'ComponentSliderPermissionCode' } }
   ]

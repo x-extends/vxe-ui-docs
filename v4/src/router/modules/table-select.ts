@@ -18,7 +18,8 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
         { path: 'optionProps', name: 'ComponentTableSelectBaseOptionProps', component: () => import('@/views/table-select/base/optionProps/CodeExample.vue') },
         { path: 'radioTrigger', name: 'ComponentTableSelectBaseRadioTrigger', component: () => import('@/views/table-select/base/radioTrigger/CodeExample.vue') },
         { path: 'popupWH', name: 'ComponentTableSelectBasePopupWH', component: () => import('@/views/table-select/base/popupWH/CodeExample.vue') },
-        { path: 'footer', name: 'ComponentTableSelectBaseFooter', component: () => import('@/views/table-select/base/footer/CodeExample.vue') }
+        { path: 'footer', name: 'ComponentTableSelectBaseFooter', component: () => import('@/views/table-select/base/footer/CodeExample.vue') },
+        { path: 'empty', name: 'ComponentTableSelectBaseEmpty', component: () => import('@/views/table-select/base/empty/CodeExample.vue') }
       ]
     },
     {
@@ -36,7 +37,8 @@ export const tableSelectRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'base', name: 'ComponentTableSelectCheckboxBase', component: () => import('@/views/table-select/checkbox/base/CodeExample.vue') },
         { path: 'clearable', name: 'ComponentTableSelectCheckboxClearable', component: () => import('@/views/table-select/checkbox/clearable/CodeExample.vue') },
-        { path: 'trigger', name: 'ComponentTableSelectCheckboxTrigger', component: () => import('@/views/table-select/checkbox/trigger/CodeExample.vue') }
+        { path: 'trigger', name: 'ComponentTableSelectCheckboxTrigger', component: () => import('@/views/table-select/checkbox/trigger/CodeExample.vue') },
+        { path: 'max', name: 'ComponentTableSelectCheckboxMax', component: () => import('@/views/table-select/checkbox/max/CodeExample.vue') }
       ]
     },
     {

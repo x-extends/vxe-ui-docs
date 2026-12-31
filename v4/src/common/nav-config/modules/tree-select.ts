@@ -30,7 +30,9 @@ export const treeSelectNavConfig: NavVO = {
         // 默认展开
         { i18nKey: 'app.compMenu.treeSelectBaseExpandAll', routerLink: { name: 'ComponentTreeSelectBaseExpandAll' } },
         // 选中子节点
-        { i18nKey: 'app.compMenu.treeSelectBaseTrigger', routerLink: { name: 'ComponentTreeSelectBaseTrigger' } }
+        { i18nKey: 'app.compMenu.treeSelectBaseTrigger', routerLink: { name: 'ComponentTreeSelectBaseTrigger' } },
+        // 空状态
+        { i18nKey: 'app.compMenu.treeSelectBaseEmpty', routerLink: { name: 'ComponentTreeSelectBaseEmpty' } }
       ]
     },
     {
@@ -62,7 +64,9 @@ export const treeSelectNavConfig: NavVO = {
         // 选中子节点
         { i18nKey: 'app.compMenu.treeSelectCheckboxTrigger', routerLink: { name: 'ComponentTreeSelectCheckboxTrigger' } },
         // 自定义节点字体颜色
-        { i18nKey: 'app.compMenu.treeSelectCheckboxColor', routerLink: { name: 'ComponentTreeSelectCheckboxColor' } }
+        { i18nKey: 'app.compMenu.treeSelectCheckboxColor', routerLink: { name: 'ComponentTreeSelectCheckboxColor' } },
+        // 最大可选数量
+        { i18nKey: 'app.compMenu.treeSelectCheckboxMax', routerLink: { name: 'ComponentTreeSelectCheckboxMax' } }
       ]
     },
     {

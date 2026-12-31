@@ -8,5 +8,14 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="badge/icon/Demo2">
+      <template #tip>
+        <!--徽标图标-->
+        <vxe-tip status="primary" :title="$t('app.compTips.badgeIconD21')">
+          <div>通过 <ApiLink name="badge" prop="icon" /> 设置徽标显示的图标</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

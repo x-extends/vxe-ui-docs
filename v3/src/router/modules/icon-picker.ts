@@ -17,7 +17,8 @@ export const iconPickerRouteConfig: RouteRecordConfig = {
         { path: 'icons', name: 'ComponentIconPickerBaseIcons', component: () => import('@/views/icon-picker/base/icons/CodeExample.vue') },
         { path: 'customIcon', name: 'ComponentIconPickerBaseCustomIcon', component: () => import('@/views/icon-picker/base/customIcon/CodeExample.vue') },
         { path: 'title', name: 'ComponentIconPickerBaseTitle', component: () => import('@/views/icon-picker/base/title/CodeExample.vue') },
-        { path: 'color', name: 'ComponentIconPickerBaseColor', component: () => import('@/views/icon-picker/base/color/CodeExample.vue') }
+        { path: 'color', name: 'ComponentIconPickerBaseColor', component: () => import('@/views/icon-picker/base/color/CodeExample.vue') },
+        { path: 'empty', name: 'ComponentIconPickerBaseEmpty', component: () => import('@/views/icon-picker/base/empty/CodeExample.vue') }
       ]
     },
     {

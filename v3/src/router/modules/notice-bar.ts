@@ -13,6 +13,8 @@ export const noticeBarRouteConfig: RouteRecordConfig = {
     { path: 'speed', name: 'ComponentNoticeBarSpeed', component: () => import('@/views/notice-bar/speed/CodeExample.vue') },
     { path: 'duration', name: 'ComponentNoticeBarDuration', component: () => import('@/views/notice-bar/duration/CodeExample.vue') },
     { path: 'loop', name: 'ComponentNoticeBarLoop', component: () => import('@/views/notice-bar/loop/CodeExample.vue') },
+    { path: 'status', name: 'ComponentNoticeBarStatus', component: () => import('@/views/notice-bar/status/CodeExample.vue') },
+    { path: 'close', name: 'ComponentNoticeBarClose', component: () => import('@/views/notice-bar/close/CodeExample.vue') },
     {
       path: 'template',
       component: RouteLayout,

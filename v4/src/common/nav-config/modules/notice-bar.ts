@@ -19,6 +19,10 @@ export const noticeBarNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.noticeBarDuration', routerLink: { name: 'ComponentNoticeBarDuration' } },
     // 循环滚动
     { i18nKey: 'app.compMenu.noticeBarLoop', routerLink: { name: 'ComponentNoticeBarLoop' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.noticeBarStatus', routerLink: { name: 'ComponentNoticeBarStatus' } },
+    // 关闭按钮
+    { i18nKey: 'app.compMenu.noticeBarClose', routerLink: { name: 'ComponentNoticeBarClose' } },
     {
     // 自定义插槽模板
       // 自定义插槽模板

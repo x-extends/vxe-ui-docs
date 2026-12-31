@@ -35,5 +35,23 @@
         </vxe-tip>
       </template>
     </CodeLight>
+
+    <CodeLight path="tree/base/size/Demo5">
+      <template #tip>
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compTips.treeBaseSizeD51')">
+          <div>设置 <ApiLink name="tree" prop="size" /> 为 xlarge</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="tree/base/size/Demo6">
+      <template #tip>
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compTips.treeBaseSizeD61')">
+          <div>设置 <ApiLink name="tree" prop="size" /> 为 large</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
   </div>
 </template>

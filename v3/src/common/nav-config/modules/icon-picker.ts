@@ -24,7 +24,9 @@ export const iconPickerNavConfig: NavVO = {
         // 显示图标标题
         { i18nKey: 'app.compMenu.iconPickerBaseTitle', routerLink: { name: 'ComponentIconPickerBaseTitle' } },
         // 图标颜色
-        { i18nKey: 'app.compMenu.iconPickerBaseColor', routerLink: { name: 'ComponentIconPickerBaseColor' } }
+        { i18nKey: 'app.compMenu.iconPickerBaseColor', routerLink: { name: 'ComponentIconPickerBaseColor' } },
+        // 空状态
+        { i18nKey: 'app.compMenu.iconPickerBaseEmpty', routerLink: { name: 'ComponentIconPickerBaseEmpty' } }
       ]
     },
     {

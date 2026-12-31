@@ -27,6 +27,8 @@ export const uploadNavConfig: NavVO = {
         { i18nKey: 'app.compMenu.uploadFileReadonly', routerLink: { name: 'ComponentUploadFileReadonly' } },
         // 禁用状态
         { i18nKey: 'app.compMenu.uploadFileDisabled', routerLink: { name: 'ComponentUploadFileDisabled' } },
+        // 附加类名
+        { i18nKey: 'app.compMenu.uploadFileClassName', routerLink: { name: 'ComponentUploadFileClassName' } },
         // 自定义预览
         { i18nKey: 'app.compMenu.uploadFileCustomReview', routerLink: { name: 'ComponentUploadFileCustomReview' } },
         // 上传方法

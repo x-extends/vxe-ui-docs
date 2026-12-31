@@ -1,32 +1,46 @@
 <template>
   <div>
-    <vxe-button content="默认尺寸" @click="val1 = true"></vxe-button>
-      <vxe-drawer v-model="val1" :width="600" show-footer show-confirm-button>
-        <template #default>
-          <div>默认尺寸</div>
-        </template>
-      </vxe-drawer>
+    <vxe-button content="特大尺寸" size="xlarge" @click="val1 = true"></vxe-button>
+    <vxe-drawer v-model="val1" :width="600" size="xlarge" show-footer show-confirm-button>
+      <template #default>
+        <div>特大尺寸</div>
+      </template>
+    </vxe-drawer>
 
-      <vxe-button content="中等尺寸" @click="val2 = true" size="medium"></vxe-button>
-      <vxe-drawer v-model="val2" :width="600" size="medium" show-footer show-confirm-button>
-        <template #default>
-          <div>中等尺寸</div>
-        </template>
-      </vxe-drawer>
+    <vxe-button content="大型尺寸" size="large" @click="val2 = true"></vxe-button>
+    <vxe-drawer v-model="val2" :width="600" size="large" show-footer show-confirm-button>
+      <template #default>
+        <div>大型尺寸</div>
+      </template>
+    </vxe-drawer>
 
-      <vxe-button content="小型尺寸" @click="val3 = true" size="small"></vxe-button>
-      <vxe-drawer v-model="val3" :width="600" size="small" show-footer show-confirm-button>
-        <template #default>
-          <div>小型尺寸</div>
-        </template>
-      </vxe-drawer>
+    <vxe-button content="默认尺寸" @click="val3 = true"></vxe-button>
+    <vxe-drawer v-model="val3" :width="600" show-footer show-confirm-button>
+      <template #default>
+        <div>默认尺寸</div>
+      </template>
+    </vxe-drawer>
 
-      <vxe-button content="超小尺寸" @click="val4 = true" size="mini"></vxe-button>
-      <vxe-drawer v-model="val4" :width="600" size="mini" show-footer show-confirm-button>
-        <template #default>
-          <div>超小尺寸</div>
-        </template>
-      </vxe-drawer>
+    <vxe-button content="中等尺寸" size="medium" @click="val4 = true"></vxe-button>
+    <vxe-drawer v-model="val4" :width="600" size="medium" show-footer show-confirm-button>
+      <template #default>
+        <div>中等尺寸</div>
+      </template>
+    </vxe-drawer>
+
+    <vxe-button content="小型尺寸" size="small" @click="val5 = true"></vxe-button>
+    <vxe-drawer v-model="val5" :width="600" size="small" show-footer show-confirm-button>
+      <template #default>
+        <div>小型尺寸</div>
+      </template>
+    </vxe-drawer>
+
+    <vxe-button content="超小尺寸" size="mini" @click="val6 = true"></vxe-button>
+    <vxe-drawer v-model="val6" :width="600" size="mini" show-footer show-confirm-button>
+      <template #default>
+        <div>超小尺寸</div>
+      </template>
+    </vxe-drawer>
   </div>
 </template>
 
@@ -40,7 +54,9 @@ export default Vue.extend({
       val1: false,
       val2: false,
       val3: false,
-      val4: false
+      val4: false,
+      val5: false,
+      val6: false
     }
   }
 })

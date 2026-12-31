@@ -16,7 +16,8 @@ export const cascaderRouteConfig: RouteRecordConfig = {
         { path: 'multiple', name: 'ComponentCascaderBaseMultiple', component: () => import('@/views/cascader/base/multiple/CodeExample.vue') },
         { path: 'icon', name: 'ComponentCascaderBaseIcon', component: () => import('@/views/cascader/base/icon/CodeExample.vue') },
         { path: 'optionProps', name: 'ComponentCascaderBaseOptionProps', component: () => import('@/views/cascader/base/optionProps/CodeExample.vue') },
-        { path: 'fullLabel', name: 'ComponentCascaderBaseFullLabel', component: () => import('@/views/cascader/base/fullLabel/CodeExample.vue') }
+        { path: 'fullLabel', name: 'ComponentCascaderBaseFullLabel', component: () => import('@/views/cascader/base/fullLabel/CodeExample.vue') },
+        { path: 'empty', name: 'ComponentCascaderBaseEmpty', component: () => import('@/views/cascader/base/empty/CodeExample.vue') }
       ]
     },
     {
@@ -33,7 +34,8 @@ export const cascaderRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'base', name: 'ComponentCascaderCheckboxBase', component: () => import('@/views/cascader/checkbox/base/CodeExample.vue') },
         { path: 'checkStrictly', name: 'ComponentCascaderCheckboxCheckStrictly', component: () => import('@/views/cascader/checkbox/checkStrictly/CodeExample.vue') },
-        { path: 'trigger', name: 'ComponentCascaderCheckboxTrigger', component: () => import('@/views/cascader/checkbox/trigger/CodeExample.vue') }
+        { path: 'trigger', name: 'ComponentCascaderCheckboxTrigger', component: () => import('@/views/cascader/checkbox/trigger/CodeExample.vue') },
+        { path: 'max', name: 'ComponentCascaderCheckboxMax', component: () => import('@/views/cascader/checkbox/max/CodeExample.vue') }
       ]
     },
     {

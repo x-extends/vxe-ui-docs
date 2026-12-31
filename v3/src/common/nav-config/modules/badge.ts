@@ -14,6 +14,14 @@ export const badgeNavConfig: NavVO = {
     // 小圆点
     { i18nKey: 'app.compMenu.badgeDot', routerLink: { name: 'ComponentBadgeDot' } },
     // 自定义文字
-    { i18nKey: 'app.compMenu.badgeText', routerLink: { name: 'ComponentBadgeText' } }
+    { i18nKey: 'app.compMenu.badgeText', routerLink: { name: 'ComponentBadgeText' } },
+    // 显示零值
+    { i18nKey: 'app.compMenu.badgeShowZero', routerLink: { name: 'ComponentBadgeShowZero' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.badgeStatus', routerLink: { name: 'ComponentBadgeStatus' } },
+    // 徽标位置
+    { i18nKey: 'app.compMenu.badgePlacement', routerLink: { name: 'ComponentBadgePlacement' } },
+    // 徽标偏移
+    { i18nKey: 'app.compMenu.badgeOffset', routerLink: { name: 'ComponentBadgeOffset' } }
   ]
 }

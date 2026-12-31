@@ -4,7 +4,7 @@
       <template #tip>
         <!--尺寸大小-->
         <vxe-tip status="primary" :title="$t('app.compMenu.ganttBaseSize')">
-          <div>可以设置大小尺寸：medium / small / mini</div>
+          <div>可以设置大小尺寸：xlarge / large / medium / small / mini</div>
         </vxe-tip>
       </template>
     </CodeLight>
@@ -32,6 +32,24 @@
         <!--尺寸大小-->
         <vxe-tip status="primary" :title="$t('app.compTips.ganttBaseSizeD41')">
           <div>通过设置 <ApiLink name="gantt" prop="size" />="mini" 调整甘特图为迷你尺寸</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="gantt/base/size/Demo5">
+      <template #tip>
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttBaseSizeD51')">
+          <div>通过设置 <ApiLink name="gantt" prop="size" />="xlarge" 调整甘特图为特大尺寸</div>
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="gantt/base/size/Demo6">
+      <template #tip>
+        <!--尺寸大小-->
+        <vxe-tip status="primary" :title="$t('app.compTips.ganttBaseSizeD61')">
+          <div>通过设置 <ApiLink name="gantt" prop="size" />="large" 调整甘特图为大型尺寸</div>
         </vxe-tip>
       </template>
     </CodeLight>

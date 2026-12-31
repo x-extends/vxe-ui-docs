@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData"></vxe-table-select>
-    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" size="medium"></vxe-table-select>
-    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData" size="small"></vxe-table-select>
-    <vxe-table-select v-model="val4" :columns="columnList" :options="tableData" size="mini"></vxe-table-select>
+    <vxe-table-select v-model="val1" :columns="columnList" :options="tableData" size="xlarge"></vxe-table-select>
+    <vxe-table-select v-model="val2" :columns="columnList" :options="tableData" size="large"></vxe-table-select>
+    <vxe-table-select v-model="val3" :columns="columnList" :options="tableData"></vxe-table-select>
+    <vxe-table-select v-model="val4" :columns="columnList" :options="tableData" size="medium"></vxe-table-select>
+    <vxe-table-select v-model="val5" :columns="columnList" :options="tableData" size="small"></vxe-table-select>
+    <vxe-table-select v-model="val6" :columns="columnList" :options="tableData" size="mini"></vxe-table-select>
   </div>
 </template>
 
@@ -21,9 +23,11 @@ interface RowVO {
 }
 
 const val1 = ref()
-const val2 = ref(10002)
+const val2 = ref()
 const val3 = ref()
-const val4 = ref(10004)
+const val4 = ref(10002)
+const val5 = ref()
+const val6 = ref(10004)
 
 const columnList = ref<VxeTableSelectPropTypes.Columns>([
   { type: 'radio', width: 70 },

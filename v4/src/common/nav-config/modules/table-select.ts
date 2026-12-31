@@ -26,7 +26,9 @@ export const tableSelectNavConfig: NavVO = {
         // 自定义宽高
         { i18nKey: 'app.compMenu.tableSelectBasePopupWH', routerLink: { name: 'ComponentTableSelectBasePopupWH' } },
         // 表尾数据
-        { i18nKey: 'app.compMenu.tableSelectBaseFooter', routerLink: { name: 'ComponentTableSelectBaseFooter' } }
+        { i18nKey: 'app.compMenu.tableSelectBaseFooter', routerLink: { name: 'ComponentTableSelectBaseFooter' } },
+        // 空状态
+        { i18nKey: 'app.compMenu.tableSelectBaseEmpty', routerLink: { name: 'ComponentTableSelectBaseEmpty' } }
       ]
     },
     {
@@ -50,7 +52,9 @@ export const tableSelectNavConfig: NavVO = {
         // 可清除
         { i18nKey: 'app.compMenu.tableSelectCheckboxClearable', routerLink: { name: 'ComponentTableSelectCheckboxClearable' } },
         // 点击行自动选中
-        { i18nKey: 'app.compMenu.tableSelectCheckboxTrigger', routerLink: { name: 'ComponentTableSelectCheckboxTrigger' } }
+        { i18nKey: 'app.compMenu.tableSelectCheckboxTrigger', routerLink: { name: 'ComponentTableSelectCheckboxTrigger' } },
+        // 最大可选数量
+        { i18nKey: 'app.compMenu.tableSelectCheckboxMax', routerLink: { name: 'ComponentTableSelectCheckboxMax' } }
       ]
     },
     {

@@ -1,9 +1,11 @@
 <template>
   <div>
-    <vxe-cascader v-model="val1" :options="treeList"></vxe-cascader>
-    <vxe-cascader v-model="val2" :options="treeList" size="medium"></vxe-cascader>
-    <vxe-cascader v-model="val3" :options="treeList" size="small"></vxe-cascader>
-    <vxe-cascader v-model="val4" :options="treeList" size="mini"></vxe-cascader>
+    <vxe-cascader v-model="val1" :options="treeList" size="xlarge"></vxe-cascader>
+    <vxe-cascader v-model="val2" :options="treeList" size="large"></vxe-cascader>
+    <vxe-cascader v-model="val3" :options="treeList"></vxe-cascader>
+    <vxe-cascader v-model="val4" :options="treeList" size="medium"></vxe-cascader>
+    <vxe-cascader v-model="val5" :options="treeList" size="small"></vxe-cascader>
+    <vxe-cascader v-model="val6" :options="treeList" size="mini"></vxe-cascader>
   </div>
 </template>
 
@@ -17,6 +19,8 @@ export default Vue.extend({
     const val2 = ''
     const val3 = ''
     const val4 = ''
+    const val5 = ''
+    const val6 = ''
 
     const treeList: VxeCascaderPropTypes.Options = [
       { label: '节点2', value: '2' },
@@ -62,6 +66,8 @@ export default Vue.extend({
       val2,
       val3,
       val4,
+      val5,
+      val6,
       treeList
     }
   }

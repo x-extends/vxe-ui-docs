@@ -17,6 +17,12 @@ export const switchNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.switchValue', routerLink: { name: 'ComponentSwitchValue' } },
     // 自定义图标
     { i18nKey: 'app.compMenu.switchIcon', routerLink: { name: 'ComponentSwitchIcon' } },
+    // 加载状态
+    { i18nKey: 'app.compMenu.switchLoading', routerLink: { name: 'ComponentSwitchLoading' } },
+    // 状态颜色
+    { i18nKey: 'app.compMenu.switchStatus', routerLink: { name: 'ComponentSwitchStatus' } },
+    // 切换前拦截
+    { i18nKey: 'app.compMenu.switchBeforeChangeMethod', routerLink: { name: 'ComponentSwitchBeforeChangeMethod' } },
     // 权限码
     { i18nKey: 'app.compMenu.switchPermissionCode', routerLink: { name: 'ComponentSwitchPermissionCode' } }
   ]

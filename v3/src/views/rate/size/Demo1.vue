@@ -1,16 +1,22 @@
 <template>
   <div>
     <div>
-      <vxe-rate v-model="val1"></vxe-rate>
+      <vxe-rate v-model="val1" size="xlarge"></vxe-rate>
     </div>
     <div>
-      <vxe-rate v-model="val2" size="medium"></vxe-rate>
+      <vxe-rate v-model="val2" size="large"></vxe-rate>
     </div>
     <div>
-      <vxe-rate v-model="val3" size="small"></vxe-rate>
+      <vxe-rate v-model="val3"></vxe-rate>
     </div>
     <div>
-      <vxe-rate v-model="val4" size="mini"></vxe-rate>
+      <vxe-rate v-model="val4" size="medium"></vxe-rate>
+    </div>
+    <div>
+      <vxe-rate v-model="val5" size="small"></vxe-rate>
+    </div>
+    <div>
+      <vxe-rate v-model="val6" size="mini"></vxe-rate>
     </div>
   </div>
 </template>
@@ -23,8 +29,10 @@ export default Vue.extend({
     return {
       val1: 1,
       val2: 2,
-      val3: 3,
-      val4: 4
+      val3: 1,
+      val4: 2,
+      val5: 3,
+      val6: 4
     }
   }
 })

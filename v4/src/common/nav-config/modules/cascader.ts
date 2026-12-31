@@ -22,7 +22,9 @@ export const cascaderNavConfig: NavVO = {
         // 自定义字段
         { i18nKey: 'app.compMenu.cascaderBaseOptionProps', routerLink: { name: 'ComponentCascaderBaseOptionProps' } },
         // 显示完整路径
-        { i18nKey: 'app.compMenu.cascaderBaseFullLabel', routerLink: { name: 'ComponentCascaderBaseFullLabel' } }
+        { i18nKey: 'app.compMenu.cascaderBaseFullLabel', routerLink: { name: 'ComponentCascaderBaseFullLabel' } },
+        // 空状态
+        { i18nKey: 'app.compMenu.cascaderBaseEmpty', routerLink: { name: 'ComponentCascaderBaseEmpty' } }
       ]
     },
     {
@@ -44,7 +46,9 @@ export const cascaderNavConfig: NavVO = {
         // 节点不关联
         { i18nKey: 'app.compMenu.cascaderCheckboxCheckStrictly', routerLink: { name: 'ComponentCascaderCheckboxCheckStrictly' } },
         // 选中子节点
-        { i18nKey: 'app.compMenu.cascaderCheckboxTrigger', routerLink: { name: 'ComponentCascaderCheckboxTrigger' } }
+        { i18nKey: 'app.compMenu.cascaderCheckboxTrigger', routerLink: { name: 'ComponentCascaderCheckboxTrigger' } },
+        // 最大可选数量
+        { i18nKey: 'app.compMenu.cascaderCheckboxMax', routerLink: { name: 'ComponentCascaderCheckboxMax' } }
       ]
     },
     {

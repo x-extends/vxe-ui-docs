@@ -20,7 +20,8 @@ export const treeSelectRouteConfig: RouteRecordConfig = {
         { path: 'fullLabel', name: 'ComponentTreeSelectBaseFullLabel', component: () => import('@/views/tree-select/base/fullLabel/CodeExample.vue') },
         { path: 'popupWH', name: 'ComponentTreeSelectBasePopupWH', component: () => import('@/views/tree-select/base/popupWH/CodeExample.vue') },
         { path: 'expandAll', name: 'ComponentTreeSelectBaseExpandAll', component: () => import('@/views/tree-select/base/expandAll/CodeExample.vue') },
-        { path: 'trigger', name: 'ComponentTreeSelectBaseTrigger', component: () => import('@/views/tree-select/base/trigger/CodeExample.vue') }
+        { path: 'trigger', name: 'ComponentTreeSelectBaseTrigger', component: () => import('@/views/tree-select/base/trigger/CodeExample.vue') },
+        { path: 'empty', name: 'ComponentTreeSelectBaseEmpty', component: () => import('@/views/tree-select/base/empty/CodeExample.vue') }
       ]
     },
     {
@@ -42,7 +43,8 @@ export const treeSelectRouteConfig: RouteRecordConfig = {
         { path: 'checkMethod', name: 'ComponentTreeSelectCheckboxCheckMethod', component: () => import('@/views/tree-select/checkbox/checkMethod/CodeExample.vue') },
         { path: 'visibleMethod', name: 'ComponentTreeSelectCheckboxVisibleMethod', component: () => import('@/views/tree-select/checkbox/visibleMethod/CodeExample.vue') },
         { path: 'trigger', name: 'ComponentTreeSelectCheckboxTrigger', component: () => import('@/views/tree-select/checkbox/trigger/CodeExample.vue') },
-        { path: 'color', name: 'ComponentTreeSelectCheckboxColor', component: () => import('@/views/tree-select/checkbox/color/CodeExample.vue') }
+        { path: 'color', name: 'ComponentTreeSelectCheckboxColor', component: () => import('@/views/tree-select/checkbox/color/CodeExample.vue') },
+        { path: 'max', name: 'ComponentTreeSelectCheckboxMax', component: () => import('@/views/tree-select/checkbox/max/CodeExample.vue') }
       ]
     },
     {
