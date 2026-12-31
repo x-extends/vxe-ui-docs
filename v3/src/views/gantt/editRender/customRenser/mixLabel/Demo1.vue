@@ -31,7 +31,7 @@ const rendererConfig: VxeTablePropTypes.RendererConfig = {
       return <vxe-input v-model={row[column.field]} clearable={props.clearable} />
     },
     // 可编辑显示模板
-    renderTableCell (h, renderOpts, renderParams) {
+    renderTableCell (h, _renderOpts, renderParams) {
       const { row, column } = renderParams
       return <span>{ row[column.field] }</span>
     }
@@ -39,7 +39,7 @@ const rendererConfig: VxeTablePropTypes.RendererConfig = {
   // 定义一个看染器1
   myLabel1: {
     // 默认显示模板
-    renderTableDefault (h, renderOpts, renderParams) {
+    renderTableDefault (h, _renderOpts, renderParams) {
       const { row, column } = renderParams
       const cellValue = row[column.field]
       return <span style="color: red;">{ cellValue }</span>
@@ -48,7 +48,7 @@ const rendererConfig: VxeTablePropTypes.RendererConfig = {
   // 定义一个看染器2
   myLabel2: {
     // 默认显示模板
-    renderTableDefault (h, renderOpts, renderParams) {
+    renderTableDefault (h, _renderOpts, renderParams) {
       const { row, column } = renderParams
       const cellValue = row[column.field]
       return <span style="color: blue;">{ cellValue }</span>

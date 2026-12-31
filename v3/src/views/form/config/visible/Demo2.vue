@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-form ref="formRef" v-bind="formOptions" @submit="submitEvent" @reset="resetEvent"></vxe-form>
+    <vxe-form v-bind="formOptions" @submit="submitEvent" @reset="resetEvent"></vxe-form>
   </div>
 </template>
 

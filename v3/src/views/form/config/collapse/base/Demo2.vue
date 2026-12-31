@@ -1,12 +1,12 @@
 <template>
   <div>
-    <vxe-form ref="formRef" v-bind="formOptions"></vxe-form>
+    <vxe-form v-bind="formOptions"></vxe-form>
   </div>
 </template>
 
 <script lang="ts">
 import Vue from 'vue'
-import { VxeFormInstance, VxeFormProps } from 'vxe-pc-ui'
+import { VxeFormProps } from 'vxe-pc-ui'
 
 interface FormDataVO {
   name: string
