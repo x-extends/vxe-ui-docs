@@ -17,7 +17,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderChartCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderChartCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -42,7 +43,8 @@
 
             createApp(App).use(VxeUIBase).use(VxeUITable).mount('#app')
             // ...
-            `">
+            `"
+>
           </pre-code>
         </pre>
       </template>
@@ -51,7 +53,7 @@
 </template>
 
 <script lang="ts" setup>
-import { ref, computed } from 'vue'
+import { computed } from 'vue'
 import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()

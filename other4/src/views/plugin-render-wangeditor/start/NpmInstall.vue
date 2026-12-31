@@ -17,7 +17,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderWangEditorCDNLib} @wangeditor/editor
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderWangEditorCDNLib} @wangeditor/editor
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -33,7 +34,8 @@
             %3Clink%20rel%3D%22stylesheet%22%20href%3D%22https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2F%40wangeditor%2Feditor%405.1.23%2Fdist%2Fcss%2Fstyle.css%22%3E
             <!--引入 js-->
             %3Cscript%20type%3D%22text%2Fjavascript%22%20src%3D%22https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2F%40wangeditor%2Feditor%405.1.23%2Fdist%2Findex.js%22%3E%3C%2Fscript%3E
-            ">
+            "
+>
           </pre-code>
           <div>文件 src/main </div>
           <pre-code language="javascript">

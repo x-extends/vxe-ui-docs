@@ -23,7 +23,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderAntdCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderAntdCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -96,6 +97,6 @@ import { useAppStore } from '@/store/app'
 const appStore = useAppStore()
 const uiCDNLib = computed(() => appStore.uiCDNLib)
 const tableCDNLib = computed(() => appStore.tableCDNLib)
-const designCDNLib = computed(() => appStore.designCDNLib)
+// const designCDNLib = computed(() => appStore.designCDNLib)
 const pluginRenderAntdCDNLib = computed(() => appStore.pluginRenderAntdCDNLib)
 </script>

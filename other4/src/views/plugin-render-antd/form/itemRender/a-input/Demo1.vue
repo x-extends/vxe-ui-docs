@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-form v-bind="formOptions" >
+    <vxe-form v-bind="formOptions">
       <template #action>
         <a-button html-type="reset">重置</a-button>
         <a-button html-type="submit" type="primary">提交</a-button>

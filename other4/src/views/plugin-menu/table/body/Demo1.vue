@@ -4,7 +4,8 @@
       border
       show-overflow
       :menu-config="menuConfig"
-      :data="tableData">
+      :data="tableData"
+    >
       <vxe-column type="checkbox" width="50"></vxe-column>
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column title="Name" field="name"></vxe-column>

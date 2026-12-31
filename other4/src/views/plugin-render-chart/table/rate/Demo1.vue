@@ -5,7 +5,8 @@
       show-overflow
       height="500"
       :column-config="{resizable: true}"
-      :data="tableData">
+      :data="tableData"
+    >
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column field="name" title="Name"></vxe-column>
       <vxe-column field="num41" title="评分" width="180" :cell-render="num41CellRender"></vxe-column>

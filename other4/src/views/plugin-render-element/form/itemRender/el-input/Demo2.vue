@@ -1,6 +1,6 @@
 <template>
   <div>
-    <vxe-form v-bind="formOptions" >
+    <vxe-form v-bind="formOptions">
       <template #name="{ data }">
         <el-input v-model="data.name"></el-input>
       </template>

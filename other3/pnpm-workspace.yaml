@@ -6,4 +6,4 @@ allowBuilds:
   esbuild: true
   ant-design-vue: false
 minimumReleaseAgeExclude:
-  - vxe-pc-ui@3.21.30
+  - vxe-pc-ui@3.21.30 || 3.22.4

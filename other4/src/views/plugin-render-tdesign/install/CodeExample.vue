@@ -23,7 +23,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderTDesignCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderTDesignCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -49,7 +50,8 @@
 
             createApp(App).use(VxeUIBase).use(VxeUITable).mount('#app')
             // ...
-            `">
+            `"
+>
           </pre-code>
         </pre>
       </template>

@@ -18,7 +18,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderEchartsCDNLib} echarts@5.6.0
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderEchartsCDNLib} echarts@5.6.0
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -29,7 +30,8 @@
           <div>文件 index.html</div>
           <pre-code
             language="html"
-            content="%3Cscript%20type%3D%22text%2Fjavascript%22%20src%3D%22https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fecharts%405.4.3%2Fdist%2Fecharts.min.js%22%3E%3C%2Fscript%3E">
+            content="%3Cscript%20type%3D%22text%2Fjavascript%22%20src%3D%22https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fecharts%405.4.3%2Fdist%2Fecharts.min.js%22%3E%3C%2Fscript%3E"
+>
           </pre-code>
           <div>文件 src/main </div>
           <pre-code
@@ -49,7 +51,8 @@
 
             createApp(App).use(VxeUIBase).use(VxeUITable).mount('#app')
             // ...
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -76,7 +79,8 @@
 
             createApp(App).use(VxeUIBase).use(VxeUITable).mount('#app')
             // ...
-            `">
+            `"
+>
           </pre-code>
         </pre>
       </template>

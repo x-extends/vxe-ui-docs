@@ -2,18 +2,19 @@
   <div>
     <vxe-button status="primary" @click="exportEvent">高级导出</vxe-button>
     <vxe-table
+      ref="tableRef"
       border
       show-footer
       show-overflow
       height="600"
-      ref="tableRef"
       :loading="loading"
       :column-config="columnConfig"
       :edit-config="editConfig"
       :export-config="exportConfig"
       :data="tableData"
       :merge-cells="mergeCells"
-      :footer-data="footerData">
+      :footer-data="footerData"
+    >
       <vxe-column type="checkbox" width="70"></vxe-column>
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-column field="code" title="Name" :edit-render="{ name: 'VxeInput' }"></vxe-column>

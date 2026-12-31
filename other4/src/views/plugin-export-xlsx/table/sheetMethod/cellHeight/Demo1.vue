@@ -2,12 +2,13 @@
   <div>
     <vxe-button @click="exportEvent">点击导出</vxe-button>
     <vxe-table
+      ref="tableRef"
       border
       show-footer
-      ref="tableRef"
       :data="tableData"
       :export-config="exportConfig"
-      :footer-data="footerData">
+      :footer-data="footerData"
+    >
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-colgroup title="分组1">
         <vxe-column field="name" title="Name"></vxe-column>
@@ -49,7 +50,7 @@ const footerData = ref<VxeTablePropTypes.FooterData>([
 const exportConfig = reactive<VxeTablePropTypes.ExportConfig>({
   async sheetMethod (params) {
     const { worksheet } = params
-    worksheet.eachRow((excelRow, rowIndex) => {
+    worksheet.eachRow((excelRow) => {
       // 设置行高
       excelRow.height = 60
     })

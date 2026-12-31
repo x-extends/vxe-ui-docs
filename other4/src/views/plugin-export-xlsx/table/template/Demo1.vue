@@ -2,14 +2,15 @@
   <div>
     <vxe-button tatus="primary" @click="exportEvent">直接导出 XLSX 文件</vxe-button>
     <vxe-table
-      border
       ref="tableRef"
+      border
       :export-config="exportConfig"
-      :data="tableData">
+      :data="tableData"
+    >
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-colgroup title="分组1">
         <vxe-column field="name" title="Name"></vxe-column>
-      <vxe-column field="sex" title="Sex" :cell-render="sexCellRender"></vxe-column>
+        <vxe-column field="sex" title="Sex" :cell-render="sexCellRender"></vxe-column>
       </vxe-colgroup>
       <vxe-column field="describe" title="Describe" :export-method="describeExportMethod">
         <template #default="{ row }">

@@ -2,13 +2,14 @@
   <div>
     <vxe-button status="primary" @click="saveEvent">校验</vxe-button>
     <vxe-table
+      ref="tableRef"
       border
       keep-source
       show-overflow
-      ref="tableRef"
       :edit-config="editConfig"
       :edit-rules="editRules"
-      :data="tableData">
+      :data="tableData"
+    >
       <vxe-column field="mobile" title="Number" :edit-render="mobileEditRender"></vxe-column>
       <vxe-column field="email" title="邮箱" :edit-render="emailEditRender"></vxe-column>
       <vxe-column field="idCard" title="身份证号码" :edit-render="idCardEditRender"></vxe-column>

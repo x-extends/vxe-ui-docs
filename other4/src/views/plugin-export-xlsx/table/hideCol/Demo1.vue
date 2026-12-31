@@ -3,12 +3,13 @@
     <vxe-button status="primary" @click="exportEvent">直接导出</vxe-button>
     <vxe-button status="primary" @click="opentEvent">高级导出</vxe-button>
     <vxe-table
+      ref="tableRef"
       border
       show-footer
-      ref="tableRef"
       :export-config="exportConfig"
       :data="tableData"
-      :footer-data="footerData">
+      :footer-data="footerData"
+    >
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-column field="id" title="ID" width="80" :visible="false"></vxe-column>
       <vxe-colgroup title="分组1" field="group1">

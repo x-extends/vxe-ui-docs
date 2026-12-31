@@ -9,7 +9,8 @@
       :edit-config="editConfig"
       :menu-config="menuConfig"
       :data="tableData"
-      :footer-data="footerData">
+      :footer-data="footerData"
+    >
       <vxe-column field="checkbox" type="checkbox" width="50"></vxe-column>
       <vxe-column type="seq" width="70"></vxe-column>
       <vxe-column title="Name" field="name" :edit-render="{name: 'input'}"></vxe-column>

@@ -2,11 +2,12 @@
   <div>
     <vxe-button tatus="primary" @click="exportEvent">直接导出 XLSX 文件</vxe-button>
     <vxe-table
+      ref="tableRef"
       border
       show-footer
-      ref="tableRef"
       :data="tableData"
-      :footer-data="footerData">
+      :footer-data="footerData"
+    >
       <vxe-column field="seq" type="seq" width="70"></vxe-column>
       <vxe-colgroup title="分组1">
         <vxe-column field="name" title="Name"></vxe-column>

@@ -1,10 +1,11 @@
 <template>
   <div>
     <vxe-table
-      border
       ref="tableRef"
+      border
       height="400"
-      :data="tableData">
+      :data="tableData"
+    >
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="80"></vxe-column>
       <vxe-column title="Name" field="name" min-width="140" :filters="nameFilterOptions" :filter-render="nameFilterRender"></vxe-column>
@@ -28,7 +29,7 @@
 
 <script lang="ts" setup>
 import { ref, reactive } from 'vue'
-import { VxeTableInstance, VxeTableDefines, VxeColumnPropTypes } from 'vxe-table'
+import { VxeTableInstance, VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
@@ -74,7 +75,7 @@ const date2FilterMethod: VxeColumnPropTypes.FilterMethod = ({ option, row, colum
   return true
 }
 
-const changeFilterOption = (option: VxeTableDefines.FilterOption) => {
+const changeFilterOption = (option: VxeColumnPropTypes.FilterItem) => {
   const $table = tableRef.value
   if ($table) {
     $table.updateFilterOptionStatus(option, !!option.data)

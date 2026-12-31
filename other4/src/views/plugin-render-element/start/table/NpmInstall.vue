@@ -23,7 +23,8 @@
             yarn add ${ tableCDNLib } ${pluginRenderElementCDNLib}
             # 或者
             pnpm add ${ tableCDNLib } ${pluginRenderElementCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 
@@ -86,8 +87,8 @@ import { computed } from 'vue'
 import { useAppStore } from '@/store/app'
 
 const appStore = useAppStore()
-const uiCDNLib = computed(() => appStore.uiCDNLib)
+// const uiCDNLib = computed(() => appStore.uiCDNLib)
 const tableCDNLib = computed(() => appStore.tableCDNLib)
-const designCDNLib = computed(() => appStore.designCDNLib)
+// const designCDNLib = computed(() => appStore.designCDNLib)
 const pluginRenderElementCDNLib = computed(() => appStore.pluginRenderElementCDNLib)
 </script>

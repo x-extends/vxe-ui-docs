@@ -2,7 +2,8 @@
   <div>
     <vxe-form
       title-width="120"
-      :data="formData">
+      :data="formData"
+    >
       <vxe-form-item title="名称" field="name" span="24" :item-render="{ name: 'ElInput' }"></vxe-form-item>
       <vxe-form-item title="开关" field="flag" span="24" :item-render="{ name: 'ElSwitch' }"></vxe-form-item>
       <vxe-form-item align="center" span="24">

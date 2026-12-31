@@ -17,7 +17,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginShortcutKeyCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginShortcutKeyCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 

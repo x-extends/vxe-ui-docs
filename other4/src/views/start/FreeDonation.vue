@@ -9,7 +9,7 @@
       <div><vxe-link status="primary" :href="`https://github.com/x-extends/${appStore.packName}`" target="_blank">{{ appStore.pageTitle }}</vxe-link> 是 MIT 开源的。为了使项目能够健康持续的发展下去，您可以通过下方扫码来支持作者。</div>
     </vxe-tip>
 
-    <vxe-tabs v-model="supportAuthor" >
+    <vxe-tabs v-model="supportAuthor">
       <vxe-tab-pane title="QQ交流群" name="1">
         <iframe :src="`${resBaseUrl}/resource/useCdn/free-discussion-group.html?v=${nowTime}`" style="width: 0;border: 0;height: 700px;width: 100%;"></iframe>
       </vxe-tab-pane>

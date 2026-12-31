@@ -17,7 +17,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginValidatorCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginValidatorCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 

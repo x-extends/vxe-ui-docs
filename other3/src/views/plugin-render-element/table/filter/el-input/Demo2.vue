@@ -21,7 +21,7 @@
 
 <script lang="ts">
 import Vue from 'vue'
-import { VxeTableInstance, VxeTableDefines, VxeColumnPropTypes } from 'vxe-table'
+import { VxeTableInstance, VxeColumnPropTypes } from 'vxe-table'
 
 interface RowVO {
   id: number
@@ -64,7 +64,7 @@ export default Vue.extend({
     }
   },
   methods: {
-    changeFilterOption  (option: VxeTableDefines.FilterOption) {
+    changeFilterOption (option: VxeColumnPropTypes.FilterItem) {
       const $table = this.$refs.tableRef as VxeTableInstance
       if ($table) {
         $table.updateFilterOptionStatus(option, !!option.data)

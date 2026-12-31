@@ -23,7 +23,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 

@@ -17,7 +17,8 @@
             yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginMenuCDNLib}
             # 或者
             pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginMenuCDNLib}
-            `">
+            `"
+>
           </pre-code>
         </pre>
 

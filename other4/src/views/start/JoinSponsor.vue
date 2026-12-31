@@ -24,7 +24,7 @@ import axios from 'axios'
 
 const appStore = useAppStore()
 const resBaseUrl = computed(() => appStore.resBaseUrl)
-const siteBaseUrl = computed(() => appStore.siteBaseUrl)
+// const siteBaseUrl = computed(() => appStore.siteBaseUrl)
 const pageTitle = computed(() => appStore.pageTitle)
 
 const supportOptions = ref<{
