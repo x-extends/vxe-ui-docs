@@ -46,22 +46,22 @@ export default Vue.extend({
       data: [
         {
           id: 10001,
-          name: '项目经理',
+          title: '项目立项',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
-          role: '开发工程师',
+          responsibleBy: '开发工程师',
           imgList: [
             'https://vxeui.com/resource/img/fj581.jpeg'
           ]
         },
         {
           id: 10002,
-          name: '前端工程师',
+          title: '需求确认',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
-          role: '测试工程师',
+          responsibleBy: '测试工程师',
           imgList: [
             'https://vxeui.com/resource/img/fj577.jpg',
             'https://vxeui.com/resource/img/fj581.jpeg',
@@ -71,11 +71,11 @@ export default Vue.extend({
         },
         {
           id: 10003,
-          name: '后端工程师',
+          title: '方案设计',
           start: '2024-03-01',
           end: '2024-03-05',
           progress: 50,
-          role: '产品经理',
+          responsibleBy: '产品经理',
           imgList: [
             'https://vxeui.com/resource/img/fj577.jpg',
             'https://vxeui.com/resource/img/fj573.jpeg'

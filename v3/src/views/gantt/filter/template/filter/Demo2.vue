@@ -12,7 +12,6 @@ interface RowVO {
   id: number
   responsibleBy: string
   num: number
-  address: string,
   start: string
   end: string
   progress: number

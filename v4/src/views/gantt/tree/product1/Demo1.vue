@@ -62,7 +62,6 @@ interface RowVO {
   start: string
   end: string
   progress: number
-  title: string
 }
 
 const ganttOptions = reactive<VxeGanttProps<RowVO>>({

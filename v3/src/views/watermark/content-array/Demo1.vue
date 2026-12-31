@@ -10,7 +10,7 @@ import { VxeWatermarkPropTypes } from 'vxe-pc-ui'
 
 export default Vue.extend({
   data () {
-    const watermarkContent: VxeWatermarkPropTypes.Content[] = [
+    const watermarkContent: VxeWatermarkPropTypes.Content = [
       { textContent: 'Vxe UI' },
       { textContent: '企业级组件库' }
     ]

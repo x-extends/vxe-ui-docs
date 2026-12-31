@@ -14,12 +14,15 @@
 
 <script lang="ts">
 import Vue from 'vue'
+import { VxeComponentAlignType } from 'vxe-pc-ui'
 
 export default Vue.extend({
   data () {
+    const align: VxeComponentAlignType = 'left'
+
     return {
       val1: 123,
-      align: 'left'
+      align
     }
   }
 })

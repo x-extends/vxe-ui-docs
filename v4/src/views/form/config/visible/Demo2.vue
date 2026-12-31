@@ -1,12 +1,12 @@
 <template>
   <div>
-    <vxe-form ref="formRef" v-bind="formOptions" @submit="submitEvent" @reset="resetEvent"></vxe-form>
+    <vxe-form v-bind="formOptions" @submit="submitEvent" @reset="resetEvent"></vxe-form>
   </div>
 </template>
 
 <script lang="ts" setup>
-import { ref, reactive } from 'vue'
-import { VxeUI, VxeFormInstance, VxeFormProps, VxeFormEvents } from 'vxe-pc-ui'
+import { reactive } from 'vue'
+import { VxeUI, VxeFormProps, VxeFormEvents } from 'vxe-pc-ui'
 
 interface FormDataVO {
   name: string
@@ -14,8 +14,6 @@ interface FormDataVO {
   age: string
   address: string
 }
-
-const formRef = ref<VxeFormInstance<FormDataVO>>()
 
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   data: {

@@ -16,30 +16,29 @@ import Vue from 'vue'
 import { VxeGridProps } from 'vxe-table'
 
 interface RowVO {
-  name: string
-  role: string
-  sex: string
+  title: string
+  responsibleBy: string
 }
 
 const mockList: RowVO[] = [
-  { name: '项目经理', role: '开发工程师', sex: '前端' },
-  { name: '前端工程师', role: '测试工程师', sex: '测试' },
-  { name: '后端工程师', role: '产品经理', sex: '前端' },
-  { name: '后端工程师', role: '设计师', sex: '测试' },
-  { name: '测试工程师', role: '开发工程师', sex: '前端' },
-  { name: '项目经理', role: '开发工程师', sex: '前端' },
-  { name: '后端工程师', role: '设计师', sex: '测试' },
-  { name: '前端工程师', role: '开发工程师', sex: '前端' },
-  { name: '项目经理', role: '测试工程师', sex: '测试' },
-  { name: '测试工程师', role: '开发工程师', sex: '前端' },
-  { name: '测试工程师', role: '测试工程师', sex: '测试' },
-  { name: '项目经理', role: '开发工程师', sex: '前端' },
-  { name: '前端工程师', role: '产品经理', sex: '测试' },
-  { name: '测试工程师', role: '开发工程师', sex: '测试' },
-  { name: '项目经理', role: '产品经理', sex: '前端' },
-  { name: '项目经理', role: '开发工程师', sex: '测试' },
-  { name: '后端工程师', role: '产品经理', sex: '前端' },
-  { name: '前端工程师', role: '产品经理', sex: '测试' }
+  { title: '项目立项', responsibleBy: '项目经理' },
+  { title: '需求确认', responsibleBy: '产品经理' },
+  { title: '方案设计', responsibleBy: '架构师' },
+  { title: '方案评审', responsibleBy: '项目经理' },
+  { title: '原型设计', responsibleBy: 'UI设计师' },
+  { title: '界面设计', responsibleBy: 'UI设计师' },
+  { title: '前端实现', responsibleBy: '前端工程师' },
+  { title: '后端实现', responsibleBy: '后端工程师' },
+  { title: '数据库设计', responsibleBy: '后端工程师' },
+  { title: '接口联调', responsibleBy: '后端工程师' },
+  { title: '测试用例编制', responsibleBy: '测试工程师' },
+  { title: '功能测试', responsibleBy: '测试工程师' },
+  { title: '性能测试', responsibleBy: '测试工程师' },
+  { title: '安全测试', responsibleBy: '测试工程师' },
+  { title: '性能优化', responsibleBy: '前端工程师' },
+  { title: '功能验收', responsibleBy: '项目经理' },
+  { title: '上线部署', responsibleBy: '运维工程师' },
+  { title: '文档整理', responsibleBy: '产品经理' }
 ]
 
 export default Vue.extend({

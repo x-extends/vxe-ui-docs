@@ -1,7 +1,7 @@
 <template>
   <div>
     <vxe-button status="primary" @click="listToGroup()">取消分组</vxe-button>
-    <vxe-button status="primary" @click="listToGroup(['name', 'type'])">按名称+类型分组</vxe-button>
+    <vxe-button status="primary" @click="listToGroup(['title', 'type'])">按名称+类型分组</vxe-button>
     <vxe-button status="primary" @click="listToGroup(['type', 'date'])">按类型+时间分组</vxe-button>
 
     <vxe-gantt v-bind="ganttOptions"></vxe-gantt>
@@ -82,7 +82,7 @@ const handleGroupByField = (list: RowVO[], fields: string[]) => {
       result.push({
         id: idKey++,
         parentId: null,
-        name: field,
+        title: field,
         type: '',
         size: '',
         date: '',

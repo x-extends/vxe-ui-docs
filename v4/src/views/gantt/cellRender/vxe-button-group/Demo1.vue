@@ -48,7 +48,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
           { content: '删除', status: 'error', name: 'del' }
         ],
         events: {
-          click (cellParams, params) {
+          click (_cellParams, params) {
             VxeUI.modal.message({
               content: `点击了 ${params.name}`,
               status: 'success'
@@ -87,13 +87,13 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
           }
         ],
         events: {
-          click (cellParams, params) {
+          click (_cellParams, params) {
             VxeUI.modal.message({
               content: `点击了 ${params.name}`,
               status: 'success'
             })
           },
-          dropdownClick (cellParams, params) {
+          dropdownClick (_cellParams, params) {
             VxeUI.modal.message({
               content: `点击了下拉按钮 ${params.name}`,
               status: 'success'

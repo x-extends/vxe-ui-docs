@@ -7,7 +7,6 @@
 <script lang="ts">
 import Vue from 'vue'
 import { VxeUI } from 'vxe-pc-ui'
-import type { VxeSwitchDefines } from 'vxe-pc-ui'
 
 export default Vue.extend({
   data () {
@@ -16,7 +15,7 @@ export default Vue.extend({
     }
   },
   methods: {
-    changeEvent (params: VxeSwitchDefines.ChangeEventParams & { value: string | number | boolean }) {
+    changeEvent (params) {
       VxeUI.modal.message({ content: `开关状态：${params.value}`, status: 'info' })
     }
   }

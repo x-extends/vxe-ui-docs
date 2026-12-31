@@ -17,6 +17,7 @@ interface RowVO {
   end: string
   progress: number
   title: string
+  description: string
 
 }
 

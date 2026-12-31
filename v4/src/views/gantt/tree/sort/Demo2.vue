@@ -35,7 +35,7 @@ const findList = (order?: VxeTablePropTypes.SortOrder) => {
       { id: 20045, parentId: null, title: '数据库设计', type: '开发', size: 600, date: '2021-04-01', start: '2021-04-01', end: '2021-04-08', progress: 71 },
       { id: 20046, parentId: 20045, title: '数据迁移', type: '开发', size: 55, date: '2021-04-23', start: '2021-04-23', end: '2021-04-30', progress: 93 },
       { id: 26897, parentId: 1000, title: '方案评审', type: '部署', size: 1024, date: '2020-03-01', start: '2020-03-01', end: '2020-03-08', progress: 71 },
-      { id: 20146, parentId: 26897, title: 'test ab44c4', type: '开发', size: 67, date: '2021-04-22', start: '2021-04-22', end: '2021-04-29', progress: 92 },
+      { id: 20146, parentId: 26897, title: '安全测试', type: '开发', size: 67, date: '2021-04-22', start: '2021-04-22', end: '2021-04-29', progress: 92 },
       { id: 20356, parentId: 26897, title: '环境搭建', type: '开发', size: 55, date: '2021-05-23', start: '2021-05-23', end: '2021-05-30', progress: 93 },
       { id: 10053, parentId: null, title: '文档整理', type: '部署', size: 0, date: '2021-04-01', start: '2021-04-01', end: '2021-04-08', progress: 71 },
       { id: 24330, parentId: 10053, title: '安全测试', type: '文档', size: 25, date: '2021-10-01', start: '2021-10-01', end: '2021-10-08', progress: 71 },

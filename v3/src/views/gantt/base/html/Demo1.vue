@@ -33,7 +33,7 @@ export default Vue.extend({
         {
           field: 'describeHtml',
           title: '<span class=red>HTML 标签与筛选</span>',
-          type: '开发',
+          type: 'html',
           sortBy: 'describe',
           filters: [
             { label: '包含 aa', value: 'aa' },
@@ -43,7 +43,7 @@ export default Vue.extend({
             return row.describeHtml.indexOf(value) > -1
           }
         },
-        { field: 'responsibleBy', title: '<span class=green>HTML 标签与格式化</span>', type: '开发' }
+        { field: 'responsibleBy', title: '<span class=green>HTML 标签与格式化</span>', type: 'html' }
       ],
       data: [
         { title: 'xx1', describe: '字母 aa -1', describeHtml: '<span style="color: red">字母 <span style="color: blue">aa</span> -1</span>', responsibleBy: 'oo1', start: '2024-03-01', end: '2024-03-04', progress: 10 },

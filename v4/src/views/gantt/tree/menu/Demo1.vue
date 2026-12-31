@@ -22,7 +22,7 @@
 <script lang="ts" setup>
 import { reactive, ref, nextTick } from 'vue'
 import { VxeGanttInstance, VxeGanttListeners, VxeGanttProps } from 'vxe-gantt'
-import { VxeToolbarInstance } from 'vxe-pc-ui'
+import { VxeToolbarInstance } from 'vxe-table'
 
 interface RowVO {
   id: number

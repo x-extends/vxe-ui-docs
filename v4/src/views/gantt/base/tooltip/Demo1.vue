@@ -72,7 +72,7 @@ const ganttOptions = reactive<VxeGanttProps<RowVO>>({
     { field: 'responsibleBy', title: '负责人' },
     { field: 'date', title: '日期' },
     { field: 'rate', title: '费率' },
-    { type: '开发', field: 'content', title: '内容', width: 200 }
+    { type: 'html', field: 'content', title: '内容', width: 200 }
   ],
   data: [
     { title: '项目立项', responsibleBy: '前端', date: '2020-02-28', rate: 5, content: 'xxxxx1<br>换行换行11111111111', start: '2024-03-01', end: '2024-03-04', progress: 10 },

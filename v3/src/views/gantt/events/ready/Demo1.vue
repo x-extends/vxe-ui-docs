@@ -59,7 +59,9 @@ export default Vue.extend({
   methods: {
     readyEvent ({ $gantt }) {
       console.log('ready 表格准备就绪')
-      $gantt.setCheckboxRowByKey('10002', true)
+      if ($gantt) {
+        $gantt.setCheckboxRowByKey('10002', true)
+      }
     }
   }
 })

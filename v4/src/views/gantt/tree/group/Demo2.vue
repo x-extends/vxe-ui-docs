@@ -9,8 +9,8 @@
 
 <script lang="ts" setup>
 import { reactive } from 'vue'
-import type { VxeGanttProps } from 'vxe-gantt'
-import type { VxeTablePropTypes, VxeWithRequired } from 'vxe-table'
+import type { VxeGanttProps, VxeGanttPropTypes } from 'vxe-gantt'
+import type { VxeWithRequired } from 'vxe-table'
 import XEUtils from 'xe-utils'
 
 interface RowVO {
@@ -47,7 +47,7 @@ const allList = [
   { id: 24577, parentId: null, title: '原型设计', type: '联调', size: '1024', date: '2021-06-01', start: '2021-06-01', end: '2021-06-08', progress: 71 }
 ]
 
-const allColumns: VxeTablePropTypes.Columns = [
+const allColumns: VxeGanttPropTypes.Columns<RowVO> = [
   { field: 'title', title: '任务名称', treeNode: true },
   { field: 'size', title: '工作量' },
   { field: 'type', title: '任务类型' },
@@ -83,7 +83,7 @@ const handleGroupByField = (list: RowVO[], field: string) => {
     result.push({
       id: idKey++,
       parentId: null,
-      name: field,
+      title: field,
       type: '',
       size: '',
       date: '',

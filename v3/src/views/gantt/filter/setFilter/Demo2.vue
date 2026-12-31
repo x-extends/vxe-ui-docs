@@ -1,7 +1,7 @@
 <template>
   <div>
-    <vxe-button @click="changeFilters()">只修改 role 条件</vxe-button>
-    <vxe-button @click="handleFilters">修改并触发 role 筛选</vxe-button>
+    <vxe-button @click="changeFilters()">只修改负责人条件</vxe-button>
+    <vxe-button @click="handleFilters">修改并触发负责人筛选</vxe-button>
     <vxe-button @click="handleClearEvent">清除筛选</vxe-button>
     <vxe-gantt
       ref="ganttRef"
@@ -64,13 +64,13 @@ export default Vue.extend({
           ]
         },
         {
-          field: 'responsibleBy',
-          title: '负责人',
+          field: 'progress',
+          title: '进度',
           filters: [
-            { label: '开发工程师', value: '开发工程师' },
-            { label: '测试工程师', value: '测试工程师' },
-            { label: '产品经理', value: '产品经理' },
-            { label: '设计师', value: '设计师' }
+            { label: '35%', value: 35 },
+            { label: '50%', value: 50 },
+            { label: '70%', value: 70 },
+            { label: '90%', value: 90 }
           ]
         }
       ],
@@ -99,9 +99,9 @@ export default Vue.extend({
             { id: 10008, title: '接口联调', responsibleBy: '开发工程师', num: '5000', num2: '5000', start: '2024-03-01', end: '2024-03-05', progress: 90 }
           ]
           if (filterList && filterList.length) {
-            const queryFilerMaps = {
-              role: [] as string[],
-              sex: [] as string[]
+            const queryFilerMaps: Record<string, any[]> = {
+              responsibleBy: [],
+              progress: []
             }
             filterList.forEach(item => {
               if (queryFilerMaps[item.field]) {
@@ -109,8 +109,8 @@ export default Vue.extend({
               }
             })
             const rest = mockList.filter(item => {
-              const { role: roleValues, sex: sexValues } = queryFilerMaps
-              return roleValues.includes(item.role) && (!sexValues.length || sexValues.includes(item.sex))
+              const { responsibleBy: responsibleValues, progress: progressValues } = queryFilerMaps
+              return responsibleValues.includes(item.responsibleBy) && (!progressValues.length || progressValues.includes(item.progress))
             })
             this.ganttOptions.data = rest
             resolve(rest)

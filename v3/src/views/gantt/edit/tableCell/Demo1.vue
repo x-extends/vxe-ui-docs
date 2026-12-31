@@ -19,6 +19,7 @@ import axios from 'axios'
 
 interface RowVO {
   id: number
+  title: string
   startDate: string
   endDate: string
   progress: number
@@ -26,6 +27,7 @@ interface RowVO {
   description: string
   imgList: string[]
   fileList: {
+    name: string
     size: number
     url: string
   }[]

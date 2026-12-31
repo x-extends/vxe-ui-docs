@@ -90,7 +90,7 @@ export default Vue.extend({
         result.push({
           id: this.idKey++,
           parentId: null,
-          name: field,
+          title: field,
           type: '',
           size: '',
           date: '',

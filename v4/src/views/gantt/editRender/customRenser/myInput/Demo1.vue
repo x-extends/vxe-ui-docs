@@ -32,7 +32,7 @@ const rendererConfig: VxeTablePropTypes.RendererConfig = {
       return <VxeInput v-model={row[column.field]} clearable={props.clearable} />
     },
     // 可编辑显示模板
-    renderTableCell (renderOpts, renderParams) {
+    renderTableCell (_renderOpts, renderParams) {
       const { row, column } = renderParams
       return <span>内容：{ row[column.field] }</span>
     }

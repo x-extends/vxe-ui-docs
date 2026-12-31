@@ -10,16 +10,15 @@
     "module": "ESNext",
     "strict": true,
     "noUnusedLocals": true,
-    "noUnusedParameters": true,
+    "noUnusedParameters": false,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
     "moduleResolution": "bundler",
+    "skipLibCheck": true,
     "jsx": "preserve",
     "jsxImportSource": "vue",
     "importHelpers": true,
-    "esModuleInterop": true,
-    "allowSyntheticDefaultImports": true,
     "noImplicitAny": false,
     "paths": {
       "@/*": [

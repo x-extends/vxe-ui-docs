@@ -6,9 +6,10 @@
 
 <script lang="ts" setup>
 import { ref } from 'vue'
+import { VxeIconPickerPropTypes } from 'vxe-pc-ui'
 
 const val1 = ref('')
-const iconList = ref([
+const iconList = ref<VxeIconPickerPropTypes.Icons>([
   'home my-icon-red', 'company my-icon-blue', 'comment my-icon-orange', 'setting my-icon-green', 'send', 'envelope', 'envelope-open', 'bell', 'search', 'print', 'pc', 'goods', 'chart-line', 'edit', 'delete', 'save', 'sunny', 'rmb', 'usd', 'user'
 ])
 </script>

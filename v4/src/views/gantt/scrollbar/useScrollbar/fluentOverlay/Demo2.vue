@@ -20,6 +20,7 @@ interface RowVO {
   description: string
   imgList: string[]
   fileList: {
+    name: string
     size: number
     url: string
   }[]
