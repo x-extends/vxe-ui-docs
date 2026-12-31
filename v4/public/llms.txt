@@ -1,88 +1,93 @@
 # Vxe UI
 
-A vue based PC component library.
+> Vxe UI 是一个基于 Vue 的 PC 端组件库，提供基础组件、表单、数据表格、设计器等能力。
 
-## Table of Contents
+## 基础与布局
 
-- [vxe-alert API](/#/vxe-alert/api)
-- [vxe-anchor API](/#/vxe-anchor/api)
-- [vxe-anchor-link API](/#/vxe-anchor-link/api)
-- [vxe-avatar API](/#/vxe-avatar/api)
-- [vxe-badge API](/#/vxe-badge/api)
-- [vxe-breadcrumb API](/#/vxe-breadcrumb/api)
-- [vxe-breadcrumb-item API](/#/vxe-breadcrumb-item/api)
-- [vxe-button API](/#/vxe-button/api)
-- [vxe-button-group API](/#/vxe-button-group/api)
-- [vxe-calendar API](/#/vxe-calendar/api)
-- [vxe-card API](/#/vxe-card/api)
-- [vxe-carousel API](/#/vxe-carousel/api)
-- [vxe-carousel-item API](/#/vxe-carousel-item/api)
-- [vxe-checkbox API](/#/vxe-checkbox/api)
-- [vxe-checkbox-group API](/#/vxe-checkbox-group/api)
-- [vxe-col API](/#/vxe-col/api)
-- [vxe-collapse API](/#/vxe-collapse/api)
-- [vxe-collapse-pane API](/#/vxe-collapse-pane/api)
-- [vxe-color-picker API](/#/vxe-color-picker/api)
-- [vxe-countdown API](/#/vxe-countdown/api)
-- [vxe-date-picker API](/#/vxe-date-picker/api)
-- [vxe-drawer API](/#/vxe-drawer/api)
-- [vxe-empty API](/#/vxe-empty/api)
-- [vxe-flow-design API](/#/vxe-flow-design/api)
-- [vxe-flow-view API](/#/vxe-flow-view/api)
-- [vxe-form API](/#/vxe-form/api)
-- [vxe-form-design API](/#/vxe-form-design/api)
-- [vxe-form-group API](/#/vxe-form-group/api)
-- [vxe-form-item API](/#/vxe-form-item/api)
-- [vxe-form-view API](/#/vxe-form-view/api)
-- [vxe-icon API](/#/vxe-icon/api)
-- [vxe-icon-picker API](/#/vxe-icon-picker/api)
-- [vxe-image API](/#/vxe-image/api)
-- [vxe-image-group API](/#/vxe-image-group/api)
-- [vxe-image-preview API](/#/vxe-image-preview/api)
-- [vxe-input API](/#/vxe-input/api)
-- [vxe-layout-aside API](/#/vxe-layout-aside/api)
-- [vxe-layout-body API](/#/vxe-layout-body/api)
-- [vxe-layout-container API](/#/vxe-layout-container/api)
-- [vxe-layout-footer API](/#/vxe-layout-footer/api)
-- [vxe-layout-header API](/#/vxe-layout-header/api)
-- [vxe-link API](/#/vxe-link/api)
-- [vxe-list-design API](/#/vxe-list-design/api)
-- [vxe-list-view API](/#/vxe-list-view/api)
-- [vxe-list API](/#/vxe-list/api)
-- [vxe-loading API](/#/vxe-loading/api)
-- [vxe-menu API](/#/vxe-menu/api)
-- [vxe-modal API](/#/vxe-modal/api)
-- [vxe-notice-bar API](/#/vxe-notice-bar/api)
-- [vxe-number-input API](/#/vxe-number-input/api)
-- [vxe-optgroup API](/#/vxe-optgroup/api)
-- [vxe-option API](/#/vxe-option/api)
-- [vxe-pager API](/#/vxe-pager/api)
-- [vxe-password-input API](/#/vxe-password-input/api)
-- [vxe-print-page-break API](/#/vxe-print-page-break/api)
-- [vxe-print API](/#/vxe-print/api)
-- [vxe-pulldown API](/#/vxe-pulldown/api)
-- [vxe-radio API](/#/vxe-radio/api)
-- [vxe-radio-button API](/#/vxe-radio-button/api)
-- [vxe-radio-group API](/#/vxe-radio-group/api)
-- [vxe-rate API](/#/vxe-rate/api)
-- [vxe-result API](/#/vxe-result/api)
-- [vxe-row API](/#/vxe-row/api)
-- [vxe-select API](/#/vxe-select/api)
-- [vxe-split API](/#/vxe-split/api)
-- [vxe-split-pane API](/#/vxe-split-pane/api)
-- [vxe-slider API](/#/vxe-slider/api)
-- [vxe-steps API](/#/vxe-steps/api)
-- [vxe-switch API](/#/vxe-switch/api)
-- [vxe-tab-pane API](/#/vxe-tab-pane/api)
-- [vxe-table-select API](/#/vxe-table-select/api)
-- [vxe-tabs API](/#/vxe-tabs/api)
-- [vxe-tag API](/#/vxe-tag/api)
-- [vxe-text-ellipsis API](/#/vxe-text-ellipsis/api)
-- [vxe-text API](/#/vxe-text/api)
-- [vxe-textarea API](/#/vxe-textarea/api)
-- [vxe-tip API](/#/vxe-tip/api)
-- [vxe-tooltip API](/#/vxe-tooltip/api)
-- [vxe-tree API](/#/vxe-tree/api)
-- [vxe-tree-select API](/#/vxe-tree-select/api)
-- [vxe-upload API](/#/vxe-upload/api)
-- [vxe-watermark API](/#/vxe-watermark/api)
+- [vxe-button](/v4/references/button.md): Button 按钮：按钮、按钮组、下拉按钮、图标/加载/禁用按钮
+- [vxe-icon](/v4/references/icon.md): Icon 图标：vxe 图标、图标字体展示
+- [vxe-link](/v4/references/link.md): Link 链接：文字链接、跳转链接
+- [vxe-text](/v4/references/text.md): Text 文本：文本展示、复制、高亮
+- [vxe-divider](/v4/references/divider.md): Divider 分割线：内容分割线、水平/垂直分割
+- [vxe-space](/v4/references/space.md): Space 间距：间距布局、元素间隔排列
+- [vxe-layout](/v4/references/layout.md): Layout 页面布局：页面布局容器、aside/header/body/footer
+- [vxe-row](/v4/references/row.md): Row 行 Col 列：栅格布局、Row 行 Col 列划分
+- [vxe-scrollbar](/v4/references/scrollbar.md): Scrollbar 滚动条：自定义滚动条容器
+- [vxe-splitter](/v4/references/splitter.md): Splitter 分割面板：可拖拽分割面板
+- [vxe-card](/v4/references/card.md): Card 卡片：卡片容器、标题/操作/内容区块
+- [vxe-collapse](/v4/references/collapse.md): Collapse 折叠面板：折叠面板、手风琴展开收起
+
+## 表单与输入
+
+- [vxe-form](/v4/references/form.md): Form 表单：表单、表单项、表单分组、校验
+- [vxe-input](/v4/references/input.md): Input 单行输入框：单行文本输入框、可清空/图标输入
+- [vxe-textarea](/v4/references/textarea.md): Textarea 多行文本输入：多行文本输入框、自适应高度
+- [vxe-number-input](/v4/references/number-input.md): NumberInput 数值输入：数值输入框、步进增减
+- [vxe-password-input](/v4/references/password-input.md): PasswordInput 密码输入：密码输入框、可见切换
+- [vxe-select](/v4/references/select.md): Select 下拉框：下拉选择、多选、远程搜索、分组
+- [vxe-cascader](/v4/references/cascader.md): Cascader 级联选择：级联下拉选择、多级联动
+- [vxe-checkbox](/v4/references/checkbox.md): Checkbox 复选框：复选框、复选框组、按钮式复选
+- [vxe-radio](/v4/references/radio.md): Radio 单选框：单选框、单选组、按钮式单选
+- [vxe-switch](/v4/references/switch.md): Switch 开关：开关切换、状态切换
+- [vxe-slider](/v4/references/slider.md): Slider 滑块：滑块、区间选择、刻度
+- [vxe-rate](/v4/references/rate.md): Rate 评分：星级评分、打分
+- [vxe-color-picker](/v4/references/color-picker.md): ColorPicker 颜色选择：颜色选择器、取色面板
+- [vxe-date-picker](/v4/references/date-picker.md): DatePicker 日期选择：日期/日期范围选择器、时间面板
+- [vxe-upload](/v4/references/upload.md): Upload 上传：文件上传、拖拽上传、图片上传
+- [vxe-tree-select](/v4/references/tree-select.md): TreeSelect 下拉树选择：下拉树选择、树形下拉
+- [vxe-table-select](/v4/references/table-select.md): TableSelect 下拉表格选择：下拉表格选择、表格型下拉
+- [vxe-icon-picker](/v4/references/icon-picker.md): IconPicker 图标选择：图标选择器面板
+- [vxe-segmented](/v4/references/segmented.md): Segmented 分段器：分段控制器、选项切换
+
+## 数据展示
+
+- [vxe-table](/v4/references/table.md): Table 表格：数据表格、列定义、排序/筛选/编辑/树/展开
+- [vxe-grid](/v4/references/grid.md): Grid 配置式表格：配置式数据网格（表单/工具栏/代理/分页/导出集成）
+- [vxe-gantt](/v4/references/gantt.md): Gantt 甘特图：甘特图、项目排期、任务条、里程碑
+- [vxe-list](/v4/references/list.md): List 列表：虚拟列表、大数据量列表
+- [vxe-tree](/v4/references/tree.md): Tree 树：树形控件、树节点、懒加载
+- [vxe-pager](/v4/references/pager.md): Pager 分页：分页器、页码切换
+- [vxe-tag](/v4/references/tag.md): Tag 标签：标签、状态标记、可关闭标签
+- [vxe-badge](/v4/references/badge.md): Badge 徽标：图标/数字右上角徽标计数、小红点
+- [vxe-avatar](/v4/references/avatar.md): Avatar 头像：用户头像、图标/文字头像、徽标计数
+- [vxe-image](/v4/references/image.md): Image 图片：图片展示、预览、加载失败占位
+- [vxe-image-group](/v4/references/image-group.md): ImageGroup 图片组：图片组、多图排列
+- [vxe-image-preview](/v4/references/image-preview.md): ImagePreview 图片预览：图片预览、大图查看
+- [vxe-calendar](/v4/references/calendar.md): Calendar 日历：日历面板、日期展示、日程标记
+- [vxe-carousel](/v4/references/carousel.md): Carousel 轮播图：轮播图、走马灯、自动切换
+- [vxe-timeline](/v4/references/timeline.md): Timeline 时间轴：时间轴、动态事件
+- [vxe-countdown](/v4/references/countdown.md): Countdown 倒计时：倒计时、动态时间展示
+- [vxe-progress](/v4/references/progress.md): 展示进度状态的进度条
+- [vxe-empty](/v4/references/empty.md): Empty 空状态：列表/页面无数据空状态提示
+- [vxe-result](/v4/references/result.md): Result 结果：操作成功/失败结果页
+- [vxe-watermark](/v4/references/watermark.md): Watermark 水印：水印文字/图片、防截图
+- [vxe-text-ellipsis](/v4/references/text-ellipsis.md): TextEllipsis 文本溢出省略：文本溢出省略、展开收起
+- [vxe-toolbar](/v4/references/toolbar.md): Toolbar 工具栏：表格工具栏（vxe-table 内置按钮/工具）
+
+## 导航与菜单
+
+- [vxe-menu](/v4/references/menu.md): Menu 菜单：导航菜单、菜单项、子菜单
+- [vxe-breadcrumb](/v4/references/breadcrumb.md): Breadcrumb 面包屑：页面路径面包屑导航
+- [vxe-anchor](/v4/references/anchor.md): Anchor 锚点：页面内锚点导航、滚动监听定位
+- [vxe-steps](/v4/references/steps.md): Steps 步骤条：步骤条、流程进度
+- [vxe-pulldown](/v4/references/pulldown.md): Pulldown 下拉容器：下拉弹出容器、点击展开面板
+- [vxe-context-menu](/v4/references/context-menu.md): ContextMenu 右键菜单：自定义右键上下文菜单
+- [vxe-backtop](/v4/references/backtop.md): Backtop 回到顶部：页面滚动后回到顶部按钮
+- [vxe-tabs](/v4/references/tabs.md): Tabs 页签：页签切换、选项卡
+
+## 反馈与提示
+
+- [vxe-alert](/v4/references/alert.md): Alert 警告提示：页面提示消息、警告/成功/错误提示框
+- [vxe-modal](/v4/references/modal.md): Modal 弹窗：模态弹窗、全局 open/alert/confirm/message/notification
+- [vxe-drawer](/v4/references/drawer.md): Drawer 抽屉：侧边抽屉弹出面板
+- [vxe-tooltip](/v4/references/tooltip.md): Tooltip 文字提示：鼠标悬停文字提示、气泡卡片
+- [vxe-tip](/v4/references/tip.md): Tip 提示：提示说明、信息提示框
+- [vxe-notice-bar](/v4/references/notice-bar.md): NoticeBar 通知栏：通知栏、公告滚动提示
+- [vxe-loading](/v4/references/loading.md): Loading 加载中：加载遮罩、加载状态
+- [vxe-print](/v4/references/print.md): Print 打印：打印区域、分页打印
+
+## 设计器与低代码
+
+- [vxe-form-design](/v4/references/form-design.md): FormDesign 表单设计器：表单设计器、低代码表单搭建
+- [vxe-list-design](/v4/references/list-design.md): ListDesign 列表设计器：列表设计器、低代码列表搭建
+- [vxe-flow-design](/v4/references/flow-design.md): FlowDesign 流程设计器：流程图设计器（本版本占位组件，无详细 API/示例）
