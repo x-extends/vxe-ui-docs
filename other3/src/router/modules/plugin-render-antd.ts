@@ -45,7 +45,8 @@ export const pluginRenderAntdRouteConfig: RouteRecordConfig = {
           children: [
             { path: 'a-input', name: 'PluginRenderAntdFormItemTemplateAInput', component: () => import('@/views/plugin-render-antd/form/itemTemplate/a-input/CodeExample.vue') },
             { path: 'a-select', name: 'PluginRenderAntdFormItemTemplateASelect', component: () => import('@/views/plugin-render-antd/form/itemTemplate/a-select/CodeExample.vue') },
-            { path: 'a-switch', name: 'PluginRenderAntdFormItemTemplateASwitch', component: () => import('@/views/plugin-render-antd/form/itemTemplate/a-switch/CodeExample.vue') }
+            { path: 'a-switch', name: 'PluginRenderAntdFormItemTemplateASwitch', component: () => import('@/views/plugin-render-antd/form/itemTemplate/a-switch/CodeExample.vue') },
+            { path: 'readonly', name: 'PluginRenderAntdFormItemTemplateReadonly', component: () => import('@/views/plugin-render-antd/form/itemTemplate/readonly/CodeExample.vue') }
           ]
         },
         {
@@ -54,7 +55,8 @@ export const pluginRenderAntdRouteConfig: RouteRecordConfig = {
           children: [
             { path: 'a-input', name: 'PluginRenderAntdFormItemRenderAInput', component: () => import('@/views/plugin-render-antd/form/itemRender/a-input/CodeExample.vue') },
             { path: 'a-select', name: 'PluginRenderAntdFormItemRenderASelect', component: () => import('@/views/plugin-render-antd/form/itemRender/a-select/CodeExample.vue') },
-            { path: 'a-switch', name: 'PluginRenderAntdFormItemRenderASwitch', component: () => import('@/views/plugin-render-antd/form/itemRender/a-switch/CodeExample.vue') }
+            { path: 'a-switch', name: 'PluginRenderAntdFormItemRenderASwitch', component: () => import('@/views/plugin-render-antd/form/itemRender/a-switch/CodeExample.vue') },
+            { path: 'readonly', name: 'PluginRenderAntdFormItemRenderReadonly', component: () => import('@/views/plugin-render-antd/form/itemRender/readonly/CodeExample.vue') }
           ]
         }
       ]

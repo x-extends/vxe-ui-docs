@@ -46,7 +46,9 @@ export const pluginRenderAntdNavConfig: NavVO = {
             // ASelect
             { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemTemplateASelect', routerLink: { name: 'PluginRenderAntdFormItemTemplateASelect' } },
             // ASwitch
-            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemTemplateASwitch', routerLink: { name: 'PluginRenderAntdFormItemTemplateASwitch' } }
+            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemTemplateASwitch', routerLink: { name: 'PluginRenderAntdFormItemTemplateASwitch' } },
+            // 只读模式
+            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemTemplateReadonly', routerLink: { name: 'PluginRenderAntdFormItemTemplateReadonly' } }
           ]
         },
         {
@@ -58,7 +60,9 @@ export const pluginRenderAntdNavConfig: NavVO = {
             // ASelect
             { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemRenderASelect', routerLink: { name: 'PluginRenderAntdFormItemRenderASelect' } },
             // ASwitch
-            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemRenderASwitch', routerLink: { name: 'PluginRenderAntdFormItemRenderASwitch' } }
+            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemRenderASwitch', routerLink: { name: 'PluginRenderAntdFormItemRenderASwitch' } },
+            // 只读模式
+            { i18nKey: 'app.otherMenu.pluginRenderAntdFormItemRenderReadonly', routerLink: { name: 'PluginRenderAntdFormItemRenderReadonly' } }
           ]
         }
       ]

@@ -9,7 +9,7 @@
           适配插件用于解决使用第三方组件时无法选中的问题，比如下拉框等无法选中被自动关闭的问题
         </vxe-tip>
         <vxe-tip status="error">
-          对应的第三方组件库 <vxe-link href="https://www.npmjs.com/package/naive-ui" target="_blank">naive-ui</vxe-link> 需自行去安装，安装完成对应的组件库后就可以在表格中使用了
+          对应的第三方组件库 <vxe-link href="https://www.npmjs.com/package/naive-ui" target="_blank">naive-ui</vxe-link> 已包含在安装命令中，安装完成后就可以在表格中使用了
         </vxe-tip>
       </template>
 
@@ -18,11 +18,11 @@
           <pre-code
             language="shell"
             :content="`
-            npm install ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib}
+            npm install ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib} naive-ui
             # 或者
-            yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib}
+            yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib} naive-ui
             # 或者
-            pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib}
+            pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderNaiveCDNLib} naive-ui
             `"
 >
           </pre-code>

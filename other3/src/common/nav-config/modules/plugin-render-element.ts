@@ -45,13 +45,14 @@ export const pluginRenderElementNavConfig: NavVO = {
           children: [
             { title: 'NPM 安装插件', routerLink: { name: 'PluginRenderElementStartTableNpmInstall' } }
           ]
+        },
+        {
+          // 设计器安装
+          i18nKey: 'app.aside.menu.useDesignInsrall',
+          children: [
+            { title: 'NPM 安装插件', routerLink: { name: 'PluginRenderElementStartDesignNpmInstall' } }
+          ]
         }
-        // {
-        //   i18nKey: 'app.aside.menu.useDesignInsrall',
-        //   children: [
-        //     { title: 'NPM 安装插件', routerLink: { name: 'PluginRenderElementStartDesignNpmInstall' } }
-        //   ]
-        // }
       ]
     },
     {
@@ -66,7 +67,7 @@ export const pluginRenderElementNavConfig: NavVO = {
             { i18nKey: 'app.otherMenu.pluginRenderElementFormItemTemplateElInput', routerLink: { name: 'PluginRenderElementFormItemTemplateElInput' } },
             // ElSelect
             { i18nKey: 'app.otherMenu.pluginRenderElementFormItemTemplateElSelect', routerLink: { name: 'PluginRenderElementFormItemTemplateElSelect' } },
-            // ElSwitchjiang
+            // ElSwitch
             { i18nKey: 'app.otherMenu.pluginRenderElementFormItemTemplateElSwitch', routerLink: { name: 'PluginRenderElementFormItemTemplateElSwitch' } },
             // ElRate
             { i18nKey: 'app.otherMenu.pluginRenderElementFormItemTemplateElRate', routerLink: { name: 'PluginRenderElementFormItemTemplateElRate' } },

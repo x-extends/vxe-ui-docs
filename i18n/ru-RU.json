@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "Сторонний плагин - Рендеринг форматированного текста wangEditor",
       "pluginShortcutKey": "Официальный плагин - Горячие клавиши",
       "pluginValidator": "Официальный плагин - Валидация данных",
-      "otherIconfont": "Использование сторонних иконок iconfont"
+      "otherIconfont": "Использование сторонних иконок iconfont",
+      "pluginRenderEcharts": "Сторонний плагин - диаграммы echarts"
     },
     "otherMenu": {
       "pluginDevGuide": "Руководство по разработке",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "Группа круговых диаграмм",
+      "pluginRenderChartGridPies": "Группа круговых диаграмм",
+      "pluginExportXlsxTableCellType": "Тип данных ячейки",
+      "pluginExportXlsxTableOpenImport": "Расширенный импорт",
+      "pluginRenderAntdFormItemTemplateReadonly": "Режим только для чтения",
+      "pluginRenderAntdFormItemRenderReadonly": "Режим только для чтения",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "Установка плагина через NPM",
+      "pluginRenderEchartsStartCdnInstall": "Установка плагина через CDN"
     },
     "compMenu": {
       "alertBase": "Основы",

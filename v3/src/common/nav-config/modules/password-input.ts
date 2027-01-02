@@ -23,7 +23,6 @@ export const passwordInputNavConfig: NavVO = {
     { i18nKey: 'app.compMenu.passwordInputFloatContent', routerLink: { name: 'ComponentPasswordInputFloatContent' } },
     // 对齐方式
     { i18nKey: 'app.compMenu.passwordInputFloatAlign', routerLink: { name: 'ComponentPasswordInputFloatAlign' } },
-    // { title: '显示 Tooltip 提示', routerLink: { name: 'ComponentPasswordInputShowTip' } },
     // 控制按钮
     { i18nKey: 'app.compMenu.passwordInputControls', routerLink: { name: 'ComponentPasswordInputControls' } },
     // 自定义模板

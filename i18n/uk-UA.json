@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "Сторонній плагін - Рендеринг форматованого тексту wangEditor",
       "pluginShortcutKey": "Офіційний плагін - Гарячі клавіші",
       "pluginValidator": "Офіційний плагін - Валідація даних",
-      "otherIconfont": "Використання сторонніх іконок iconfont"
+      "otherIconfont": "Використання сторонніх іконок iconfont",
+      "pluginRenderEcharts": "Сторонні плагіни-графіки Echarts"
     },
     "otherMenu": {
       "pluginDevGuide": "Керівництво з розробки",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "Група кругових діаграм",
+      "pluginRenderChartGridPies": "Група кругових діаграм",
+      "pluginExportXlsxTableCellType": "Тип даних клітинки",
+      "pluginExportXlsxTableOpenImport": "Розширений імпорт",
+      "pluginRenderAntdFormItemTemplateReadonly": "Режим лише для читання",
+      "pluginRenderAntdFormItemRenderReadonly": "Режим лише для читання",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "Встановлення плагіна через NPM",
+      "pluginRenderEchartsStartCdnInstall": "Встановлення плагіна через CDN"
     },
     "compMenu": {
       "alertBase": "основи",

@@ -9,7 +9,7 @@
           适配插件用于解决使用第三方组件时无法选中的问题，比如下拉框等无法选中被自动关闭的问题
         </vxe-tip>
         <vxe-tip status="error">
-          对应的第三方组件库 <vxe-link href="https://www.npmjs.com/package/iview" target="_blank">iview</vxe-link>, <vxe-link href="https://www.npmjs.com/package/view-design" target="_blank">view-design</vxe-link> 需自行去安装，安装完成对应的组件库后就可以在表格中使用了
+          对应的第三方组件库 <vxe-link href="https://www.npmjs.com/package/iview" target="_blank">iview</vxe-link>, <vxe-link href="https://www.npmjs.com/package/view-design" target="_blank">view-design</vxe-link> 已包含在安装命令中，安装完成后就可以在表格中使用了
         </vxe-tip>
       </template>
 
@@ -18,11 +18,11 @@
           <pre-code
             language="shell"
             :content="`
-            npm install ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib}
+            npm install ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib} iview
             # 或者
-            yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib}
+            yarn add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib} iview
             # 或者
-            pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib}
+            pnpm add ${ uiCDNLib } ${ tableCDNLib } ${pluginRenderIViewCDNLib} iview
             `"
 >
           </pre-code>

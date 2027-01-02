@@ -15,7 +15,6 @@ export const passwordInputRouteConfig: RouteRecordConfig = {
     { path: 'icon', name: 'ComponentPasswordInputIcon', component: () => import('@/views/password-input/icon/CodeExample.vue') },
     { path: 'floatContent', name: 'ComponentPasswordInputFloatContent', component: () => import('@/views/password-input/floatContent/CodeExample.vue') },
     { path: 'floatAlign', name: 'ComponentPasswordInputFloatAlign', component: () => import('@/views/password-input/floatAlign/CodeExample.vue') },
-    // { path: 'showTip', name: 'ComponentPasswordInputShowTip', component: () => import('@/views/password-input/showTip/CodeExample.vue') },
     { path: 'controls', name: 'ComponentPasswordInputControls', component: () => import('@/views/password-input/controls/CodeExample.vue') },
     { path: 'template', name: 'ComponentPasswordInputTemplate', component: () => import('@/views/password-input/template/CodeExample.vue') },
     { path: 'permissionCode', name: 'ComponentPasswordInputPermissionCode', component: () => import('@/views/password-input/permissionCode/CodeExample.vue') }

@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "サードパーティプラグイン - wangEditor リッチテキストのレンダリング",
       "pluginShortcutKey": "公式プラグイン - ショートカットキー",
       "pluginValidator": "公式プラグイン - データ検証",
-      "otherIconfont": "サードパーティ iconfont アイコンを使用"
+      "otherIconfont": "サードパーティ iconfont アイコンを使用",
+      "pluginRenderEcharts": "サードパーティプラグイン - echarts チャート"
     },
     "otherMenu": {
       "pluginDevGuide": "開発ガイド",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "円グラフグループ",
+      "pluginRenderChartGridPies": "円グラフグループ",
+      "pluginExportXlsxTableCellType": "セルのデータ型",
+      "pluginExportXlsxTableOpenImport": "高度なインポート",
+      "pluginRenderAntdFormItemTemplateReadonly": "読み取り専用モード",
+      "pluginRenderAntdFormItemRenderReadonly": "読み取り専用モード",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "NPM でプラグインをインストール",
+      "pluginRenderEchartsStartCdnInstall": "CDN でプラグインをインストール"
     },
     "compMenu": {
       "alertBase": "基本",

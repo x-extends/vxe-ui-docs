@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "第三方插件 - 渲染 wangEditor 富文本",
       "pluginShortcutKey": "官方插件 - 快捷鍵",
       "pluginValidator": "官方插件 - 數據校驗",
-      "otherIconfont": "使用第三方 iconfont 圖標"
+      "otherIconfont": "使用第三方 iconfont 圖標",
+      "pluginRenderEcharts": "第三方插件 - echarts 圖表"
     },
     "otherMenu": {
       "pluginDevGuide": "開發指南",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "餅圖組",
+      "pluginRenderChartGridPies": "餅圖組",
+      "pluginExportXlsxTableCellType": "單元格數據類型",
+      "pluginExportXlsxTableOpenImport": "高級匯入",
+      "pluginRenderAntdFormItemTemplateReadonly": "只讀模式",
+      "pluginRenderAntdFormItemRenderReadonly": "只讀模式",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "NPM 安裝插件",
+      "pluginRenderEchartsStartCdnInstall": "CDN 安裝插件"
     },
     "compMenu": {
       "alertBase": "基礎",

@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "Plugin de terceiros - Renderizar texto rico do wangEditor",
       "pluginShortcutKey": "Plugin oficial - Atalhos de teclado",
       "pluginValidator": "Plugin oficial - Validação de dados",
-      "otherIconfont": "Usar ícones de iconfont de terceiros"
+      "otherIconfont": "Usar ícones de iconfont de terceiros",
+      "pluginRenderEcharts": "Plug-ins de terceiros-gráficos de echarts"
     },
     "otherMenu": {
       "pluginDevGuide": "Guia de desenvolvimento",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "Grupo de gráficos de pizza",
+      "pluginRenderChartGridPies": "Grupo de gráficos de pizza",
+      "pluginExportXlsxTableCellType": "Tipo de dados da célula",
+      "pluginExportXlsxTableOpenImport": "Importação avançada",
+      "pluginRenderAntdFormItemTemplateReadonly": "Modo somente leitura",
+      "pluginRenderAntdFormItemRenderReadonly": "Modo somente leitura",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "Instalar plugin via NPM",
+      "pluginRenderEchartsStartCdnInstall": "Instalar plugin via CDN"
     },
     "compMenu": {
       "alertBase": "Noções básicas",

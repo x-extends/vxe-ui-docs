@@ -79,7 +79,16 @@ export const pluginRenderElementRouteConfig: RouteRecordConfig = {
           component: RouteLayout,
           children: [
             { path: 'el-input', name: 'PluginRenderElementTableFilterElInput', component: () => import('@/views/plugin-render-element/table/filter/el-input/CodeExample.vue') },
-            { path: 'el-date-picker', name: 'PluginRenderElementTableFilterElDatePicker', component: () => import('@/views/plugin-render-element/table/filter/el-date-picker/CodeExample.vue') }
+            { path: 'el-date-picker', name: 'PluginRenderElementTableFilterElDatePicker', component: () => import('@/views/plugin-render-element/table/filter/el-date-picker/CodeExample.vue') },
+            {
+              path: 'floating',
+              component: RouteLayout,
+              children: [
+                { path: 'el-input', name: 'PluginRenderElementTableFilterFloatingElInput', component: () => import('@/views/plugin-render-element/table/filter/floating/el-input/CodeExample.vue') },
+                { path: 'el-input-number', name: 'PluginRenderElementTableFilterFloatingElInputNumber', component: () => import('@/views/plugin-render-element/table/filter/floating/el-input-number/CodeExample.vue') },
+                { path: 'el-date-picker', name: 'PluginRenderElementTableFilterFloatingElDatePicker', component: () => import('@/views/plugin-render-element/table/filter/floating/el-date-picker/CodeExample.vue') }
+              ]
+            }
           ]
         },
         {
@@ -120,6 +129,7 @@ export const pluginRenderElementRouteConfig: RouteRecordConfig = {
               component: RouteLayout,
               children: [
                 { path: 'el-input', name: 'PluginRenderElementGridFilterFloatingElInput', component: () => import('@/views/plugin-render-element/grid/filter/floating/el-input/CodeExample.vue') },
+                { path: 'el-input-number', name: 'PluginRenderElementGridFilterFloatingElInputNumber', component: () => import('@/views/plugin-render-element/grid/filter/floating/el-input-number/CodeExample.vue') },
                 { path: 'el-date-picker', name: 'PluginRenderElementGridFilterFloatingElDatePicker', component: () => import('@/views/plugin-render-element/grid/filter/floating/el-date-picker/CodeExample.vue') }
               ]
             }

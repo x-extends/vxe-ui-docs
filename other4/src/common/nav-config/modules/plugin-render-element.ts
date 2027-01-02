@@ -1,27 +1,5 @@
 import { NavVO } from '@/common/nav'
 
-// {
-//   title: '第三方插件 - 渲染 echarts 图表',
-//   isExpand: false,
-//   children: [
-//     {
-//       title: '开发指南',
-//       children: [
-//         { title: 'NPM 安装插件', routerLink: { name: 'PluginRenderEchartsStartNpmInstall' } },
-//         { title: 'CDN 安装插件', routerLink: { name: 'PluginRenderEchartsStartCdnInstall' } }
-//       ]
-//     },
-//     {
-//       title: 'Grid 配置式表格',
-//       children: [
-//         { title: '单元格 - 柱状图', isEnterprise: true, linkUrl: 'https://vxetable.cn/pluginDocs/table/#/extendCellArea/grid/areaBasicsEcharts' },
-//         { title: '单元格 - 折线图', isEnterprise: true, linkUrl: 'https://vxetable.cn/pluginDocs/table/#/extendCellArea/grid/areaBasicsEcharts' },
-//         { title: '单元格 - 饼图', isEnterprise: true, linkUrl: 'https://vxetable.cn/pluginDocs/table/#/extendCellArea/grid/areaBasicsEcharts' }
-//       ]
-//     }
-//   ]
-// },
-
 export const pluginRenderElementNavConfig: NavVO = {
   // 第三方插件 - 渲染 element 组件
   i18nKey: 'app.otherNames.pluginRenderElement',
@@ -118,7 +96,19 @@ export const pluginRenderElementNavConfig: NavVO = {
             // ElInput
             { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterElInput', routerLink: { name: 'PluginRenderElementTableFilterElInput' } },
             // ElDatePicker
-            { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterElDatePicker', routerLink: { name: 'PluginRenderElementTableFilterElDatePicker' } }
+            { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterElDatePicker', routerLink: { name: 'PluginRenderElementTableFilterElDatePicker' } },
+            {
+              // 浮动筛选
+              i18nKey: 'app.otherMenu.pluginFilterFloating',
+              children: [
+                // ElInput
+                { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterFloatingElInput', routerLink: { name: 'PluginRenderElementTableFilterFloatingElInput' } },
+                // ElInputNumber
+                { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterFloatingElInputNumber', routerLink: { name: 'PluginRenderElementTableFilterFloatingElInputNumber' } },
+                // ElDatePicker
+                { i18nKey: 'app.otherMenu.pluginRenderElementTableFilterFloatingElDatePicker', routerLink: { name: 'PluginRenderElementTableFilterFloatingElDatePicker' } }
+              ]
+            }
           ]
         },
         {
@@ -171,6 +161,8 @@ export const pluginRenderElementNavConfig: NavVO = {
               children: [
                 // ElInput
                 { i18nKey: 'app.otherMenu.pluginRenderElementGridFilterFloatingElInput', routerLink: { name: 'PluginRenderElementGridFilterFloatingElInput' } },
+                // ElInputNumber
+                { i18nKey: 'app.otherMenu.pluginRenderElementGridFilterFloatingElInputNumber', routerLink: { name: 'PluginRenderElementGridFilterFloatingElInputNumber' } },
                 // ElDatePicker
                 { i18nKey: 'app.otherMenu.pluginRenderElementGridFilterFloatingElDatePicker', routerLink: { name: 'PluginRenderElementGridFilterFloatingElDatePicker' } }
               ]

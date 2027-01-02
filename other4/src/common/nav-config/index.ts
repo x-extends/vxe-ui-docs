@@ -1,6 +1,7 @@
 import { NavVO } from '@/common/nav'
 
 import { pluginRenderChartNavConfig } from './modules/plugin-render-chart'
+import { pluginRenderEchartsNavConfig } from './modules/plugin-render-echarts'
 import { pluginShortcutKeyNavConfig } from './modules/plugin-shortcut-key'
 import { pluginValidatorNavConfig } from './modules/plugin-validator'
 import { pluginMenuNavConfig } from './modules/plugin-menu'
@@ -16,6 +17,7 @@ import { pluginRenderTDesignNavConfig } from './modules/plugin-render-tdesign'
 
 export const navConfigList: NavVO[] = [
   pluginRenderChartNavConfig,
+  pluginRenderEchartsNavConfig,
   pluginShortcutKeyNavConfig,
   pluginValidatorNavConfig,
   pluginMenuNavConfig,

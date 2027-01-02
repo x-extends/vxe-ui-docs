@@ -26,7 +26,9 @@ export const pluginRenderChartNavConfig: NavVO = {
         // 柱状图
         { i18nKey: 'app.otherMenu.pluginRenderChartTableBar', routerLink: { name: 'PluginRenderChartTableBar' } },
         // 饼图
-        { i18nKey: 'app.otherMenu.pluginRenderChartTablePie', routerLink: { name: 'PluginRenderChartTablePie' } }
+        { i18nKey: 'app.otherMenu.pluginRenderChartTablePie', routerLink: { name: 'PluginRenderChartTablePie' } },
+        // 饼图组
+        { i18nKey: 'app.otherMenu.pluginRenderChartTablePies', routerLink: { name: 'PluginRenderChartTablePies' } }
       ]
     },
     {
@@ -40,7 +42,9 @@ export const pluginRenderChartNavConfig: NavVO = {
         // 柱状图
         { i18nKey: 'app.otherMenu.pluginRenderChartGridBar', routerLink: { name: 'PluginRenderChartGridBar' } },
         // 饼图
-        { i18nKey: 'app.otherMenu.pluginRenderChartGridPie', routerLink: { name: 'PluginRenderChartGridPie' } }
+        { i18nKey: 'app.otherMenu.pluginRenderChartGridPie', routerLink: { name: 'PluginRenderChartGridPie' } },
+        // 饼图组
+        { i18nKey: 'app.otherMenu.pluginRenderChartGridPies', routerLink: { name: 'PluginRenderChartGridPies' } }
       ]
     }
   ]

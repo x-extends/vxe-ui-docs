@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "서드파티 플러그인 - wangEditor 리치 텍스트 렌더링",
       "pluginShortcutKey": "공식 플러그인 - 단축키",
       "pluginValidator": "공식 플러그인 - 데이터 검증",
-      "otherIconfont": "서드파티 iconfont 아이콘 사용"
+      "otherIconfont": "서드파티 iconfont 아이콘 사용",
+      "pluginRenderEcharts": "타사 플러그인 -ECHARTS 차트"
     },
     "otherMenu": {
       "pluginDevGuide": "개발 가이드",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "파이 차트 그룹",
+      "pluginRenderChartGridPies": "파이 차트 그룹",
+      "pluginExportXlsxTableCellType": "셀 데이터 유형",
+      "pluginExportXlsxTableOpenImport": "고급 가져오기",
+      "pluginRenderAntdFormItemTemplateReadonly": "읽기 전용 모드",
+      "pluginRenderAntdFormItemRenderReadonly": "읽기 전용 모드",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "NPM으로 플러그인 설치",
+      "pluginRenderEchartsStartCdnInstall": "CDN으로 플러그인 설치"
     },
     "compMenu": {
       "alertBase": "기본사항",

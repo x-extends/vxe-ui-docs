@@ -23,6 +23,8 @@ export const pluginExportXlsxNavConfig: NavVO = {
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableExport', routerLink: { name: 'PluginExportXlsxTableExport' } },
         // 导入 XLSX 格式
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableImport', routerLink: { name: 'PluginExportXlsxTableImport' } },
+        // 单元格数据类型
+        { i18nKey: 'app.otherMenu.pluginExportXlsxTableCellType', routerLink: { name: 'PluginExportXlsxTableCellType' } },
         // 格式化单元格内容
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableFormat', routerLink: { name: 'PluginExportXlsxTableFormat' } },
         // 导出插槽模板内容
@@ -31,6 +33,8 @@ export const pluginExportXlsxNavConfig: NavVO = {
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableToolbar', routerLink: { name: 'PluginExportXlsxTableToolbar' } },
         // 高级导出
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableAdvanced', routerLink: { name: 'PluginExportXlsxTableAdvanced' } },
+        // 高级导入
+        { i18nKey: 'app.otherMenu.pluginExportXlsxTableOpenImport', routerLink: { name: 'PluginExportXlsxTableOpenImport' } },
         // 导出隐藏列
         { i18nKey: 'app.otherMenu.pluginExportXlsxTableHideCol', routerLink: { name: 'PluginExportXlsxTableHideCol' } },
         // 大数据量导出

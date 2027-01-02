@@ -286,7 +286,8 @@
       "pluginRenderWangeditor": "Third-party Plugin - Render wangEditor Rich Text",
       "pluginShortcutKey": "Official Plugin - Shortcut Keys",
       "pluginValidator": "Official Plugin - Data Validation",
-      "otherIconfont": "Use Third-party iconfont Icons"
+      "otherIconfont": "Use Third-party iconfont Icons",
+      "pluginRenderEcharts": "Third-party Plugin - echarts"
     },
     "otherMenu": {
       "pluginDevGuide": "Development Guide",
@@ -458,7 +459,19 @@
       "otherIconfontSymbolButtonIcon": "button",
       "otherIconfontSymbolIconPickerIcons": "icon-picker",
       "pluginFontClass": "Font class",
-      "pluginSymbol": "Symbol"
+      "pluginSymbol": "Symbol",
+      "pluginRenderChartTablePies": "Pie Chart Group",
+      "pluginRenderChartGridPies": "Pie Chart Group",
+      "pluginExportXlsxTableCellType": "Cell Data Type",
+      "pluginExportXlsxTableOpenImport": "Advanced Import",
+      "pluginRenderAntdFormItemTemplateReadonly": "Readonly Mode",
+      "pluginRenderAntdFormItemRenderReadonly": "Readonly Mode",
+      "pluginRenderElementTableFilterFloatingElInput": "ElInput",
+      "pluginRenderElementTableFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderElementTableFilterFloatingElDatePicker": "ElDatePicker",
+      "pluginRenderElementGridFilterFloatingElInputNumber": "ElInputNumber",
+      "pluginRenderEchartsStartNpmInstall": "Install Plugin via NPM",
+      "pluginRenderEchartsStartCdnInstall": "Install Plugin via CDN"
     },
     "compMenu": {
       "alertBase": "Basic",

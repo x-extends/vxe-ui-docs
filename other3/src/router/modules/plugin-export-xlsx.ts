@@ -22,10 +22,12 @@ export const pluginExportXlsxRouteConfig: RouteRecordConfig = {
       children: [
         { path: 'export', name: 'PluginExportXlsxTableExport', component: () => import('@/views/plugin-export-xlsx/table/export/CodeExample.vue') },
         { path: 'import', name: 'PluginExportXlsxTableImport', component: () => import('@/views/plugin-export-xlsx/table/import/CodeExample.vue') },
+        { path: 'cellType', name: 'PluginExportXlsxTableCellType', component: () => import('@/views/plugin-export-xlsx/table/cellType/CodeExample.vue') },
         { path: 'format', name: 'PluginExportXlsxTableFormat', component: () => import('@/views/plugin-export-xlsx/table/format/CodeExample.vue') },
         { path: 'template', name: 'PluginExportXlsxTableTemplate', component: () => import('@/views/plugin-export-xlsx/table/template/CodeExample.vue') },
         { path: 'toolbar', name: 'PluginExportXlsxTableToolbar', component: () => import('@/views/plugin-export-xlsx/table/toolbar/CodeExample.vue') },
         { path: 'advanced', name: 'PluginExportXlsxTableAdvanced', component: () => import('@/views/plugin-export-xlsx/table/advanced/CodeExample.vue') },
+        { path: 'openImport', name: 'PluginExportXlsxTableOpenImport', component: () => import('@/views/plugin-export-xlsx/table/openImport/CodeExample.vue') },
         { path: 'hideCol', name: 'PluginExportXlsxTableHideCol', component: () => import('@/views/plugin-export-xlsx/table/hideCol/CodeExample.vue') },
         { path: 'scroll', name: 'PluginExportXlsxTableScroll', component: () => import('@/views/plugin-export-xlsx/table/scroll/CodeExample.vue') },
         {
