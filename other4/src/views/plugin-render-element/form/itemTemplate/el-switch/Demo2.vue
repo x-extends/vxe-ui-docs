@@ -4,14 +4,14 @@
       title-width="120"
       :data="formData"
     >
-      <vxe-form-item title="名称" field="name" span="24" :item-render="{}">
+      <vxe-form-item title="商品名称" field="name" span="24" :item-render="{}">
         <template #default>
           <el-input v-model="formData.name"></el-input>
         </template>
       </vxe-form-item>
-      <vxe-form-item title="开关" field="flag" span="24" :item-render="{}">
+      <vxe-form-item title="上架状态" field="flag" span="24" :item-render="{}">
         <template #default="{ data }">
-          <el-switch v-model="data.flag"></el-switch>
+          <el-switch v-model="data.remark"></el-switch>
         </template>
       </vxe-form-item>
       <vxe-form-item align="center" span="24">
@@ -33,7 +33,7 @@ interface FormDataVO {
 }
 
 const formData = ref<FormDataVO>({
-  name: 'test1',
+  name: '无线蓝牙耳机',
   flag: false
 })
 </script>

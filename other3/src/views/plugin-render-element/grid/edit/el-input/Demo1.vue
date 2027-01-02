@@ -35,13 +35,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'checkbox', width: 60 },
-        { type: 'seq', title: 'Number', width: 80 },
-        { field: 'name', title: 'Name', minWidth: 140, editRender: { name: 'ElInput' } },
-        { field: 'nickname', title: '输入框', width: 200, editRender: { name: 'ElInput' } }
+        { type: 'seq', title: '序号', width: 80 },
+        { field: 'name', title: '商品名称', minWidth: 140, editRender: { name: 'ElInput' } },
+        { field: 'nickname', title: '商品编码', width: 200, editRender: { name: 'ElInput' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', nickname: 'Nickname11' },
-        { id: 10002, name: 'Test2', nickname: '' }
+        { id: 10001, name: '无线蓝牙耳机', nickname: 'SKU-10001' },
+        { id: 10002, name: '机械键盘', nickname: '' }
       ]
     }
 

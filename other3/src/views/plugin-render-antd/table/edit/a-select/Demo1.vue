@@ -11,10 +11,10 @@
       :edit-config="{ trigger: 'click', mode: 'row', showStatus: true}"
       :data="tableData">
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="nameEditRender"></vxe-column>
-      <vxe-column title="下拉框" field="sex" width="200" :edit-render="sexEditRender"></vxe-column>
-      <vxe-column title="下拉框多选" field="sexList" width="200" :edit-render="sexListEditRender"></vxe-column>
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="nameEditRender"></vxe-column>
+      <vxe-column title="销售渠道" field="sex" width="200" :edit-render="sexEditRender"></vxe-column>
+      <vxe-column title="销售渠道（多选）" field="sexList" width="200" :edit-render="sexListEditRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -34,8 +34,8 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', sex: '1', sexList: [] },
-      { id: 10002, name: 'Test2', sex: '', sexList: ['0', '1'] }
+      { id: 10001, name: '无线蓝牙耳机', sex: '1', sexList: [] },
+      { id: 10002, name: '机械键盘', sex: '', sexList: ['0', '1'] }
     ]
 
     const nameEditRender: VxeColumnPropTypes.EditRender = {
@@ -45,8 +45,8 @@ export default Vue.extend({
     const sexEditRender: VxeColumnPropTypes.EditRender = {
       name: 'ASelect',
       options: [
-        { label: '男', value: '1' },
-        { label: '女', value: '0' }
+        { label: '线上', value: '1' },
+        { label: '线下', value: '0' }
       ]
     }
 
@@ -56,8 +56,8 @@ export default Vue.extend({
         mode: 'multiple'
       },
       options: [
-        { label: '男', value: '1' },
-        { label: '女', value: '0' }
+        { label: '线上', value: '1' },
+        { label: '线下', value: '0' }
       ]
     }
 
@@ -73,7 +73,7 @@ export default Vue.extend({
       const $table = this.$refs.tableRef as VxeTableInstance<RowVO>
       if ($table) {
         const record = {
-          flag: false
+          name: ''
         }
         const { row: newRow } = await $table.insert(record)
         $table.setEditRow(newRow)

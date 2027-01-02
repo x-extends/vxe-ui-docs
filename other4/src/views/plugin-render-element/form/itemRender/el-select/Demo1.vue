@@ -25,8 +25,8 @@ interface FormDataVO {
 const sexItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
   name: 'ElSelect',
   options: [
-    { label: '女', value: 'Women' },
-    { label: '男', value: 'Man' }
+    { label: '线下', value: '线下' },
+    { label: '线上', value: '线上' }
   ]
 })
 
@@ -36,8 +36,8 @@ const sexListItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
     multiple: true
   },
   options: [
-    { label: '女', value: 'Women' },
-    { label: '男', value: 'Man' }
+    { label: '线下', value: '线下' },
+    { label: '线上', value: '线上' }
   ]
 })
 
@@ -45,19 +45,19 @@ const typeItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
   name: 'ElSelect',
   optionGroups: [
     {
-      label: '分类1',
+      label: '数码产品',
       value: '1',
       options: [
-        { label: '跑步', value: '1-1' },
-        { label: '游泳', value: '1-2' }
+        { label: '手机', value: '1-1' },
+        { label: '笔记本', value: '1-2' }
       ]
     },
     {
-      label: '分类2',
+      label: '家用电器',
       value: '2',
       options: [
-        { label: '爬山', value: '2-1' },
-        { label: '徒步', value: '2-2' }
+        { label: '空调', value: '2-1' },
+        { label: '冰箱', value: '2-2' }
       ]
     }
   ]
@@ -70,19 +70,19 @@ const typeListItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
   },
   optionGroups: [
     {
-      label: '分类1',
+      label: '数码产品',
       value: '1',
       options: [
-        { label: '跑步', value: '1-1' },
-        { label: '游泳', value: '1-2' }
+        { label: '手机', value: '1-1' },
+        { label: '笔记本', value: '1-2' }
       ]
     },
     {
-      label: '分类2',
+      label: '家用电器',
       value: '2',
       options: [
-        { label: '爬山', value: '2-1' },
-        { label: '徒步', value: '2-2' }
+        { label: '空调', value: '2-1' },
+        { label: '冰箱', value: '2-2' }
       ]
     }
   ]
@@ -91,8 +91,8 @@ const typeListItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 130,
   data: {
-    name: 'test1',
-    nickname: 'Testing',
+    name: '无线蓝牙耳机',
+    nickname: 'SKU-10001',
     sex: '',
     sexList: [],
     type: '',
@@ -113,11 +113,11 @@ const formOptions = reactive<VxeFormProps<FormDataVO>>({
     ]
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: { name: 'AInput' } },
-    { field: 'sex', title: '下拉框', span: 24, itemRender: sexItemRender },
-    { field: 'sexList', title: '下拉框多选', span: 24, itemRender: sexListItemRender },
-    { field: 'type', title: '下拉框分组', span: 24, itemRender: typeItemRender },
-    { field: 'typeList', title: '下拉框分组多选', span: 24, itemRender: typeListItemRender },
+    { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'ElInput' } },
+    { field: 'sex', title: '销售渠道', span: 24, itemRender: sexItemRender },
+    { field: 'sexList', title: '销售渠道（多选）', span: 24, itemRender: sexListItemRender },
+    { field: 'type', title: '商品品类', span: 24, itemRender: typeItemRender },
+    { field: 'typeList', title: '商品品类（多选）', span: 24, itemRender: typeListItemRender },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

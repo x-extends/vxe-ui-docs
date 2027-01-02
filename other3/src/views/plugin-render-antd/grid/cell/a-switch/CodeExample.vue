@@ -2,7 +2,8 @@
   <div>
     <CodeLight path="plugin-render-antd/grid/cell/a-switch/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="a-switch">
+        <vxe-tip status="primary" title="ASwitch">
+          使用 cellRender 配置 ASwitch 渲染单元格
         </vxe-tip>
       </template>
     </CodeLight>

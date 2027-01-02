@@ -3,11 +3,11 @@
     <vxe-form
       title-width="120"
       :data="formData">
-      <vxe-form-item title="名称" field="name" span="24" :item-render="{ name: 'AInput' }"></vxe-form-item>
-      <vxe-form-item title="下拉框" field="sex" span="24" :item-render="sexItemRender"></vxe-form-item>
-      <vxe-form-item title="下拉框多选" field="sexList" span="24" :item-render="sexListItemRender"></vxe-form-item>
-      <vxe-form-item title="下拉框分组" field="type" span="24" :item-render="typeItemRender"></vxe-form-item>
-      <vxe-form-item title="下拉框分组多选" field="typeList" span="24" :item-render="typeListItemRender"></vxe-form-item>
+      <vxe-form-item title="商品名称" field="name" span="24" :item-render="{ name: 'AInput' }"></vxe-form-item>
+      <vxe-form-item title="销售渠道" field="sex" span="24" :item-render="sexItemRender"></vxe-form-item>
+      <vxe-form-item title="销售渠道（多选）" field="sexList" span="24" :item-render="sexListItemRender"></vxe-form-item>
+      <vxe-form-item title="商品品类" field="type" span="24" :item-render="typeItemRender"></vxe-form-item>
+      <vxe-form-item title="商品品类（多选）" field="typeList" span="24" :item-render="typeListItemRender"></vxe-form-item>
       <vxe-form-item align="center" span="24">
         <template #default>
           <a-button html-type="reset">重置</a-button>
@@ -34,8 +34,8 @@ interface FormDataVO {
 export default Vue.extend({
   data () {
     const formData:FormDataVO = {
-      name: 'test1',
-      nickname: 'Testing',
+      name: '无线蓝牙耳机',
+      nickname: 'SKU-10001',
       sex: '',
       sexList: [],
       type: '',
@@ -45,8 +45,8 @@ export default Vue.extend({
     const sexItemRender: VxeFormItemPropTypes.ItemRender = {
       name: 'ASelect',
       options: [
-        { label: '女', value: 'Women' },
-        { label: '男', value: 'Man' }
+        { label: '线下', value: '线下' },
+        { label: '线上', value: '线上' }
       ]
     }
 
@@ -56,8 +56,8 @@ export default Vue.extend({
         mode: 'multiple'
       },
       options: [
-        { label: '女', value: 'Women' },
-        { label: '男', value: 'Man' }
+        { label: '线下', value: '线下' },
+        { label: '线上', value: '线上' }
       ]
     }
 
@@ -65,19 +65,19 @@ export default Vue.extend({
       name: 'ASelect',
       optionGroups: [
         {
-          label: '分类1',
+          label: '数码产品',
           value: '1',
           options: [
-            { label: '跑步', value: '1-1' },
-            { label: '游泳', value: '1-2' }
+            { label: '手机', value: '1-1' },
+            { label: '笔记本', value: '1-2' }
           ]
         },
         {
-          label: '分类2',
+          label: '家用电器',
           value: '2',
           options: [
-            { label: '爬山', value: '2-1' },
-            { label: '徒步', value: '2-2' }
+            { label: '空调', value: '2-1' },
+            { label: '冰箱', value: '2-2' }
           ]
         }
       ]
@@ -90,19 +90,19 @@ export default Vue.extend({
       },
       optionGroups: [
         {
-          label: '分类1',
+          label: '数码产品',
           value: '1',
           options: [
-            { label: '跑步', value: '1-1' },
-            { label: '游泳', value: '1-2' }
+            { label: '手机', value: '1-1' },
+            { label: '笔记本', value: '1-2' }
           ]
         },
         {
-          label: '分类2',
+          label: '家用电器',
           value: '2',
           options: [
-            { label: '爬山', value: '2-1' },
-            { label: '徒步', value: '2-2' }
+            { label: '空调', value: '2-1' },
+            { label: '冰箱', value: '2-2' }
           ]
         }
       ]

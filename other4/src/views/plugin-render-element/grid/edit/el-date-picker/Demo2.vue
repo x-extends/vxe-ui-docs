@@ -47,15 +47,15 @@ const gridOptions: VxeGridProps<RowVO> = {
   },
   columns: [
     { type: 'checkbox', width: 60 },
-    { type: 'seq', title: 'Number', width: 80 },
-    { field: 'name', title: 'Name', minWidth: 140, editRender: { name: 'ElInput' } },
-    { field: 'date1', title: '日期', width: 200, editRender: { autoFocus: true }, slots: { edit: 'edit_date1' } },
-    { field: 'date2', title: '日期带时间', width: 220, editRender: { autoFocus: true }, slots: { edit: 'edit_date2' } }
+    { type: 'seq', title: '序号', width: 80 },
+    { field: 'name', title: '商品名称', minWidth: 140, editRender: { name: 'ElInput' } },
+    { field: 'date1', title: '上架日期', width: 200, editRender: { autoFocus: true }, slots: { edit: 'edit_date1' } },
+    { field: 'date2', title: '创建时间', width: 220, editRender: { autoFocus: true }, slots: { edit: 'edit_date2' } }
 
   ],
   data: [
-    { id: 10001, name: 'Test1', date1: '', date2: '' },
-    { id: 10002, name: 'Test2', date1: '2018-01-01', date2: '2018-01-01 10:10:30' }
+    { id: 10001, name: '无线蓝牙耳机', date1: '', date2: '' },
+    { id: 10002, name: '机械键盘', date1: '2018-01-01', date2: '2018-01-01 10:10:30' }
   ]
 }
 

@@ -21,11 +21,11 @@ interface FormDataVO {
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     remark: ''
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: { name: 'VxeInput' } },
+    { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'VxeInput' } },
     { field: 'remark', title: '富文本', span: 24, itemRender: { name: 'WangEditor' } },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]

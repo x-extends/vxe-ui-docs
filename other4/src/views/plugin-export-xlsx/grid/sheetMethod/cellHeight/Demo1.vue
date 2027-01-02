@@ -35,24 +35,24 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   columns: [
     { field: 'seq', type: 'seq', width: 70 },
     {
-      title: '分组1',
+      title: '商品信息',
       children: [
-        { field: 'name', title: 'Name' },
-        { field: 'role', title: 'Role' }
+        { field: 'name', title: '商品名称' },
+        { field: 'role', title: '商品分类' }
       ]
     },
-    { field: 'sex', title: 'Sex' },
-    { field: 'no1', title: 'NO1' },
-    { field: 'no2', title: 'NO2 String', cellType: 'string' }
+    { field: 'sex', title: '销售渠道' },
+    { field: 'no1', title: '订单编号' },
+    { field: 'no2', title: '订单编号（文本）', cellType: 'string' }
   ],
   data: [
-    { id: 10001, name: '张三', role: 'Develop', sex: 'Man', no1: '028', no2: '028' },
-    { id: 10002, name: '李四', role: '研发', sex: 'Women', no1: '220', no2: '220' },
-    { id: 10003, name: '王五', role: '产品经理', sex: 'Man', no1: '003200', no2: '003200' },
-    { id: 10004, name: '老六', role: 'Designer', sex: 'Women', no1: '02040', no2: '02040' }
+    { id: 10001, name: '无线蓝牙耳机', role: '数码', sex: '线上', no1: '028', no2: '028' },
+    { id: 10002, name: '机械键盘', role: '家电', sex: '线下', no1: '220', no2: '220' },
+    { id: 10003, name: '4K 显示器', role: '食品', sex: '线上', no1: '003200', no2: '003200' },
+    { id: 10004, name: '智能手表', role: '家居', sex: '线下', no1: '02040', no2: '02040' }
   ],
   footerData: [
-    { seq: '合计', name: '12人', no1: '356' }
+    { seq: '合计', name: '共 4 款', no1: '356' }
   ]
 })
 

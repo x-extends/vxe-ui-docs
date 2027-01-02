@@ -52,23 +52,23 @@ export default Vue.extend({
       titleBackground: false,
       titleAlign: 'right',
       data: {
-        name: 'test1',
-        nickname: 'Testing',
+        name: '无线蓝牙耳机',
+        nickname: 'SKU-10001',
         num: 4236985.3,
         integer: 100000,
         float: 31200.33,
         amount: 100000,
-        address: '广东省深圳市'
+        address: '广东广州深圳市'
       },
       items: [
         {
           span: 24,
           children: [
-            { field: 'name', title: '名称', span: 12, itemRender: {}, slots: { default: 'nameDefault' } },
-            { field: 'num', title: '数字', span: 12, itemRender: {}, slots: { default: 'numDefault' } }
+            { field: 'name', title: '商品名称', span: 12, itemRender: {}, slots: { default: 'nameDefault' } },
+            { field: 'num', title: '库存数量', span: 12, itemRender: {}, slots: { default: 'numDefault' } }
           ]
         },
-        { field: 'address', title: '文本域', span: 24, itemRender: {}, slots: { default: 'addressDefault' } },
+        { field: 'address', title: '发货地址', span: 24, itemRender: {}, slots: { default: 'addressDefault' } },
         { align: 'center', span: 24, slots: { default: 'action' } }
       ],
       rules: {

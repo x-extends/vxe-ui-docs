@@ -9,7 +9,7 @@
       :edit-config="editConfig"
       :edit-rules="editRules"
       :data="tableData">
-      <vxe-column field="mobile" title="Number" :edit-render="mobileEditRender"></vxe-column>
+      <vxe-column field="mobile" title="手机号" :edit-render="mobileEditRender"></vxe-column>
       <vxe-column field="email" title="邮箱" :edit-render="emailEditRender"></vxe-column>
       <vxe-column field="idCard" title="身份证号码" :edit-render="idCardEditRender"></vxe-column>
       <vxe-column field="ipAddress" title="IP 地址" :edit-render="ipAddressEditRender"></vxe-column>

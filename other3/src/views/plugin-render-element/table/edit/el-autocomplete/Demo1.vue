@@ -11,9 +11,9 @@
       :edit-config="{ trigger: 'click', mode: 'row'}"
       :data="tableData">
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="{ name: 'ElInput' }"></vxe-column>
-      <vxe-column title="自动补全输入" field="role" width="200" :edit-render="roleEditRender"></vxe-column>
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="{ name: 'ElInput' }"></vxe-column>
+      <vxe-column title="商品分类" field="role" width="200" :edit-render="roleEditRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -32,15 +32,15 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', role: '' },
-      { id: 10002, name: 'Test2', role: 'Develop' }
+      { id: 10001, name: '无线蓝牙耳机', role: '' },
+      { id: 10002, name: '机械键盘', role: '数码' }
     ]
 
     const restaurants = [
-      { value: 'Designer', name: 'Designer' },
-      { value: 'Develop', name: 'Develop' },
-      { value: 'Test', name: 'Test' },
-      { value: 'PM', name: 'PM' }
+      { value: '家居', name: '家居' },
+      { value: '数码', name: '数码' },
+      { value: '服饰', name: '服饰' },
+      { value: '食品', name: '食品' }
     ]
 
     const roleEditRender: VxeColumnPropTypes.EditRender = {
@@ -67,7 +67,7 @@ export default Vue.extend({
       const $table = this.$refs.tableRef as VxeTableInstance<RowVO>
       if ($table) {
         const record = {
-          flag: false
+          name: ''
         }
         const { row: newRow } = await $table.insert(record)
         $table.setEditRow(newRow)

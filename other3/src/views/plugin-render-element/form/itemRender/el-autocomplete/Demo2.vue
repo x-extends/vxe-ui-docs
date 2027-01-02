@@ -29,16 +29,16 @@ interface FormDataVO {
 export default Vue.extend({
   data () {
     const restaurants = [
-      { value: 'Designer', name: 'Designer' },
-      { value: 'Develop', name: 'Develop' },
-      { value: 'Test', name: 'Test' },
-      { value: 'PM', name: 'PM' }
+      { value: '家居', name: '家居' },
+      { value: '数码', name: '数码' },
+      { value: '服饰', name: '服饰' },
+      { value: '食品', name: '食品' }
     ]
 
     const formOptions: VxeFormProps<FormDataVO> = {
       titleWidth: 120,
       data: {
-        name: 'test1',
+        name: '无线蓝牙耳机',
         role: ''
       },
       rules: {
@@ -47,8 +47,8 @@ export default Vue.extend({
         ]
       },
       items: [
-        { field: 'name', title: '名称', span: 24, itemRender: {}, slots: { default: 'name' } },
-        { field: 'role', title: '自动补全输入', span: 24, itemRender: {}, slots: { default: 'role' } },
+        { field: 'name', title: '商品名称', span: 24, itemRender: {}, slots: { default: 'name' } },
+        { field: 'role', title: '商品分类', span: 24, itemRender: {}, slots: { default: 'role' } },
         { align: 'center', span: 24, slots: { default: 'action' } }
       ]
     }

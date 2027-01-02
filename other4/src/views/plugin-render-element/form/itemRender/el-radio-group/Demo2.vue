@@ -29,22 +29,22 @@ interface FormDataVO {
 }
 
 const hobbies1Options = ref([
-  { label: '爬山', value: '1' },
-  { label: '干架', value: '2' },
-  { label: '干饭', value: '3' },
-  { label: '游泳', value: '4' },
-  { label: '跑步', value: '5' }
+  { label: '空调', value: '1' },
+  { label: '平板', value: '2' },
+  { label: '耳机', value: '3' },
+  { label: '笔记本', value: '4' },
+  { label: '手机', value: '5' }
 ])
 
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     hobbies1: ''
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: {}, slots: { default: 'name' } },
-    { field: 'hobbies1', title: '单选框', span: 24, itemRender: {}, slots: { default: 'hobbies1' } },
+    { field: 'name', title: '商品名称', span: 24, itemRender: {}, slots: { default: 'name' } },
+    { field: 'hobbies1', title: '商品品类', span: 24, itemRender: {}, slots: { default: 'hobbies1' } },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

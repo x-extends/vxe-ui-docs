@@ -30,13 +30,13 @@ export default Vue.extend({
       },
       columns: [
         { type: 'checkbox', width: 60 },
-        { type: 'seq', title: 'Number', width: 80 },
-        { field: 'name', title: 'Name', minWidth: 140 },
+        { type: 'seq', title: '序号', width: 80 },
+        { field: 'name', title: '商品名称', minWidth: 140 },
         { field: 'num', title: '评分', width: 200, cellRender: { name: 'ElRate' } }
       ],
       data: [
-        { id: 10001, name: 'Test1', num: 3 },
-        { id: 10002, name: 'Test2', num: 2 }
+        { id: 10001, name: '无线蓝牙耳机', num: 3 },
+        { id: 10002, name: '机械键盘', num: 2 }
       ]
     }
 
@@ -49,7 +49,7 @@ export default Vue.extend({
       const $grid = this.$refs.gridRef as VxeGridInstance<RowVO>
       if ($grid) {
         const record = {
-          flag: false
+          name: ''
         }
         const { row: newRow } = await $grid.insert(record)
         $grid.setEditRow(newRow)

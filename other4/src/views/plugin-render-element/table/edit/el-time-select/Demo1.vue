@@ -12,9 +12,9 @@
       :data="tableData"
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="{ name: 'ElInput' }"></vxe-column>
-      <vxe-column title="时间选择" field="time" width="200" :edit-render="{ name: 'ElTimeSelect' }"></vxe-column>
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="{ name: 'ElInput' }"></vxe-column>
+      <vxe-column title="上架时间" field="time" width="200" :edit-render="{ name: 'ElTimeSelect' }"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -33,15 +33,15 @@ interface RowVO {
 const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', time: '' },
-  { id: 10002, name: 'Test2', time: '10:30' }
+  { id: 10001, name: '无线蓝牙耳机', time: '' },
+  { id: 10002, name: '机械键盘', time: '10:30' }
 ])
 
 const insertEvent = async () => {
   const $table = tableRef.value
   if ($table) {
     const record = {
-      flag: false
+      name: ''
     }
     const { row: newRow } = await $table.insert(record)
     $table.setEditRow(newRow)

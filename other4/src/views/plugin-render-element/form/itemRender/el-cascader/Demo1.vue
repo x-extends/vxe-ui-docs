@@ -55,7 +55,7 @@ const regionItemRender = reactive<VxeFormItemPropTypes.ItemRender>({
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     region: []
   },
   rules: {
@@ -64,8 +64,8 @@ const formOptions = reactive<VxeFormProps<FormDataVO>>({
     ]
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: { name: 'ElInput' } },
-    { field: 'region', title: '级联选择', span: 24, itemRender: regionItemRender },
+    { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'ElInput' } },
+    { field: 'region', title: '发货地区', span: 24, itemRender: regionItemRender },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

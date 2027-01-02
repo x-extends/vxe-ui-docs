@@ -12,8 +12,8 @@
       :data="tableData"
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="{ autoFocus: true }">
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="{ autoFocus: true }">
         <template #edit="{ row }">
           <el-input v-model="row.name"></el-input>
         </template>
@@ -21,7 +21,7 @@
           <span>{{ row.name }}</span>
         </template>
       </vxe-column>
-      <vxe-column title="日期" field="date1" width="200" :edit-render="{ autoFocus: true }">
+      <vxe-column title="上架日期" field="date1" width="200" :edit-render="{ autoFocus: true }">
         <template #edit="{ row }">
           <el-date-picker v-model="row.date1" type="date" value-format="YYYY-MM-DD"></el-date-picker>
         </template>
@@ -29,7 +29,7 @@
           <span>{{ row.date1 }}</span>
         </template>
       </vxe-column>
-      <vxe-column title="日期带时间" field="date2" width="200" :edit-render="{ autoFocus: true }">
+      <vxe-column title="创建时间" field="date2" width="200" :edit-render="{ autoFocus: true }">
         <template #edit="{ row }">
           <el-date-picker v-model="row.date2" type="datetime" value-format="YYYY-MM-DD HH:mm:ss"></el-date-picker>
         </template>
@@ -56,15 +56,17 @@ interface RowVO {
 const tableRef = ref<VxeTableInstance<RowVO>>()
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', date1: '', date2: '' },
-  { id: 10002, name: 'Test2', date1: '2018-01-01', date2: '2018-01-01 10:10:30' }
+  { id: 10001, name: '无线蓝牙耳机', date1: '', date2: '' },
+  { id: 10002, name: '机械键盘', date1: '2018-01-01', date2: '2018-01-01 10:10:30' }
 ])
 
 const insertEvent = async () => {
   const $table = tableRef.value
   if ($table) {
     const record = {
-      flag: false
+      name: '',
+      date1: '',
+      date2: ''
     }
     const { row: newRow } = await $table.insert(record)
     $table.setEditRow(newRow)

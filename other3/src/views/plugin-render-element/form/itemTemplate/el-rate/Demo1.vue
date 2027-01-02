@@ -3,7 +3,7 @@
     <vxe-form
       title-width="120"
       :data="formData">
-      <vxe-form-item title="名称" field="name" span="24" :item-render="{ name: 'ElInput' }"></vxe-form-item>
+      <vxe-form-item title="商品名称" field="name" span="24" :item-render="{ name: 'ElInput' }"></vxe-form-item>
       <vxe-form-item title="评分" field="num" span="24" :item-render="{ name: 'ElRate' }"></vxe-form-item>
       <vxe-form-item align="center" span="24">
         <template #default>
@@ -26,7 +26,7 @@ interface FormDataVO {
 export default Vue.extend({
   data () {
     const formData: FormDataVO = {
-      name: 'test1',
+      name: '无线蓝牙耳机',
       num: 4
     }
 

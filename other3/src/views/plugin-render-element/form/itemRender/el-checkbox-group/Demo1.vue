@@ -23,23 +23,23 @@ export default Vue.extend({
     const hobbies1ItemRender: VxeFormItemPropTypes.ItemRender = {
       name: 'ElCheckboxGroup',
       options: [
-        { label: '爬山', value: '1' },
-        { label: '干架', value: '2' },
-        { label: '干饭', value: '3' },
-        { label: '游泳', value: '4' },
-        { label: '跑步', value: '5' }
+        { label: '空调', value: '1' },
+        { label: '平板', value: '2' },
+        { label: '耳机', value: '3' },
+        { label: '笔记本', value: '4' },
+        { label: '手机', value: '5' }
       ]
     }
 
     const formOptions: VxeFormProps<FormDataVO> = {
       titleWidth: 120,
       data: {
-        name: 'test1',
+        name: '无线蓝牙耳机',
         hobbiesList: []
       },
       items: [
-        { field: 'name', title: '名称', span: 24, itemRender: { name: 'ElInput' } },
-        { field: 'hobbiesList', title: '复选框', span: 24, itemRender: hobbies1ItemRender },
+        { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'ElInput' } },
+        { field: 'hobbiesList', title: '商品品类（多选）', span: 24, itemRender: hobbies1ItemRender },
         { align: 'center', span: 24, slots: { default: 'action' } }
       ]
     }

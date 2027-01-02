@@ -35,14 +35,14 @@
 - [vxe-date-picker](/v4/references/date-picker.md): DatePicker 日期选择：日期/日期范围选择器、时间面板
 - [vxe-upload](/v4/references/upload.md): Upload 上传：文件上传、拖拽上传、图片上传
 - [vxe-tree-select](/v4/references/tree-select.md): TreeSelect 下拉树选择：下拉树选择、树形下拉
-- [vxe-table-select](/v4/references/table-select.md): TableSelect 下拉表格选择：下拉表格选择、表格型下拉
+- [vxe-table-select](/v4/references/table-select.md): TableSelec·t 下拉表格选择：下拉表格选择、表格型下拉
 - [vxe-icon-picker](/v4/references/icon-picker.md): IconPicker 图标选择：图标选择器面板
 - [vxe-segmented](/v4/references/segmented.md): Segmented 分段器：分段控制器、选项切换
 
 ## 数据展示
 
-- [vxe-table](/v4/references/table.md): Table 表格：数据表格、列定义、排序/筛选/编辑/树/展开
-- [vxe-grid](/v4/references/grid.md): Grid 配置式表格：配置式数据网格（表单/工具栏/代理/分页/导出集成）
+- [vxe-table](/v4/references/table.md): Table 表格：基础表格、列定义、排序/筛选/编辑/树/展开
+- [vxe-grid](/v4/references/grid.md): Grid 配置式表格：配置式高级表格（表单/工具栏/代理/分页/导出集成）
 - [vxe-gantt](/v4/references/gantt.md): Gantt 甘特图：甘特图、项目排期、任务条、里程碑
 - [vxe-list](/v4/references/list.md): List 列表：虚拟列表、大数据量列表
 - [vxe-tree](/v4/references/tree.md): Tree 树：树形控件、树节点、懒加载

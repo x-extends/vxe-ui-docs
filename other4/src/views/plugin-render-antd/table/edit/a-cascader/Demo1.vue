@@ -12,9 +12,9 @@
       :data="tableData"
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="{ name: 'AInput' }"></vxe-column>
-      <vxe-column title="级联选择" field="region" width="200" :edit-render="regionEditRender"></vxe-column>
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="{ name: 'AInput' }"></vxe-column>
+      <vxe-column title="发货地区" field="region" width="200" :edit-render="regionEditRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -67,15 +67,15 @@ const regionEditRender = reactive<VxeColumnPropTypes.EditRender>({
 })
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', region: [] },
-  { id: 10002, name: 'Test2', region: [21, 24] }
+  { id: 10001, name: '无线蓝牙耳机', region: [] },
+  { id: 10002, name: '机械键盘', region: [21, 24] }
 ])
 
 const insertEvent = async () => {
   const $table = tableRef.value
   if ($table) {
     const record = {
-      flag: false
+      name: ''
     }
     const { row: newRow } = await $table.insert(record)
     $table.setEditRow(newRow)

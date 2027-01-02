@@ -36,19 +36,19 @@ const fetchApi = (currentPage: number, pageSize: number) => {
   return new Promise(resolve => {
     setTimeout(() => {
       const list = [
-        { id: 10001, name: 'Test1', nickname: 'T1', role: 'Develop', sex: 'Man', age: 28, address: 'Shenzhen' },
-        { id: 10002, name: 'Test2', nickname: 'T2', role: 'Test', sex: 'Women', age: 22, address: 'Guangzhou' },
-        { id: 10003, name: 'Test3', nickname: 'T3', role: 'PM', sex: 'Man', age: 32, address: 'Shanghai' },
-        { id: 10004, name: 'Test4', nickname: 'T4', role: 'Designer', sex: 'Women', age: 23, address: 'Shenzhen' },
-        { id: 10005, name: 'Test5', nickname: 'T5', role: 'Develop', sex: 'Women', age: 30, address: 'Shanghai' },
-        { id: 10006, name: 'Test6', nickname: 'T6', role: 'Designer', sex: 'Women', age: 21, address: 'Shenzhen' },
-        { id: 10007, name: 'Test7', nickname: 'T7', role: 'Test', sex: 'Man', age: 29, address: 'test abc' },
-        { id: 10008, name: 'Test8', nickname: 'T8', role: 'Develop', sex: 'Man', age: 35, address: 'Shenzhen' },
-        { id: 10009, name: 'Test9', nickname: 'T9', role: 'Develop', sex: 'Man', age: 35, address: 'Shenzhen' },
-        { id: 100010, name: 'Test10', nickname: 'T10', role: 'Develop', sex: 'Man', age: 35, address: 'Guangzhou' },
-        { id: 100011, name: 'Test11', nickname: 'T11', role: 'Test', sex: 'Women', age: 26, address: 'test abc' },
-        { id: 100012, name: 'Test12', nickname: 'T12', role: 'Develop', sex: 'Man', age: 34, address: 'Guangzhou' },
-        { id: 100013, name: 'Test13', nickname: 'T13', role: 'Test', sex: 'Women', age: 22, address: 'Shenzhen' }
+        { id: 10001, name: '无线蓝牙耳机', nickname: 'SKU-10001', role: '数码', sex: '线上', age: 28, address: '广东深圳' },
+        { id: 10002, name: '机械键盘', nickname: 'SKU-10002', role: '服饰', sex: '线下', age: 22, address: '广东广州' },
+        { id: 10003, name: '4K 显示器', nickname: 'SKU-10003', role: '食品', sex: '线上', age: 32, address: '上海' },
+        { id: 10004, name: '智能手表', nickname: 'SKU-10004', role: '家居', sex: '线下', age: 23, address: '广东深圳' },
+        { id: 10005, name: '便携音箱', nickname: 'SKU-10005', role: '数码', sex: '线下', age: 30, address: '上海' },
+        { id: 10006, name: '移动电源', nickname: 'SKU-10006', role: '家居', sex: '线下', age: 21, address: '广东深圳' },
+        { id: 10007, name: '车载支架', nickname: 'SKU-10007', role: '服饰', sex: '线上', age: 29, address: '浙江杭州' },
+        { id: 10008, name: '智能台灯', nickname: 'SKU-10008', role: '数码', sex: '线上', age: 35, address: '广东深圳' },
+        { id: 10009, name: '空气净化器', nickname: 'SKU-10009', role: '数码', sex: '线上', age: 35, address: '广东深圳' },
+        { id: 100010, name: '扫地机器人', nickname: 'SKU-100010', role: '数码', sex: '线上', age: 35, address: '广东广州' },
+        { id: 100011, name: '电动牙刷', nickname: 'SKU-100011', role: '服饰', sex: '线下', age: 26, address: '浙江杭州' },
+        { id: 100012, name: '加湿器', nickname: 'SKU-100012', role: '数码', sex: '线上', age: 34, address: '广东广州' },
+        { id: 100013, name: '蓝牙音箱', nickname: 'SKU-100013', role: '服饰', sex: '线下', age: 22, address: '广东深圳' }
       ]
       resolve({
         page: {
@@ -154,10 +154,10 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   columns: [
     { type: 'checkbox', width: 50 },
     { type: 'seq', width: 70 },
-    { field: 'name', title: 'Name', editRender: { autofocus: '.vxe-input--inner' }, slots: { edit: 'name_edit' } },
-    { field: 'nickname', title: 'Nickname', editRender: {}, slots: { edit: 'nickname_edit' } },
-    { field: 'role', title: 'Role', editRender: {}, slots: { edit: 'role_edit' } },
-    { field: 'address', title: 'Address', showOverflow: true, editRender: {}, slots: { edit: 'address_edit' } }
+    { field: 'name', title: '商品名称', editRender: { autofocus: '.vxe-input--inner' }, slots: { edit: 'name_edit' } },
+    { field: 'nickname', title: '商品编码', editRender: {}, slots: { edit: 'nickname_edit' } },
+    { field: 'role', title: '商品分类', editRender: {}, slots: { edit: 'role_edit' } },
+    { field: 'address', title: '发货地', showOverflow: true, editRender: {}, slots: { edit: 'address_edit' } }
   ]
 })
 </script>

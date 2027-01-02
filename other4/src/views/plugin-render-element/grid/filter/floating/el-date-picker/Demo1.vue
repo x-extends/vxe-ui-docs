@@ -45,7 +45,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     { type: 'seq', width: 80 },
     {
       field: 'name',
-      title: 'Name',
+      title: '商品名称',
       minWidth: 140,
       filters: [
         { data: '' }
@@ -54,7 +54,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       field: 'date1',
-      title: '日期',
+      title: '上架日期',
       minWidth: 200,
       filters: [
         { data: '' }
@@ -63,7 +63,7 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     },
     {
       field: 'date2',
-      title: '日期带时间',
+      title: '创建时间',
       minWidth: 200,
       filters: [
         { data: '' }
@@ -72,9 +72,9 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
     }
   ],
   data: [
-    { id: 10001, name: 'Test1', date1: '', date2: '' },
-    { id: 10002, name: 'Test2', date1: '2018-01-01', date2: '2018-01-02 10:10:30' },
-    { id: 10002, name: 'Test2', date1: '2018-01-04', date2: '2018-01-10 10:10:30' }
+    { id: 10001, name: '无线蓝牙耳机', date1: '', date2: '' },
+    { id: 10002, name: '机械键盘', date1: '2018-01-01', date2: '2018-01-02 10:10:30' },
+    { id: 10003, name: '机械键盘', date1: '2018-01-04', date2: '2018-01-10 10:10:30' }
   ]
 })
 </script>

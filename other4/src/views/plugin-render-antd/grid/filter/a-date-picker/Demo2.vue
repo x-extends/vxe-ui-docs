@@ -1,0 +1,101 @@
+<template>
+  <div>
+    <vxe-grid ref="gridRef" v-bind="gridOptions">
+      <template #date1Filter="{ column }">
+        <div v-for="(option, index) in column.filters" :key="index">
+          <a-date-picker v-model:value="option.data" value-format="YYYY-MM-DD" @change="changeFilterOption(option)"></a-date-picker>
+        </div>
+      </template>
+
+      <template #date2Filter="{ column }">
+        <div v-for="(option, index) in column.filters" :key="index">
+          <a-date-picker v-model:value="option.data" show-time value-format="YYYY-MM-DD HH:mm:ss" @change="changeFilterOption(option)"></a-date-picker>
+        </div>
+      </template>
+    </vxe-grid>
+  </div>
+</template>
+
+<script lang="ts" setup>
+import { ref, reactive } from 'vue'
+import type { VxeGridInstance, VxeGridProps, VxeColumnPropTypes } from 'vxe-table'
+
+interface RowVO {
+  id: number
+  name: string
+  date1: string
+  date2: string
+}
+
+const gridRef = ref<VxeGridInstance<RowVO>>()
+
+const nameFilterRender = reactive<VxeColumnPropTypes.FilterRender>({
+  name: 'AInput'
+})
+
+const gridOptions = reactive<VxeGridProps<RowVO>>({
+  border: true,
+  height: 400,
+  columns: [
+    { type: 'checkbox', width: 60 },
+    { type: 'seq', width: 80 },
+    {
+      field: 'name',
+      title: '商品名称',
+      minWidth: 140,
+      filters: [
+        { data: '' }
+      ],
+      filterRender: nameFilterRender
+    },
+    {
+      field: 'date1',
+      title: '上架日期',
+      minWidth: 200,
+      filters: [
+        { data: '' }
+      ],
+      filterMethod ({ option, row, column }) {
+        if (option.data) {
+          return row[column.field] === option.data
+        }
+        return true
+      },
+      filterRender: {},
+      slots: {
+        filter: 'date1Filter'
+      }
+    },
+    {
+      field: 'date2',
+      title: '创建时间',
+      minWidth: 200,
+      filters: [
+        { data: '' }
+      ],
+      filterMethod ({ option, row, column }) {
+        if (option.data) {
+          return row[column.field] === option.data
+        }
+        return true
+      },
+      filterRender: {},
+      slots: {
+        filter: 'date2Filter'
+      }
+    }
+  ],
+  data: [
+    { id: 10001, name: '无线蓝牙耳机', date1: '', date2: '' },
+    { id: 10002, name: '机械键盘', date1: '2018-01-01', date2: '2018-01-02 10:10:30' },
+    { id: 10003, name: '机械键盘', date1: '2018-01-04', date2: '2018-01-10 10:10:30' }
+  ]
+})
+
+const changeFilterOption = (option: VxeColumnPropTypes.FilterItem) => {
+  const $grid = gridRef.value
+  if ($grid) {
+    $grid.updateFilterOptionStatus(option, !!option.data)
+  }
+}
+</script>

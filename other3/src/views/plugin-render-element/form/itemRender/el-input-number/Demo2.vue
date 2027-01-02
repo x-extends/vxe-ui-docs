@@ -31,7 +31,7 @@ export default Vue.extend({
     const formOptions: VxeFormProps<FormDataVO> = {
       titleWidth: 120,
       data: {
-        name: 'test1',
+        name: '无线蓝牙耳机',
         num: null
       },
       rules: {
@@ -40,8 +40,8 @@ export default Vue.extend({
         ]
       },
       items: [
-        { field: 'name', title: '名称', span: 24, itemRender: {}, slots: { default: 'name' } },
-        { field: 'num', title: '数值输入', span: 24, itemRender: {}, slots: { default: 'num' } },
+        { field: 'name', title: '商品名称', span: 24, itemRender: {}, slots: { default: 'name' } },
+        { field: 'num', title: '库存数量', span: 24, itemRender: {}, slots: { default: 'num' } },
         { align: 'center', span: 24, slots: { default: 'action' } }
       ]
     }

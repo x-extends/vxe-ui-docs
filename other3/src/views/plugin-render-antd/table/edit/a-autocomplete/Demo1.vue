@@ -11,9 +11,9 @@
       :edit-config="{ trigger: 'click', mode: 'row'}"
       :data="tableData">
       <vxe-column type="checkbox" width="60"></vxe-column>
-      <vxe-column type="seq" title="Number" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :edit-render="{ name: 'AInput' }"></vxe-column>
-      <vxe-column title="自动补全输入" field="role" width="200" :edit-render="roleEditRender"></vxe-column>
+      <vxe-column type="seq" title="序号" width="80"></vxe-column>
+      <vxe-column title="商品名称" field="name" min-width="140" :edit-render="{ name: 'AInput' }"></vxe-column>
+      <vxe-column title="商品分类" field="role" width="200" :edit-render="roleEditRender"></vxe-column>
     </vxe-table>
   </div>
 </template>
@@ -32,11 +32,11 @@ interface RowVO {
 export default Vue.extend({
   data () {
     const tableData: RowVO[] = [
-      { id: 10001, name: 'Test1', role: '' },
-      { id: 10002, name: 'Test2', role: 'Develop' }
+      { id: 10001, name: '无线蓝牙耳机', role: '' },
+      { id: 10002, name: '机械键盘', role: '数码' }
     ]
 
-    const restaurants = ['Designer', 'Develop', 'Test', 'PM']
+    const restaurants = ['家居', '数码', '服饰', '食品']
 
     const roleEditRender: VxeColumnPropTypes.EditRender & { props: any } = {
       name: 'AAutoComplete',
@@ -61,7 +61,7 @@ export default Vue.extend({
       const $table = this.$refs.tableRef as VxeTableInstance<RowVO>
       if ($table) {
         const record = {
-          flag: false
+          name: ''
         }
         const { row: newRow } = await $table.insert(record)
         $table.setEditRow(newRow)

@@ -2,16 +2,16 @@
   <div>
     <CodeLight path="plugin-render-element/grid/edit/el-select/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="el-select">
-          使用配置式
+        <vxe-tip status="primary" title="ElSelect">
+          使用 editRender 配置 ElSelect 编辑组件
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="plugin-render-element/grid/edit/el-select/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          使用插槽式
+        <vxe-tip status="primary" title="ElSelect">
+          使用插槽渲染 ElSelect 编辑组件
         </vxe-tip>
       </template>
     </CodeLight>

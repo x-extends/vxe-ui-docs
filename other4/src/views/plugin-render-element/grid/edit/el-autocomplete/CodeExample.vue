@@ -2,16 +2,16 @@
   <div>
     <CodeLight path="plugin-render-element/grid/edit/el-autocomplete/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="el-autocomplete">
-          使用配置式
+        <vxe-tip status="primary" title="ElAutocomplete">
+          使用 editRender 配置 ElAutocomplete 编辑组件
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="plugin-render-element/grid/edit/el-autocomplete/Demo2">
       <template #tip>
-        <vxe-tip status="primary" title="el-autocomplete">
-          使用插槽式
+        <vxe-tip status="primary" title="ElAutocomplete">
+          使用插槽渲染 ElAutocomplete 编辑组件
         </vxe-tip>
       </template>
     </CodeLight>

@@ -22,7 +22,7 @@ interface FormDataVO {
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     date1: '',
     date2: ''
   },
@@ -35,9 +35,9 @@ const formOptions = reactive<VxeFormProps<FormDataVO>>({
     ]
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: { name: 'ElInput' } },
-    { field: 'date1', title: '日期', span: 24, itemRender: { name: 'ElDatePicker', props: { type: 'date', valueFormat: 'YYYY-MM-DD' } } },
-    { field: 'date2', title: '日期带时间', span: 24, itemRender: { name: 'ElDatePicker', props: { type: 'datetime', valueFormat: 'YYYY-MM-DD HH:mm:ss' } } },
+    { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'ElInput' } },
+    { field: 'date1', title: '上架日期', span: 24, itemRender: { name: 'ElDatePicker', props: { type: 'date', valueFormat: 'YYYY-MM-DD' } } },
+    { field: 'date2', title: '创建时间', span: 24, itemRender: { name: 'ElDatePicker', props: { type: 'datetime', valueFormat: 'YYYY-MM-DD HH:mm:ss' } } },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

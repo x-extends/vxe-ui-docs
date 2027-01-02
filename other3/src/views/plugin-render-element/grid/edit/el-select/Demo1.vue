@@ -25,8 +25,8 @@ export default Vue.extend({
     const sexEditRender: VxeColumnPropTypes.EditRender = {
       name: 'ElSelect',
       options: [
-        { label: '男', value: '1' },
-        { label: '女', value: '0' }
+        { label: '线上', value: '1' },
+        { label: '线下', value: '0' }
       ]
     }
 
@@ -36,8 +36,8 @@ export default Vue.extend({
         multiple: true
       },
       options: [
-        { label: '男', value: '1' },
-        { label: '女', value: '0' }
+        { label: '线上', value: '1' },
+        { label: '线下', value: '0' }
       ],
       events: {
         change (cellParams, eventParams) {
@@ -48,10 +48,10 @@ export default Vue.extend({
     }
 
     const allList = [
-      { label: '前端', value: '前端' },
-      { label: '后端', value: '后端' },
-      { label: '测试', value: '测试' },
-      { label: '产品经理', value: '产品经理' }
+      { label: '数码', value: '数码' },
+      { label: '家电', value: '家电' },
+      { label: '服饰', value: '服饰' },
+      { label: '食品', value: '食品' }
     ]
 
     const roleEditRender: VxeColumnPropTypes.EditRender & { props: any } = {
@@ -96,16 +96,16 @@ export default Vue.extend({
       },
       columns: [
         { type: 'checkbox', width: 60 },
-        { type: 'seq', title: 'Number', width: 80 },
-        { field: 'name', title: 'Name', minWidth: 140, editRender: { name: 'ElInput' } },
-        { field: 'sex', title: '下拉框', width: 140, editRender: sexEditRender },
-        { field: 'sexList', title: '下拉框多选', width: 200, editRender: sexListEditRender },
-        { field: 'role', title: '远程搜索', width: 140, editRender: roleEditRender }
+        { type: 'seq', title: '序号', width: 80 },
+        { field: 'name', title: '商品名称', minWidth: 140, editRender: { name: 'ElInput' } },
+        { field: 'sex', title: '销售渠道', width: 140, editRender: sexEditRender },
+        { field: 'sexList', title: '销售渠道（多选）', width: 200, editRender: sexListEditRender },
+        { field: 'role', title: '商品分类', width: 140, editRender: roleEditRender }
       ],
       data: [
-        { id: 10001, name: 'Test1', role: '前端', sex: '1', sexList: [] },
-        { id: 10002, name: 'Test2', role: '后端', sex: '', sexList: ['0', '1'] },
-        { id: 10002, name: 'Test3', role: '', sex: '', sexList: ['0'] }
+        { id: 10001, name: '无线蓝牙耳机', role: '数码', sex: '1', sexList: [] },
+        { id: 10002, name: '机械键盘', role: '家电', sex: '', sexList: ['0', '1'] },
+        { id: 10003, name: '4K 显示器', role: '', sex: '', sexList: ['0'] }
       ]
     }
 
@@ -122,7 +122,10 @@ export default Vue.extend({
       const $grid = this.$refs.gridRef as VxeGridInstance<RowVO>
       if ($grid) {
         const record = {
-          nickname: ''
+          name: '',
+          role: '',
+          sex: '',
+          sexList: []
         }
         const { row: newRow } = await $grid.insert(record)
         $grid.setEditRow(newRow)

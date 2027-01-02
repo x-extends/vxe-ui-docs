@@ -21,10 +21,10 @@ interface RowVO {
 const gridRef = ref<VxeGridInstance<RowVO>>()
 
 const restaurants = [
-  { value: 'Designer', name: 'Designer' },
-  { value: 'Develop', name: 'Develop' },
-  { value: 'Test', name: 'Test' },
-  { value: 'PM', name: 'PM' }
+  { value: '家居', name: '家居' },
+  { value: '数码', name: '数码' },
+  { value: '服饰', name: '服饰' },
+  { value: '食品', name: '食品' }
 ]
 
 const roleEditRender = reactive<VxeColumnPropTypes.EditRender & { props: any }>({
@@ -54,13 +54,13 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'checkbox', width: 60 },
-    { type: 'seq', title: 'Number', width: 80 },
-    { field: 'name', title: 'Name', minWidth: 140, editRender: { name: 'AInput' } },
-    { field: 'role', title: '自动补全输入', width: 200, editRender: roleEditRender }
+    { type: 'seq', title: '序号', width: 80 },
+    { field: 'name', title: '商品名称', minWidth: 140, editRender: { name: 'AInput' } },
+    { field: 'role', title: '商品分类', width: 200, editRender: roleEditRender }
   ],
   data: [
-    { id: 10001, name: 'Test1', role: '' },
-    { id: 10002, name: 'Test2', role: 'Develop' }
+    { id: 10001, name: '无线蓝牙耳机', role: '' },
+    { id: 10002, name: '机械键盘', role: '数码' }
   ]
 })
 

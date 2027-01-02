@@ -30,13 +30,13 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'checkbox', width: 60 },
-    { type: 'seq', title: 'Number', width: 80 },
-    { field: 'name', title: 'Name', minWidth: 140 },
-    { field: 'flag', title: '开关', width: 200, cellRender: { name: 'ElSwitch' } }
+    { type: 'seq', title: '序号', width: 80 },
+    { field: 'name', title: '商品名称', minWidth: 140 },
+    { field: 'flag', title: '上架状态', width: 200, cellRender: { name: 'ElSwitch' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', flag: true },
-    { id: 10002, name: 'Test2', flag: false }
+    { id: 10001, name: '无线蓝牙耳机', flag: true },
+    { id: 10002, name: '机械键盘', flag: false }
   ]
 })
 

@@ -34,7 +34,7 @@ export default Vue.extend({
         { type: 'seq', width: 80 },
         {
           field: 'name',
-          title: 'Name',
+          title: '商品名称',
           minWidth: 140,
           filters: [
             { data: '' }
@@ -43,7 +43,7 @@ export default Vue.extend({
         },
         {
           field: 'nickname',
-          title: '输入框',
+          title: '商品编码',
           minWidth: 200,
           filters: [
             { data: '' }
@@ -61,9 +61,9 @@ export default Vue.extend({
         }
       ],
       data: [
-        { id: 10001, name: 'Test1', nickname: 'Nickname11' },
-        { id: 10002, name: 'Test2', nickname: '' },
-        { id: 10002, name: 'Test3', nickname: 'Nickname323' }
+        { id: 10001, name: '无线蓝牙耳机', nickname: 'SKU-10001' },
+        { id: 10002, name: '机械键盘', nickname: '' },
+        { id: 10003, name: '4K 显示器', nickname: 'SKU-10003' }
       ]
     }
     return {

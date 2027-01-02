@@ -2,7 +2,16 @@
   <div>
     <CodeLight path="plugin-render-element/table/edit/el-date-picker/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="el-date-picker">
+        <vxe-tip status="primary" title="ElDatePicker">
+          使用 editRender 配置 ElDatePicker 编辑组件
+        </vxe-tip>
+      </template>
+    </CodeLight>
+
+    <CodeLight path="plugin-render-element/table/edit/el-date-picker/Demo2">
+      <template #tip>
+        <vxe-tip status="primary" title="ElDatePicker">
+          使用插槽渲染 ElDatePicker 编辑组件
         </vxe-tip>
       </template>
     </CodeLight>

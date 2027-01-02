@@ -3,7 +3,7 @@
     <CodeLight>
       <template #tip>
         <vxe-tip status="primary" title="安装插件 @vxe-ui/plugin-export-pdf">
-          <vxe-link icon="vxe-icon-github-fill" href="https://github.com/x-extends/vxe-ui-plugins/tree/v3/plugin-export-pdf" target="_blank"></vxe-link> 该插件用于支持在表格中导出导入导出 PDF 文件，基于 <vxe-link href="https://github.com/MrRio/jsPDF" target="_blank">jspdf</vxe-link> 实现
+          <vxe-link icon="vxe-icon-github-fill" href="https://github.com/x-extends/vxe-ui-plugins/tree/main/plugin-export-pdf" target="_blank"></vxe-link> 该插件用于支持在表格中导出 PDF 文件，基于 <vxe-link href="https://github.com/MrRio/jsPDF" target="_blank">jspdf</vxe-link> 实现
         </vxe-tip>
         <vxe-tip status="error">该导出插件基于 <vxe-link href="https://github.com/parallax/jsPDF" target="_blank">jsPDF</vxe-link> 库实现，具体开源协议请自行去查看对应的库</vxe-tip>
       </template>
@@ -78,7 +78,7 @@
             import VxeUITable from 'vxe-table'
             // import VxeUITable, { VxeUI } from 'vxe-table'
             import 'vxe-table/lib/style.css'
-            import VxeUIPluginExportXLSX from '@vxe-ui/plugin-export-xlsx'
+            import VxeUIPluginExportPDF from '@vxe-ui/plugin-export-pdf'
             import { jsPDF } from 'jspdf'
             // ...
 

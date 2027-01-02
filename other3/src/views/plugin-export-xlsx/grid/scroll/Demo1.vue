@@ -56,22 +56,22 @@ export default Vue.extend({
       columns: [
         { field: 'checkbox', type: 'checkbox', width: 70 },
         { field: 'seq', type: 'seq', width: 70 },
-        { field: 'name', title: 'Name', editRender: { name: 'VxeInput' } },
-        { field: 'code', title: '字符串类型', cellType: 'string', editRender: { name: 'VxeInput' } },
+        { field: 'name', title: '商品名称', editRender: { name: 'VxeInput' } },
+        { field: 'code', title: '商品编码', cellType: 'string', editRender: { name: 'VxeInput' } },
         {
-          title: '分组1',
+          title: '商品信息',
           children: [
-            { field: 'num1', title: '数值', editRender: { name: 'VxeNumberInput', props: { type: 'float' } } },
-            { field: 'num2', title: '数值（负数标红）', editRender: { name: 'VxeNumberInput', showNegativeStatus: true, props: { type: 'float' } } }
+            { field: 'num1', title: '利润', editRender: { name: 'VxeNumberInput', props: { type: 'float' } } },
+            { field: 'num2', title: '利润（负数标红）', editRender: { name: 'VxeNumberInput', showNegativeStatus: true, props: { type: 'float' } } }
           ]
         },
-        { field: 'amount1', title: '货币', editRender: { name: 'VxeNumberInput', props: { type: 'amount', showCurrency: true } } },
-        { field: 'amount2', title: '货币（负数标红）', editRender: { name: 'VxeNumberInput', showNegativeStatus: true, props: { type: 'amount', showCurrency: true } } },
+        { field: 'amount1', title: '成交金额', editRender: { name: 'VxeNumberInput', props: { type: 'amount', showCurrency: true } } },
+        { field: 'amount2', title: '成交金额（负数标红）', editRender: { name: 'VxeNumberInput', showNegativeStatus: true, props: { type: 'amount', showCurrency: true } } },
         { field: 'imgUrl', title: '图片', width: 80, cellRender: imgUrlCellRender }
       ],
       data: [],
       footerData: [
-        { checkbox: '合计', name: '12人', no1: 356 }
+        { checkbox: '合计', name: '共 200 款', no1: 356 }
       ]
     }
 
@@ -88,15 +88,15 @@ export default Vue.extend({
         const list: RowVO[] = []
         for (let i = 0; i < size; i++) {
           if (i % 5 === 0) {
-            list.push({ id: 100000 + i, name: `名字${i}`, code: '000528697411', num1: 0.32, num2: -0.11, amount1: 1000000000, amount2: -0.11, imgUrl: 'https://vxeui.com/resource/img/fj586.png' })
+            list.push({ id: 100000 + i, name: `商品${i + 1}`, code: '000528697411', num1: 0.32, num2: -0.11, amount1: 1000000000, amount2: -0.11, imgUrl: 'https://vxeui.com/resource/img/fj586.png' })
           } else if (i % 4 === 0) {
-            list.push({ id: 100000 + i, name: `名字${i}`, code: '001236598563', num1: null, num2: 100000, amount1: -990000, amount2: 4, imgUrl: 'https://vxeui.com/resource/img/fj573.jpeg' })
+            list.push({ id: 100000 + i, name: `商品${i + 1}`, code: '001236598563', num1: null, num2: 100000, amount1: -990000, amount2: 4, imgUrl: 'https://vxeui.com/resource/img/fj573.jpeg' })
           } else if (i % 3 === 0) {
-            list.push({ id: 100000 + i, name: `名字${i}`, code: '001499675653', num1: 100000, num2: null, amount1: 1, amount2: 100000, imgUrl: 'https://vxeui.com/resource/img/fj567.jpeg' })
+            list.push({ id: 100000 + i, name: `商品${i + 1}`, code: '001499675653', num1: 100000, num2: null, amount1: 1, amount2: 100000, imgUrl: 'https://vxeui.com/resource/img/fj567.jpeg' })
           } else if (i % 2 === 0) {
-            list.push({ id: 100000 + i, name: `名字${i}`, code: '002568967545', num1: -0.11, num2: 1000000000, amount1: null, amount2: 1000000000, imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' })
+            list.push({ id: 100000 + i, name: `商品${i + 1}`, code: '002568967545', num1: -0.11, num2: 1000000000, amount1: null, amount2: 1000000000, imgUrl: 'https://vxeui.com/resource/img/fj577.jpg' })
           } else {
-            list.push({ id: 100000 + i, name: `名字${i}`, code: '005233368777', num1: -990000, num2: 28, amount1: 100000, amount2: null, imgUrl: 'https://vxeui.com/resource/img/bq673.gif' })
+            list.push({ id: 100000 + i, name: `商品${i + 1}`, code: '005233368777', num1: -990000, num2: 28, amount1: 100000, amount2: null, imgUrl: 'https://vxeui.com/resource/img/bq673.gif' })
           }
         }
         this.gridOptions.data = list

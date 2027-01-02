@@ -35,13 +35,13 @@ const gridOptions = reactive<VxeGridProps<RowVO>>({
   },
   columns: [
     { type: 'checkbox', width: 60 },
-    { type: 'seq', title: 'Number', width: 80 },
-    { field: 'name', title: 'Name', minWidth: 140, editRender: { name: 'ElInput' } },
-    { field: 'time', title: '时间选择', width: 200, editRender: { name: 'ElTimeSelect' } }
+    { type: 'seq', title: '序号', width: 80 },
+    { field: 'name', title: '商品名称', minWidth: 140, editRender: { name: 'ElInput' } },
+    { field: 'time', title: '上架时间', width: 200, editRender: { name: 'ElTimeSelect' } }
   ],
   data: [
-    { id: 10001, name: 'Test1', time: '' },
-    { id: 10002, name: 'Test2', time: '10:30' }
+    { id: 10001, name: '无线蓝牙耳机', time: '' },
+    { id: 10002, name: '机械键盘', time: '10:30' }
   ]
 })
 

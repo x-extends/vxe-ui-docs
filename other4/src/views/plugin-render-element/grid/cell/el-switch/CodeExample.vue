@@ -2,16 +2,16 @@
   <div>
     <CodeLight path="plugin-render-element/grid/cell/el-switch/Demo1">
       <template #tip>
-        <vxe-tip status="primary" title="el-switch">
-          使用配置式
+        <vxe-tip status="primary" title="ElSwitch">
+          使用 cellRender 配置 ElSwitch 渲染单元格
         </vxe-tip>
       </template>
     </CodeLight>
 
     <CodeLight path="plugin-render-element/grid/cell/el-switch/Demo2">
       <template #tip>
-        <vxe-tip status="primary">
-          使用插槽式
+        <vxe-tip status="primary" title="ElSwitch">
+          使用插槽渲染 ElSwitch 单元格
         </vxe-tip>
       </template>
     </CodeLight>

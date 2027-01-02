@@ -8,8 +8,8 @@
     >
       <vxe-column type="checkbox" width="60"></vxe-column>
       <vxe-column type="seq" width="80"></vxe-column>
-      <vxe-column title="Name" field="name" min-width="140" :filters="nameFilterOptions" :filter-render="nameFilterRender"></vxe-column>
-      <vxe-column title="输入框" field="nickname" width="200" :filters="nicknameFilterOptions" :filter-render="{}" :filter-method="nicknameFilterMethod">
+      <vxe-column title="商品名称" field="name" min-width="140" :filters="nameFilterOptions" :filter-render="nameFilterRender"></vxe-column>
+      <vxe-column title="商品编码" field="nickname" width="200" :filters="nicknameFilterOptions" :filter-render="{}" :filter-method="nicknameFilterMethod">
         <template #filter="{ column }">
           <div v-for="(option, index) in column.filters" :key="index">
             <el-input v-model="option.data" @input="changeFilterOption(option)"></el-input>
@@ -44,9 +44,9 @@ const nicknameFilterOptions = reactive<VxeColumnPropTypes.Filters>([
 ])
 
 const tableData = ref<RowVO[]>([
-  { id: 10001, name: 'Test1', nickname: 'Nickname11' },
-  { id: 10002, name: 'Test2', nickname: '' },
-  { id: 10002, name: 'Test3', nickname: 'Nickname323' }
+  { id: 10001, name: '无线蓝牙耳机', nickname: 'SKU-10001' },
+  { id: 10002, name: '机械键盘', nickname: '' },
+  { id: 10003, name: '4K 显示器', nickname: 'SKU-10003' }
 ])
 
 const nicknameFilterMethod: VxeColumnPropTypes.FilterMethod = ({ option, row, column }) => {

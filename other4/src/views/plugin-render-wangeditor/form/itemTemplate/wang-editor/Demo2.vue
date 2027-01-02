@@ -4,7 +4,7 @@
       title-width="120"
       :data="formData"
     >
-      <vxe-form-item title="名称" field="name" span="24" :item-render="{}">
+      <vxe-form-item title="商品名称" field="name" span="24" :item-render="{}">
         <template #default>
           <vxe-input v-model="formData.name"></vxe-input>
         </template>
@@ -33,7 +33,7 @@ interface FormDataVO {
 }
 
 const formData = ref<FormDataVO>({
-  name: 'test1',
+  name: '无线蓝牙耳机',
   remark: ''
 })
 </script>

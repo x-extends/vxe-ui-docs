@@ -6,7 +6,7 @@
       </template>
 
       <template #remark="{ data }">
-        <wang-editor v-model="data.flag"></wang-editor>
+        <wang-editor v-model="data.remark"></wang-editor>
       </template>
 
       <template #action>
@@ -29,11 +29,11 @@ interface FormDataVO {
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     remark: ''
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: {}, slots: { default: 'name' } },
+    { field: 'name', title: '商品名称', span: 24, itemRender: {}, slots: { default: 'name' } },
     { field: 'remark', title: '富文本', span: 24, itemRender: {}, slots: { default: 'remark' } },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]

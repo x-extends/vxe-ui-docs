@@ -19,10 +19,10 @@ interface FormDataVO {
 }
 
 const restaurants = [
-  { value: 'Designer', name: 'Designer' },
-  { value: 'Develop', name: 'Develop' },
-  { value: 'Test', name: 'Test' },
-  { value: 'PM', name: 'PM' }
+  { value: '家居', name: '家居' },
+  { value: '数码', name: '数码' },
+  { value: '服饰', name: '服饰' },
+  { value: '食品', name: '食品' }
 ]
 
 const roleEditRender = reactive<VxeFormItemPropTypes.ItemRender>({
@@ -41,7 +41,7 @@ const roleEditRender = reactive<VxeFormItemPropTypes.ItemRender>({
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     role: ''
   },
   rules: {
@@ -50,8 +50,8 @@ const formOptions = reactive<VxeFormProps<FormDataVO>>({
     ]
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: { name: 'ElInput' } },
-    { field: 'role', title: '自动补全输入', span: 24, itemRender: roleEditRender },
+    { field: 'name', title: '商品名称', span: 24, itemRender: { name: 'ElInput' } },
+    { field: 'role', title: '商品分类', span: 24, itemRender: roleEditRender },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

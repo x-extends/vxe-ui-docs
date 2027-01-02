@@ -5,7 +5,9 @@
         <vxe-tip status="primary" title="配置按需加载 - 全局使用方式">
           当只用得到部分组件时，只需三步，通过按需加载插件可以去掉未被使用的组件。
         </vxe-tip>
-        <vxe-tip status="success" title="步骤 1. 插件配置"></vxe-tip>
+        <vxe-tip status="success" title="步骤 1. 插件配置">
+          根据项目使用的构建工具，安装并配置按需加载插件
+        </vxe-tip>
       </template>
 
       <template #use>

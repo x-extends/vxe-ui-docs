@@ -11,20 +11,20 @@
       :rules="formRules"
     >
       <vxe-form-group span="24">
-        <vxe-form-item title="名称" field="name" span="12" :item-render="{}">
+        <vxe-form-item title="商品名称" field="name" span="12" :item-render="{}">
           <template #default="{ readonly }">
             <span v-if="readonly">查看模式：{{ formData.name }}</span>
             <el-input v-else v-model="formData.name"></el-input>
           </template>
         </vxe-form-item>
-        <vxe-form-item title="数字" field="num" span="8" :item-render="{}">
+        <vxe-form-item title="库存数量" field="num" span="8" :item-render="{}">
           <template #default="{ readonly }">
             <span v-if="readonly">查看模式：{{ formData.num }}</span>
             <el-input v-else v-model="formData.num"></el-input>
           </template>
         </vxe-form-item>
       </vxe-form-group>
-      <vxe-form-item title="文本域" field="address" span="24" :item-render="{}">
+      <vxe-form-item title="发货地址" field="address" span="24" :item-render="{}">
         <template #default="{ readonly }">
           <span v-if="readonly">查看模式：{{ formData.address }}</span>
           <el-input v-else v-model="formData.address" type="textarea"></el-input>
@@ -56,13 +56,13 @@ interface FormDataVO {
 
 const isReadonly = ref(false)
 const formData = ref<FormDataVO>({
-  name: 'test1',
-  nickname: 'Testing',
+  name: '无线蓝牙耳机',
+  nickname: 'SKU-10001',
   num: 4236985.3,
   integer: 100000,
   float: 31200.33,
   amount: 100000,
-  address: '广东省深圳市'
+  address: '广东广州深圳市'
 })
 
 const formRules = ref<VxeFormPropTypes.Rules>({

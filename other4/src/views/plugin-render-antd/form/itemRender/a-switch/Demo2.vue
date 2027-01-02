@@ -6,7 +6,7 @@
       </template>
 
       <template #flag="{ data }">
-        <a-switch v-model="data.flag"></a-switch>
+        <a-switch v-model="data.remark"></a-switch>
       </template>
 
       <template #action>
@@ -29,12 +29,12 @@ interface FormDataVO {
 const formOptions = reactive<VxeFormProps<FormDataVO>>({
   titleWidth: 120,
   data: {
-    name: 'test1',
+    name: '无线蓝牙耳机',
     flag: false
   },
   items: [
-    { field: 'name', title: '名称', span: 24, itemRender: {}, slots: { default: 'name' } },
-    { field: 'flag', title: '开关', span: 24, itemRender: {}, slots: { default: 'flag' } },
+    { field: 'name', title: '商品名称', span: 24, itemRender: {}, slots: { default: 'name' } },
+    { field: 'flag', title: '上架状态', span: 24, itemRender: {}, slots: { default: 'flag' } },
     { align: 'center', span: 24, slots: { default: 'action' } }
   ]
 })

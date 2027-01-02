@@ -4,7 +4,7 @@
       title-width="120"
       :data="formData"
     >
-      <vxe-form-item title="名称" field="name" span="24" :item-render="{ name: 'VxeInput' }"></vxe-form-item>
+      <vxe-form-item title="商品名称" field="name" span="24" :item-render="{ name: 'VxeInput' }"></vxe-form-item>
       <vxe-form-item title="富文本" field="remark" span="24" :item-render="{ name: 'WangEditor' }"></vxe-form-item>
       <vxe-form-item align="center" span="24">
         <template #default>
@@ -25,7 +25,7 @@ interface FormDataVO {
 }
 
 const formData = ref<FormDataVO>({
-  name: 'test1',
+  name: '无线蓝牙耳机',
   remark: ''
 })
 </script>
